@@ -1,0 +1,237 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--0f2ee1"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08088"
+titol: "Estat de liquidació del pressupost de despeses resum econòmica"
+url: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/dades-economicofinanceres/2016/compte_general/oamc/04.oamc.estat_de_liquidacio_del_pressupost_de_despese.resum_per_economica.pdf"
+data: "2016"
+pdf: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/dades-economicofinanceres/2016/compte_general/oamc/04.oamc.estat_de_liquidacio_del_pressupost_de_despese.resum_per_economica.pdf"
+pagines: 6
+paraules: 1742
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_26/02/2018_ 
+
+_1:23:30PM_ 
+
+**Organisme Autònom de Mitjans de Comunicació de La Garriga** 
+
+_1_ 
+
+**(2016)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL.** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|13|PERS|ONAL LABORAL.|||||||||
+||130|LABORAL FIX.|||||||||
+||13002|ALTRES REMUNERACIONS.|15.477,70|-100,00|15.377,70|15.380,75|14.091,59|14.091,59||1.286,11|
+||13003|Altres remuneracions|29.260,46|-312,00|28.948,46|28.965,64|26.980,58|26.980,58||1.967,88|
+||13004|Altres remuneracions|3.233,54|662,76|3.896,30|4.100,24|3.370,48|3.370,48||525,82|
+||13011|LABORAL FIX.|26.071,20|-250,76|25.820,44|25.820,44|22.792,57|22.792,57||3.027,87|
+||13012|LABORAL FIX.|9.983,82||9.983,82|9.984,64|9.984,64|9.984,64||-0,82|
+||13099|OAMC.P.Laboral.Pga extraordinària 2012||2.016,51|2.016,51|2.016,51|2.016,51|2.016,51|||
+|||Total Concepte|84.026,72|2.016,51|86.043,23|86.268,22|79.236,37|79.236,37||6.806,86|
+|||Total Article|84.026,72|2.016,51|86.043,23|86.268,22|79.236,37|79.236,37||6.806,86|
+|15|INCEN|TIUS AL RENDIMENT.|||||||||
+||151|GRATIFICACIONS.|||||||||
+||15100|Gratificacions|3.636,00||3.636,00|4.632,97|4.632,97|4.632,97||-996,97|
+|||Total Concepte|3.636,00||3.636,00|4.632,97|4.632,97|4.632,97||-996,97|
+|||Total Article|3.636,00||3.636,00|4.632,97|4.632,97|4.632,97||-996,97|
+|16|QUOT<br>CÀRR|ES, PRESTACIONS I DESPESES SOC. A<br>EC DEL EMPLEADOR.|||||||||
+||160|QUOTES SOCIALS.|||||||||
+||16000|SEGURETAT SOCIAL.|28.145,20||28.145,20|28.145,20|26.814,24|24.575,97|2.238,27|1.330,96|
+||16099|OAMC.P.Laboral.Paga extraordinària.Seguretat<br>Social||781,49|781,49|||||781,49|
+|||Total Concepte|28.145,20|781,49|28.926,69|28.145,20|26.814,24|24.575,97|2.238,27|2.112,45|
+||162|DESPESES SOCIALS DEL PERSONAL.|||||||||
+||16200|FORMACIÓ I PERFECCIONAMENT DEL<br>PERSONAL.|440,47||440,47|||||440,47|
+||163|Total Concepte<br>acció social|440,47||440,47|||||440,47|
+
+<!-- pàgina 2 -->
+
+_26/02/2018_ 
+
+
+**Organisme Autònom de Mitjans de Comunicació de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2016)** 
+
+_Pàg._ 
+
+_2_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL.** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||16304|OAMC. Acció social||440,47||440,47|440,47|440,47|440,47|||
+||||Total Concepte|440,47||440,47|440,47|440,47|440,47|||
+||||Total Article|29.026,14|781,49|29.807,63|28.585,67|27.254,71|25.016,44|2.238,27|2.552,92|
+||||Total Capítol|116.688,86|2.798,00|119.486,86|119.486,86|111.124,05|108.885,78|2.238,27|8.362,81|
+
+<!-- pàgina 3 -->
+
+_26/02/2018_ 
+
+
+**Organisme Autònom de Mitjans de Comunicació de La Garriga** 
+
+_3_ 
+
+**(2016)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS.** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|20|ARRE|NDAMENTS I CÀNONS.|||||||||
+||200|ARRENDAMENTS DE TERRENYS I BÉNS<br>NATURALS.|||||||||
+||20000|Arredaments de terrenys i béns naturals|5.000,00||5.000,00|4.860,48|4.860,48|4.860,48||139,52|
+|||Total Concepte|5.000,00||5.000,00|4.860,48|4.860,48|4.860,48||139,52|
+|||Total Article|5.000,00||5.000,00|4.860,48|4.860,48|4.860,48||139,52|
+|21|REPA|RACIONS, MANTENIMENT I CONSERVACIÓ.|||||||||
+||213|MAQUINÀRIA, INSTAL·LACIONS TÈCNIQUES<br>I UTILLATGE.|||||||||
+||21300|Maquinària, instal.lacions tècniques|2.900,00||2.900,00|1.543,41|1.543,41|1.543,41||1.356,59|
+|||Total Concepte|2.900,00||2.900,00|1.543,41|1.543,41|1.543,41||1.356,59|
+|||Total Article|2.900,00||2.900,00|1.543,41|1.543,41|1.543,41||1.356,59|
+|22|MATE|RIAL, SUBMINISTRAMENTS I ALTRES.|||||||||
+||220|MATERIAL D'OFICINA.|||||||||
+||22000|ORDINARI NO INVENTARIABLE.|1.500,00|-1.500,00||803,00|803,00|703,00|100,00|-803,00|
+|||Total Concepte|1.500,00|-1.500,00||803,00|803,00|703,00|100,00|-803,00|
+||221|SUBMINISTRAMENTS.|||||||||
+||22100|ENERGIA ELÈCTRICA.|1.500,00||1.500,00|1.387,04|1.387,04|1.163,26|223,78|112,96|
+||22101|AIGUA.|200,00||200,00|||||200,00|
+|||Total Concepte|1.700,00||1.700,00|1.387,04|1.387,04|1.163,26|223,78|312,96|
+||222|COMUNICACIONS.|||||||||
+||22200|SERVEIS DE TELECOMUNICACIONS.|1.000,00||1.000,00|763,39|763,39|763,39||236,61|
+|||Total Concepte|1.000,00||1.000,00|763,39|763,39|763,39||236,61|
+||226|DESPESES DIVERSES.|||||||||
+||22600|CANONES|500,00||500,00|499,77|499,77|499,77||0,23|
+
+<!-- pàgina 4 -->
+
+_26/02/2018_ 
+
+
+**Organisme Autònom de Mitjans de Comunicació de La Garriga** 
+
+_Data obtenció_ 
+
+# **(2016)** 
+
+_Pàg._ 
+
+_4_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS.** 
+
+|||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|||||||DESPESES<br>|RECONEGUDES|PAGAMENTS|PENDENTS DE|ROMANENTS<br>|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||22601|ATENCIONS PROTOCOL·LÀRIES I<br>REPRESENTATIVES.||500,00||500,00|300,00|300,00||300,00|200,00|
+||22602|PUBLICITAT I PROPAGANDA.||4.500,00||4.500,00|4.092,58|4.092,58|4.047,58|45,00|407,42|
+||22604|JURÍDICS, CONTENCIOSOS.||1.200,00||1.200,00|1.452,00|1.452,00|1.452,00||-252,00|
+||22699|ALTRES DESPESES DIVERSES||35.650,00|4.000,00|39.650,00|39.476,45|39.476,45|39.476,45||173,55|
+||||Total Concepte|42.350,00|4.000,00|46.350,00|45.820,80|45.820,80|45.475,80|345,00|529,20|
+||227|TREBALLS REALITZATS PER ALTRE<br>EMPRESES I PROFESSIONALS.|S|||||||||
+||22706|ESTUDIS I TREBALLS TÈCNICS.||1.750,00||1.750,00|2.120,00|2.120,00|2.120,00||-370,00|
+||22799|ALTRES TREBALLS REALITZATS PE<br>ALTRES EMPRESES I PROFES.|R|1.000,00||1.000,00|862,41|862,41|812,41|50,00|137,59|
+||||Total Concepte|2.750,00||2.750,00|2.982,41|2.982,41|2.932,41|50,00|-232,41|
+||||Total Article|49.300,00|2.500,00|51.800,00|51.756,64|51.756,64|51.037,86|718,78|43,36|
+|23|INDEM|NITZACIONS PER RAÓ DEL SERVEI.||||||||||
+||230|DIETES.||||||||||
+||23000|DELS MEMBRES DELS ÒRGANS DE<br>GOVERN.||50,00||50,00|22,50|22,50|22,50||27,50|
+||23001|DE CARGOS ELECTIVOS||200,00||200,00|103,95|103,95|103,95||96,05|
+||||Total Concepte|250,00||250,00|126,45|126,45|126,45||123,55|
+||||Total Article|250,00||250,00|126,45|126,45|126,45||123,55|
+||||Total Capítol|57.450,00|2.500,00|59.950,00|58.286,98|58.286,98|57.568,20|718,78|1.663,02|
+
+<!-- pàgina 5 -->
+
+_Data obtenció_ 
+
+_26/02/2018_ 
+
+
+**Organisme Autònom de Mitjans de Comunicació de La Garriga** 
+
+_5_ 
+
+# **(2016)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS.** 
+
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE||INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|48|A FAMÍLIES I INSTITUCIONS SENSE FINS D|E LUCRE.|||||||||
+||480<br>A famílies i institucions sense ànim d|e lucre|||||||||
+||48000<br>A famílies i institucions sense ànim d|e lucre|1.500,00||1.500,00|||||1.500,00|
+|||Total Concepte|1.500,00||1.500,00|||||1.500,00|
+|||Total Article|1.500,00||1.500,00|||||1.500,00|
+|||Total Capítol|1.500,00||1.500,00|||||1.500,00|
+
+<!-- pàgina 6 -->
+
+_26/02/2018_ 
+
+
+**Organisme Autònom de Mitjans de Comunicació de La Garriga** 
+
+_6_ 
+
+**(2016)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS.** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|63|INV DE<br>OPER|REPOS ASSOCIADA AL FUNCIONAMENT<br>AT DELS SERV|||||||||
+||636|EQUIPS PER A PROCESSOS<br>D'INFORMACIÓ.|||||||||
+||63600|Equips per a processos d'informació||1.500,00|1.500,00|470,19|470,19|470,19||1.029,81|
+|||Total Concepte||1.500,00|1.500,00|470,19|470,19|470,19||1.029,81|
+||639|ALTRES INVER DE REPOSICIÓ ASOC AL<br>FUNC OPERAT DELS SERV|||||||||
+||63900|ALTRES INVER DE REPOSICIÓ ASOC AL<br>FUNC OPERAT DELS SERV|2.649,00||2.649,00|2.576,11|2.576,11|2.576,11||72,89|
+|||Total Concepte|2.649,00||2.649,00|2.576,11|2.576,11|2.576,11||72,89|
+|||Total Article|2.649,00|1.500,00|4.149,00|3.046,30|3.046,30|3.046,30||1.102,70|
+|||Total Capítol|2.649,00|1.500,00|4.149,00|3.046,30|3.046,30|3.046,30||1.102,70|
+|||Total|178.287,86|6.798,00|185.085,86|180.820,14|172.457,33|169.500,28|2.957,05|12.628,53|
+

@@ -1,0 +1,1921 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--f8c740"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08088"
+titol: "Estat de liquidació del pressupost"
+url: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/compte-general/2013/0403151025_2013.comptegeneral.ajuntament.estatsdeliquidacias.pdf.pdf"
+data: "2013"
+pdf: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/compte-general/2013/0403151025_2013.comptegeneral.ajuntament.estatsdeliquidacias.pdf.pdf"
+pagines: 58
+paraules: 21296
+extraccio: "mixt"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 1
+(2013) . i
+Capítol: 1 Impostos directes
+GONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS ÈXCES / DEFECTE
+ARTICLE . DRETS DRETS DRETS — l REeeneGyrs / RECAPTACIÓ PENDENTS DE lEREyISIÓ
+SUBCONCEPTE iNCIALS —l MODIFICACIONS ( DEFINIMVES RECONEGUTS j) ANULLATS j CANCELLATS NETS NETA — JGOBRAMENTA
+Un Impostos sobre el capital.
+113 —Impto sobri Béns Immobles. "
+Béns immobles de Nat Urbana
+11300 Impost sobre Bens Immobíes de 5.400.000,00 5.400.000,00 5.394.744,94 8.601,20 45.582,25 5.340.561,49 4.870.214,03 470.347 ,46 -59.438,51
+naturalesa urbana
+Total Concepte 5.400.000,00 5.400.000,00 5.394.744,94 8.601,20 45.582,25 5.340.561,49 4.870.214,03 470.347,46 -59.438,51
+115 — impost sobre Vehicles de I
+Tracció Mecànica.
+11500 IMPOST SOBRE VEHICLES DE 1.050.000,00 1.050.000,00 1.019.423,34 4.207,50 15.124,30 1.000.091,54 930.550,24 69.541,30 -49.908,46
+TRACCIÓ MECÀNICA
+Total Concepte 1.050.000,00 1.050.000,00 1.019.423,34 4.207,50 15.124,30 1.000.091,54 930.550,24 69.541,30 -49.908,46
+116 Impost sobri Increm det Valor
+dels Terren de Nat Urbana.
+11600 IMPOST SOBRE INCREMENT 618.000,00 618.000,00 806.596,82 17.631,42 15.069,35 773.896,05 540.786,00 233.110,05 155.896,05
+. DE VALORS TERRENYS
+NATURALESA URBANA
+Total Concepte 618.000,00 618.000,00 806.596,82 17.631,42 15.069,35 I 773.896,05 540.786,00 233.110,05 155.896,05
+Total Article 7.068.000,00 7.068.000,00 7.220.765,10 30.440, 12 75.775,90 7.114.549,08 6.341.550,27 772.998,81 46.549,08
+13 Impost sobre les Activitats
+Econòmiques.
+130 — Impost sobre Activitats
+Econòmiques.
+13000 IMPOST SOBRE ACTIVITATS 628.000,00 628.000,00 659.833,94 57.969,64 13.590,28 588.274,02 465.783,32 122.490,70 -39.725,98
+EMPRESARIALS
+Total Concepte 628.000,00 628.000,00 659.833,94 57.969,64 13.590,28 588.274,02 465.783,32 122.490,70 -39.725,98
+Total Article 628.000,00 628.000,00 659.833,94 57.969,64 13.590,28 588.274,02 465.783,32 122.490,70 -39.725,98
+Total Capítol 7.696.000,00 7.696.000,00 7.880.599,04 88.409, 76 89.366,18 7.702.823,10 6.807.333,59 895.489,51 6.823,10
+
+<!-- pàgina 2 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL. PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 2
+(2013)
+Capítol: 2 Impostos indirectes
+un i DRETS
+ARTICLE CONCEPTE PREMIDONS PRESSUPOSIARNS DRETS DRETS DRETS (REU RETS g l RECAPTACIÓ (PENDENTS DE DIES (DEFEOTE
+SUBCONCEPTE INCIALS — Í MODIFICACIONS Í DEFINImIVES l RECONEGUTS j ANUL'LATS j CANCELLATS NETS NETA COBRAMENT A
+
+29 Altres impostos indirectes.
+
+290 — Impost sobre construccions,
+instal-lacions i obres.
+
+29000 IMPOST SOBRE 140.000,00 140.000,00 92.790,40 95.119,31 -2.328,91 -6.488,68 4.159,77 -142.328,91
+CONSTRUCCIONS,
+INSTAL-LACIONS Il OBRES
+Total Concepte 140.000,00 140.000,00 92.790,40 95.119,31 -2.328,91 -6.488,68 4.159,77 -142.328,91
+
+299 — Altres Impostos indirectes.
+
+29900 Altres Impostos indirectes. 6.957,09 6.987,09 6.967,09 6.967,09
+Total Concepte i 6.967,09 . 6.967,09 6.987,09 6.967,09
+Total Article 140.000,00 140.000,00 99.757,48 95.119,31 4.638,18 478,41 4.159,77 -135.361,82
+
+Totat Capitol 140.000,00 -140.000,00 99.757,49 95.119,31 4.638,18 478,41 4.159,77 -135.361,82
+
+<!-- pàgina 3 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 3
+(2013)
+Capitol: 3 Taxes, preus públics i altres ingressos
+DRETS — L El
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS REC UTS RECAPTACIÓ Í( PENDENTS DE cés (DErECTE
+SUBCONCEPTE NICIALS — Í MODIFICACIONS Í DEFINITIvES l RECONEGUTS ) ANULLATS j CANCELLATS NETS NETA — JCOBRAMENTA
+30 Taxes per la prestació de serveis
+públics bàsics.
+301. — Servei de clavegueram.
+30100 ATS.T15.Taxa clavegueram 98.900,00 98,000,00 . 113.175,44 113.175,44 51.673,91 61.501,53 15.175,44
+Total Concepte 98.000,00 98.000,00 313.175,44 113.175,44 51.673,91. 61.501,53 15.175,44
+302. — Servei de recollida
+d'escombraries.
+30200 Servei de recollida 1.300.000,00 1.300.000,00 1.283.244,43 782,26 8.535,86 1.273.926,31 1.209.574,34 64.351,97 -26.073,69
+d'escombraries
+Total Concepte 1.300.000,00 1.300.000,00 1.283.244,43 782,26 8.535,86 1.273.926,31 1.209.574,34 64.351,97 -26.073,69
+308 Altres taxes per prestació de
+serveis bàsics.
+30901 ATS.T07.Taxa Cementiri 12.000,00 12.000,00 12.857,68 3,85 211,75 12.642,08 OO 11.885,63 776,45 642,08
+Municipal
+Total Concepte 12.000,00 12.000,00 12.857,68 3,85 211,75 12.642,08 11.865,63 776,45 642,08
+Total Articte 1.410.000,00 1.410.000,00 1.409,277,55 786,11 8.747,61 1.399.743,83 1.273.113,88 126.629,95 10.256, 17
+31 Taxes per la prest de servic públ de
+caràcter social i prefe
+319 — Altres taxes per prest de servic
+de caràcter preferent
+31900 ATS.T05.Taxa llicència autotaxis 100,00 100,00 Ú -100,00
+Total Concepte 100,00 100,00 -100,00
+Total Article 100,00 100,00 -100,00
+32 Taxes per la realizac de activid de
+competència local. EE
+321 — Llicències urbanístiques.
+32100 Creada en Migracion 16.000,00 16.000,00 17.444,23 275,86 17.168,37 16.244,67 923,70 1.168,37
+Total Concepte 16.000,00 16.000,00 17.444,23 275,86 17.168,37 16.244,67 923,70 1.168,37
+325 — Taxa per expedició de
+documents.
+
+<!-- pàgina 4 -->
+
+Ajuntament de La Garriga a Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 4
+(2013)
+Capitol: 3 Taxes, preus públics i altres ingressos
+- DRETS L
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS RES ag RECAPTACIÓ IPENDENTS DE prcés L DERECTE
+SUBCONCEPTE INICIALS —Í MODIFICACIONS l DEFINITIvES l RECONEGUTS / ANUL'LATS j CANCEL'LATS NETS NETA COBRAMENT A
+32500 Taxa expedició documents 7.000,00 7.000,00 8.882,30 72,60 8.809,70 8.772,85 36,85 1.809,70
+administratius
+
+Total Concepte 7.000,00 7.000,00 8.882,30 72,80 8.809,70 8.772,85 36,85 1.809,70
+
+328 — Taxa per retirada de vehicles.
+
+32600 SEG.T09.Taxa retirada de 1.500,00 1.500,00 3.672,35 3.672,35 3.672,85 2.172,35
+vehicles via pública
+Total Concepte 1.500,00 1.500,00 3.672,35 3.672,35 3.672,35 2.172,35
+
+329 — Altres taxes per ta realizac de
+activid de compet local
+
+32900 Altres taxes per la realització 20.000,00 20.000,00 30.742,67 1.160,09 29.982,58 19.092,22 10.490,36 9.582,58
+d'activitats compet. tocal
+32901 Altres taxes competència local 400,00 400,00 2.700,00 2.700,00 2.700,00 2.300,00
+Total Concepte 20.400,00 20.400,00 33.442,67 1.160,09 32.282,58 21.792,22 10.490,36 11.882,58
+Total Article 44 900,00 44.900,00 63.441,55 1.508,55 61.933,00 50.482,09 11.450,91 17.033,00
+33 Taxes per utilizac privat o el aprovech
+
+esp del dom púb loc i
+831 — Taxa per entrada de vehicles.
+
+33100 ATS.T01.Taxa entrada vehicles 124.000,00 124.000,00 122.965,00 240,04 122.724,96 118.595,71 4.129,25 -1.275,04
+
+Total Concepte 124.000,00 124.000,00 122.965,00 240,04 122.724,96 118.595,71 4.129,25 -1.275,04
+
+3832 — Taxa util privat o aprove esp per
+emp expl d'ésser de sum
+
+33200 Taxa aprofitament especial 130.000,00 130.000,00 235.810,43 235.810,43 194.5902,84 41.307,59 105.810,43
+domini públic
+
+Total Concepte 130.000,00 130.000,00 235.810,43 235.810,43 194.502,84 41.8307,59 105.810,43
+
+333 — Taxa per util privat o aprove esp
+per emp expl de ser telec
+
+33300 Taxa per utilització privativa 50.000,00 50.000,00 48.832,17 48.832,17 48.832,17 -1.167,83
+empreses telecomunicac,
+33301 Taxa per utlització privativa 25.000,00 25.000,00 7.251,52 7.251,52 5.472,86 1.778,66 -17.748,48
+
+empreses telecomunicac.
+
+<!-- pàgina 5 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFiCACIÓ ECONÒMICA Pàg. 5
+(2013)
+Capítol: 3 Taxes, preus públics i altres ingressos
+DRETS — l
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS REC RECUTS RECAPTACIÓ I PENDENTS DE Excés L DES CTE
+SUBCONCEPTE NICIALS — Í MODIFICACIONS Í DEFINTIvES J RECONEGUTS J ANULLATS j CANCEL'LATS NETS NETA — JCOBRAMENTA
+Total Concepte 75.000,00 75.000,00 56.083,69 56.083,69 54.305,03 1.778,66 -18.916,31
+8335 — Taxa per ocupació de la via
+pública amb terrasses.
+33500 Taxa ocupació via pública amb 16.000,00 16.000,00 20.934,16 901,11 20.033,05 14.694,84 5.338,21 4.033,05
+taules I cadires
+Total Concepte 16.000,00 16.000,00 20.934,16 901,11 20.033,05 14.694,84 5.338,21 4.033,05
+336 — Taxa per ocup via púb amb
+suspens temp del tràfic rodat
+33600 Taxa ocupació via púbilca amb 73.000,00 73.000,00 77.882,71 2.028,70 75.854,01 65.985,20 9.868,81 2.854,01
+suspensió temporal de trànsit
+Total Concepte 73.000,00 73.000,00 77.882,71 2.028,70 75.854,01 65.985,20 9.868,81 2.854,01
+338 — Altres taxes per utilització
+privativa del domini públic.
+33801 Altres taxes per utilització 300,90 300,00 240,40 180,30 60,10 60,10 239,90
+privativa del domini públic
+Total Concepte 300,00 300,00 240,40 180,30 80,10 60,10 -239,90
+Total Article 418.300,00 418.300,00 513.916,39 3.110,11 240,04 510.566,24 448.143,72 62.422,52 92.266,24
+34 Preus públics.
+341 — Serveis assistencials.
+34100 POS.PO09.PP teleassistència 20.000,00 20.000,00 19.416,50 19.416,50 18.773,63 642,87 -583,50
+Total Concepte 20.000,00 20.000,00 19.416,50 19.416,50 18.773,63 642,87 -583,50
+342 — Serveis educatius.
+34200 Preu públic. Servei educatiu 246.732,00 246.732,00 234.176,49 146,91 204,00 233.825,58 210.273,57 23.552,01 -12.906,42
+34201 Preu públic. Servei educatiu . 32.350,00 32.350,00 2.t62,86 110,00 2.052,86 1.947,86 105,00 30.297,14
+34202 Preus públics. Serveis educatius 1.500,00 1.500,00 672,50 672,50 672,50 -827,50
+34203 Preu públic. Servei educatiu 77.000,00 77.000,00 138.290,13 369,24 35,00 137.885,89 123.412,03 14.473,86 60.885,89
+34204 Preu públic. Servei educatiu 30.000,00 30.000,00 -30.000,00
+
+<!-- pàgina 6 -->
+
+Ajuntament de La Garriga : Data obtenció 11:29: 15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 6
+(2013)
+Capítol: 3 Taxes, preus públics i altres ingressos .
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRES —— JO DRETS DRETS DRETS Re DRETS ig Í RECAPTACIÓ PEN PN TS DE Excés LDEFECTE
+: SUBCONCEPTE INCIALS — Í MODIFICACIONS Í DEFINITIVES / RECONEGUTS J ANULLATS J CANCELLATS NETS NETA OO JCOBRAMENTA
+34205 Preu públic. Servei educatiu 22.000,00 . 22.000,00 29.657,40 1.027,00 75,00 28.555,40 27.296,00 1.259,40 6.555,40
+34206 Preu públic. Servei educatiu 1,00 1,00 -1,00
+34207 Preu públic. Servei educatiu 600,00 600,00 600,00 600,00 600,00
+34208 EDU.P03. Piscina. USEE 4.500,00 4.500,00 -4.500,00
+34209 Preu públic. Servei educatiu 14.500,00 14.500,00 14.841,00 14.841,00 14.841,00 341,00
+34240 Preu públic. Servei educatiu 1,00 1,00 . -1,00
+34211 Creada en Migracion 6.600,00 6.600,00 -6.600,00
+34212 ENS.P08.PP.Escola bressol 23.845,67 23.845,67 76.440,30 1.254,92 75.185,38 52.964,66 22.220,72 51.339,71
+municipal
+34214 Serveis educatius. 14.000,00 14.000,00 -14.000,00
+34215 Serveis educatius. . 5.800,00 5.800,00 . Ú -5.800,00
+Total Concepte 455.584,00 23.845,67 479.429,67 496.840,68 2.908,07 314,00 493.618,61 432.007,62 61.610,99 14.188,94
+343 — Serveis esportius.
+34300 Preu públic. Serveis esportius 68.623,00 68.623,00 69.265,51 416,00 43,50 " 68.806,11 63.981,71 4.824,40 183,11
+Total Concepte 68.623,00 i 68.623,00 69.285,61 418,00 43,50 68.808,11 63.981,71 4.824,40 183,11
+344 — Entrades a museus,
+exposicions, espectacles.
+34400 JOV.PP.Activitats 15.000,00 15.000,00 34.702,20 34.702,20 34.702,20 19.702,20
+34401 Preu públic. Entrades museus, 1,00 1,00 3.901,16 3.901,16 3.901,16 3.900, 16
+exposic., espectacles
+Total Concepte 15.001,00 15.001,00 38.603,36 38.603,36 38.603,36 23.602,36
+349 — Altres preus públics.
+34900 ATS.701.PP.EMM 6.750,00 6.750,00 2.789,32 134,60 2.654,72 2.409,12 245,60 -4.095,28
+34901 POS.Activitats gent gran 8.000,00 8.000,00 -8.000,00
+Total Concepte 14.750,00 14.750,00 2.789,32 134,60 2.654,72 2.409,12 245,60 -12.095,28
+
+<!-- pàgina 7 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 7
+(2013)
+Capitol: 3 Taxes, preus públics i altres ingressos
+- DRETS
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES . DRETS DRETS DRETS REC ES UTS RECAPTACIÓ I PENDENTS DE brcés i ng TE
+SUBCONCEPTE INCIALS — Í MODIFICACIONS Í DEFINiTIVES / RECONEGUTS ) ANUL-LATS j CANCELLATS NETS NETA — (COBRAMENTA
+Total Article 573.958,00 23.845,67 597.803,67 626.915,47 3.458,67 357,50 623.099,30 555.775,44 67.323,86 25.295,63
+35 Contribucions especials.
+350 — Pera l'execució d'obres.
+35001 Creada en Migracion 21.243,52 21.243,52 -21.243,52
+35008 URH.VP.CE.Ronda Cartil 18.988,52 18.988,52 . i 48.988,52
+(Caselles-Mina)
+Total Concepte 18.988,52 21.243,52 40.232,04 -40.232,04
+Total Article 18.988,52 21.243,52 40.232,04 -40.232,04
+36 Vendes.
+360. — Vendes
+36000 Vendes 1,00 1,00 77,41 77,41 77,41 76,41
+36002 TUP.Venda material 100,00 100,00 897,28 97,28 97,28 2,72
+- promocional turístic
+Total Concepte 101,00 101,00 174,69 174,69 174,69 73,69
+Total Articte 101,00 101,00 174,69 174,69 174,69 73,69
+39 Altres ingressos.
+391 — Multes. .
+38120 Multes per infraccions de 250.000,00 250.009,00 290.475,00 700,00 87.755,00 202.020,00 79.309,67 122.710,33 -47.980,00
+l'Ordenança de circulació.
+39190 Altres muttes i sancions. 30.000,00 30.000,00 32.269,22 442,51 31.826,71 14.233,08 17.593,63 1.826,71
+Total Concepte 280.000,00 280.000,00 322.744,22 700,00 88.197,51 233.846,71 93.542,75 140.303,96 -46.153,29
+392 — Recar del període ejec i per
+declar extemp sense requer
+prev .
+39210 Recàrrec executiu. 1,70 1,70 170 1,70
+39211 Recàrrec de constrenyiment. 92.000,00 92.000,00 95.384,33 /" 8,61 95.375,72 94.627,84 741,88 3.375,72
+
+<!-- pàgina 8 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 8
+(2013)
+Capitol: 3 Taxes, preus públics i altres ingressos
+r DRETS :
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS Re DRETS Ç ( REGAPTACIÓ (PENDENTS DE preés l DEFFOTE
+SUBCONCEPTE INCIALS — Í MODIFICACIONS Í DEFINITIVES l RFCONEGUTS / ANULLATS j CANCEL'LATS NETS NETA — JCOBRAMENTA
+Total Concepte 82.000,00 92.000,00 95.386,03 861 95.377,42 94.629,54 747,88 3.377,42
+
+393 — interessos de demora.
+
+39300 AEF.interessos demora 12.000,00 12.000,00 42.318,54 900,99 1.744,64 39.672,91 28.517,74 11.155,17 27.672,91
+
+Total Concepte 12,.000,00 12.000,00 42.318,54 900,99 1.744,64 39.672,94 28.517,74 11.195,17 2767291
+
+399 — Altres ingressos diversos.
+
+39900 Altres ingressos diversos. 24.700,00 24.700,00 13.112,11 230,63 12.881,48 4.226,12 8.655,36 -11.818,52
+
+39901 Altres ingressos diversos. 63.001,00 63.001,00 41.462,88 254,95 41.207,83 41.207,93 -21.793,07
+
+39902 ALC.Sancions 200,00 200,00 6.105,50 6.105,50 6.105,50 5.905,50
+
+39903 ALP.Aplicació NP 30005. Nou 5.994,74 i 5.994,74 5.994,74 5.994,74
+Seriman Promocions, SL
+
+Total Concepte 87.901,00 i 87.901,00 66.675,23 485,58 66.189,65 57.534,29 8.655,36 21.711,35
+
+Total Article 471.901,00 471.901,00 527.124,02 2.086,57 89.950,76 435.086,69 274.224,32 160.862,37 -36.814,31
+
+Total Capítol 2.938.248,52 45.089,19 2.983.337,71 3.140.849,67 10.950,01 99.295,91 3.030.603, 75 2.601.914,14 428.689,61 47.266,04
+
+<!-- pàgina 9 -->
+
+Ajuntament de La Garriga Data obtenció 1 1:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 9
+(2013)
+Capítol: 4 Transferències corrents
+DRETS —/ Lger j
+ARSCIE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS RE RE UTS RECAPTACIÓ Í PENDENTS DE pxCES L DErECTE
+SUBCONCEPTE INICIALS —Í MODIFICACIONS Í DEFINITIVES l RECONEGUTS ) ANUL'LATS jj CANCELLATS NETS NETA — JCOBRAMENTA
+42. I De l'Administració de l'Estat.
+420 — De l'Administració General de
+l'Estat.
+42000 Participació en els Tributs de 2.500.000,00 2.500.000,00 3.066.368,47 167.472,36 2.898.896,11 2.898.896,11 398.896,11
+l'Estat.
+Total Concepte 2.500.000,00 2.500.000,00 3.066.368,47 167.472,36 2.898.896,11 2.898.896,11 398.896, 11
+Total Article 2.500.000,00 2.500.000,00 3.066.368,47 167.472,36 2.898.896,11 2.898.896,14 398.898,11
+45 De Comunitats Autònomes.
+450 — De l'Administració General de
+les Comunitats Autònomes.
+45000 Participació en tributs de la 182.000,00 182.000,00 2.000,00 2.000,00 2.000,00 -180.000,00
+Comunitat Autònoma.
+45001 Altres transferències 10.000,00 10.000,00 -10.000,00 /.
+incondicionadas.
+45002 POS.Gencat.Conveni Justícia 250,00 250,00 657,93 657,93 657,93 407,93
+Juvenil 7
+45030 Trans ctes en cumpl de cony els 100.625,00 100.625,00 159.900,00 159.900,00 159.900,00 59.275,00
+seus amb C.A en mat d'Educac
+45031 Transferències corrents 1,06 1,00 -1,00
+convenis matèria Educació
+45032 Transferències corrents 303.000,00 303.000,00 333.000,00 333.000,00 333.000,00 30.000,00
+convenis matèria Educació
+45033 Transí. corrents convenis CCAA 80.600,00 80.600,00 76.3860,00 76.360,00 76.380,00 -4.240,00
+matèria Educació
+45034 Transf. corrents convenis CCAA 35.000,00 35.000,00 56.019,60 56.019,60 50.417,64 5.601,96 21.019,60
+matèria Educació .
+45080 subv corrents de la Admón 20.700,00 1.750,00 22.450,00 23.183,00 23.183,00 7.626,40 15.556,60 733,00
+Generat de la C.A i
+45081 URH.Gencat.DPTOP.Urb. Els 1,00 115.151,51 115.152,51 1.115,55 o -1.115,55 -1.115,55 -116.268,06
+Tremolencs .
+45082 TRE.Gencat.Plans Ocupació.PO 1.875,00 1.875,00 -1.875,00
+
+Temporat de neu 2010 .
+45083 XX 21.600,00 21.600,00 21.600,00 21.600,00 21.600,00 '
+
+<!-- pàgina 10 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 10
+(2013)
+Capitol: 4 Transferències corrents
+DRETS R
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES ol DRETS DRETS DRETS RES rs RECAPTACIÓ Í PENDENTS DE bxoés DErRCTE
+SUBCONCEPTE INICIALS — Í MODIFICACIONS Í DEFINITIVES / RECONEGUTS ) ANULLATS j CANCELLATS NETS NETA — JGOBRAMENTA
+45084 Altres subv. corrents de l'Adm. 26.591,62 26.591,62 26.591,62 26.591,62
+Gener. de la CCAA
+45085 Altres subv. corrents de l'Adm.
+Gene. de la CCAA
+Total Concepte 734.052,00 138.501,51 872.653,51 699.312,15 1.115,55 698.196,60 79.186,42 619.010,18 -174.356,91
+Total Article 734.052,00 138.501,51 872.553,51 699.312,15 1.115,55 698. 196,60 79.186,42 619.010,18 -174.356,91
+46 D'Entitats Locals.
+461 — De Diputacions, Consells o I
+Cabildos, ss
+46100 Transferències corrents. De 249.379,74 2.100,00 251.479,74 323.785,46 323.785,46 320.275,46 3.510,00 72.805,72
+Diputacions
+46101 Transferències corrents de 40.431,00 40,431,00 141.821,78 141.821,78 134.921,78 6.900,00 101,390,78
+Diputacions
+46102 Transferències corrents. De 16.217,00 16.217,00 11.305,00 11.305,00 11.305,00 -4.912,00
+Diputacions .
+46103 TUP.Diba. Commemoració 18.425,00 18.425,00 19.256,38 19.256,38 16.756,38 2.500,00 831,38
+Centenari lla Raspall
+46104 TUP.Diba.Senyalització i 6.500,00 6.500,00 34.872,00 34.872,00 34.872,00 28.372,00
+museització del patrimoni :
+garriguen
+46105 EDU.EBM.Ajuts families 5.000,00 5.000,00 20.894,00 20.894,00 20.894,00 15.894,00
+menjador 7
+46106 Transferències corrent. De 19.282,93 19.282,93 19.282,93 19.282,93
+Diputacions I
+46107 POIDiba. Programa agents 11.137,65 11.137,65 11.137,65 11.137,65
+locals igualtat
+46108 Transferències corrents 1.361,08 1.361,08 1.361,08 1.361,08
+46109 De Diputacions, Consells o
+Cabildos.
+46110 De Diputacions, Consells o
+Cabildos. a
+Total Concepte 335.952,74 2.100,00 338.052,74 583.716,28 583.716,28 570.808,28 12.910,00 245.063,54
+462 — D'Ajuntaments.
+
+<!-- pàgina 11 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 11
+(2013)
+Capítol: 4 Transferències corrents
+CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS ExCÉS / DEFECTE
+ARTICLE DRETS DRETS DRETS RECONEGUTS RECAPTACIÓ I PENDENTS DE T PREVISIÓ
+SUBCONCEPTE INICIALS MODIFICACIONS J DEFINITIVES RECONEGUTS // ANUL'LATS CANCEL'LATS NETS NETA COBRAMENT A
+46200 PCT.TRE.Pla estratègic Acord 13.324,90 13.324,90 -13.324,90
+Puiggraciós '
+46299 D'Ajuntaments. 1.000,00 1.000,00 -1.000,00
+Total Concepte 14.324,90 14.324,90 -14.324,90
+465 — De Comarques.
+46500 Transferències corrents. De 125.000,00 125.000,00 122.729,22 122.729,22 109.289,40 13.439,82 -2.270,78
+Comarques
+46501 MED.Diba.Programa educació 57.171,00 57.171,00 57.234,10 57.234,10 57.234,10 63,10
+ambientat
+Total Concepte 182.171,00 182.171,00 179.983,32 179.963,32 166.523,50 13.439,82 -2.207,68
+467 — De Consorcis.
+46700 De Consorcis.
+Total Concepte
+Total Article 532.448,64 2.100,00 534.548,64 763.679,60 763.679,60 737.329,18 26.349,82 229.130,96
+47 D'Empreses privades.
+470 — De empreses privades
+47000 Transferències corrents. De 5.001,00 474,39 5.475,39 1.800,00 1.800,00 1.800,00 -3.675,39
+empreses privades
+47001 De empreses privades 5.000,00 5.000,00 2.500,00 2.500,00 2.500,00 -2.500,00
+Total Concepte 10:001,00 474,39 10.475,39 4, 300,00 4.300,00 4.300,00 -6.175,39
+Total Article 10.001,00 474,38 10.475,39 4.300,00 4.300,00 4.300,00 -6,175,39
+Total Capitol 3.776.501,64 141.075,90 3.917.577,54 4,533.660,22 168.587,91 4.365.072,31 3.719.712,31 645.360,00 447.494,17
+
+<!-- pàgina 12 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 12
+(2013)
+Capitol: 5 ingressos patrimonials
+Ú Ó — DRETS .
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS i RECAPTACIÓ PENDENTS DE pxoés L CEreciE
+SUBCONCEPTE INICIALS — Í MODIFICACIONS Í DEFINITIVES l RECONEGUTS j ANUL'LATS j CANCEL-LATS NETS NETA — JOOBRAMENT A
+52 Interessos de dipòsits.
+520 Interessos dipòsits
+52000 Interessos de dipòsits 3.000,00 3.000,00 25.337,59 25.337,59 25.337,59 22.337,59
+Ú Total Concepte 3.000,00 3.000,00 25.337,59 25.337,59 25.337,59 22.337,59
+Total Article 3.000,00 3.000,00 25.337,59 25.337,59 25.337,59 22.837,59
+
+54 Rendes de béns immobles.
+
+541 — Arrendaments de finques
+
+urbanes,
+54100 Arrendaments de finques 721,20 723,20 721,20 721,20
+Urbanes. i
+Total Concepte 721,20 721,20 721,20 721,20
+549 — Altres rendes de béns
+immobles.
+54900 Altres lloguers de bens 10.000,00 10.000,00 7.529,55 7.529,55 7.529,55 2.470,45
+immobles :
+Total Concepte 10.000,00 10.000,00 7.529,55 7.529,55 7.520,55 -2.470,45
+Total Article 10.000,00 10.000,00 8.250,75 8.250,75 8.250,75 -1.749,25
+55 Productes de concessions i
+aprofitaments especials,
+
+550 — De concessions admtivas amb
+contraprestació periòdica
+
+55000 Transferències patrimonials. De 19.940,00 19.940,00 21.407,81 21.407,81 18.246,93 3.160,88 1.467,81
+concec, contra. periòdica
+
+55001 Ingressos patrimonials. Conc. 25.460,00 25.460,00 483,74 483,71 483,71 . -24.976,29
+adm. contrap. periòdica
+
+55002 ingressos patrimonials, 5.800,00 5.800,00 5.575,91 5.575,91 2.765,51 2.810,40 -224,09
+Concessions adm. contrap.
+periòdica
+
+Total Concepte 51.200,00 51.200,00 27.467,43 27.467,43 21.496,15 5.971,28 -23.732,57
+
+Total Articte 51.200,00 51.200,00 27.467,43 21.467 ,43 21.496,15 5.971,28 -23.732,57
+
+<!-- pàgina 13 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 13
+(2013)
+Capitol: 5 Ingressos patrimonials
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS (pe RES ig ( RECAPTACIÓ PENDENTS DE DICÉS /DEFECTE
+SUBCONCEPTE NCiaLS — Í MODIFICACIONS Í DEFINMVES l RECONEGUTS / ANULLATS /j CANCELLATS DO yETS NETA — JCOBRAMENTA
+Total Capítol 64.200,00 64.200,00 61.055,77 61.055,/7 55.084,49 5.971,28 -3.144,23
+
+<!-- pàgina 14 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 14
+(2013)
+Capitol: 7 Transferències de capital
+A Ú DRETS : El
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS REGNE yTS RECAPTACIÓ I PENDENTS DE broés L call
+SUBCONCEPTE INICIALS — l MODIFICACIONS Í DEFINITIVES l RESONEGUTS ) ANULLATS j CANCEL-LATS NETS NETA OO JCOBRAMENTA
+75 De Comunitats Autònomes.
+750 — De Administració General de
+les Comunitats Autònomes.
+75060 Altres trans de cap. en cump de 893,23 893,23 -893,23
+conv subscrits amb la C.A.
+75064 ATS.Gencat, ACA.Can 65.795,86 65.795,86 -65.795,86
+Poil.Connexió aigua
+75080 Altres transferències de capital 250.000,00 148.222,00 398.222,00 -398.222,00
+de la Admón Gnral de la C.A .
+75081 Altres transfer. de capital. De 48.495,11 48.495, 11 -48.495,11
+l'Adm. G. de la CCAA
+75082 Altres transfer. de capitat. De 77.601,01 77.604,01 77.601,01 77.601,01
+l'Adm. G. de la CCAA
+75083 De l'Administració General de 4.283,40 . 4.283,40 3.426,72 856,68 4.283,40
+les Comunitats Autònomes.
+75084 De l'Administració General de
+les Comunitats Autònomes,
+75085 De l'Administració General de 8.143,70 8.143,70 8.143,70 8.143,70
+les Comunitats Autònomes.
+Total Concepte 298.495,11 214.911,09 513.406,20 90.028,11 90.028,11 3.426,72 86.601,389 -423.378,09
+
+155 — D'altres organismes
+
+75500 D'altres organismes 48.702,50 48.702,50 -48.702,50
+75501 D'altres organismes 105.000,00 105.000,00 -105.000,00
+Total Concepte 153.702,90 153.702,50 -153.702,50
+
+Totat Article 452.197,61 214.911,09 667.108,70 90.028,11 90.028,11 OO 342672 86.601,39 -577.080,59
+
+m6 D'Entitats Locals.
+
+761 — De Diputacions, Consells o
+
+Gabildos.
+76100 ATS . 83.490,00 80.000,00 163.490,00 50.000,00 50.000,00 50.000,00 -113.490,00
+76101 De Diputacions, Conselís o 180.000,00 180.000,00 15.000,00 15.000,00 15.000,00 -165,000,00
+
+Cabildos.
+
+<!-- pàgina 15 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 15
+(2013)
+Capítol: 7 Transferències de capital '
+DRETS
+ARTICLE sonor rREviOnS PregauroSTàmes SES erra CA DATS RECONEGUTS rra ció Tomasa El
+SUBCONCEPTE INICIALS MODIFICACIONS /j DEFINITIVES NETS 31 DE
+76102 De Diputacions, Consells o
+Cabildos.
+Total Concepte 263.490,00 80.000,00 343.480, 00 65.000,00 65.000,00 65.000,00 -278.490,00
+Total Article 263.490,00 80.000,00 343,490,00 65.000,00 65.0060,00 65.000,00 "278.490,00
+77 D'empreses privades.
+710 ge
+77000 Transferències de capital. De 366.514,16 366.514,16 366.514,16 366.514,16 366.514,16
+empreses privades
+77001 xx 291.778,14 291.778,14 291.778,14 291.778,14 291.778,14
+71902 xx 133.870,08 133.870,08 133.870,08 133.870,08 133.870,08
+Total Concepte 792.162,38 792.162,38 792.162,38 792.162,38 792.162,38
+Total Article 792.162,38 792.162,38 792.162,38 792.162,38 792.162,38
+78 De famílies i institucions sense fins de
+lucre.
+780 — Transferències de capital
+78001 Aportació de Francisco Javier 233,42 233,42 4.100,00 4.100,00 Í 4.100,00 3.886,58
+Luna Castillo
+Total Concepte 233,42 233,42 4.100,00 4,100,00 4.100,00 3.866,58
+Total Article 233,42 233,42 4.100,00 4.100,00 4.100,00 3.866,58
+Total Capítol 1.507.849,99 295.144,51 1.802.994,50 951.290,49 951.290,49 864.689, 10 86.601,39 -851.704,01
+
+<!-- pàgina 16 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 16
+(2013)
+Capítol: 8 Actius financers
+A T DRETS — Las
+ARTICLE SONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS — ( REanieGyrs l RECAPTACIÓ IPENDENTS DE PXCES /DEfECTE
+SUBCONCEPTE INICIALS — Í MODIFICACIONS Í DEFINITIVES l RECONEGUTS / ANULLATS /j CANCEL'LATS NETS NETA COBRAMENT A
+83 Reintegraments de préstecs de fora del
+
+sector públic.
+830 — Reintegraments de préstecs de
+
+fora del sector públic a/c p
+
+83001 Reintegrament préstec. Eduardo 500,00 500,00 500,00 500,00 500,00
+García Jurado
+
+83002 Reintegrament préstec.Emest 500,01 500,01 500,01 500,01 500,01
+
+García de la Cruz
+
+Total Concepte 1.000,01 1.000,01 1.000,01 1.000,01 1.000,01 Q.
+Total Article 1.000,04 1.000,01 1.000,01 1.000,01 1.000,01
+87 Romanent de tresoreria.
+870. — Romanent de tresoreria.
+87000 Per a despeses generals. 800.000,00 300,000,00 -8300.000,00
+87010 Per a despeses amb 70.044,61 70.044,61 -70.044,61
+finançament afectat.
+Total Concepte 370.044,61 370.044,61 -370.044,61
+Total Article 370.044,61 370.044,61 -370.044,61
+
+Total Capítol 371.044,62 371.044,62 1.000,01 1.000,01 1.000,01/.. -370.044,61
+
+<!-- pàgina 17 -->
+
+Ajuntament de La Garriga Data obtenció 11:29:15AM 03/03/2015
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D'INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA Pàg. 17
+(2013)
+Capitol: 9 Passius financers
+DRETS
+ARTICLE CONCEPTE PREVISIONS PRESSUPOSTÀRIES DRETS DRETS DRETS — lReganeisyrs J RECAPTACIÓ (PENDENTS DE DXCÉS / DEFEOTE
+SUBCONCEPTE INICIALS — Í MODIFICACIONS Í DEFINITIVES / RECONEGUTS / ANUL'LATS J CANCEL-LATS NETS NETA — JCOBRAMENTA
+91 Préstecs rebuts en euros.
+
+911 — Préstecs rebuts a/l p d'ens del
+sector públic.
+
+91100 HiS.Deute.CAT.9616634368 ,
+
+Total Concepte
+
+913 — Préstam rebuts all p d'ens de
+fora del sector públic
+
+91300 Préstecs llarg termini fora del 300.000,00 300.000,00 300.000,00 300.000,00 300.000,00
+sector públic
+
+Total Concepte 300.000,00 300.000,00 300.000,00 300.000,00 300.000,00
+Total Article 300.000,00 8300.000,00 300.000,00 300.000,00 300.000,00
+Totat Capítol 800.000,00 300.000,00 300.000,00 300.000,00 300.000, 00
+
+Total). 16.422.800,15 862.394,221.17.275.194,37 16.968.212,69 363.066,99 188.682,09 16.416.483,61 14.350.212,05 2.066.271,56 -858.670, 76
+
+<!-- pàgina 19 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 1
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 14 Despeses de Personal :
+I ARTICLE GONCEPTE CRÈDITS PRESSUPOSTARIS DESPESES Re cs PAGAMENTS enèacepes ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+10 Òrgans de govern i personal directiu.
+100 Retrib. bàsiques i altres remun. de membres
+d'òrgans gov.
+10000 Retribucions bàsiques. 104.885,06 104.885,08 104.885,06 104.885,06 104.885,06
+Total Concepte 104.885,06 104.885,06 104.885,06 104.885,06 104.885,06
+Total Article 104.885,06 104.885,06 104.885,06 104.885,06 104.885,06
+12 Personal Funcionari.
+120 Retribucions bàsiques.
+12000 Sous del Grup At. 117.418,56 -16.550,21 100.888,35 98.773,75 94,623,05 94.623,05 6.245,30
+12001 — Sous del Grup A2. 77.439,12 -1.534,38 75.904,74 75.904,72 71.846,19 71.846,19 4.058,55
+12003 Sous del Grup C1. 127.881,38 -11.563,59 116.317,79 116.317,79 107.519,23 107.519,23 8.798,56
+12004 Sous del Grup C2. 268.150,02 -599,26 267.550,76 267.550,76 257.309,45 257.309,45 10.241,31
+12005 — Sous del Grup I. 15.357,16 15.357,16 15.357,16 : 15.357,16 15.357,16
+12006 Triennis, 105.102,70 -3.921,51 101.181,19 100.919,27 96.290,69 96.290,69 4.890,50
+Total Concepte 711.348,94 34, 168,95 677.179,99 674.823,45 642.945,77 642.945,77 34.234,22
+121 Retribucions complementàries.
+12100 Complement de destinació, 316.823,53 "15.913,05 300.910,48 299.694,47 286.624,06 286.624,06 14.286,42
+12101 Complement específic. 743.145,61 3.764,27 746.909,88 743.304,96 735.739,22 730.496,13 5.243,09 11.170,66
+12103 — Altres complements. 71.079,96 -1.053,49 70.026,47 70.026,47 67.334,37 67.334,37 2.692,10
+Total Concepte 1.131.049,10 -13.202,27 1.117.846,83 1.113.025,90 1.089.697,65 1.084.454,56 5.243,09 28.149,18
+Totat Article 1.842.398,04 -47.371,22 1.795.026,82 1.787.849,35 1.732.643,42 1.727.400,33 5.243,08 - 62.383,40
+13 Personal Laboral. Ú 7
+130 Laboral Fix. .
+13000. Retribucions bàsiques. 626.266,46 -6.762,34 619.504,12 619.504, 12 585.471,63 585.471,63 34.032,49
+13002 Altres remuneracions. 105.555,49 8.164,51 113.720,00 113.720,00 108.080, 19 108.080, 19 5.639,81
+
+<!-- pàgina 20 -->
+
+Data obtenció 03/03/2015 —11:29:30AM
+
+Ajuntament de La Garriga
+
+(2013) Pàg. 2
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capitol: 1 Despeses de Personal
+ARTICLE concErTE CRÈDITS PRESSUPOSTARI Despeses l RBUGACIONS / paçamENTS —l PENDENTS DE Í ROMANENIS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+Da Dan a Nas DE DESEMBRE
+13003 — Altres remuneracions 441.088,96 -9.735,28 431.353,68 431.353,68 415.423,88 415.423,88 15.929,80
+13004 Altres remuneracions 822.755,09 24.930,42 847.685,51 847.685,51 o 887.103,05 837.103,05 10.582,46
+13005 — Produciivitat 48.942,34 748,09 49,690,43 49.664,63 46.08B5,82 46.085,82 3.604,61
+13006 Retribucions bàsiques 262.926,39 -1.498,29 261.428,10 261.428,10 252.506,58 252.506,58 8.921,52
+' 13007 Retribucions bàsiques 79.096,08 -1,23 79.094,85 79.094,85 78.037,08 78.737,08 857,77
+13008 Retribucions bàsiques 47.137,82 47.137,82 47.137,82 43.861,22 43.861,22 3.276,60
+Total Concepte 2.433.708,63 15.845,88 2.469.614,51 2.449.588,71 2.367.269,45 2.367.269,45 82.345,06
+131 Laboral temporal.
+13100 Retribucions personal eventual 70.000,00 72.936,74 142.936,74 142.936,74 126.947,60 124.301,05 2.646,55 15.989,14
+Total Concepte 70.000,00 72.936,74 142.936,74 142.936,74 126.947,60 124.301,05 2.646,55 15.989, 14
+ns Total Article 2.503.768,63 88.782,62 2.592.551,25 2.592.525,45 2.494.217,05 2.481.570,50 2.646,55 98.334,20
+14 Altre personal.
+143 Altre personal.
+14300 Altres personal atípic 63.200,00 41.116,34 h 104.316,34 104.316,34 99.314,90 99.314,90 5.001,44
+Total Concepte 63.200,00 41.116,34 104,316,84 104.316,34 99.314,90 99.314,90 5.001,44
+Total Article 63.200,00 41.116,34 104.316,84 104.316,34 99.314,90 99.314,90 5.001,44
+15 Incentius al rendiment. -
+150 — Productivitat.
+15000 Productivitat. 113.306,42 7.907,88 121.214,30 124.165,11 117.000,23 117.000,23 4.214,07
+15001 Productivitat 47.118,84 5.602,32 52.721,16 52.721,16 51.538,91 51.538,91 1.182,25
+Total Concepte 160.425,26 13.510,20 173.935,46 173.886,27 168.639, 14 168.539, 14 5.396,32
+151 Gratificacions.
+15100 Hores extraordinàries 25.000,00 2.105,66 27.101,66 22.678,13 22.677,13 20.997,77 1.719,36 4.424,53
+15101 Complement nocturnitat 12.000,00 12.000,00 12.000,00 14.970,87 9.959,55 2.010,82 29,63
+15102 Dietes 14.000,00 14.000,00 14.000,00 12.484,32 11.293,92 1.190,40 1.515,68
+
+<!-- pàgina 21 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:29:30AM
+(2013) Pàg. 3
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 1 Despeses de Personal
+ARTICLE SONCEPTE GREDITS PRESSUPOSTARIS DESPESES RG NS PAGAMENTS PENDENTS DE ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS, NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+15103 — Paga Festivitat 25.774,84 74351 26.518,35 26.518,35 26.518,35 26.518,35
+Total Concepte 76.774,84 2.845,17 79.620,01 75.196,48 73.850,17 68.729,59 4.920,58 5.969,84
+Total Article 237.200,10 16.355,37 253.555,47 249.082,75 242.189,31 237.268,73 4.920,58 11.366,16
+16 Quotes, prestacions i despeses soc. a càrrec del
+empleador.
+160. —Quotes socials.
+16000 Seguretat Social. 1.563.452,11 -87.399,91 1.476.052,20 1.412.802,29 1.412.802,29 1.294.373,87 118.428,42 63.249,91
+Total Concepte 1.563.452,11 -87.399,91 1.476.052,20 1.412.802,29 1.412.802,29 1.294.373,87 118:428,42 63.249,91
+162 Despeses socials del personal.
+l 16200 Formació i perfeccionament del personat. 7.958,53 7.958,53 3.806,16 3.666,16 3.020,86 645,30 4.292,37
+16204 Acció social. 7.958,53 -13,59 7.884,94 7 884,94 7.884,94 7.884,94
+Total Concepte 15.917,06 73,59 15.843,47 11.691,10 11.551,10 3.020,86 8.530,24 4.292,37
+163
+o 16300 Formació i perfeccionament del personal 14.742,85 14.742,85 7.695,32 7.596,32 7 596,32 7.146,53
+16304 Acció Social 14.742,85 73,59 14.816,44 14.816,44 14.816,44 14.816,44
+Total Goncepte 29.485,70 73,59 29.559,29 22.511,76 22.412,76 7.596,32 14.816,44 7.146,53
+Totat Article 1.608.854,87 -87.399,91 1.921.454,96 1.447.005,15 1.446.766,15 1.304.991,05 141.775,10 74.688,81
+Total Capitol 6.360,306, 70 11.483,20 6.371.789,90 6.285.664,10 6.120.015,89 5.965.430,57 154.585,32 254.774,01
+
+<!-- pàgina 22 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:30AM
+(2013) Pàg. 4
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capitol: 2 Despeses corrents en béns j serveis
+CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE CONCEPTE DESPESES —l RECONEGUDES /. PAGAMENTS Í PENDENTS DE / ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMEÉS. NETES PAGAMENT A 31 DE CRÈDIT
+. Les DE DESEMBRE
+20 Arrendaments i cànons.
+202 Arrendaments d'edificis i altres construccions.
+20200 LLOGUER D'EDIFICIS l ALTRES 75.000,00 -21.888,00 53.112,00 29.055,28 29.055,28 29.055,28 24.056,72
+CONSTRUCCIONS
+20201 Creada en Migración 8.640,00 7.734,30 905,70 905,70
+Total Concepte 83.640,00 -29.622,30 54.017,70 29.055,28 29.055,28 29.055,28 24.962,42
+204 — Arrendaments de material de transport.
+20400 Arrendaments de material de transport. 41.250,00 41.250,00 41.203,56 41.203,56 37.769,93 3.433,63 46,44
+Ú Total Concepte 41.250,00 41.250,00 4120356 41.203,56 37.169,93 3.499,63 46,44
+206 — Arrendaments d'equips per a processos
+d'informació.
+20600. Lloguer equips processos informació 12.783,07 12.783,07 5.747,25 5.021,26 5.021,26 7.761,81
+Total Concepte 12.783,07 12.783,07 5.747,26 5.021,26 5.021,26 7.761,81
+Total Article 137.673,07 -29.622,30 108.050,77 76.006, 10 75.280,10 71.846,47 3,433,683 32.770,67
+21 Reparacions, manteniment i conservació.
+210 — Infraestructures i béns naturals.
+21000 INFRASTRUCTURA Il BÉNS NATURALS 291.150,00 26.591,63 317.741,63 307.304,57 300.911,03 214.811,76 86.099,27 16.830,60
+2100t Subministrament material 20.500,00 -1.500,00 19.000,00 7.811,95 7.811,95 5.337,36 2.414,58 11.188,05
+21002 Policia municipal.Cartutxeria 20.000,00 20.000,00 24,165,07 24.165,07 24.165,07 -4.185,07
+21003 Subministraments 7.000,00 7.000,00 5.576,98 5.576,98 5.576,98 1.423,02
+Totat Concepte 338.650,00 25.091,63 363.741,63 344.858,57 338.465,03 249.891,17 88.573,86 25.276,60
+212 Edificis i altres construccions.
+21200 REPARAC.MANTENIM. Il CONSERV.EDIFICIS I 4.300,00 4.8300,00 1.663,13 1.663,13 1.663,13 2.636,87
+ALTRES CONSTRUCCIONS
+Totat Concepte 4.300,00 4.300,00 1.653,13 1.663,13 1.663,13 2.636,87
+213 Maquinària, instal-lacions tècniques i utillatge.
+
+<!-- pàgina 23 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 11:29:30AM
+
+(2013) Pàg. 5
+ESTAT DE LIQUIDACIÓ DEL. PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 2 Despeses corrents en béns i serveis
+ARTICLE CONCEPTE GREDITS PRESSUPOSTARIS DESPESES — Í REGOREGUMSS Í. PAGAMENTS PENDENTS DE ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS / —DEFINITIVES ( COMPROMÈS.  NETES PAGAMENT A31 (DE CRÈDIT
+DE DESEMBRE
+21300 REPARAC.MANTENIM. l 133.500,00 19.482,76 152.982,76 134.692,19 134.692,19 109.009,90 25.682,29 18.290,57
+CONSERV.MAQUINÀRIA, INSTAL:LAÇ.J
+UTILE.
+21301 Creada en Migración 19.600,00 19.500,00 19.792,43 19.792,43 18.507,44 1.284,99 292,43
+21302 Creada en Migración 6.000,00 6.000,00 8.946,04 8.946,04 8.339,27 606,77 -2.946,04
+213083 Creada en Migración 8.000,00 8.000,00 7.616,03 7.616,03 6.135,77 1.480,26 383,97
+Total Concepte 167.000,00 19.482,76 186.482,76 171.046,69 171.046,69 141.992,38 29.054,31 15.436,07
+214 Elements de transport,
+21400 Elements de transport. 24.050,00 4,000,00 28.050,00 19.224,23 19.224,23 17.943,58 1.280,65 8.8625,77
+Total Concepte 24.050,00 4.000,00 28.050,00 19.224,23 19.224,23 17.943,58 1.280,65 8.825,77
+215 — Mobiliari.
+21500 Mobitiari. 1.500,00 1.500,00 1.488,830 1.488,30 1.488,30 11,70
+21501 Mobiliari. 8.000, 00 8.000,00 8.336,91 8.336,90 6.092,35 2.244,55 "336,90
+Total Concepte 9.500,00 9.500,00 9.825,21 9.825,20 6.092,35 3.732,85 -325,20
+216 Equips per a processos d'informació.
+21600 Creada en Migración 8.500,00 8.500,00 4.792,56 4.641,31 4.012,02 629,29 3.858,69
+21601 — Creada en Migración 7.700,00 7.700,00 10,94 10,94 10,94 7.689,06
+Total Concepte 16.200,00 16.200,00 4.803,50 4.652,25 4.022,96 629,29 I 11.547,75.
+219 Altre immobilitzat material. i
+21900 Altre materiat 7.000,00 7.000,00 4.975,78 4.975,18 4.879,22 96,56 2.024,22
+h . Total Concepte 7.000,00 7.000,00 4.975,78 4.975,78 4.879,22 96,56 2.024,22
+Totat Article 566.700,00 48.574,39 615.274,39 556.397,11 549.852,31 426.484,/9 123.367,52 65.422,08
+22 Material, subministraments i altres. T
+220 Material d'oficina.
+l 22000 Ordinari no inventariable. 48.900,00 11.900,00 60.800,00 53.375,55 53.375,55 43.924,35 9.451,20 7.424,45
+. 22001 — Premsa, revistes, llibres i altres publicacions. 4.500,00 4.500,00 3.495,64 3.495,64 3.008,27 487,37 1.004,36
+
+<!-- pàgina 24 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 6
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 2 Despeses corrents en béns i serveis
+ARTICLE CONErTE SRÈDITS PRESSUPOSTARIS oESpEsEs— ( pOBNGACIONS Í PAGAMENTS J PENDENTS DE Í ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+Lo. L DE DESEMBRE
+22002 Material informàtic no inventariable. 4.000,00 4.000,00 1.189,50 1.189,50 257,56 931,94 2.810,50
+22003 Material Imprempta 27.000,00 27.000,00 23.905,11 15.948,47 11.602,21 4,346,26 11.051,53
+22004 Creada en Migración 1,00 1,00 1.469,41 1.469,41 1.469,41 -1.468,41
+22005 — BD jurídiques 9.000,00 9.000,00 9.152,22 9.152,22 9,152,22 -152,22
+22007 Material 4.500,00 4.500,00 1.016,29 1.016,29 I 644,02 372,27 3.483,71
+22008 Material alumnes 5.500,00 5.500,00 2.953,21 2.9583,21 1.412,28 1.540,93 2.546,79
+ns Total Concepte 103.401,00 11.900,00 115.301,00 96.956,93 88.600,29 71.470,32 17.129,97 26.700,71
+221 — Subministraments.
+22100 Energia elèctrica. 582.572,00 11.137,63 593.709,63 565.331,44 565.331,44 455.865,82 —109.465,2 28.378,19
+22101 Aigua. 25.000,00 25.000,00 . . 25.000,00
+. 22102 Gas, 84,350,00 18.937,91 103.287,91 95.984,84 95.984,84 76.326,60 19.658,24 7.303,07
+22103 Combustibles i carburants. 28.903,00 28.903,00 26.782,26 25.515,51 21.814,55 3.700,96 3.387,49
+22104 Vestuari. 16.400,00 16.400,00 14.359,54 12.615,93 6.348,88 6.267,05 3.784,07
+22109 Altres Suministres 3.000,00 2.100,00 5.100,00 5.126,61 5.125,61 3.030,65 2.095,96 -26,61
+22110 Productes de neteja i lavabo. 2.100,00 2.700,00 394,86 394,86 394,86 2.305,14
+22111 Sumin. de recanvis de maquinària, utillatge i 500,00 500,00 500,00
+elemtos tpte.
+22112 Sumin. de material electrònic, elèctric i de 47.000,00 -8.000,00 38.000,00 35.947,71 32.424,05 28.656,17 3.767,88 6.575,95
+ielecomunic.
+22398 Altres subministres 300,00 100,00 499,82 499,82 499,821I . -399,82
+22199 —Aitres subministraments. 22.600,00 22.600,00 19.017,08 19.017,08 9.017,08 10.000,00 3.582,92
+Total Concepte 813.125,00 24.175,54 837.300,54 763,.444,16 756.910,14 601.954,43 154.955,71 80.390,40
+222 — Comunicacions.
+o 22200 Serveis de Telecomunicacions. 121.195,00 -11.365,85 109.829,15 103.342,90 103.342,90 95.495,36 7.847,54 6.486,25
+22201 Postals. 17.850,00 17.850,00 13.356,51 13.356,51 12.230,12 4.126,39 4.493,49
+22203 Informàtiques. 6.500,00 6.500,00 6.450,84 6.450,84 5.913,27 537,57 49,16
+o Total Concepte 145.545,00 134.179,15 123.150,25 123.150,25 113.638,75 9.511,50
+
+-11.365,85
+
+11.028,90
+
+<!-- pàgina 25 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:30AM
+(2013) Pàg. 7
+" ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 2 Despeses corrents en béns i serveis
+ARTICLE CONCEPTE CRÈDITS PRESSUPOSTARIS ESPEsES — leBUSACIONS Í paGAMENTS  Í PENDENTS DE Í ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+223 Transports.
+22300 Creada en Migración 800,00 600,00 1.745,29 1.745,29 1.875,99 89,301 -1.145,29
+Total Concepte 600,00 600,00 1.745,29 1.745,29 1.675,99 69,30 -1.145,29
+224 Cosines d'assegurances.
+22400 — Primes assegurances administració 47.765,00 47.765,00 42.505,28 42.505,28 42.505,28 5.259,72
+22401 DE TERRENYS INFRASTRUCTURES i BÉNS 8.216,00 8.216,00 7.477,24 7.471,24 7.477,24 738,76
+NATURALS
+Total Concepte 55.981,00 55.981,00 49.982,52 49.982,52 49.982,52 5.998,48
+225 — Tributs.
+22500 Tributs estatals. 100,00 100,00 100,00 100,00 100,00
+Total Concepte 100,00 100,00 100,06 100,00 100,00
+226 Despeses diverses.
+22600 CANONS 523.000,00 523.000,00 476.014,89 476.014,69 426.422,66 49.592,03 46.985,31
+22601 — Atencions protocol-làries i representatives. 3.000,00 3.000,00 2.820,80 2.820,80 1.880,89 939,91 179,20
+22602 — Publicitat i propaganda. 37.200,00 730,00 37.930,00 35.386,20 35.386,20 30.166,36 5.219,84 2.543,80
+22603 — Publicació en Diaris Oficiats. 6.000,00 6.000,00 8.197,03 8.197,03 7.407,13 789,90 -2.197,03
+22604 — Jurídics, contenciosos. 10.000,00 9.6/7,06 19.677,06 15.746,67 15.746,67 13.200,39 2.546,28 3.930,39
+22605 — Despeses diverses 8.301,00 8.301,00 7.149,87 7.149,87 7.688,18 61,69 551,13
+22606 Reunions, conferències i cursos. 63.460,00 -5.039,60 58.420,40 28.363,/4 28.363,74 27.813,99 549,75 30.056,66
+22608 Despeses diverses 68.046,00 -194,00 67.852,00 66.893,51 66.712,01 35.676,03 31.035,98 1.139,98
+22609 — Activitats culturals i esportives 159.100,00 634,15 158.465,85 126.768,41 120.135,94 114.583,67 5.552,27 38.329,91
+22610 Despeses organització 125.701,00 -17.827,00 107,874,00 74.341,03 74.265,12 59.748,84 14.516,28 33.608,88
+22611 Despeses diverses 52.651,00 4.422,64 57.073,64 50.798,84 50.798,84 47.683,13 3.115,71 6.274,80
+22612 —Esports.Despeses organització 107.962,00 -11.368,30 96.593,70 42.271,16 42.271,16 30.938,66 11.332,30 54.322,54
+22613 —Esports.Despeses organització.Comitè T. 46.800,00 46.800,00 38.164,08 37.186,74 30.232,39 6.954,35 9.613,26
+22614 Despeses diverses 63.500,00 -894,80 62.605,20 50.915,30 50.091,53 43.202,92 6.888,61 12.513,67
+
+<!-- pàgina 26 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:30AM
+(2013) Pàg. 8
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capitol: 2 Despeses corrents en béns i serveis
+c CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE ONCEPTE DESPESES — l RECONEGUDES $P PAGAMENTS PENDENTS DE J ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS,. PAGAMENT A 31 DE CRÈDIT
+NETES
+DE DESEMBRE
+
+22615 — Esports.Despeses organtizació.Monitors 35.450,00 -11.719,/6 23.730,24 19.998,54 19.998,51 19.596,/9 401,72 3.731,73
+22616 —Esports.Despeses organtizació. Monitors 50.188,05 50.188,05 14.645,56 14.645,56 7.627,31 7.018,25 35.542,49
+22619 Despeses diverses 4,165,00 1.750,00 5.915,00 1.750,00 1.750,00 1.750,00 4.165,00
+22620 Creada en Migración 12.000,00 12.000,00 14.371,22 14.371,22 11.237,63 3.133,58 -2.371,22
+22621 visites guiades camp aviació 1.000,00 1.000,00 499,99 499,99 374,99 125,00 500,01
+22624 PAILPAT.Aniversari bombardeig 1.000,00 1.000,00 1.000,00 1.000,00 1.000,00
+22626 PAIPAT.Jornades europees Patrimoni 500,00 500,00 380,00 380,00 380,00 120,00
+22627 —PALPAT.Festa Modernista 8.000,00 8.000,00 5.954,97 5.954,97 5.954,97 2.045,03
+22629 PALPAT.Onze de setembre 700,00 700,00 354,84 354,84 274,83 80,01 345,16
+22630 PALPAT.Cicle xerrades temes garriguencs 450,00 450,00 453,00 453,00 453,00 -3,00
+22631 — PALPAT.EXpo el mon agrari a les terres de parta 600,00 800,00 548,86 548,65 532,40 16,46 51,14
+
+catalana
+22632 PAIPAT,Projecte apadrinament patrimonial 20.402,00 20.402,00 18.432,78 18.432,78 10.828,02 7.604,76 1.969,22
+
+escoles
+22633 PALPAT. Visites guiades 2.000,00 2.000,00 5.313,27 5.313,27 4.200,03 1.113,24 -3.313,27
+22699 — Altres despeses diverses 43.554,98 1.420,66 44.975,62 18.103,i 8 18.032,40 14.727,98 3.304,42 26.943,22
+
+Total Concepte 1.454.731,01 29.677,25 1.425.053,/6 1.126.237,51 1.117.475,/4 953.833,39 163.642,35 307.578,02
+
+227 — Treballs realitzats per altres empreses i
+
+professionats.
+22700 Neteja i lavabo. 1.413.520,68 -26.514,34 1.387.006,34 1.412.102,87 1.408.987,92 1.157.725,80 251.242,12 -21.861,58
+22706 Estudis i treballs tècnics. 118.851,00 139.297,46 258.148,46 237.926,92 124.253,15 112.808,97 11.444,18 133.895,31
+2210/ Estudis i treballs tècnics 38.001,00 1.677,06 36.323,94 30.546,23 30.546,23 28.418,19 2.128,04 5.777,71
+22708 Serveis de recaptació a favor de l'entitat. 272,000,00 272.000,00 254.297,84 254.297,84 254.297,84 17.702,16
+22709 Acció social 60.500,00 60.500,00 35.082,67 34.904, 79 28.921,43 5.983,36 25.595,21
+22710 Contractació servei grua-Altres 50.130,89 50.330,89 36.448,44 36.448,44 29.750,31 6.698,13 13.682,45
+22711 Creada en Migración 501,00 501,00 522,01 522,01 522,01 -21,01
+22799 Altres treballs realitzats per altres empreses i 273.125,00 23.845,67 296.970,67 233.241,51 233.241,51 166.298,07 86.943,44 63.729,16
+
+profes.
+
+<!-- pàgina 27 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 9
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 2 Despeses corrents en béns i serveis
+CONCEPTE CRÈDITS PRESSUPOSTARIS OBLIGACIO OBLIGACIONS
+ARTICLE DESPESES — ( RECONEGUOES PAGAMENTS / PENDENTSDE / ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+Total Concepte 2.226.629,57 134.951,73 2.361.581,30 2.240.167,99 2.123.181,89 1.778.742,62 344.439,27 238.399,41
+Total Article 4.800. 112,58 129.984,17 4.930.096,75 4.401.384,65 4.261.146,12 3.571.398,02 689.748, 0 668.950,63
+23 Indemnitzacions per raó det servei.
+230 Dietes.
+28000 Dels membres dels òrgans de govern. 62.000,00 62.000,00 45.509,67 45.509,67 45.509,67 16.490,33
+23020 Del personal no directiu. 3.000,00 3.000,00 1.302,72 1.302,72 1.302,72 1.697,28
+Total Concepte 65.000,00 65.000,00 46.812,39 46.812,39 46.812,39 18.187,61
+231 Locomoció. -
+23120 Del personal no directiu. 3.000,00 3.000,00 4.138,79 4.138,79 4.108,39 30,40 -1.138,79
+Total Concepte 3.000,00 3.000,00 o 4.138,79 4.138,79 4.108,39 30,40 -1.138,79
+233 Altres indemnitzacions.
+23300 Assistència a tribunals 2.000,00 - 2.000,00 384,00 384,00 384,00 1.616,00
+Total Concepte 2.000,00 2.000,00 384,00 384,00 384,00 1.616,00
+Total Article 70.000,00 70.000,00 51.335,18 51.335,18 51.304,78 30,40 18.664,82
+Total Capítol 5.574.485,65 148.936,26 5.723.421,91 5.085.123,04 4.937.613,71 4.121.034,06 816.579,65 785.808,20
+
+<!-- pàgina 28 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:29:30AM
+(2013) Pàg. 10
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 3 Despeses financeres
+ARTICLE concEric CRÈDITS PRESSUPOSTARIS DESPESES pOBUGACIONS l paGAMENTS —J PENDENTS DE Í ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+un DE DESEMBRE
+31 De préstecs i altres operacions financeres en euros.
+310. — Interessos.
+31000 HIS.Pòlisses de crèdit a curt termini 33.000,00 -27.126,49 5.273,51 5.273,51
+31001 — HIS.Deute.BBVA.0330498902 812,26 812,26 123,92 123,92 123,92 688,34
+31002 HiS.Deute.BBVA.0402672700 15.634,02 15.634,02 3.525,78 3.525,78 3.525,78 12.108,24
+31003 —HiS.Deute.BBVA.0812923503 16.578,89 16.578,89 3.752,30 3.152,30 3./52,30 12.826,59
+31004 HIS.Deute.BBVA.9546046216 13.350,11 -1.959,90 4 1.390,21 8.361,63 8.361,63 8.361,63 3.028,58
+31005 HIS.Deute.CAM.9600005220 17.376,66 17.376,66 3.302,50 3.302,50 3.302,50 14.074,16
+310086. — HIS.Deute.CAM.9800005406 5.890,92 5.890,92 1.119,59 1.119,59 1.119,59 4.771,33
+31007. HIS.Deute.CAT.9616634368 5.558,66 5.558,66 3.589,81 3.589,81 3.589,81 1.968,85
+31008 HIS.Deute.CAT.9616678335 5.312,82 5.312,82 546,29 546,29 546,29 4.766,53
+31009 HIS.Deute.CAF.9616684665 930,60 930,60 133,58 133,58 133,58 797,02
+31010 HIS.Deute.CAT.9616662384 1.033,22 1.033,22 147,02 147,02 147,02 885,20
+31011 —HIS.Deute.CAT.9616664169 1.716,76 1 716,76 248,13 248,13 248,13 1.468,63
+31012 HIS.Deute.CAT.9616684676 7.574,90 7.574,80 1.096,90 1.096,90 1.096,90 6.478,00
+310183 HIS.Deute.CAT.9616676719 105,93 105,93 13,68 13,68 13,68 92,25
+31014 HIS.Deute.CAT.9616671780 3.633,12 3.633,12 525,50 525,50 525,50 3.107,62
+31015 HIS.Deute.cat.9616676763 4.711,16 4.711,16 662,95 662,95 662,95 4.048,21
+31016 HIS.Deute.SAN.1030606505 19.209,73 19.209,73 2.654,12 2.654,12 2.654,12 16.555,61
+31017. HIS.Deute.SAB.807250802104 22.290,35 1 3.393,34 18.897,01 14.297,99 14.297,99. 14.297,99 4.599,02
+31018 HIiS.Deute.BBVA.ICO 18.074,91 18.071,91 18.071,91 18.071,91 18.071,91
+Total Concepte 192.792,02 -33.079,73 159.712,29 62.173,60 62.173,60 62.173,60 97.538,69
+319 Altres despeses fros de prést i altres operac, -
+fras en euros
+31900 Altres despeses financeres 10.000,00 -0,43 9.999,57 5.399,45 5.399,45 5.399,45 4.600, 12
+- Total Concepte 10.000,00 0,43 9.989,57 5.399,45 5,399,45 5.399,45 I 4800,12)
+
+<!-- pàgina 29 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 11
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capitol: 3 Despeses financeres
+CONCEPTE CRÈDITS PRESSUPOSTARIS L OBLIGACIONS
+ARTICLE DESPESES RECON a NS PAGAMENTS —j PENDENTS DE i ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE l :
+Total Article 202.792,02 -33.080,16 169.711,86 67.573,05 67.573,05 67.573,05 102.138,81
+35 interessos de demora i altres despeses financeres,
+358 — Altres despeses financeres.
+
+35900 HIS.Serveis bancaris.Comissions 500,00 2,28 502,28 502,28 502,28 502,28
+Total Concepte 500,00 2,28 502,26 502,28 502,28 502,28
+Total Article 500,00 2,28 502,28 502,28 502,28 502,28
+
+Total Capitol 203.292,02 -33.077,88 170.214,14 68.075,33 88.075,33 68.075,33 102.138,81
+
+<!-- pàgina 30 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 12
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capitol: 4 Transferències corrents
+ARTICLE CONCEPTE CRÈDITS PRESSUPOSTARIS DEspEses lOBUGACIONS Í. paçAMENTS / PENDENTSDE l ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+L. DA DL A) A AA DS aa DE DESEMBRE
+42 A l'Administració de l'Estat.
+423 — A socied merc estatals,entid públic empr i altres
+organ públ
+42300 Subvencions per a foment de l'ocupació. 2.480,00 2.480,00 2.480,00 2.480,00 2.480,00
+ns Total Concepte 2.480,00 2,480,00 2.480,00 2.480,00 2.480,00
+/ Total Article 2.480,00 2.480,00 2.480,00 2.480,00 2.480,00
+46 A Entitats Locals.
+467 — A Consorcis.
+46700 Transferències a Consorcis 100.800,00 100,00 100.900,00 92.889,68 92.889,68 92.539,68 350,00 8.010,32
+Total Concepte 100.800,00 100,00 100,900,00 92.889,68 92.889,68 92.539,68 350,00 8.010,32
+Total Article 100.800,00 100,00 100.900,00 92.889,68 92.889,68 92.539,68 350,00 8.010,32
+48 A Famílies i Institucions sense fins de lucre.
+480 ALC
+48000 ALP,Associació Amics Montseny 226,457,82 -231,48 226.226,34 223.220,79 223.220,79 211.420,79 11.800,00 3.005,55
+48001 — Subvencions 56.000,00 17.800,00 73.800,00 58.871,54 58.871,54 49.151,95 9.720,19 14.928,46
+48002 Subvencions 59.671,00 136,00 59.807,00 59.792,26 59.792,26 59.792,26 14,74
+48003 — Subvencions 15.250,00 2.200,00 17.450,00 16.082,24 16.082,24 14.322,74 1.759,50 1.367,76
+48006 — Subvencions 104.879,43 16.395,66 121.275,09 115.709,61 115.709,61 23.156,30 92.553,31 5.565,48
+48007 Subvencions 48.990,00 231,48 49.221,48). I 37.941,26 37.941,26 29.363,98 8.577,28 11.280,22
+48008 Subvencions 52.327,20 2.000,00 54.827,20 45.752,11 45.152,11 23.858,63 21.893,48 8.575,09
+48009 — Subvencions 86.197,28 -10.000,00 76.197,28 75.488,17 75.488,17 69.485,92 6.002,25 709,1 1
+48010. Subvencions 1.700,00 1.700,00 1.700,00 1.700,00 850,00 850,00
+48011 Subvencions 7 000,00 7.000,00 6.750,00 6.750,00 250,00 6.500,00 250,00
+48012 Subvencions 1.500,00 1.500,00 1.500,00 1.500,00 1.500,00
+48018 Subvencions 2.500,00 2.500,00 2.500,00 2.500,00 1.250,00 1.250,00
+48014 726,00 726,00 726,00 726,00 726,00
+
+Subvencions
+
+<!-- pàgina 31 -->
+
+Ajuntament de La Garriga
+
+Data obtenció 03/03/2015 11:29:30AM
+(2013) Pàg. 13
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 4 Transferències corrents
+CONCE CRÈDITS PRESSUPOSTARIS OBLIGACIONS
+ARTICLE CEPTE DESPESES RE Ona PAGAMENTS PENDENTS DE / ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS Í.—DEFINITIVES COMPROVÈS. NETES PAGAMENT A 31) DE CRÈDIT
+DE DESEMBRE
+Total Concepte 663.198,73 28.531,66 691.730,389 646.033,98 646.033, 98 485.127,97 160.906,01 45.696,41
+Totat Article 663.198,73 28.531,66 691.730,39 646.033,98 646.033,98 485.127,97 180.908,01 45.696,41
+Total Capítol 766.478,73 28.631,66 795.110,39 741.403,66 741.403,88 580.147,85 161.256,01 53.706,73
+
+<!-- pàgina 32 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:30AM
+(2013) Pàg. 14
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 6 Inversions reals
+c E CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE ONCEPT DESPESES —( RECONEGUDES . PAGAMENTS — PENDENTS DE l ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS l.DEFINITIVES l COMPROMÈS. NETES PAGAMENT A 31 (DE CRÈDIT
+Lo. DE DESEMBRE
+60 Invers nova en infraestructures i béns dest a l'ús grat
+600 Inversions en terrenys.
+60000: URB.Passeig Congosi.Can Luna.Asfaltat 569,32 569,32 569,32
+os provisional ——.
+Total Concepte 569,32 569,32 569,32
+609 Altres invers noves en infraest i béns dest a l'ús
+gral
+60900. Obres inversió 508.292,30 508.292,30 188.112,12 144.290,90 144.290,90 364.004,40
+60901 Creada en Migración 133.870,08 133.870,08 82.043,66 48,.856,57 48.856,57 85.013,51
+608902 Creada en Migración 42.196,71 9.400,00 51.596,71 34.091,14 34.091,14 34,091,14 17.505,57
+60903 Altres invers noves en infraest i béns dest a l'ús 25.000,00 1.200,00 26.200,00 25.623,93 25,623,93 25.623,93 576,07
+gral
+Total Concepte 709.359,09 10.600,00 719.959,09 329.870,85 252.862,54 204.005,97 48.856,57 467.098,55
+Total Article 709.359,09 14.169,32 720,528,41 329.870,85 252.862,54 204.005,97 48.856,57 467.665,87
+61 invers de reposició de infraes i béns dest a l'ús gral
+610 Inversions en terrenys.
+61000 PAVIMENTACIÓ DE TERRENYS 10.681,37 10.681,87 10.681,37
+Total Concepte 10.681,37 10.681,37 10.681,37
+618. Alres inver de reposic en infraest i béns desta
+l'ús gra)
+61900 Creada en Migración 360.618,51 360.618,51 60.208,97 60.208,97 11.713,86 48.495, 11 300.409,54
+61901 Creada en Migración 139.150,00 139.150,00 15.112,80 185.112,90 15.112,90 124.037,10
+61902 —Aitres inver de reposic en infraest i béns dest a 5.000,00 5.000,00 4,869,40 4.703,51 4.103,51 296,49
+l'ús gral
+61903 Altres inver de reposic en infraest i béns dest a 25.000,00 25.000,00 24.618,36 24.618,36 24.618,36 381,64
+l'ús gral i
+61904 Altres inver de reposic en infraest i béns dest a 2.000,00 2.000,00 1.223,16 1.223,16 1.223,16 116,84
+fús gra)
+61905 Altres inver de reposic en infraest i béns dest a 95.0090,00 95.000,00 95.000,00
+l'ús gral
+
+<!-- pàgina 33 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 15
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 6 Ínversions reals
+CONCEPTE CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE DESPESES RECONEGUDES PAGAMENTS PENDENTS DE J ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÉS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+Total Concepte 626.768,51 626.768,51 106.032,789 105.866,90 42.258,89 63.608,01 520.901,61
+Total Article 626.768,51 10.681,37 637.449,88 106.032,79 105.866,90 42.258,89 63.608,01 531.582,96
+62 Inversió nova associada al funcionam operat dels selv.
+822 Edificis i altres construccions.
+62200 EDIFICIS l ALTRES CONSTRUCCIONS 202.532,58 202.532,58 198.222,00 198.222,00 74.025,69 124.195,31 4.310,58
+Total Concepte 202.532,58 202.532,58 198.222,00 198.222,00 74.025,69 124.195,31 4.310,58
+623. — Maquinària, instal-lacions tècniques i utillatge.
+62300: MAQUINÀRIA, INSTAL:LACIONS I UTILLATGE 89.319,33 89.319,33 89.319,33
+Total Concepte 89.319,33 80.319,33 89.319,33
+627 Projectes complexos.
+62700. P.COMPLEXE INV. NOVA FUNCIÓ. SERVEIS 2.200,49 2.200,48 2.200,49
+Total Concepte 2.200,49 2.200,49 2.200,49
+629 Altres inv noves asoc al funcionam operatiu dels
+serv
+62900 Altres inversions noves associades 495.010,95 17.124,56 512.135,51 342.075,09 266.034,53 170.352,29 95.682,24 246.100,98
+funcionament operatiu sev
+Total Concepte 495.010,95 17.124,56 912.135,51 342.075,089 266.034,53 170.352,289 95.682,24 246.100,98
+Total Article 495.010,95 311.176,96 806.187,91 540.297,09 464.256,53 244.377,98 219.878,55 341.931,38
+63 o lnvde repos associada al funcionament operat dels serv
+632 Edificis i altres construccions.
+63200. INV. REPOS.ASS. EDIFICIS Ft CONSTRUCC. 108.000,00 108.000,00 90.798,56 28.780,12 15.061,89 13.718,23 79.219,88
+63201 INDUSTRIALS 57.000,00 57.000,00 57.000,00
+Total Concepte 108.000,00 57.000,00 165.000,00 90.798,56 28.780,12 15.061,89 13.718,23 136.219,88
+639 Altres inver de reposició asoc al func operat dets
+serv LL.
+68900. Altres inversions de reposició 265.500,00 265.500,00 1.868,34 1.868,34 895,00 973,34 263.631,66
+
+<!-- pàgina 34 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:30AM
+
+(2013) Pàg. 16
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 6 Inversions reals
+CEPTE CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE SON DESPESES (RR R Gats $ PAGAMENTS ( PENDENTS DE l ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS Í.—DEFINITIVES j COMPROMÈS. NETES PAGAMENTA 31 (DE CRÈDIT
+DE DESEMBRE JO QQ z
+Total Concepte 265.500,00 265.500,00 1.868,34 1.868,34 895,00 973,34 263.631,66
+Total Article 373.500,00 57.000,00 430.500,00 92,666, 90 30.648,46 15.956,88 14.691,57 399.851,54
+64 Despeses en inversions de caràcter immaterial.
+641 Despeses en aplicacions informàtiques.
+64100. Despeses en aplicacions informàtiques. 28.000,00 28.000,00 28.000,00
+Total Concepte 28.000,00 . 28.000,00 28.000,00
+Total Article 28.000,00 28,.000,00 28.000,00
+Total Capítol 2.232.638,55 390.027,65 2.622.666,20 1.068.867,63 853.634,43 506.599,73 347.034,70 1.769,031,77
+
+<!-- pàgina 35 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:29:30AM
+(2013) Pàg.
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 8 Actius financers
+CONCEPTE CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE DESPESES RECONEGUDES PAGAMENTS PENDENTS DE J ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITFIVES COMPROVÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+83 Concessió de préstecs fora del sector públic.
+830 Préstecs a curt termini. Desenvolupament per
+sectors.
+
+83001 — Bestretes reintegrables.Eduardo García Jurado 500,00 500,00 500,00 500,00 500,00
+
+83002 — Bestretes reintegrables.Emes García de la Cruz 500,01 500,01 500,01 500,01 500,01
+
+Total Concepte 1.000,01 1.000,01 1.000,01 1.000,01 1.000,01
+
+Total Article 1.000,01 1.000,01 1.000,01 1.000,01 1.000,01
+
+Total Capítol 1.000,01 1.000,01 1.000,01 1.000,01 1.000,01
+
+<!-- pàgina 36 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:30AM
+
+(2013) Pàg. 18
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+
+Capítol: 9 Passius financers
+
+ARTICLE CONCEPTE CRÈDITS PRESSUPOSTARIS DESPESES OBLIGACIONS PAGAMENTS res SS ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+Cm DE DESEMBRE
+91 Amortització de préstecs i d'operacions en euros.
+911 Amort de préstecs all p d'ens del sector públic.
+91100 HIS.Diba.CCCL.2005 12.300,00 12.300,00 12.300,00 12.300,00 12.300,00
+91101 HIS.DIBA.CCCL.2007 15.000,00 15.000,00 15.000,00 15.000,00 15.000,00
+Total Concepte 27.300,00 27.300,00 27.300,00 27.300,00 27.300,00
+913 — Amortde prést all p d'ens de fora del sector
+públic. :
+91301 HIS.Deute.CAM.9800005220 91.667,20 0,04 91.667,24 91.667,24 91.667,24 91.667,24
+91302 HIS.Deute.CAM.9800005406 31.076,36 0,04 31.076,40 31.076,40 31.076,40 31.076,40
+91303 HIS.Deute.SAN.1030806505 102.635,68 0,04 102.636,64 102.636,64 4 02.636,64 102.636,64
+91304 — HIS.Deute.BBVA.0402672700 99.318,80 99.318,80 99.318,80 99.318,80 99.318,80
+91305 —HIS.Deute.BBVA.0330498902 57.000,00 57.000,00 57.000,00 57.000,00 57.000,00
+91306 HIS.Deute.BBVA.0812923503 46.250,00 46.250,00 46.250,00 46.250,00 46.250,00
+91307. HIS.Deute.CAT.9816662384 71.250,00 77.250,00 77.250,00 71.250,00 77.250,00
+91308. HIS.Deute.CAT.9816684169 25.671,16 25.671,16 25.671,14 25.671,14 25.671,14 0,02
+91309 HIS.Deute.CAT.9616634368 40.335,00 -0,02 40.334,98 40.334,98 40.334,98 40.334,98
+91310 HIS.Deute.CAT.9616671780 43.812,24 0,04 43.812,28 43.812,27 43.812,27 43.812,27 0,01
+91311 — HIS.Deute.CAT.8616676719 19.892,40 19.892,40 19.892,89 19.892,39 19.892,39 0,01
+91312 HIS.Deute.CAT.9616676763 45.370,64 0,02 45.370,66 45.370,66 45.370,66 45.370,66
+91313 HIS.Deute.CAT.9616678335 50.816,12 50.816,12 50.816,09 50.816,09 50.816,99 0,03
+91314 HIS.Deute.CAT.9616684665 38.654,08 38.654,08 38.654,08 38.654,08 38.654,08
+91315 —HIS.Deute.CAT.98616684676 57.790,52 : 57.790,52 57.790,52 57.790,52 57.790,52
+91316. HIS.Deute.SAB.7250802104 197.432,91 3.393,34 200.826,25 200.826,25 200.8626,25 200.826,25
+91317 HIS.Deute.BBVA.9546046216 98.685,48 1.959,90 100.645,38 100.645,38 100.645,38 100.645,38
+91318 HIS.Deute.BBVA.ICO 134.638,91 134.638,91 134.638,91 134.638,91 134.638,91
+91319  HIS.Deute.Amortitizació préstec inversions 2013 300.000,00 300.000,00 300.000,00 300.000,00 300.000,00
+
+<!-- pàgina 37 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 11:29:30AM
+
+(2013) Pàg. 19
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA
+Capítol: 9 Passius financers
+CONCEPTE CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+ARTICLE DESPESES Beer NA PAGAMENTS PENDENTS DE ROMANENTS
+SUBCONCEPTE INICIALS MODIFICACIONS DEFINITIVES COMPROMÉS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+Total Concepte 1.258.298,50 305.353,32 1.563.651,82 1.563.651,75 1.563.651,75 1.563.651,75 0,07
+Total Article 1.285.598,50 305.353,32 1.590.951,82 1.590.951,75 1.5690.951,75 1.590.951,75 0,07
+Total Capitat 1.285.598,50 305.353,32 1.5890.951,82 1.590.951,75 1.590.951,75 1.590.951,75 0,07
+Total 16.422.800,15 852.354,22 17.215.154,37 14.841.085,52 14.312.694,78 12.833.239,10 1.479.455,58 2.9862.459,59
+
+<!-- pàgina 39 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:48AM
+
+(2013) Pàg. 1
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 0 Deute Públic
+GRUP PROG. CRÈDITS PRESSUPOSTARIS OBLIGACIONS
+POLÍTICA DESPESES — l Rec Omec Unes $ PAGAMENTS  PENDENTSDE l ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CREDIT
+. DE DESEMBRE
+01 Deute Públic.
+011 Deute Públic.
+01100: Deute públic 1.488.890,52 272.275,44 1.761.165,96 1.659.027,08 1.859.027,08 1.659.027,08 102.138,88
+Total Gr. Progra. . . 1.488.890,52 272.275,44 1.761.165,96 1.659.027,08 1.659.027,08 1.689.027,08 102.138,88
+Total Política 1.488.890,52 272.275,44 1.761.165,96 1.859.027,08 1.659.027,08 1.689.027,08 102,138,88
+Total Àrea de Despesa 1.488.890,52 272.275,44 1.761.165,96 1.659.027,08 1.659.027,08 1.859.027,08 102.138,88
+
+<!-- pàgina 40 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:48AM
+
+(2013) Pàg. 2
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 1 Serveis Públics Bàsics
+GRUP PROG. CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS ll
+POLÍTICA 98 Le DESPESES —l RECONEGUDES $. PAGAMENTS l PENDENTSDE / ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMEÉS. NETES PAGAMENT A 31 DE CRÈDIT
+Ca nn DE DESEMBRE
+13 Seguretat i mobilitat ciutadana.
+130 Administració General de la Seguretat i Protecel
+Civil.
+13000 Administració General de la Seguretat i Protecció 41.490,44 138,41 41.628,85 41.628,85 41.154,39 40.444, /5 709,64 474,46
+cv
+Total Gr. Progra. . . 41.490,44 138,41 41.828,85 41.628,B5 41.154,39 40.444,75 709,64 474,46
+132 Seguretat i Ordre Públic.
+13200: Seguretati Ordre Públic. 1.235.753,05 6.623,40 1.242.376,45 1.220.820,56 1.200.604,22 1.164.301,47 36.302,75 44.772,23
+Total Gr. Progra. . . 1.235.753,05 6.623,40 1.242.376,45 1.220.820,56 1.200.604,22 1.164.301,47 36.302,75 41.772,23
+134 Protecció civil .
+13400. Protecció civil. 30.400,00 30.400,00 27.356,86 28.090,14 16.05875 10.031,36 4.309,89
+18401 Protecció civil. 550,00 550,00 18275 182,75 18275 367,25
+Total Gr. Progra. . . 30.950,00 30.950,00 27.539,61 26.272,86 16.241,50 10.031,36 4.677,14
+Total Política 1.308. 193,49 6.761,81 1.314.955,30 1.289.989,02 1.268.081,47 1.220.987,72 47.043,75 46,923,83
+15 Habitatge i urbanisme.
+150 Administració Generat d'Habitatge i urbanisme.
+15000 Administració General d'Habitatge i urbanisme. 28.229,88 364,40 28.594,28 28.594,28 28.594,28 28.037,01 557,27
+18005 — Administració General d'Habitatge i urbanisme. 10.681,57 10.681,87 10.681,87
+Total Gr. Progra. . . 28.229,88 11.045,77 39.275,65 28.594,28 28.594,28 28.037,01 557,27 10.681,37
+151 Urbanisme.
+15100: Urbanisme, 298.844,92 103.52281 402.867,73 341.679,59 234.87171 229.320,69 5.051,02 167.998,02
+15101. Urbanisme. 24.806,41 24.808,41 24.085,62 24.085,62 22.077,06 2.008,56 520,79
+Total Gr. Progra. . . 323.451,33 103.522,81 426.974,14 385.765,21 258.457,83 251.397,75 7.059,58 168.516,81
+152 Habitatge.
+15200 Habitatge. 3.000,00 3.000,00 1.868,34 1.868,34 895,00 973,34 113166
+7 Total Gr. Progra. . . 3.000,00 3.000,00 1.868,34 895,00 973,34 1.131,66
+
+1.868,34
+
+<!-- pàgina 41 -->
+
+Data obtenció 03/03/2015 —11:29:48AM
+
+Ajuntament de La Garriga
+
+(2013) Pàg. 3
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 1 Serveis Públics Bàsics
+ren GRUP PROG. CRÈDITS PRESSUPOSTARIS Despeses loBUGACIONS Í pAGAMENTS J PENDENTS DE Í ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+155 Vies públiques.
+15500: yPy 1.472.789,64 11.425,55 1.484.215, 19 580.446,07 534.604,90 466.536,49 68.068,41 949.610,29
+15501 VPU.UOS 409.301,20 20.190,13 429.491,33 418.481,92 412.175,45 402.015,/5 10.159,70 17.315,88
+15802: Seguretat Social 245.532,19 19.882,76 265.414,05 253.388,26 253.388,26 217.550,25 35.838,01 12.026,68
+15503 VPU 32.276,28 216,94 32.493,22 31.653,42 31.653,41 27.161,12 4.492,29 839,81
+Total Gr. Progra. . . 2.159.899,31 51.715,38 2.211.614,69 1.283.969,67 1.231.822,02 1.113.263,61 118.058,41 979.792,67
+Total Política 2.614.580,52 166.283,96 2.680.864,48 1.680.197,50 1.520.741,97 1.393.593,37 127.148,60 1.160.122,51
+16 Benestar comunitari .
+161 Sanejament, proveiment i distribució d'aigúes.
+16100. Sanejament, provelment i distribució d'aigiles. 56.500,00 85.436,57 141.936,57 22.871,48 16.477,94 8.453,49 8.024,45 125.458,63
+Total Gr. Progra. . . 56.500,00 85.436,57 141.936,57 22.871,48 16.477,94 8.453,49 8.024,45 125.458,63
+162 Recollida, eliminació i tractament de residus.
+16200. Recollida, eliminació i tractament de residus. 1.094.000,00 -30.000,00 1.064.000,00 1.032.222,68 1.032.044,80 879.745,29 152.299,51 31.955,20
+Total Gr. Progra. . . 1.094.000,00 -30.000,00 1.064.000,00 1.032.222,68 1.032.044,80 879.745,29 I 152.299,51 31.955,20
+163 Neteja viària.
+16300. Neteja viària. 473.000,00 -41.800,00 461.200,00 445.179,04 445.178,99 370.639,43 74.539,56 16.021,01
+Total Gr. Progra. . . 473.000,00 -11.800,00 461.200,00 445.179,04 445,178,99 370.639,43 74.539,56 16.021,01
+164 Cementiri i serveis funeraris.
+16400: Cementiri i serveis funeraris. 18.123,40 16.123,40 13.297,59 13.297,59 13.297,59 2.825,81
+Totat Gr. Progra. . . 16.123,40 16.123,40 13.297,59 13.297,59 13.297,59 282581
+165 Entlumenat públic.
+16800 Energia elèctrica 317.500,00 -16.009,00 301.500,00 3594771 32.424,05 28.656,17 3.767,88 269.075,95
+16501. Enllumenat públic 380.600,00 380.600,00 337.854,91 337.854,91 275.443,31 62.411,60 22.745,09
+Total Gr. Progra. . . 678.100,00 -16.000,00 662,100,00 373.802,62 370.278,96 304.099,48 66. 179,48 291.821,04
+169 Altres serveis de benestar comunitari. .
+
+<!-- pàgina 42 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:29:48AM
+(2013) Pàg. 4
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 1 Serveis Públics Bàsics
+ment P PROG, CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+POLÍTICA SRUP PROG L.. DESPESES — l RECONEGUDES ). PAGAMENTS l PENDENTS DE j ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+16900: Alires serveis de benestar comunitari 570.315,26 17.124,56 587.439,82 385.746,46 285.884,68 170.202,44 95.682,24 321.555,14
+Total Gr. Progra. . . 570.315,26 17.124,56 587,439,82 385.746,46 265.884,68 170.202,44 95.682,24 321.585,14
+Total Política 2.888.038,66 44.761,13 2.932.799,79 2.273.119,87 2.143.162,96 1.746.437,72 396./25,24 789.636,83
+17 Medi ambient.
+170 Administració general del medi ambient.
+l 17000: MED.Medi Ambient 03.697 35 6.686,21 57.011,14 54.242,70 80.155,16 49.735,55 419,61 6.855,98
+17001: ED 9.971,41 222,13 10.193,54 10.193,54 10.193,54 9.341,48 852,06
+Total Gr. Progra. . . 73.668,76 -6.464,08 67.204,68 64.436,24 60.348,70 59,077,03 1.271,67 6.855,98
+11 Parcs i jardins.
+17100: Pares ijardins. 208.000,00 30.000,00 238.000,00 234.408,20 234.408,20 187.739,16 48.689,04 3.591,80
+Total Gr. Progga. . . 208.000,00 30,000,00 238.000,00 234.408,20 234.408,20 187.739,16 46.669,04 3.591,80
+179 Altres actuacions relacionades amb el medi
+ambient.
+17900 Ajires actuacions relacionades amb el medi 38.200,00 38.200,00 33.919,43 33.919,43 3.828,98 30.090,45 4.280,57
+ambient
+Total Gr. Progra. . . 38.200,00 38.200,00 33.919,43 33.919,43 3.828,98 30.090,45 4.280,57
+Total Política 319,868,/6 23.535,92 343.404,68 332.763,87 328.676,33 250.645,17 78.031,16 14.728,35
+Total Àrea de Despesa 7.030.681,43 241.342,82 7.272.024,25 5.576.070,26 5.260.612,/3 4.611.663,08 648.948,/5 2.011.411,52
+
+<!-- pàgina 43 -->
+
+Data obtenció 03/03/2015 —11:29:48AM
+
+Ajuntament de La Garriga
+
+(2013) Pàg. 5
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 2 Actuacions de protecció i promoció social
+GRUP PROG. CRÈDITS PRESSUPOSTARIS BLIGACIONS l OBLIGACIONS
+POLÍTICA DESPESES —l ReGONEC Unes $ PAGAMENTS Í PENDENTSDE l ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS /DEFINITIVES J COMPROMÈS. NETES PAGAMENT A31/. DE CRÈDIT
+DE DESEMBRE
+23 Serveis Socials i promoció sociat.
+230 Administració General de serveis socials.
+23000 — Administració General de serveis socials. 31.402,54 11,10 31.413,64 31.413,64 31.168,01 30.633,67 534,34 245,63
+Total Gr. Progra. . . 31.402,54 11,10 31.413,64 31.413,64 31.168,01 30.633,67 534,34 245,63
+231 Acció social.
+23100 ACPPOI 243.550,44 30.893,88 274.444,32 257.206,48 256.491,28 200.114,75 56.376,53 17.953,04
+23101. — ACP.ACS.SSS 216.204,12 231,48 216.435,60 211.834,70 204.586,04 199.228,98 5.357,06 11.849,56
+23102 — Acció social. 86.547,28 -10.000,00 76.547,28 63.929,22 63.929,22 54.023,08 9.906,14 12.618,06
+Total Gr. Progra. .. 546.301,84 21.125,36 567.427,20 532.970,40 525.006,54 453.366,81 71.639,73 42.420,66
+232 Promoció social.
+23200: promoció social. 14.000,00 14.000,00 7.978,70 7.249,70 6.537,45 712,25 6.750,30
+Total Gr. Progra. . . 14.000,00 14.000,00 7.978,70 7.249,70 6.537,45 712,25 6.750,30
+233 Assistència a persones depenents.
+23300 Assistència a persones depenents. 104.590,05 104.690,05 38.033,79 38.033,79 30.787,94 724585 68.656,26
+Total Gr. Progra. .. 104.690,05 104.690,05 38.033,79 38.033,79 30.787,94 7.245,85 66.656,26
+Total Política 696.394,43 21.136,46 717.530,88 610.396,53 601.458,04 521.325,87 80.132,17 116.072,85
+24 Foment de l'Ocupació. DS
+241 Foment de l'Ocupació.
+24100 — PCT.TRE 150.121,31 82.498,62 232.619,93 232.161,15 215.251,41 211.070,14 4.181,27 17.368,52
+24101. — TRE P Laboral Eventual 30.000,00 -9.602,50 20.397,50 14.883,51 14.883,51 14.692,88 190,63 5.513,99
+24102 TRE.P.Laboral.Eventual 5.000,00 5.000,00 5.000,00
+24103 — Foment del Treball 18.000,00 18.000,00 18.000,00
+24104 Foment del Treball 2.500,00 2.500,00 2.500,00
+Totat Gr. Progra. . . 205.621,31 72.896,12 278.517,43 247.044,66 . I 230.134,92 225./63,02 4.371,90 48.382,51
+Total Política 205.621,31 72.896, 12 278.517,43 247.044,66 230.134,92 225./63,02 4.371,90 48.382,51
+
+<!-- pàgina 44 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:48AM
+
+(2013) Pàg. 6
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 32 Actuacions de protecció i promoció social
+CRÈDITS PRESSUPOSTARIS IGAC OBLIGACIONS
+POLÍTICA GRUP PROG. DESPESES —( RRaGpe cines / PAGAMENTS Í PENDENTSDE / ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMES. NETES PAGAMENT A 31 DE CREDIT
+DE DESEMBRE
+Total Àrea de Despesa 902,015,/4 94.082,58 996.048,32 857.441,19 831.592,96 747.088,89 84,504,07 164.455,36
+
+<!-- pàgina 45 -->
+
+Data obtenció 03/03/2015 —11:29:48AM
+
+Ajuntament de La Garriga
+
+(2013) Pàg. 7
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 3 Producció de béns públics de caràcter preferent
+POLÍTICA GRUP PROG, CRÈDITS PRESSUPOSTARIS vESPEses l RBUGACIONS / pAGAMENTS Í PENDENTSDE l ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+31 Sanitat.
+313 Accions públiques relatives a la satut.
+31300: SAL. 75.456,69 2.187,48 77.944,17 77.374,30 76.176,16 58.662,41 17.513,75 1.468,01
+31801. — SAL 32.945,49 10.967,36 43.912,85 43.107,20 43.107,20 25.511,86 17.595,34 805,65
+Total Gr. Progra. . . 108.402,18 13.154,84 121.557,02 120.478,56 119.283,36 84.174,27 35.109,09 2.273,66
+Total Política 108.402,18 13.154,84 121.557,02 120.478,56 119.283,36 84.174,27 35.109,09 2.273,66
+32 Educació.
+320 Administració general d'educació.
+32000: ENS.GIR 174.966,09 -3.423,40 171.542,69 162.938,29 161.903,06 156.609,21 5.293,85 9.639,63
+32001. ENS.PIN 24.397,80 201,56 24.599,36 24.599,36 24.599,36 24.106,13 493,23
+32002. ENS.PUI 19.295,79 13,04 19.308,83 19.308,83 19.295,79 19.295,79 13,04
+32003 — ENS.TAG 18.948,58 18.948,58 18.948,58 18.948,58 18.948,58
+32005 —ENS.EME 156.657,31 8.210,64 164.867,95 164.897,95 162.038,36 159.197,02 2.841,34 2.829,59
+32006 — EMM 64.552,17 682,73 65.234,90 65.234,90 65.179,86 63.869,76 1.310,10 55,04
+32007 —ENS.TAG 5.850,54 193,74 6.044,28 6.044,28 6.044,28 5.540,59 503,69
+32098 — FENS.PUI 5.973,93 208,92 6.182,85 6.182,85 6.182,85 5.671,78 511,07
+32099 — ENS.GIR 5.887,74 5.887,74 5.660,44 5.660,44 5.151,79 508,65 227,30
+Total Gr. Progra. . . 476.529,95 6.087,23 482.617,18 473.785,48 469.852,58 458.390,65 11.461,93 12.764,60
+321 Educació preescolar i primària.
+32100. ENS.PUt 113.158,77 3.228,02 116.386,79 114.315,35 114.315,33 897.169,24 17.146,09 2.071,46
+32101 —ENS.TAG 79.158,14 7.200,00 86.358,14 79.335,30 75.534,04 64.550,99 10.983,05 10.824,10
+32102 ENS.PIN 318.750,16 2.584,98 121.336,12 118.323,11 118.323,09 103.115,04 15.208,05 3.012,03
+32103. — ENS.GIR 113.908,25 6.990,91 120.899,16 120.409,63 120.409,61 100.179,35 20.230,26 489,55
+32104 — Educació preescolar i primària. 275.626,00 23.981,67 299.607,67 235.877,51 235.877,51 168.934,07 66.943,44 63.730,16
+Total Gr. Progra. . . 700.601,32 43.985,56 744.586,88. o ee826090 664.459,58 533.948,69 130.510,89 80.127,30
+
+<!-- pàgina 46 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:48AM
+(2013) Pàg. 8
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 3 Producció de béns públics de caràcter preferent
+CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+POLÍTICA SRUP PROG DESPESES —Í RECONEGUDES $P PAGAMENTS j PENDENTS DE l ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMES. PAGAMENT A 31 DE CRÈDIT
+NETES
+322 Ensenyament secundari.
+l 32200 Ensenyament secundari. 700,00 700,00 51,39 51,89 51,88 648,61
+Total Gr. Progra. . . 700,00 700,00 51,39 51,39 51,39 648,61
+323 Promoció educativa .
+32300 ENS.EME 237.317,31 -30.382,36 206.934,95 171.957,70 171.862,95 199.635,86 12.227,09 35.072,00
+32301 ENS.EMAD 580.140,88 -2.036,57 578.104,31 562.580,54 550.069,92 527.036,02 23.033,90 28.034,39
+32302: ENS.EMM 507.937,83 15.610,85 523.548,68 500.033,38 484.401,85 465.348,08 16.053,77 42.146,83
+Total Gr. Progra. . . 1.325.396,02 -16.808,08 1.308.587,94 1.234.571,62 1.203.334,72 1.152.019,96 51.314,76 105.253,22
+Total Política 2.503.227,29 33.264,71 2.536.492,00 2.376.669,39 2.337.698,27 2.144.359,30 193.338,97 198.793,73
+33 Cultura.
+330 Administració General de Cultura.
+83000: cUT 156.419,95 716,85 157.132,30 151.174,11 148.787,16 134.589,56 14.197,50 8.345,14
+33001. — CUT.P.Funcionari 22.661,86 902,91 23.564,77 23.584,77 23.564,77 21.662,09 1.902,68
+Total Gr. Progra. . . 179.077,81 1.619,26 180.687,07 174.738,88 172.351,93 156.251,65 16.100,28 8.345,14
+332 Biblioteques i Arxius.
+838200: CUT.BIB 178.097,48 e7.770,03 170.327,45 168.000,15 162.138,61 151.114,21 14.024,40 8.188,84
+33201. GUTBIB 23.893,89 -12.500,00 11.393,89 10.979,89 10.979,89 9.112,60 1.867,29 414,00
+Total Gr. Progra. . . 201.991,87 -20.270,03 181.721,34 178.980,04 173.118,50 160.226,81 12.891,69 8.602,84
+333 Museus i Arts Plàstiques.
+33300 Museus i Arts Plàstiques. 14.350,00 14.350,00 10.317,61 1031761 4.634,00 5.683,61 4.032,39
+Total Gr. Progra. . . 14.350,00 14.350,00 10.317,61 10.317,61 4.634,00 5.683,61 4.032,39
+334 Promoció cultural. .
+33400: Promoció cultural, 12.000,00 4.310,58 16.310,58 10.114,23 10.414,23 10.114,23 6.196,35
+Total Gr. Progra. . . 12.000,00 4.310,58 16.310,58 10.114,23 10.114,23 10.114,23 6.196,85
+335 Arts escèniques.
+
+<!-- pàgina 47 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 — 11:29:48AM
+
+(2013) Pàg. 9
+ESTAT DE LIQUIDACIÓ DEl. PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 3 Producció de béns públics de caràcter preferent
+I GRUP PROG CRÈDITS PRESSUPOSTARIS o OBLIGACIONS
+. BLIGACIONS
+POLÍTICA DESPESES RECONEGUDES PAGAMENTS PENDENTS DE ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMES. NETES PAGAMENT A 31 DE CRÈDIT
+i DE DESEMBRE
+33500: CUT.TM 145.917,35 12.086,68 158.004,03 145.309,40 142.925,53 126.419,27 16.508,26 15.078,50
+I Total Gr. Progra. . . 145.917,35 12.086,68 158.004,03 145.309,40 142.925,53 126.419,27 16.506,26 15.078,50
+336 Arqueologia i protecció del Patrimoni
+Històric-Artístic.
+33600: pAJ 105.016,92 4.195,37 109.212,29 94.254,76 94.254,76 78.956,13 15.298,63 14.957,53
+33601 PAI 1.302,00 1.302,00 963,20 963,20 802,10 161,10 338,80
+33602. — PAJ 162,00 162,00 155,24 155,24 129,30 25,94 6,76
+33604 PAi 2.500,00 2.500,00 1.164,28 1.164,28 787,60 376,68 1.335,72
+Total Gr. Progra. . . 108.980,92 4.195,37 113.176,29 96.537,48 96.537,48 80.675,13 15.862,35 16.638,81
+337 Oci i temps lliure
+33700 DJP 283.976,60 -23.622,23 260.354,37 238.218,32 183.843,12 139.895,30 23.947,82 96.511,25
+33701 DJP 9.123,00 634,15 9.757,15 9.104,24 9.104,24 7.834,49 1.269,75 652,91
+Total Gr. Progra. . . 293.099,60 -22.988,08 270.111,52 247.322,56 172.947,36 147.729,79 25.217,57 97.164,1i6
+338 Festes populars i festejos. '
+33800 — Festes populars i festejos. 101.900,00 -2.034,40 99.865,60 94.205,91 90.734,01 80.734,01 9.131,59
+Totat Gr. Progra. . . 101.900,00 -2.034,40 99.865,60 94.205,91 90.734,01 90.734,01 9.131,59
+Total Potítica 1.057.317,05 -23.080,62 1.034.236,43 957.526,11 869.046,65 776.784,89 92,261,76 165.189,78
+34 Esport.
+340 Administració General d'Esports.
+34000 ESP 353.946,11 4.084,94 358.031,05 357.454,29 354.237,79 308.167,70 46.070,09 3.793,26
+Total Gr. Progra. . . 353.946,11 4.084,94 358.031,05 357.454,29 354.237,79 308,167,70 46.070,09 3./93,26
+341 Promoció i foment de l'esport.
+34100: Promoció i foment de l'esport. 13.800,00 -600,00 13.200,00 12.609,75 12.609,75 10.246,84 2.36291 590,25
+34101. Promoció i foment de l'esport 37.710,00 950,00 38.650,00 37.846,46 35.368,42 33.061,82 2.306,60 3.291,58
+Total Gr. Progra. . . 51.510,00 350,00 51.860,00 50.456,21 47.978,17 43.308,66 4.669,51 3.881,83
+342 instal-lacions esportives.
+
+<!-- pàgina 48 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:48AM
+(2013) Pàg. 10
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 3 Producció de béns públics de caràcter preferent
+CRÈDITS PRESSUPOSTARIS OBLIGACIONS OBLIGACIONS
+POLÍTICA SRUP PROG DESPESES —l RECONEGUDES ). PAGAMENTS — PENDENTS DE j ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMES. NETES PAGAMENT A 31 DE CRÈDIT
+DE. DESEMBRE
+34200 Instal.lacions esportives. 400,00 226.339,25 226.739,25 199.739,25 199.739,25 75.179,70 124.559,55 27.000,00
+34201 Instat-lacions esportives. 800,00 800,00 413,30 413,30 353,85 59,45 386,70
+34202 instalacions esportives. 18.636,90 18.636,90 17.677,01 17.677,01 12.366,98 5.310,03 959,89
+34203 — imstalacions esportives. 48.048,56 48.048,56 47.261,21 47.241,21 37.832,56 9.408,65 807,35
+34204 Instal-lacions esportives. 31.469,91 -887,25 30.782,66 - 24.865,63 24.865,63 20.163,47 4.702,16 5.917,03
+34205 —Instal-lacions esportives 6.500,00 -1.510,00 4.990,00 4.701,60 1.567,20 1.587,20 3.422,80
+Total Gr. Progra. . . 105.855,37 224.142,00 329.997,37 294.638,00 291.503,60 147.463,76 144.039,84 38.493,77
+Total Política 511.311,48 228.576,94 739.888,42 702.548,50 693.719,56 498.940, 32 194.779,44 46.168,86
+Total Àrea de Despesa 4.180.258,00 251.915,87 4.432.173,87 4.157.222,56 4.019.747,84 3.504.258,58 545.489,26 412.426,03
+
+<!-- pàgina 49 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:29:48AM
+(2013) Pàg. 11
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 4 Actuacions de caràcter econòmic
+GRUP PROG. CRÈDITS PRESSUPOSTARIS LIGACI OBLIGACIONS I
+POLÍTICA DESPESES REG CES PAGAMENTS — PENDENTS DE j) ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMEÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE. DESEMBRE.
+41 Agricultura, Ramaderia i Pesca.
+410 Administració Generat d'Agricultura, Ramaderiali
+Pesca.
+41000: Creada en Migración 31.828,43 31.828,43 31.828,43 31.828,43 817,63 31.010,80
+Total Gr. Progra. . . 31.828,43 31.828,43 31.828,43 31.828,43 817,63 31.010,80
+Total Pojítica 31.828,43 31.828,43 31.828,43 31.828,43 817,63 31.010,80
+43 Comerç, turisme i petites i mitjanes empreses.
+430 Admón General de Comerç, turisme i pymes.
+43000 PCT 72.854,49 30.049,23 102.903, 72 70.171,73 70.174,73 63.401,34 6.770,39 32.731,99
+43001 PCT.TUR 34.462,30 365,56 34.827,86 34.827,86 34,827,86 34.109,91 717,95
+Total Gr. Progra. . . 107.31 6,79 30.414,79 137.731,58 104.999,59 104.999,59 97.511,25 7 488,34 32.731,99
+431 Comerç.
+43100 Comerç. 74.700,00 74.700,00 56.071,96 55.890,46 19.877,55 36.012,91 18.809,54
+Total Gr. Progra. . . 74.700,00 74.700,00 56.071,96 55.890,46 19.877,55 36.012,91 18.809,54
+Total Politica 182.016,79 30.414,79 212.431,58 161.071,55 160.890,05 117.388,80 43.501,25 51.541,53
+45 Infraestructures.
+454 Camins veinals.
+45400: Infraestructures. Camins veinals 48,495, 11 4849511 48.495,11 48.495, 11 48,495,11
+Total Gr. Progra. . . 48.495,11 48.495,31 48.495,11 48.495,11 48.495,11
+Total Política 48.495,11/) " 48.495,11 48.495,11 48.495, 11 48.495,11
+49 Altres actuacions de caràcter econòmic.
+491 Societat de la informació.
+49100: Societat de la informació. 212.366,67 212.386,67 207.811,86 207.811,35 207.811,35 4.555,32
+Total Gr. Progra. . . 212.366,67 212.366,67 207.814,35 207,811,35 207.811,35 4.555,32
+Total Política 212.366,67 212.366,67 207.811,35 207.811,35 207.811,35 4.555,32
+Total Àrea de Despesa 474.707,00 30.414,79 505.121,79 449.206,44 449.024,94 326.017,78 123.007,16 56.096,85
+
+<!-- pàgina 50 -->
+
+Ajuntament de La Garriga
+
+Data obtenció
+
+03/03/2015 —11:29:48AM
+
+(2013) Pàg. 12
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+Àrea de Despesa: 9 Actuacions de caràcter general
+CRÈDITS PRESSUPOSTARIS OSHGACIONS OBLIGACIONS
+POLÍTICA SRUP PROG DESPESES Í RrGOMr Games Í PAGAMENTS j PENDENTSDE / ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINITIVES COMPROMEÉS. NETES PAGAMENT A 31 DE CRÈDIT
+Lo L. DE DESEMBRE
+91 Òrgans de govern.
+912 Òrgans de govern.
+91200. ALC Alls càrrecs Retribucions bàsiques 233.841,22 638,81 234.478,03 214.949,38 214.949,38 211.376,66 3.572,72 19.528,65
+Total Gr. Progra. . . 233.841,22 636,81 234.478,03 214.949,38 214.949,38 211.3/6,66 3.572,72 19.528,65
+Total Política 233.841,22 636,81 234.478,03 214.949,38 214.949,38 211.376,66 3.572,72 19.528,65
+92 Serveis de caràcter general.
+920 Administració General
+92000: SELSEC 888.360,79 .93.719,92 794.640,87 732.857,07 722.197,46 883.747,60 39.049,86 71.843,41
+92001: — SELSEC.Jutjat de Pau 1.501,00 1.501,00 1.312,04 1.312,04 1.312,04 188,96
+92002. — SELRRHH 32.400,00 10.116,80 42.516,80 32.685,24 30.502,15 28.697 89 1.804,26 12.014,65
+92003. — SELAlire personal 89.803,00 42.701,55 132.504,55 132.504,55 127.503,11 124.834,65 2.668,46 5.001,44
+92004. — sgj 26.015,91 26.015,91 14.764,29 14.764,29 13.757,897 1.006,82 11.251,62
+Total Gr. Progra. . . 1.038.080,70 -40.901,57 997.179,33 914.123,19 896.879,05 852.350,15 44.528,90 100.300,08
+924 Participació ciutadana
+82400: DJP.PAR 85.636,42 351,76 85.988,18 72.311,12 72.277,28 59.988,28 12.289,00 13.710,90
+Total Gr. Progra. . 85.636,42 351,76 85.988,18 72.311,12 72.277,28 59.988,28 12.289,00 13.710,90
+925 Atenció als ciutadans
+92500: — SELOAC 93.145,63 1.342,59 94.488,22 94.488,22 94.046,09 92.542,70 1.503,39 442,13
+92501. — SELOAC 779273 333,44 8.126,17 8.126,17 8.126,17 724161 884,56
+Total Gr. Progra. . . 100.938,36 1.676,03 102.614,39 102.614,39 102.172,26 99.784,31 2.387,95 442,13
+926 Comunicacions internes.
+92600: SOC.TIC 334.738,08 1.083,48 335.821,54 306.496,93 285.195,86 249.622,14 35.573,72 50.625,68
+Total Gr. Progra. . . 334.738,06 1.083,48 335.821,54 306.496,93 285.195,86 249.622,14 35.573,72 50.625,68
+929 imprevists i funcions no classificades.
+92900 imprevists i funcions no classificades. 7.800,00 7.800,00 7.683,49 7.683,49 7.683,49 116,51
+
+<!-- pàgina 51 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:29:48AM
+
+(2013) Pàg. 13
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA
+
+Àrea de Despesa: 9 Actuacions de caràcter general
+
+POLÍTICA GRUP PROG. CRÈDITS PRESSUPOSTARIS pESPESES I REUGACIONS / PAGAMENTS PENDENTS DE È ROMANENTS
+SUBPROGRAMA INICIALS MODIFICACIONS DEFINIFIVES COMPROMÈS. NETES PAGAMENT A 31 DE CRÈDIT
+DE DESEMBRE
+Total Gr. Progra. . . 7.800,00 7.800,00 7.683,49 7.683,49 7.683,49 116,51
+Total Política 1.567.193,54 -37.790,30 1.529.403,24 1.403.229,12 1.364.207,94 1.269.428,37 94.779,57 165.195,30
+93 Administració financera i tributària. IJ
+931 Política econòmica i fiscal.
+93100: HJS Hisenda 278.212,70 -1.473,80 271.738,90 268.641,64 258.234,06 249.079,91 9.154,15 13.504,84
+Total Gr. Progra. . . 273.212,70 -1.473,80 271.738,90 268.641,64 258.234,06 249.079,91 9.154,15 13.504,84
+932 Gestió del sistema tributari. h
+93200: Gestió del sistema tributari. 270.000,00 2/0.000,00 252.321,67 252.321,67 252.321,67 17.678,33
+93201. Gestió del sistema tibutari. 2.000,00 2.000,00 1.978,17 1.976,17 1.976,17 23,83
+Total Gr. Progra. . . 272.000,00 272.000,00 254.297,84 254.297,84 254.297,84 17./02,16
+o 934 Gestió del deute i de la tresoreria. T
+93400: Creada en Migración 1.000,01 1.000,01 1.000,01 1.000,01 1.000,01
+Total Gr. Progra. . . 1.000,01 1.000,01 1.000,01 1.000,01 1.000,01
+Total Política 545.212,70 413,19 544.738,91 po 523.939,49 513.531,91 504.377,76 9.154,15 o 31.207,00
+Total Àrea de Despesa 2.346.247,46 -3/.627,28 2.308.620,18 2.142.117,99 2.092.689,23 1.985.182,79 107.506,44 215.930,95
+Total 16.422.800,15 852.354,22 17.275.154,37 14.844.085,52 14.312.694,78 12.833.239, 10 1.479.455,68 2.982.459,59
+
+<!-- pàgina 53 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:30:04AM
+(2013) Pàg. 1
+RESUM D'OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA 1 CAPÍTOL
+ÀREA DE DESPESA CAPÍTOL
+POLÍTICA TOTAL
+GRUP PROG, 1 2 3 4 6 9
+9 Deute Públic
+01. — Deute Públic.
+011 Deute Públic. 68.075,33 1.590.951,75 1.659.027,08
+Totat Política 68.075,33 1.590.951,75 1.659.027,08
+Total Àrea de Despesa 68.075,33 1.590.951,75 1.659.027,08
+1. Serveis Públics Bàsics
+13 — Seguretat i mobilitat ciutadana.
+130 daministració General de la Seguretat i Protecció 41.194,39 41.154,39
+132 Seguretat i Ordre Públic. 1.118.171,39 81.192,83 1.240,00 1.200.604,22
+134 Protecció civil . 13.272,86 13.000,00 26.272,86
+Totat Política 1.159.325,78 94.465,69 13.000,00 1.240,001 1.268.031,47
+15 — Habitatge i urbanisme.
+150 Administració General d'Habitatge i urbanisme. 28.594,28 28.594,28
+151 Urbanisme. 231.399,16 27.058,17 258.457,33
+152 Habitatge. 1.868,34 1.868,34
+155 Vies públiques. 664.753,29 268.548,26 298.520,47 1.231.822,02
+Total Política 924.746,73 295.606,43 300.388,81 1.520.741,97
+t6 — Benestar comunitari .
+161 Sanejament, proveiment i distribució d'aigúes. 16.477,94 16.477,94
+162 Recollida, eliminació i tractament de residus. 1.032.044,80 1.032.044,80
+163 Neteja viària. 445.178,99 445.178,99
+164 Cementiri i serveis funeraris. 1.583,73 11.713,88 13.297,59
+165 Enllumenat públic. 370.278,98 370.278,96
+169 — Altres serveis de benestar comunitari. 1.090,15 264.794,53 285.884,68
+Total Política 1.865.564,42 1.090,15 276.508,39 2.143.162,96
+17 — Medi ambient.
+170 Administració general del medi ambient. 60.348, 7/0 60.348,70
+
+<!-- pàgina 54 -->
+
+Data obtenció 03/03/2015 —11:30:04AM
+
+(2013) Pàg. 2
+RESUM D'OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL
+
+Ajuntament de La Garriga
+
+ÀREA DE DESPESA CAPÍTOL
+POLÍTICA TOTAL
+GRUP PROG. 1 2 3 4 6 7 8 9
+h 171 — Pares ijardins. 234.408,20 234.408,20
+178 — Altres actuacions relacionades amb el medi ambient 33.733,77 185,66 33.919,43
+Total Política 60.348, 70 268.141,97 185,66 328.676,33
+L Total Àrea de Despesa 2.144.421,21 2.523.778,51 14.27581 578.137,20 I 5.260.612,73
+2 Actuacions de protecció i promoció social
+23 — Serveis Socials i promoció social.
+230 — Administració General de serveis socials, 31.168,01 31.168,01
+231 Acció social. 249.392,54 21.997,11 253.616,89 525.006,54
+232 — Promoció social. 7.249,70 7.249,70
+233 — Assistència a persones depenents. 38.033,79 38.033,79
+Totat Política 280.560,55 i 67.280,60 253.616,89 601 458,04)
+24 — Foment de l'Ocupació.
+241 Foment de l'Ocupació. 227.292,69 2.842,23 230.134,92
+Total Política 227.292,69 2.842,23 230.134,92
+Total Àrea de Despesa 507.853,24 70.122,83 253.616,89 Lu 831.592,96
+3. Producció de béns públics de caràcter preferent
+31 — Sanitat.
+313 — Accions públiques relatives a la salut. 67.477,14 57.306,22 4.500,00 119.283,36
+Total Política 57.477,14 57.306,22 4.500,00 119.283,36
+32 — Educació.
+320 — Administració general d'educació. 384.242,43 30.954,82 54.655,33 469.852,58
+321 Educació preescolar i primària. 71.972,97 589.850,61 2.636,00 664.459,58
+322 — Ensenyament secundari. 51,39 51,39
+323 Promoció educativa . 977.5973,81 225.760,81 1.203.334,72
+Total Política 1.433.789,21 846.617,73 57.291,33 2.337.698,27
+33 — Culura. Ú
+
+<!-- pàgina 55 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 —11:30:04AM
+(2013) Pàg. 3
+RESUM D'OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA 1 CAPÍTOL
+ÀREA DE DESPESA CAPÍTOL
+POLÍTICA TOTAL
+GRUP PROG. 1 2 4 6 8 9
+330 — Administració General de Cultura. 128.133,47 120,56 44.097,80 172.351,93
+332 Biblioteques i Arxius. 113.093,27 60.025,23 173.118,50
+333 Museus i Arts Plàstiques. 809,00 9.508,61 10.317,61
+334 Promoció cultural. 10.114,23 10.114,23
+335 Arts escèniques. 36.233,69 89.511,27 17.180,57 142.925,53
+336 Arqueologia i protecció del Patrimoni 38.294,80 57.310,72 931,96 96.537,48
+Històric-Artístic.
+337 Oci i temps lliure 106.972,73 30.034,47 7.160,04 28.780,12 172.947,36
+338 Festes populars i festejos. 90.734,01 90.734,01
+Total Política 422.727,96 o 338.659,49 78.879,08 28.780,12 869.046,65
+34 — Esport. 7
+340 Administració General d'Esports. 276.260,24 32.541,66 45.435,89 354.237,79
+341 Promoció i foment de l'esport. 47.978,17 47.978,17
+342 Instal-lacions esportives. 93.281,60 198.222,00 291.503,60
+Total Política 276.260,24 173.801,43 45.435,89 198.222,00 693.719,56
+Total Àrea de Despesa 2.190.254,55 1.416.384,87 186.106,30 227.002,12 4.019.747,84
+4 Actuacions de caràcter econòmic
+41 Agricultura, Ramaderia i Pesca.
+410 Administració General d'Agricultura, Ramaderia i 31.828,43 31.828,43
+Pesca. Et H ee .
+Total Política 31.828,43 31.828,43
+43 — Comerç, turisme i petites i mitjanes empreses. T
+430 Admón General de Comerç, turisme i pymes. 72.762,58 29.537,01 2.700,00 104.999,59
+431 Comerç. 47.890,46 8.000,00 55.890,46
+Totat Política 72.762,58 77.427,47 10.700,00 160.890,05
+45 — Infraestructures.
+454 Camins veinals. 48.495,11 48,495,11
+Totat Política 48.495,11 48.495,11
+
+<!-- pàgina 56 -->
+
+Ajuntament de La Garriga Data obtenció 03/03/2015 — 11:30:04AM
+(2013) Pàg. 4
+RESUM D'OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL
+ÀREA DE DESPESA ss CAPÍTOL TT
+POLÍFICA ve TOTAL
+GRUP PROG. 1 2 3 4 6 8 9
+49 — Altres actuacions de caràcter econòmic.
+491 Societat de la informació. 207.811,35 207.811,35
+Total Política 207.8611,85 207.811,35
+Total Àrea de Despesa 72.162,58 77.427,47 250.339,78 48.495,11 449.024,94
+9 Actuacions de caràcter general -
+93 — Òrgans de govern.
+912 — Òrgans de govern. 136.478,03 48.330,47 30.140,88 214.949,38
+Total Política 136.478,03 48.330,47 30. 140,88 214.949,38
+92 — Serveis de caràcter general.
+920 Administració Generat 965.237,46 331.641,59 896.879,05
+924 Participació ciutadana 40.171,28 25.182,00 6.924,00 72.277,28
+925 Atenció als ciutadans 97.572,22 4.600,04 102.172,26
+926 Comunicacions internes. 107.374,40 177.821,46 285.195,86
+929 'Imprevists i funcions no classificades. 7.683,49 7.683,49
+Total Politica 810.355,36 546.928,58 6.924,00 1.364.207,94
+93 — Administració financera i tributària.
+931 Politica econòmica i fiscal. 257.890,92 343,14 258.234,06
+932 — Gestió del sistema tributari. 254.297,84 254.297,84
+934 Gestió del deute i de la tresoreria. 1.000,01 1.000,01
+Total Política 257.890,92 254.640,98 1.000,01 513.531,91
+Total Àrea de Despesa 1.204.724,31 849.900,03 37.064,88 1.000,01 2.092.689,23
+Total 6.120,015,89 4.937.613,71 68.075,33 741.403,66 853.634,43 1.000,01 1.590.951,75 14.312.694,78
+
+<!-- pàgina 57 -->
+
+Ajuntament de La Garriga
+
+ESTAT DE LIQUIDACIÓ DEL PRESSUPOST
+
+Data obtenció 03/03/2015
+Pàg. 1
+
+III. RESULTAT PRESSUPOSTARI EXERCICI 2013
+CONCEPTES DRETS RECONEGUTS OBLIGACIONS AJUSTOS RESULTAT
+NETS RECONEGUDES NETES PRESSUPOSTARI
+
+a. Operacions corrents 15.164.193, 11 11.867.108,59 3.297.084,52
+
+b. Altres operacions no financeres 951.290,49 853.634,43 97.656,06
+1.Total operacions no financeres (atb) 16.115.483,60 12.720.743,02 3.394.740,58
+2.Actius financers 1.000,01 1.000,01
+3.Passius financers 300.000,00 1.590.951,75 -1.290.951,75
+RESULTAT PRESSUPOSTARI DE L'EXERCICI 16.416.483,61 14.312.694,78 2.103.788,83
+AJUSTOS
+4.Crédits gastats finançats amb romanent de tresoreria per despeses generals 800.000,00
+5.Desviacions de finançament negatives de l'exercici 234.574,45
+6.Desviacions de finançament positives de l'exercici 863.822,96 -329.248,51
+RESULTAT PRESSUPOSTARI AJUSTAT 1.774.540,32
+
