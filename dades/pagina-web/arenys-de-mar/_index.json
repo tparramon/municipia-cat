@@ -105,21 +105,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 28,
+  "total": 92,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 28,
-  "documents_text": 28,
+  "documents": 92,
+  "documents_text": 92,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 83085,
+  "paraules": 783239,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 204
+  "pagines_pdf": 1668
  },
  "documents": [
   {
@@ -589,9 +589,9 @@
     "codis": [
      "TX-ANIMALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "TX-ANIMALS": [
@@ -891,9 +891,9 @@
      "TX-CEMENTIRI",
      "TX-GUALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -949,7 +949,6 @@
      "TX-RESIDUS",
      "TX-CEMENTIRI",
      "TX-ESPORTS",
-     "TX-ANIMALS",
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
@@ -977,9 +976,6 @@
      ],
      "TX-ESPORTS": [
       "28"
-     ],
-     "TX-ANIMALS": [
-      "18"
      ],
      "TX-EQUIPAMENTS": [
       "28"
@@ -1016,7 +1012,6 @@
      "TX-RESIDUS",
      "TX-CEMENTIRI",
      "TX-ESPORTS",
-     "TX-ANIMALS",
      "TX-EQUIPAMENTS"
     ],
     "metode": "regla-cos",
@@ -1044,9 +1039,6 @@
      ],
      "TX-ESPORTS": [
       "28"
-     ],
-     "TX-ANIMALS": [
-      "18"
      ],
      "TX-EQUIPAMENTS": [
       "28"
@@ -1084,9 +1076,9 @@
      "TX-CEMENTIRI",
      "TX-GUALS"
     ],
-    "metode": "regla-numero",
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.8,
+    "confianca": 0.85,
     "contingut": "base",
     "numeros": {
      "IBI": [
@@ -1113,8 +1105,2798 @@
     },
     "detall": "Arxiu Acrobat-PDF de 398.32kB"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d203d0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 400.74kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/20241105_Certificat_acord_ple.pdf",
+   "data": "2024-11-05",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/20241105_Certificat_acord_ple.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1177,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "56ff67d89fd8120218f17782d8e75852a5dac97c80c430d09e2591c5fe1c5e08",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d203d0.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 400.74kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--361eca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 502.46kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/ANUNCI_APROVACIO_PROVISIONAL_MODIFICACIO_OOFF_2025.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/ANUNCI_APROVACIO_PROVISIONAL_MODIFICACIO_OOFF_2025.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6039,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "cf95e6cc44fccf6e2f2b64da4f117b76787d2c5d8769171aaec82d4a5e68c046",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--361eca.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-EQUIPAMENTS": [
+      "28"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 502.46kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef0ba8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 337.25kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6018,
+   "pagines": 20,
+   "extraccio": "text-natiu",
+   "sha256": "0b33374fc34032ddaa0f4b16fa3515aeb0a9137fa8f23a04a61e4899231d6e7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ef0ba8.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-ESPORTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-EQUIPAMENTS": [
+      "28"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 337.25kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51c21b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 192.64kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_El_Punt.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_El_Punt.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2598,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "f90f19dad11538de11af6faa69b8b3b04af7af8a4b6fdd4c2910dd1dfb43e01a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--51c21b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GUALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "26"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 192.64kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3711be",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 304.55kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/anunci_publicacio_rectificacio.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/anunci_publicacio_rectificacio.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 477,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "9c36f62e3465231505a91a1cd882476516d617cdde368a38253a5146c37c3ec7",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3711be.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 304.55kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b2fb9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.31MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/text_refos__OOFF.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/text_refos__OOFF.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 36661,
+   "pagines": 73,
+   "extraccio": "mixt",
+   "sha256": "2997963fc1f43f823ce56d791c9afafcb1f9421583f179349e0e20c0b6329467",
+   "format": "pdf",
+   "avisos": "1 de 73 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5b2fb9.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-ENSENYAMENT"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.31MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2ed8b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 174.9kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP_rectificacio_error_material_ordenanA_a_num._4.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP_rectificacio_error_material_ordenanA_a_num._4.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 615,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "54e4a4b41bb308a03974a9d1c811f0464988778f5071a354f9d52d02d6b03807",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e2ed8b.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 174.9kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20fe88",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 178.28kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP_error_material_dels_acords_provisionals_de_modificacio_de_les_ordenances_fiscals_i_d_aprovacio_defintiiva_i_text_refos.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP_error_material_dels_acords_provisionals_de_modificacio_de_les_ordenances_fiscals_i_d_aprovacio_defintiiva_i_text_refos.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 602,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a5110ce71e09bdcf0ae1eb9cdd8f5de0e5cd3024267426d9b652a88cfbced27e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--20fe88.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 178.28kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a2b60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 121.46kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/IncoaciA__expedient.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/IncoaciA__expedient.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 192,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e19d87f4dc541fa37bd61fe23ed9d7797332aaffe22da73df0d5edffdb3a7bf9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8a2b60.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Arxiu Acrobat-PDF de 121.46kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--355ea2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 209.02kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modificaciA__OrdenanA_a_general_de_recaptaciA___gestiA____inpsecciA__i_liquidaciA__ingresos_dret_pA_blic.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modificaciA__OrdenanA_a_general_de_recaptaciA___gestiA____inpsecciA__i_liquidaciA__ingresos_dret_pA_blic.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2318,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "940fb573bcbd4b982103e85e0cc715b60d6f6b8d95f489b1943389881dae377a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--355ea2.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 209.02kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c7fe0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 177.38kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/ModifcaciA__IBI.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/ModifcaciA__IBI.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 942,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "87317a42aad686ef72898c4b3cf4231c7c1b863f1f0f0c05243e1483be912eb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0c7fe0.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 177.38kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d31907",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 153.93kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/modificaciA__IBI_tipus.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/modificaciA__IBI_tipus.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 583,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f6a53e4643a3b5383a92d5312c54bd96c63898d07af9ad16fbf877b76096900a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d31907.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 153.93kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f13f7",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 186.91kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/modifcaicA__IBI_previsiA__increment.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/modifcaicA__IBI_previsiA__increment.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 546,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "16c3744f9bef294aa8950805e7fec5061ad7e7c6aeb7ca805654b533810be11c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4f13f7.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 186.91kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53c6d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 155.58kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modificaciA__IAE.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modificaciA__IAE.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 498,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d862367eb1b49e3ae8b4e3d97e3c8671b670c2530c023baee3f6f8fc61e44468",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--53c6d3.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 155.58kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccd016",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 213.93kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modifcaciA__IVehivles_tracciA__mecA_nica.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modifcaciA__IVehivles_tracciA__mecA_nica.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1012,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e7d317001fd89d19bf3ac8f056422ef0968a4097ffc0d2d5da1f9781a141e5aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccd016.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 213.93kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2254f5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 157.33kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_increment_bonificacio_IIVTNU.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_increment_bonificacio_IIVTNU.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 594,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "625e25d70b28c13adf79ed3aacdd167c3d7bd046314a892f98ee58a42be203c5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2254f5.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 157.33kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41cacd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 192.61kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modificaciA__IIVTNU_2.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_modificaciA__IIVTNU_2.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1302,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "28ca71e48d747550ad83b97b8e38eb933d55ec3bc08388a503189ea9613bf80f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41cacd.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 192.61kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43fedf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 192.32kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_tresoreria_increment_moduls_ICIO.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_tresoreria_increment_moduls_ICIO.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 436,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "260424dc8f41c1c3a75ca673951eff95e6d0811da57ecad11ee6e61d6921405a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--43fedf.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "6"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 192.32kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a06a67",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 143kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_tresoeria_ICIO.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_tresoeria_ICIO.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 382,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6327666783aaa96ba19b9eafb198ddb19844bcb3201b656b1a47e159779fa0d0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a06a67.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 143kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72f661",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.35MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP_aprovacio_definitiva_ordenances_2025.pdf",
+   "data": "2025",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2025/OOFF/Anunci_BOP_aprovacio_definitiva_ordenances_2025.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=46769",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 42918,
+   "pagines": 87,
+   "extraccio": "text-natiu",
+   "sha256": "984d035cb339d4cc54489c6eebe8fcdb8a2eb0e4ed9da6883162459fb90caebe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--72f661.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-CEMENTIRI",
+     "TX-GUALS",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CEMENTIRI": [
+      "8"
+     ],
+     "TX-GUALS": [
+      "26"
+     ],
+     "TX-ESPORTS": [
+      "28"
+     ],
+     "TX-EQUIPAMENTS": [
+      "28"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.35MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87e23d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 184.53kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_terminis_presentaciA__taxa_resdius.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_terminis_presentaciA__taxa_resdius.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 363,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "e78cd582e9918feff2dedb432284506518f1d0325c73738ff8f607fe50994466",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--87e23d.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 184.53kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6ce52",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 350.63kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe__Medi_Ambient_Taxa_residus.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe__Medi_Ambient_Taxa_residus.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1606,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "26fa56fe26bdbdaa2732d07a3dc46afc062af47f6a9bf6cd83bb9013938f0e56",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a6ce52.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 350.63kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--228138",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 178.81kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_Tresoeria_taxa_ocupacio_materials_construccio.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_Tresoeria_taxa_ocupacio_materials_construccio.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 505,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1d8dc95ce963bc61f0a661420717613fc9893fc6410d669a891ed4cfab1507a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--228138.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 178.81kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d53282",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 185.43kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_lquidaciA__taxa_TAULES_I_CADIRES.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_lquidaciA__taxa_TAULES_I_CADIRES.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 709,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "78a7ba698e4e1312b802ef44285716c7bc897ba72eb614a875d1797253da1d00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--d53282.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 185.43kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff1659",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 361.05kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_conjunt_S_I_modificacio_OF.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Informe_conjunt_S_I_modificacio_OF.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 9029,
+   "pagines": 30,
+   "extraccio": "text-natiu",
+   "sha256": "dd21f6b506edea783eea3c895b69e6798a90acfe8d406e2f6c5898b667dd94aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ff1659.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 361.05kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c48d1",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.08MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/MemA_ria_EconA_mica.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/MemA_ria_EconA_mica.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 32428,
+   "pagines": 56,
+   "extraccio": "text-natiu",
+   "sha256": "1ca26ea177334c3cd4078c40c571ed8c3e49e7e24cf29b6fb44430f82a2a16ab",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--5c48d1.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.08MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70aaf6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 342.72kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/MemA_ria_Alcaldia.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/MemA_ria_Alcaldia.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 8762,
+   "pagines": 28,
+   "extraccio": "text-natiu",
+   "sha256": "24cdc3a5907ca7507e53d804304dedab978ceab1630c883ad818854de618200d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--70aaf6.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 342.72kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b60263",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.28MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Dictament_CI_Hisenda.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Dictament_CI_Hisenda.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 71261,
+   "pagines": 155,
+   "extraccio": "mixt",
+   "sha256": "798927c02ebe9eae6d2311dbd72302782d04dd9268591691d322bdcc0dbb40b8",
+   "format": "pdf",
+   "avisos": "1 de 155 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b60263.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.28MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccc292",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.42MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Proposta_modificaciA___OOFF_acord_PROVISIONAL.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/Proposta_modificaciA___OOFF_acord_PROVISIONAL.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 74802,
+   "pagines": 190,
+   "extraccio": "text-natiu",
+   "sha256": "430384edf9f0f6cca6c4c406fdeab9878a11c7a28cac43fce02631b72c0b321f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ccc292.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.42MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a05fca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 151.38kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/anunci_aprovacio_provisional_modificacio_ordenances__fiscals_2024_i_ordenanca_general_gestio_recapdatoria.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/anunci_aprovacio_provisional_modificacio_ordenances__fiscals_2024_i_ordenanca_general_gestio_recapdatoria.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 826,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fb813b642c5834a490f54b59f93ebb1782c6bd3500042bc893b9536994da1ca6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a05fca.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 151.38kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d4986",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 200.67kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/anunci_elpuntavui.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/anunci_elpuntavui.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2979,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "766eb2565cd4b1081f9c74d42015c6f3b725f4415e08084cadb5b71dae6a6adb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4d4986.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4",
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 200.67kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--841000",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 97.83kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/anunci_BOP_APROVACIA__PROVISIONAL.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/anunci_BOP_APROVACIA__PROVISIONAL.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 833,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "4d70f07ff431f611c99f72ded7a2152119497b0c9be59f556220cce0830dc720",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--841000.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 97.83kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62adb2",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.31MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/certificat_acord_Ple_modifcacio_OOFF.pdf",
+   "data": null,
+   "pdf": "https://arenysdemar.cat/ARXIUS/2023_2/OOFF2024/certificat_acord_Ple_modifcacio_OOFF.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 72007,
+   "pagines": 155,
+   "extraccio": "text-natiu",
+   "sha256": "4d5ce458db336bacebb7bb129ab38c98c4ca03b0ecb77a6b4c46887834a83056",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--62adb2.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.31MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--193662",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.21MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2024/HISENDA/ANUNCI_APROVACIO_DEFINITVIA_OOFF_2024.pdf",
+   "data": "2024",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2024/HISENDA/ANUNCI_APROVACIO_DEFINITVIA_OOFF_2024.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=44795",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 66082,
+   "pagines": 114,
+   "extraccio": "text-natiu",
+   "sha256": "debdd29e7c7dce0b3efaa1e24232a3211a935d6bda6ade7e30c132f3dcd7c8d2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--193662.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "9"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-TAULES": [
+      "23"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.21MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc3130",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 172.68kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/01._Incoacio.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/01._Incoacio.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 236,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "456605b794090af1deaabcfe80c7032ed7810842f1972da5a05417c76ab9a024",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fc3130.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Arxiu Acrobat-PDF de 172.68kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--851497",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 179.28kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/03._informe_OF6.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/03._informe_OF6.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 619,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2077e5bc7f805fcab5cf76f89aed67b4aac9d2c78c463fb2edb5a2e237cb51a7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--851497.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "6"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 179.28kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a40f7c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 167.38kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/02._informe_OF17.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/02._informe_OF17.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 573,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "93c183a9f793ec814cdb410201e386e4a62016f7ef60b58a584d78ec65650bae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a40f7c.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "17"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 167.38kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4df170",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 182.17kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/04._informe_mod_OF33.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/04._informe_mod_OF33.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1027,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "0b92eab445cbde08947595ec944f22b19fe7f30af12e622615c7126e467f468e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4df170.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 182.17kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebc48a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 193.2kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/06._informe_enginyer_mod_OF10.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/06._informe_enginyer_mod_OF10.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1289,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3a3620affe71c0e027829ec4c5997b9134d21f895f788b94f8e3c63e5997ab9f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebc48a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "10"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 193.2kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc69ee",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 390.89kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/05._memoria_economica_mod_OF33.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/05._memoria_economica_mod_OF33.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6504,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "f71a45031ea2476aae008d72b7de3cf95045a4057ae72ff2151621348d41116b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--dc69ee.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 390.89kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2cd30f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 182.7kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/07._informe_modificacio_taxa_OF_7.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/07._informe_modificacio_taxa_OF_7.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 587,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "2f940112fd3a29f143b15c17f491336e20e52b43e6adc0411c23596fb6578178",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2cd30f.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 182.7kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--887c07",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 144.06kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/08._proposta_modificacio_taxa_OF_7_art_6.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/08._proposta_modificacio_taxa_OF_7_art_6.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 409,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "cdc4cc4893d86532611d790da4b746fc7d900c0db01f16b2c4019497ba1a77da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--887c07.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 144.06kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad7674",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 124.53kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/09._Annex_a_Informe_Policia_local_sobre_modificaciA__OF_7.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/09._Annex_a_Informe_Policia_local_sobre_modificaciA__OF_7.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 154,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "a7fa11a740b1d2f8c64a276c75a819e0886acae5a44611654d85a413f50accb1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ad7674.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Arxiu Acrobat-PDF de 124.53kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c13eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 143.99kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/11._Informe_que_substitueix_l_anterior_de_data_22_10_2021_per_error_material.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/11._Informe_que_substitueix_l_anterior_de_data_22_10_2021_per_error_material.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 394,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "60852532fd873335e19362043e01ccfda3ba772747e01b813958023e60318bf5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7c13eb.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 143.99kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--014338",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 218.49kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/10._Informe_de_tresoreria_increment__benefici_fiscal_IIVTNU.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/10._Informe_de_tresoreria_increment__benefici_fiscal_IIVTNU.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 713,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d377cde2ca042adb0df858ca5f44c1c8b7be3df08ff5d0343c60b323daf040c6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--014338.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Arxiu Acrobat-PDF de 218.49kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb1c7b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 235.49kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/12._Memoria_alcaldia_modificacio_OF_2022.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/12._Memoria_alcaldia_modificacio_OF_2022.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2044,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4c0b1d506cf1b82fdeb6150fe29dc54a5ab340eb21835a5d380fcb267b320095",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bb1c7b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 235.49kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--675f3c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 181.65kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/14._Informe_conjunt_de_secretaria_i_intervencio.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/14._Informe_conjunt_de_secretaria_i_intervencio.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 892,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8e826fa310e6e708e0560e5cdb0b8339ee148cc543d2014d9d5858e7c4f3c40e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--675f3c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.7,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 181.65kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--232515",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.03MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/13._Proposta_acord_modificacio_OF_2022.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/13._Proposta_acord_modificacio_OF_2022.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 67261,
+   "pagines": 125,
+   "extraccio": "text-natiu",
+   "sha256": "b32c73781af64ed425c1f2132d8dca3fc2893ae3df262b700a13e6bcb583dbdb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--232515.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.03MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f84cf0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.04MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/15._Dictamen_de_la_Comissio_informativa.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/15._Dictamen_de_la_Comissio_informativa.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 66273,
+   "pagines": 128,
+   "extraccio": "text-natiu",
+   "sha256": "6926423c6cb039b0531b1ef8e4b567ef33f4fab092968666e3c5f0e16adbe2ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f84cf0.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.04MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00b753",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 178.65kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/17._Anunci_exposicio_publica.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/17._Anunci_exposicio_publica.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 945,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "fffec17f193648f1d5a2576439f647a12ba7a7a3f89c2a133e71519d9c4a393c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--00b753.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 178.65kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--531e40",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 641.88kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/18._ANUNCI_D_EXPOSICIO_PUBLICA_DELS_ACORDS_PROVISIONALS_PUBLICAT_AL_BOP.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/18._ANUNCI_D_EXPOSICIO_PUBLICA_DELS_ACORDS_PROVISIONALS_PUBLICAT_AL_BOP.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 983,
+   "pagines": 2,
+   "extraccio": "ocr",
+   "sha256": "9f02d04273ba706b7425653951fad15e8c8c101bf36ec09d66a33e9587d1798f",
+   "format": "pdf",
+   "avisos": "2 de 2 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--531e40.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "OGGIR": [
+      "33"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ],
+     "TX-SERVEIS-SOCIALS": [
+      "33"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 641.88kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fd53b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 230.83kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/19._ANUNCI_D_EXPOSICIO_PUBLICA_DELS_ACORDS_PROVISIONALS_PUBLICAT_DIARI_EL_PUNT_AVUI.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/19._ANUNCI_D_EXPOSICIO_PUBLICA_DELS_ACORDS_PROVISIONALS_PUBLICAT_DIARI_EL_PUNT_AVUI.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1359,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ac64b874ae607f5407f9ae8f0a0407569bf8a8c66ae467877e9c189c2f5f0da8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fd53b.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "anunci",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 230.83kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcd23b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 123.07kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/1.__Ordre_incoacio_de_modificacio_OF_2023__i_ord_de_gestio__i_inspeccio.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/1.__Ordre_incoacio_de_modificacio_OF_2023__i_ord_de_gestio__i_inspeccio.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 268,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "79f75895af61a38841d31ccd1c2db001b32ed7110a41f5b8e81e7872aca4882a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bcd23b.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Arxiu Acrobat-PDF de 123.07kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e52b0e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 122.87kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/2.__Informe_OF6_actualitzacio_modul_basic.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/2.__Informe_OF6_actualitzacio_modul_basic.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 199,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "b88ff3a1db2fc2fdc41ab98edd3f6f7a7696370def161d5519d67cb0f3860821",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e52b0e.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "6"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 122.87kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ab1d3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 135.76kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/3._Informe_Accio__Social_OF_38_SAD.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/3._Informe_Accio__Social_OF_38_SAD.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 663,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "a6328121bff068959ade6a52a91ddf8be2c517af5cbfc95697a0fa4dad3a02ae",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1ab1d3.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "Arxiu Acrobat-PDF de 135.76kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--516a3c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 492.64kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/4.__Informe_refos_ordenanca_general_gestio_inspeccio_i_recaptaci_d_ingressos_de_dret_public_municipals.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/4.__Informe_refos_ordenanca_general_gestio_inspeccio_i_recaptaci_d_ingressos_de_dret_public_municipals.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 19344,
+   "pagines": 38,
+   "extraccio": "text-natiu",
+   "sha256": "d515c3046bd24babde7f4ebb70d68734e908c8e24176c74a1cb511ac44eda48e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--516a3c.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "detall": "Arxiu Acrobat-PDF de 492.64kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68b112",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 181.02kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/5.__informe_OF6_ICIO.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/5.__informe_OF6_ICIO.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2754,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "69d589ce0b930423b59111fb8327e4617dff3937d78e235592dcae2daf3390ac",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--68b112.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "6"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 181.02kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1cedac",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 187.36kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/6.__Informe_modificacio_OF17_taxa_llicencies.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/6.__Informe_modificacio_OF17_taxa_llicencies.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2562,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "0d056c7fe717d87e8cc6740387669594d9b460bcac6b1ed200617c99df910e96",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1cedac.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "17"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 187.36kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44b771",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 162.32kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/7.__Memoria_Alcaldia_de_les_modificacions_proposades_OF_2023.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/7.__Memoria_Alcaldia_de_les_modificacions_proposades_OF_2023.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1616,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "1290f51ebef8de49acde03dd02e386f50072bd75e4e470ead04527bfa6835a33",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--44b771.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-URBANISME",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 162.32kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b93a1c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 206.54kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/8.__Informe_27_10__modificacio_OF_propos.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/8.__Informe_27_10__modificacio_OF_propos.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1389,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "476e7bfd7f7bf05d04f5739f4ef374c07696a6731f79787cf30ef9249bb3d2f4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b93a1c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 206.54kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6315e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 1.03MB",
+   "url": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/16._Certificat_d_acord_de_Ple.pdf",
+   "data": "2021",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2021/HISENDA/OF2022/16._Certificat_d_acord_de_Ple.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=41281",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 66096,
+   "pagines": 115,
+   "extraccio": "text-natiu",
+   "sha256": "03d32fc120a128fa9319714df1f93d250f428113adce9ce496a107cf3e9972aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--6315e3.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-SUBMINISTRAMENTS",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-DOCUMENTS": [
+      "7"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "19"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 1.03MB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd0537",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 186.47kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/10.__Informe_conjunt_de_Secretaria_i_Intervencio.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/10.__Informe_conjunt_de_Secretaria_i_Intervencio.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2363,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e82f65193f7c6f7a3246dacb7d41fa6164c0a456dba9aaabefd8a49f7e6004e1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cd0537.md",
+   "classificacio": {
+    "codis": [
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "OGGIR",
+     "TX-RESIDUS",
+     "TX-URBANISME",
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "6"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-URBANISME": [
+      "17"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 186.47kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e9c249",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 627.22kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/9.__Informe_modificacio_bonificacio_deixalleria.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/9.__Informe_modificacio_bonificacio_deixalleria.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2063,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "d5e099a9771d4fe09fd3936b066e3c7f69a5a98d02d6c23e804fd80eccf14f4a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e9c249.md",
+   "classificacio": {
+    "codis": [
+     "IAE",
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "12"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 627.22kB"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46af38",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08006",
+   "titol": "Arxiu Acrobat-PDF de 515.96kB",
+   "url": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/11.__Informe_tA_cnic_ordenances.pdf",
+   "data": "2022",
+   "pdf": "https://arenysdemar.cat/ARXIUS/2022/HISENDA/OF2023/11.__Informe_tA_cnic_ordenances.pdf",
+   "dins_de": "https://arenysdemar.cat/fitxa.php?id=42988",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 473,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "81dd13b65676c7a693d766717ff5114cf6ec35c475b30b21c15622a7aff0bdd9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--46af38.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "12"
+     ]
+    },
+    "detall": "Arxiu Acrobat-PDF de 515.96kB"
+   }
   }
  ],
- "pendents": 94,
+ "pendents": 30,
  "en_curs": true
 }
