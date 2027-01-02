@@ -65,28 +65,37 @@ jobs:
             # han de dir a quin repositori miren (`-R`): sense això fallen amb
             # «not a git repository».
             numero=$(gh pr list -R "${GITHUB_REPOSITORY}" --base main --head dades --state open --json number --jq '.[0].number // empty')
-            if [ -n "$numero" ]; then
-              fets=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" --jq '.ahead_by' 2>/dev/null || echo 0)
-              if [ "$fets" -gt 0 ]; then
-                desitjat="dades: recull automàtic de la cua ($fets commits)"
+            fets=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" --jq '.ahead_by' 2>/dev/null || echo 0)
+            if [ "$fets" -gt 0 ]; then
+              desitjat="dades: recull automàtic de la cua ($fets commits)"
+              actual=""
+              if [ -n "$numero" ]; then
                 actual=$(gh pr view -R "${GITHUB_REPOSITORY}" "$numero" --json title --jq .title)
-                if [ "$actual" != "$desitjat" ]; then
-                  commits=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" \
-                    --jq '.commits[-20:] | reverse | .[] | .sha[0:11] + " " + (.commit.message | split("\n")[0])')
-                  cos=$(printf '%s\n' \
-                    "Recull automàtic dels workers d'OCR i de text natiu." \
-                    "" \
-                    "- Commits pendents d'entrar a \`main\`: **$fets**" \
-                    "- Últims:" \
-                    "" \
-                    '```' \
-                    "$commits" \
-                    '```' \
-                    "" \
-                    "\`npm run cua:estat\` (a \`municipia-cat-ops\`) diu què estan fent les màquines ara mateix." \
-                    "" \
-                    "_Oberta automàticament pel workflow Recull de dades._")
+              fi
+              if [ "$actual" != "$desitjat" ]; then
+                commits=$(gh api "repos/${GITHUB_REPOSITORY}/compare/main...dades" \
+                  --jq '.commits[-20:] | reverse | .[] | .sha[0:11] + " " + (.commit.message | split("\n")[0])')
+                cos=$(printf '%s\n' \
+                  "Recull automàtic dels workers d'OCR i de text natiu." \
+                  "" \
+                  "- Commits pendents d'entrar a \`main\`: **$fets**" \
+                  "- Últims:" \
+                  "" \
+                  '```' \
+                  "$commits" \
+                  '```' \
+                  "" \
+                  "\`npm run cua:estat\` (a \`municipia-cat-ops\`) diu què estan fent les màquines ara mateix." \
+                  "" \
+                  "_Oberta automàticament pel workflow Recull de dades._")
+                # Si no n'hi ha cap d'oberta (acaben de fusionar l'anterior) i
+                # dades porta feina nova, s'ha d'obrir aquí mateix: abans
+                # aquest pas només refrescava, i els textos es quedaven a
+                # dades sense cap pull request fins que main avancés.
+                if [ -n "$numero" ]; then
                   gh pr edit -R "${GITHUB_REPOSITORY}" "$numero" --title "$desitjat" --body "$cos"
+                else
+                  gh pr create -R "${GITHUB_REPOSITORY}" --base main --head dades --title "$desitjat" --body "$cos"
                 fi
               fi
             fi
