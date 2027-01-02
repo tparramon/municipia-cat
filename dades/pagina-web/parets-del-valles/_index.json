@@ -165,21 +165,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 587,
+  "total": 589,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 587,
-  "documents_text": 465,
+  "documents": 589,
+  "documents_text": 466,
   "sense_text": 109,
-  "errors": 10,
-  "paraules": 12381400,
+  "errors": 11,
+  "paraules": 12383052,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 29254
+  "pagines_pdf": 29259
  },
  "documents": [
   {
@@ -12695,8 +12695,45 @@
    "estat": "error",
    "paraules": 0,
    "motiu": "ValueError: No s'ha pogut llegir https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-5.pdf (https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-5.pdf: [Errno 54] Connection reset by peer)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--e8a78b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Planols 6",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-6.pdf",
+   "data": null,
+   "pdf": null,
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "estat": "error",
+   "paraules": 0,
+   "motiu": "ValueError: No s'ha pogut llegir https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-6.pdf (https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-6.pdf: [Errno 54] Connection reset by peer)"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6798bf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Planols 7",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-7.pdf",
+   "data": null,
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/Projecte_Complet_Riu_Tenes_Parets_del_Valles_Planols-7.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1652,
+   "pagines": 5,
+   "extraccio": "mixt",
+   "sha256": "cce66f68b163976161ce5cbe263185fe0e938e33d65bd767039807784815bd91",
+   "format": "pdf",
+   "avisos": "2 de 5 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--6798bf.md"
   }
  ],
- "pendents": 194,
+ "pendents": 205,
  "en_curs": true
 }

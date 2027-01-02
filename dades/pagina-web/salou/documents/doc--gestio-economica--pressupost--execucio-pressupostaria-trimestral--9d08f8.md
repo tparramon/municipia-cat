@@ -1,0 +1,304 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--9d08f8"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "43905"
+titol: "2024 - 2n trimestre estat execució despeses"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost/2024/2024-2n-trimestre-estat-execucio-despeses"
+data: "2024"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost/2024/2024-2n-trimestre-estat-execucio-despeses"
+pagines: 2
+paraules: 917
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+L9'SEv'96v'04 89'L89'9LL LS'LL9'SSE'6L ( E8'P8vEL ve COL'69E'6L  GL'OSE'CES'6L —  98'P6L'8C0'09 6GL'80E'PvE'8 L0'98y'v89'LS uns
+'OHUINT 1a
+S1NI4 NIS S3NOIONLLLSNI
+Lv'Sev't6c'L EE'cpS'8 90'8S£'Lp€ 00/001 90'88y'/p€ 68'006'SS€ 98'GES'6y9'L vc 0L£'Epp c9'S96'S0Z'L A SVIIINYA VI 8v
+'SVQVAIUd SVS3HdINA VI dv
+S9'C9L'SpL S0'648'89L S0'6/8'89L S0'648'89L OZ LPO'LLE OL'v9€'6L 00'L/5'c6c 'S31VD901 SAQVQILLNA VI 9y
+IVDOO1 QVQLLNA
+VI 4dQ SOINONQLNV
+00/000'09Y/L 00'000'08Z 00'000'08Z 00'000'08Z 00'000'0LZ'L 00'000'0LZ'L SOINSINVYOHO VI LV
+IVOO1
+QVQLLN3 VI 1Q IVHAN3O
+NOI9VULSINIINQV V1 VI 4
+'SOHUA1I9NVNIA
+SOLSVD SOHLO
+E8'6EL'6h 98'€c LE'9Ec LE'982 Ll'092 00'000'05 00'000'08 A VHUOINIQ 3Q S3S3HJLNI Se
+'SOUNA N3 SVUAIO9NVNIA
+SANOI9VHAdO
+8V C00'0v€E CS'L66'E9 26'L66'€9 cS'L66'E9 00'000'v04 00'000'v04 SVHLO A SOINVLSAHd 3a Le
+"'OIOIAUAS 14Q NOZVU
+LL'8c6'cL 68' LZ0'PL 68 LZO'pL 68'LZ0'hL 00'000'Z2 00'000'/2 HOd SANOIOVZININAGQNI ec
+'SOHLO
+pL'Ev0'S86' LC OZ'VOS'LEL 905 8L0'LZE'L GL'LEZ'9 L8'60E'EEE' L 9L'C8S'89y'L 08'9C9'Evv'62 9E'06€'901'9 vl'9EZ'LEÇ'El A SOHULSINIINNS VIH 3.LVIN cc
+"'NOIOVAYASNOJ
+A OLNAININALNVIA
+PE L9V'806'L 6/'019'9Ç 85'80/'896 86'80/'896 LE '9LE'C00'L LL'LLLOLG'C 9G'ESL'LL9 Sl've9'662€ 'SANOI9VHVdIH Lc
+'SANONYO
+v6'6€6'8 v6'6€6'8 v6'6€6'8 A SOLNAINVONAHHV 0c
+HOQVA'IdINA 13€ ODHVO
+V SA1IVIDOS SOLSVD
+CE BDE'CEG'E 8L'088'LL0'C 80'ESL'L 98'EC0'SZ0'Z 8L'088'LLO'C 0L'6vZ'0S6'S 68'OLL'81- 66'617'896'G A SINOI9V.LS3Hd 'SV10n2 9L
+'OLNAJNIQNAH
+E8'980'0S VV LV LZE PrLLvLZe VV LLv LZE LE'8SG'LLE 66'SE6'E 85'209'L9Ç 1V SOALLNAONI SL
+LS'Zy9'L9 6v'08L'19 6v 08119 6v/08L'19 00'828'ZcL 00'828'ZcL "IVNOSY3d OHULO VI
+Zy vE0'LCC'E 96'vevLyv o 96'bevLyv o 96'vev'Lyvvc 8£'68P'899'G 62 '06€'EL0'L 60'690'G£9'h "IVHOSVI IVNOSHAd EL
+68'8E9'S6E'S Sg'Epl'E9g'v S9'epL'E98'h S9'Epl'E98'y vS'28L'8SZ'OL 09've6'SEL v6'Lv8'ccL'OL "'OIHVNOIONNA IVNOSHAd cL
+8E'8SSE'coc 98'SEL'9cL 98'SEL'92L 98'SEL'9cL vc v6v 8CE ve'v6v'82E IVNLN3AA IVNOSHAd LL
+'OALLOAHIQ TVNOSHAd
+9/'186'8cv 98'ELL'vg€ 98'ELL'vge 98'ELL'v8e C9'LOL'EL8 C9'LOL'EL8 A ONY1I8O09 dd SONVODHO OL
+u919N98Í3 oGed sopinbi sojseb sopezijeoy sepi90U0994 sajeio i sejeioiuj O INDLLHV
+9p opels3 9p 8jueipued sofed 9p so.6ajuie4 sofed souo19eBIJgO soUp9.9 SEUDISLIIPOJA soupe19 SOTNOLLHY SO1 4d NOI9VNINONSQ UQIDEDIISEj 9
+vc0c/9/0€ —VLSVH vcOc/LI/L JjaS1d NQI9ND9111 1a OQVLSA
+
+L 'Peg vc0c
+dbicSicl vc0c/80/8€ UQI9U8)QO 24904
+
+SOLSVO 3a OlSandnS34Ud
+nojes ep jueuumejuníy
+
+<!-- pàgina 2 -->
+
+CSC S'888'SL
+
+8S'9Ec'19c
+
+6L'0€6'990'pc
+
+e8'vev'el
+
+C9'SLy'080'pc
+
+LE L9V'8cE've
+
+66'C69'91c'001L
+
+c6'90Z'cL6'v€
+
+L0'98Y'V0€'S9
+
+euuns
+
+6v8cv'LEC'S
+
+00'000'0ZL
+
+cl'8ec'lco'L
+
+8S'vE0'E80'E
+
+SE 'cvE'S88'c
+
+66'Lcc'965'L
+
+S2'169'y8S'pl
+
+LL'LEV'VLE'9
+
+00'000'064.
+
+06'PSS'v8
+
+9y'896'cE€
+
+6€'vv6'OL
+
+9y'196'08€
+
+ec'6Lv'9€
+
+CC 'LLV'SOL
+
+v0'8L0'0€L'€
+
+8e'81S'veL
+
+9yv'896'cE€
+
+6E'vv6'OL
+
+9y'196'08€
+
+ec'6Lv'9€
+
+Cc'LLv'SoL
+
+v0'8L0'0€/'€
+
+ge'81S'veL
+
+9y'896'cE€
+
+6E'vv6'0L
+
+9y'196'08€
+
+ec'61v'9€
+
+Ca'LLy'S0L
+
+v6'GLS'vI8'E
+
+8e'815'peL
+
+86'96€'0L5'S
+
+00'000'0ZL
+
+LS'eLL'CEO'L
+
+v0'C00'v9yv'€
+
+89'L9L'LL6'c
+
+Lc'6E9'LOL'L
+
+6L'0/45'66€'8L
+
+SS'889'86y/9
+
+00'000'064
+
+86'96€'0/0'y
+
+00'000'0Z1
+
+LS'eLL'CE0'L
+
+v0'C00'vec'E
+
+89'L9L'LS
+
+Lc'6€9'90€'L
+
+6L'OLc'pOc'EL
+
+SS'889'8yv'€
+
+00'000'005'£
+
+00'000'0€1
+
+00'000'098'€
+
+00'000'86€
+
+00'000'861'S
+
+00'000'050'€
+
+00'000'067
+
+'SOUNA NA SANOI9VUIdO
+130 A SONVLSJtd
+
+30 NOI9VZILHOINY
+O5/18Nd HO.LOAS
+
+14Q SANOI9VdIOLLUVd A
+S3N0199V 3d NO19ISINDQVI
+SA 1IVINONIULVd SANAl8 3a
+SANOISYAANI N1 SOLSVO
+IVIUALVINNI U3L9VUVO 1a
+SANOISUAANI N4 SOLSVO
+OALLVUAdO
+OLNGINVNOIONNA
+
+IV VQVIDOSVI
+
+NOI9ISOdAH 4G NOISYAANI
+SO1 1Q OAILVUIdO
+OLNAINVYNOIONNA
+
+IV VQVIDOSVI
+
+VAANN NOISHAANI
+
+LLS4a SANAla
+
+A SVHNLONYULSAVUNI
+
+da NQI9ISOd3H
+
+3a SANOISH3ANI
+
+N IV SOGVNILSAQ SANAla
+A SVUNLONULSAVUANI
+
+NA VAUNN NOISUIANI
+SOLSIARHdINI SOULO
+
+A VIONAONILNOS 1 OGNOA
+
+L6
+
+88
+
+89
+
+v9
+
+€9
+
+c9
+
+L9
+
+09
+
+0S
+
+u9I9N99Í3
+op opeis3
+
+oGed
+op aju8ipusd
+
+sopinb/7
+soBed
+
+solseg,
+9p sol69juiey
+
+sopezjeey
+soBed
+
+Sepio0U0994
+Sou019261/4O
+
+sejeio/
+SOUup919
+
+SOU019CD14IPOJN
+
+sejeidiul
+Soupe19
+
+SO'IN9ILHV SO'1 3Q NOI9VNIINONAQ
+
+O'INDILUV
+UQISELSIISEIS
+
+dbicSicl
+
+'Oeq
+
+vcoc/9/0€ — VLSVH
+
+VC0C/80/82 UQIDUSIÇO Ey904
+
+vcOc/L/L
+
+aasS1a NQI9NIAf3 1a OaVLS1
+
+vc0c
+
+SOLSVO 3a OlSandnS34Ud
+nojes ep jueuumejuníy
+

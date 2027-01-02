@@ -1,0 +1,81 @@
+---
+id: "doc--gestio-economica--pressupost--execucio-pressupostaria-trimestral--402f1a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
+municipi: "43905"
+titol: "2022 - 1er trimestre estat execució despeses"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost/2022/2022-1er-trimestre-estat-execucio-despeses"
+data: "2022"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/execucio-trimestral-del-pressupost/2022/2022-1er-trimestre-estat-execucio-despeses"
+pagines: 2
+paraules: 872
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 09/05/2022_ 
+
+_13:05:56_ 
+
+**Ajuntament de Salou** 
+
+_1_ 
+
+PRESUPUESTO DE GASTOS 2022 
+
+_Pág._ 
+
+# **ESTADO DE EJECUCIÓN DESDE 1/1/2022 HASTA 31/3/2022** 
+
+|Clasificación<br>ARTÍCULO|DENOMINACIÓN DE LOS ARTÍCULOS|Créditos<br>Iniciales|Modificaciones|Créditos<br>Totales|Obligaciones<br>Reconocidas|Pagos<br>Realizados|Reintegros de<br>Gastos|Pagos<br>Líquidos|Pendiente de<br>Pago|Estado de<br>Ejecución|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**10**|ÓRGANOS DE GOBIERNO Y<br>PERSONAL DIRECTIVO.|672.930,19||672.930,19|166.366,46|166.366,46||166.366,46||506.563,73|
+|**11**|PERSONAL EVENTUAL.|258.104,39||258.104,39|52.277,83|52.277,83||52.277,83||205.826,56|
+|**12**|PERSONAL FUNCIONARIO.|8.692.740,63||8.692.740,63|1.794.065,57|1.794.065,57||1.794.065,57||6.898.675,06|
+|**13**|PERSONAL LABORAL.|4.165.864,41|637.332,59|4.803.197,00|977.348,30|977.348,30||977.348,30||3.825.848,70|
+|**14**|OTRO PERSONAL.|147.979,10||147.979,10|12.917,36|12.917,36||12.917,36||135.061,74|
+|**15**|INCENTIVOS AL<br>RENDIMIENTO.|358.737,90||358.737,90|103.032,87|103.032,87||103.032,87||255.705,03|
+|**16**|CUOTAS, PRESTACIONES Y<br>GASTOS SOCIALES A<br>CARGO DEL EMPLEADOR|5.238.157,75|18.277,99|5.256.435,74|659.062,69|659.062,69||659.062,69||4.597.373,05|
+|**20**|ARRENDAMIENTOS Y<br>CÁNONES.||3.025,00|3.025,00||||||3.025,00|
+|**21**|REPARACIONES,<br>MANTENIMIENTO Y<br>CONSERVACIÓN.|1.944.125,06|2.036.694,01|3.980.819,07|141.511,23|111.375,30||111.375,30|30.135,93|3.839.307,84|
+|**22**|MATERIAL, SUMINISTROS Y<br>OTROS.|17.996.716,14|5.456.081,03|23.452.797,17|2.124.955,46|2.052.209,73|0,26|2.052.209,47|72.745,99|21.327.841,71|
+|**23**|INDEMNIZACIONES POR<br>RAZÓN DEL SERVICIO.|27.000,00||27.000,00|1.823,40|1.823,40||1.823,40||25.176,60|
+|**31**|DE PRÉSTAMOS Y OTRAS<br>OPERACIONES<br>FINANCIERAS EN EUROS.|154.000,00||154.000,00|18.695,64|18.695,64||18.695,64||135.304,36|
+|**35**|INTERESES DE DEMORA Y<br>OTROS GASTOS<br>FINANCIEROS.|5.000,00||5.000,00|3.297,73|1.344,79||1.344,79|1.952,94|1.702,27|
+|**40**|A LA ADMINISTRACIÓN<br>GENERAL DE LA ENTIDAD<br>LOCAL.||||||||||
+|**41**|A ORGANISMOS<br>AUTÓNOMOS DE LA<br>ENTIDAD LOCAL.|1.710.000,00||1.710.000,00||||||1.710.000,00|
+|**46**|A ENTIDADES LOCALES.|289.153,24|72.711,40|361.864,64|35.222,21|35.222,21||35.222,21||326.642,43|
+|**47**|A EMPRESAS PRIVADAS.||22.050,00|22.050,00||||||22.050,00|
+|**48**|A FAMILIAS E<br>INSTITUCIONES SIN FINES<br>DE LUCRO.|1.020.691,19|602.839,85|1.623.531,04|164.558,76|144.283,60||144.283,60|20.275,16|1.458.972,28|
+||**Suma**|42.681.200,00|8.849.011,87|51.530.211,87|6.255.135,51|6.130.025,75|0,26|6.130.025,49|125.110,02|45.275.076,36|
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 09/05/2022_ 
+
+_13:05:56_ 
+
+**Ajuntament de Salou** 
+
+_2_ 
+
+PRESUPUESTO DE GASTOS 2022 
+
+_Pág._ 
+
+# **ESTADO DE EJECUCIÓN DESDE 1/1/2022 HASTA 31/3/2022** 
+
+|Clasificación<br>ARTÍCULO|DENOMINACIÓN DE LOS ARTÍCULOS|Créditos<br>Iniciales|Modificaciones|Créditos<br>Totales|Obligaciones<br>Reconocidas|Pagos<br>Realizados|Reintegros de<br>Gastos|Pagos<br>Líquidos|Pendiente de<br>Pago|Estado de<br>Ejecución|
+|---|---|---|---|---|---|---|---|---|---|---|
+|**50**|FONDO DE CONTINGENCIA Y<br>OTROS IMPREVISTOS|490.000,00||490.000,00||||||490.000,00|
+|**60**|INVERSIÓN NUEVA EN<br>INFRAESTRUCTURAS Y<br>BIENES DESTINADOS AL U|340.000,00|36.125,14|376.125,14|22.887,15|22.887,15||22.887,15||353.237,99|
+|**61**|INVERSIONES DE<br>REPOSICIÓN DE<br>INFRAESTRUCTURAS Y<br>BIENES DESTI|7.711.500,00|2.819.837,36|10.531.337,36|317.881,75|112.830,15||112.830,15|205.051,60|10.213.455,61|
+|**62**|INVERSIÓN NUEVA<br>ASOCIADA AL<br>FUNCIONAMIENTO<br>OPERATIVO DE LOS||243.799,10|243.799,10||||||243.799,10|
+|**63**|INVERSIÓN DE REPOSICIÓN<br>ASOCIADA AL<br>FUNCIONAMIENTO<br>OPERATIVO|30.000,00|18.293,06|48.293,06||||||48.293,06|
+|**64**|GASTOS EN INVERSIONES<br>DE CARÁCTER INMATERIAL.|50.000,00|3.029,84|53.029,84|2.929,83|2.929,83||2.929,83||50.100,01|
+|**68**|GASTOS EN INVERSIONES<br>DE BIENES PATRIMONIALES.|475.000,00||475.000,00||||||475.000,00|
+|**91**|AMORTIZACIÓN DE<br>PRÉSTAMOS Y DE<br>OPERACIONES EN EUROS.|963.800,00||963.800,00|49.262,00|49.262,00||49.262,00||914.538,00|
+||**Suma**|52.741.500,00|11.970.096,37|64.711.596,37|6.648.096,24|6.317.934,88|0,26|6.317.934,62|330.161,62|58.063.500,13|
+

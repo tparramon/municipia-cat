@@ -1,0 +1,84 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--2bed60"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2019)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2019/pressupost-inicial-de-despeses"
+data: "2019"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2019/pressupost-inicial-de-despeses"
+pagines: 2
+paraules: 431
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 11/02/2019_ 
+
+_13:46:33_ 
+
+_Pág._ 
+
+_1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.019 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación|DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|
+|CAPÍTULO|ARTÍCUL|O<br>|ARTÍCULO|CAPÍTULO :|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|581.522,35||
+||11|PERSONAL EVENTUAL.|210.275,37||
+||12|PERSONAL FUNCIONARIO.|8.175.621,29||
+||13|PERSONAL LABORAL.|3.980.009,61||
+||15|INCENTIVOS AL RENDIMIENTO.|302.589,21||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|4.291.343,22||
+|**1**||**TOTAL CAPÍTULO**<br>**1**<br>**GASTOS DE PERSONAL.**||17.541.361,05|
+||20|ARRENDAMIENTOS Y CÁNONES.|7.260,00||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|2.305.043,94||
+||22|MATERIAL, SUMINISTROS Y OTROS.|16.375.873,32||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTULO**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||18.715.177,26|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|139.000,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|5.000,00||
+|**3**||**TOTAL CAPÍTULO**<br>**3**<br>**GASTOS FINANCIEROS.**||144.000,00|
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|1.808.000,00||
+||46|A ENTIDADES LOCALES.|272.558,69||
+||47|A EMPRESAS PRIVADAS.|20.000,00||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|741.553,00||
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 11/02/2019_ 
+
+_13:46:33_ 
+
+**Ajuntament de Salou** 
+
+_Pág._ 
+
+_2_ 
+
+## PRESUPUESTO DE GASTOS DE 2.019 RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi<br>CAPÍTULO|cación<br>ARTÍCUL|O|DENOMINACIÓN DE LAS APLICACIONES|Crédito<br>ARTÍCULO|s Iniciales<br>CAPÍTULO :|
+|---|---|---|---|---|---|
+|**4**||**TOTAL CAPÍTULO**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||2.842.111,69|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|450.000,00||
+|**5**||**TOTAL CAPÍTULO**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||450.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|5.623.500,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|80.000,00||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|100.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|||
+|**6**||**TOTAL CAPÍTULO**|**6**<br>**INVERSIONES REALES.**||5.803.500,00|
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|1.525.350,00||
+|**9**||**TOTAL CAPÍTULO**|**9**<br>**PASIVOS FINANCIEROS.**||1.525.350,00|
+||||**Suman los Créditos . . .**|**47.021.500,00**|**47.021.500,00**|
+
