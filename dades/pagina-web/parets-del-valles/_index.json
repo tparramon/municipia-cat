@@ -165,21 +165,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 555,
+  "total": 557,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 555,
-  "documents_text": 435,
+  "documents": 557,
+  "documents_text": 437,
   "sense_text": 109,
   "errors": 9,
-  "paraules": 9886217,
+  "paraules": 9906569,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 23924
+  "pagines_pdf": 24007
  },
  "documents": [
   {
@@ -12046,8 +12046,49 @@
    "avisos": "18 de 31 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--7eb24d.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--327e14",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Projecte camins escolars-4",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20180924_1705_PV_cami_escolar_PE_R_4_1_.pdf",
+   "data": "2018-09-24",
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20180924_1705_PV_cami_escolar_PE_R_4_1_.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 17638,
+   "pagines": 64,
+   "extraccio": "mixt",
+   "sha256": "13efe7fa902790337893a4463c1f72b2aa52939dc8ee8e87b226a7bbe78b4e9b",
+   "format": "pdf",
+   "avisos": "11 de 64 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--327e14.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c5922b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Dossier Pla Municipal d'incendis forestals",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20180313_PARETS_VALLES__DOSSIER_PPI_2018_2_.pdf",
+   "data": "2018-03-13",
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20180313_PARETS_VALLES__DOSSIER_PPI_2018_2_.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2714,
+   "pagines": 19,
+   "extraccio": "text-natiu",
+   "sha256": "a699d008fe7e83163146d9f18dcfdfb23fb528d73ecd75dbe3f0b787e6293a9e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--c5922b.md"
   }
  ],
- "pendents": 226,
+ "pendents": 224,
  "en_curs": true
 }
