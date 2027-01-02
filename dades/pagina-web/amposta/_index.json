@@ -1,0 +1,1672 @@
+{
+ "municipi": {
+  "ine": "43014",
+  "nom": "Amposta",
+  "comarca": "Montsià",
+  "provincia": "Tarragona",
+  "web": "http://www.amposta.cat",
+  "slug_portal": "amposta"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+    "url": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-i-reglaments/"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques",
+    "url": "https://www.amposta.cat/informacio-oficial/normativa/plans-locals/"
+   },
+   {
+    "seccio": "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt",
+    "url": "https://www.amposta.cat/ajuntament/empleats-publics/relacio-llocs-treball-rlt/"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 48,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 48,
+  "documents_text": 48,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 85466,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 312
+ },
+ "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd3b85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 02 Fiscal – Impost sobre Activitats Econòmiques (IAE)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-02-fiscal-impost-sobre-activitats-economiques-(iae)-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-02-fiscal-impost-sobre-activitats-economiques-(iae)-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4247,
+   "pagines": 12,
+   "extraccio": "text-natiu",
+   "sha256": "2bd3760af98d4fff2b9a431b3719ffe13cd1c8f9949806b3bcc7c60d076ea3c9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--fd3b85.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27354b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 01 Fiscal – Impost sobre Bens Immobles (IBI)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-01-fiscal-impost-sobre-bens-immobles-%28ibi%29-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-01-fiscal-impost-sobre-bens-immobles-%28ibi%29-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6221,
+   "pagines": 18,
+   "extraccio": "text-natiu",
+   "sha256": "afeaaa88380312104ce7789c70d19b7658f8003aa8e65eb5199153c3190411aa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--27354b.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405ea8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 03 Fiscal – Impost sobre Vehicles de Tracció Mecànica (IVTM)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-03-fiscal-impost-sobre-vehicles-de-traccio-mecanica-(ivtm)-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-03-fiscal-impost-sobre-vehicles-de-traccio-mecanica-(ivtm)-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3053,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "544cf4b46ea3e22e23ad73f6a7f057b75d4783fe475523bad60b6dca2d59dc05",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--405ea8.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--98b1dc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 04 Fiscal – Impost sobre l’increment del valor dels terrenys de naturalesa urbana (IIVTNU)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-04-fiscal-impost-sobre-lincrement-del-valor-dels-terrenys-de-naturalesa-urbana-(iivtnu)-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-04-fiscal-impost-sobre-lincrement-del-valor-dels-terrenys-de-naturalesa-urbana-(iivtnu)-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 6244,
+   "pagines": 16,
+   "extraccio": "text-natiu",
+   "sha256": "42fc17ce71d17c28774f8de59a3d815e13290f69952fa26734aaafaf78d6ff6c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--98b1dc.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "4"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--157f13",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 06 Fiscal – Contribucions especials",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-06-fiscal-contribucions-especials-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-06-fiscal-contribucions-especials-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3671,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "cfc6d6e80c4cc8f14d7634dc2adb993c7f4eb44aa94f9dc8036d09beb13cbd6d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--157f13.md",
+   "classificacio": {
+    "codis": [
+     "CE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "CE": [
+      "6"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9832eb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 05 Fiscal – Impost sobre construccions, instal·lacions i obres (ICIO)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-05-fiscal-impost-sobre-construccions-installacions-i-obres(icio)-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-05-fiscal-impost-sobre-construccions-installacions-i-obres(icio)-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 4839,
+   "pagines": 17,
+   "extraccio": "mixt",
+   "sha256": "919cf8f204a68972391e9f3613cad1ff4a2761ce38e3cc670c9b2663a12b739b",
+   "format": "pdf",
+   "avisos": "1 de 17 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9832eb.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79e49c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 08 Fiscal – Taxa per la utilització de l’escut del municipi",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-08-fiscal-taxa-per-la-utilitzacio-de-lescut-del-municipi-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-08-fiscal-taxa-per-la-utilitzacio-de-lescut-del-municipi-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 906,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "5e19ed5e37a11142358e36cca0c68d24b9bde9bfaf5a6c29b3b73f7aa3f46921",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--79e49c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--029605",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 07 Fiscal – Taxa per l’expedició de documents administratius",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-07-fiscal-taxa-per-lexpedicio-de-documents-administratius-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-07-fiscal-taxa-per-lexpedicio-de-documents-administratius-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1627,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "fd1c867a7427301f7db70df9659f54394752f627ad532ca990f58598e04f2282",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--029605.md",
+   "classificacio": {
+    "codis": [
+     "TX-DOCUMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-DOCUMENTS": [
+      "7"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fb103",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 09 Fiscal – Taxa concessió de llicència d’autotaxis i altres vehicles de lloguer",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-09-fiscal-taxa-concessio-de-llicencia-dautotaxis-i-altres-vehicles-de-lloguer-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-09-fiscal-taxa-concessio-de-llicencia-dautotaxis-i-altres-vehicles-de-lloguer-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 907,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "60e94df17d779f8cf26a0e67b155737fc45eff7cf6be24a9850cab3e978ed1c8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1fb103.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "9"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24121c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 10 Fiscal – Taxa pels serveis especials per espectacles o transports",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-10-fiscal-taxa-pels-serveis-especial-per-espectacles-o-transports-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-10-fiscal-taxa-pels-serveis-especial-per-espectacles-o-transports-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1246,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9a99a8f7ea015dd24ab881b176768673ca1752526b81baa24d517ceff68c34a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--24121c.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPECTACLES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPECTACLES": [
+      "10"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebe3e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 11 Fiscal – Taxa per la concessió de llicències urbanístiques",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-11-fiscal-taxa-pe-la-concessio-de-llicencies-urbanistiques-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-11-fiscal-taxa-pe-la-concessio-de-llicencies-urbanistiques-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2560,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "985bbbe3a5c6f74088dea7613e0f06882592cac1365657ba363a9e388b5eb04e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ebe3e3.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "11"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffee43",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 13 Fiscal – Taxa del Cementiri Municipal",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-13-fiscal-taxa-del-cementiri-municipal-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-13-fiscal-taxa-del-cementiri-municipal-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1192,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "02571be1385e4f21a93289f27a0535b7294cec505dab8fef88b81a131018affe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ffee43.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "13"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33f32a",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 12 Fiscal – Taxa d’obertura d’establiments",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-12-fiscal-taxa-dobertura-destabliments-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-12-fiscal-taxa-dobertura-destabliments-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3280,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "086bde9934d9990bdcdf3e3f2baf1c8c1529efd3560cf1320151101fd25a505f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--33f32a.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "12"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2380da",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 15 Fiscal – Taxa pel transport de carn",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-15-fiscal-taxa-pel-transport-de-carn-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-15-fiscal-taxa-pel-transport-de-carn-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 699,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "54c9c931e966c1b73948076a507d4a0791bf2b713c1b8509a4bf75fe01977fbe",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--2380da.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "15"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519fb4",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 16 Fiscal – Taxa per la immobilització i retirada de vehicles",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-16-fiscal-taxa-per-la-immobilitzacio-i-retirada-de-vehicles-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-16-fiscal-taxa-per-la-immobilitzacio-i-retirada-de-vehicles-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 897,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "2e27a19accfdbaa0eceb786dc2ff368c6dd147546830642c1df67649c483b9e9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--519fb4.md",
+   "classificacio": {
+    "codis": [
+     "TX-GRUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GRUA": [
+      "16"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df704c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 14 Fiscal – Taxa per la recollida d’escombraries",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-14-fiscal-taxa-per-la-recollida-descombraries-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-14-fiscal-taxa-per-la-recollida-descombraries-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2980,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "79bc45349ee7160de9a51173120eab18d3aa9f3338a73e25e80c65966fe8643c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df704c.md",
+   "classificacio": {
+    "codis": [
+     "TX-RESIDUS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-RESIDUS": [
+      "14"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8b7c3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 17 Fiscal – Taxa per parades, barraques i venda ambulant",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-17-fiscal-taxa-per-parades-barraques-i-venda-ambulant-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-17-fiscal-taxa-per-parades-barraques-i-venda-ambulant-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2462,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "5ec35310c814cc8c85672ecbef9b888ee41d2255013980206b25441a0f36db44",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a8b7c3.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "17"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da1a6b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 19 Fiscal – Taxa per la instal·lació de quioscs a la via pública",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-19-fiscal-taxa-per-la-installacio-de-quioscs-a-la-via-publica-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-19-fiscal-taxa-per-la-installacio-de-quioscs-a-la-via-publica-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1450,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "8028d2db1690b00588034fe79e8c487b051aea168cd8982a5a43e753ea36cf29",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--da1a6b.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "19"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--151c63",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 18 Fiscal – Taxa ocupació terrenys amb taules i cadires",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-18-fiscal-taxa-ocupacio-terrenys-amb-taules-i-cadires-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-18-fiscal-taxa-ocupacio-terrenys-amb-taules-i-cadires-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 3933,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "722fd7793f00ade2d959bbca94f59df7f94e3cf3e2ac6d22100c87c3c08e981a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--151c63.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "18"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed3d4c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 20 Fiscal – Taxa per guals i entrada de vehicles",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-20-fiscal-taxa-per-guals-i-entrada-de-vehicles-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-20-fiscal-taxa-per-guals-i-entrada-de-vehicles-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1895,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "aeff646d7ae9659f36422ee53918c85c447dfda5a496a21955e08f9ca3d710f1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ed3d4c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "20"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1202c0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 21 Fiscal – Taxa ocupació terrenys amb material construcció",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-21-fiscal-taxa-ocupacio-terrenys-amb-material-construccio-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-21-fiscal-taxa-ocupacio-terrenys-amb-material-construccio-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1113,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "d909f3e2cc55b537958e9395e1d294e6b91fa56c06994c1b2561af9de56f49a3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1202c0.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "21"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1867d6",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 23 Fiscal – Taxa per l’exhibició d’anuncis i propaganda",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-23-fiscal-taxa-per-lexhibicio-danuncis-i-propaganda-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-23-fiscal-taxa-per-lexhibicio-danuncis-i-propaganda-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1327,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "94e1ddf4d08a49624b2a87c6c19e16ade6c7edbffa6c44509c725e243f096a42",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1867d6.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL",
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "23"
+     ],
+     "TX-GENERAL": [
+      "23"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb58c8",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 22 Fiscal – Taxa per ocupacions del subsòl, sòl i volada de la via pública",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-22-fiscal-taxa-per-ocupacions-del-subsol-sol-i-volada-de-la-via-publica-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-22-fiscal-taxa-per-ocupacions-del-subsol-sol-i-volada-de-la-via-publica-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1605,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "dffa23a28997d1b37dc7c491b1a4aed3b3d11dc6420ed2330c1865504448c290",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--eb58c8.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "22"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--888e60",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 27 Fiscal – Taxa pel servei del transport d’aigua",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-27-fiscal-taxa-pel-servei-del-transport-daigua-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-27-fiscal-taxa-pel-servei-del-transport-daigua-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 521,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ab364b5f60000735908c47b111c25567ec94e07bb840d104dd99e60d54d87fe2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--888e60.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "27"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bdfef0",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 25 Fiscal – Taxa per la inscripció a l’Escola d’Art Municipal",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-25-fiscal-taxa-per-la-inscripcio-a-lescola-dart-municipal-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-25-fiscal-taxa-per-la-inscripcio-a-lescola-dart-municipal-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1276,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "638a530f32456803a6daf92cadfa6976469b39af84069e7692090d4b6561627e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--bdfef0.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "25"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b6bbf",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 28 Fiscal – Taxa pels serveis de la brigada municipal a particulars",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-28-fiscal-taxa-pels-serveis-de-la-brigada-municipal-a-particulars-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-28-fiscal-taxa-pels-serveis-de-la-brigada-municipal-a-particulars-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 843,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "0f13b49fa358830e7dfd6b3702bc502b70aaf40060b646c1609e74e6186904d9",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3b6bbf.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-SERVEIS-SOCIALS": [
+      "28"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--793c85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 29 Fiscal – Taxa pel servei del Mercat Municipal",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-29-fiscal-taxa-pel-servei-del-mercat-municipal-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-29-fiscal-taxa-pel-servei-del-mercat-municipal-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 615,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "ef9bdf1c57ccda98bab9bdb7607976d63dc15f0a59ff6a09512d0d168221fdf1",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--793c85.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "29"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8a39c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 30 Fiscal – Taxa pel servei de l’Escorxador Municipal",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-30-fiscal-taxa-pel-servei-de-lEscorxador-municipal-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-30-fiscal-taxa-pel-servei-de-lEscorxador-municipal-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 558,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "9c35a3426b5a188dc83da980fef6d9e026469372f03c2d653f2c32af65694f45",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f8a39c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "30"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18dd85",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 32 Fiscal – Taxa per la publicació de la Revista Amposta",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-32-fiscal-taxa-per-la-publicacio-de-la-revista-amposta-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-32-fiscal-taxa-per-la-publicacio-de-la-revista-amposta-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 774,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "4ecbb9a61d16ac44ecf030ee53a107b9bfeb9818d6837ee00598bb859f5d7f50",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18dd85.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "annex",
+    "numeros": {
+     "TX-GENERAL": [
+      "32"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81bbd9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 31 Fiscal – Taxa pel subministrament d’aigua",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-31-fiscal-taxa-pel-subministrament-daigua-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-31-fiscal-taxa-pel-subministrament-daigua-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1683,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "9705f6d78dc2ed8e6398176e2cee15160322fcbf0b6edd75fdb107890cadc0f0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--81bbd9.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "31"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66cada",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 33 Fiscal – Taxa pel servei de desembossament de clavegueres",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-33-fiscal-taxa-pel-servei-de-desembossament-de-clavegueres-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-33-fiscal-taxa-pel-servei-de-desembossament-de-clavegueres-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 549,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d74807e1c3ff594fe20b81364f5ae64c62c6e2ea08e3f4f6ed24aeed632c3467",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--66cada.md",
+   "classificacio": {
+    "codis": [
+     "TX-CLAVEGUERAM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CLAVEGUERAM": [
+      "33"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ba8a3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 35 Reguladora – Preu públic pel Gimnàs Municipal",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-35-reguladora-preu-public-pel-gimnas-municipal-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-35-reguladora-preu-public-pel-gimnas-municipal-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 395,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "16fc22d13e4e2a8860bea5caf7d9a30e7affd8bf33ee881921b39a7670911dfa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0ba8a3.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b29562",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 34 Reguladora – Ordenança general reguladora dels preus públics",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-34-reguladora-ordenanca-general-reguladora-dels-preus-publics-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-34-reguladora-ordenanca-general-reguladora-dels-preus-publics-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2167,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "55bf4d165d550d54a3a457e8286bc12450de9f0d9be3415eb036bb50f496bf5c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b29562.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "34"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f199f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 37 Reguladora – Preu públic per la publicitat de l’emissora de Ràdio Municipal",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-37-reguladora-preu-public-per-la-publicitat-de-lemissora-de-radio-municipal-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-37-reguladora-preu-public-per-la-publicitat-de-lemissora-de-radio-municipal-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 606,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "884a5fcef19ef5315eaf84fa03d5113fd7705de9f9ddd6ef12ae193f9230f0b5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--0f199f.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7da9b3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 38 Reguladora – Preu públic per serveis administratius d’alteracions IBI",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-38-reguladora-preu-public-per-serveis-administratius-dalteracions-ibi-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-38-reguladora-preu-public-per-serveis-administratius-dalteracions-ibi-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 687,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "da3dd53124da5453ba20faef557e99012a4f2d10e55ed1f74fd4081bcf988a17",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7da9b3.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65d61b",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 41 Reguladora – Preu públic pel servei de transport urbà de viatgers",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-41-reguladora-preu-public-pel-servei-de-transport-urba-de-viatgers-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-41-reguladora-preu-public-pel-servei-de-transport-urba-de-viatgers-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 799,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "ee98de1a8b2f148d7708057d1eaccb8bf611f310ad2acae078b4b196aef4930a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--65d61b.md",
+   "classificacio": {
+    "codis": [
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-EQUIPAMENTS": [
+      "41"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7bb1d",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 40 Fiscal – Taxa per l’estacionament de vehicles en les vies públiques",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-40-fiscal-taxa-per-lestacionament-de-vehicles-en-les-vies-publiques-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-40-fiscal-taxa-per-lestacionament-de-vehicles-en-les-vies-publiques-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1180,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "e78b72168462794306938fc9e7eb3678eb17df53f0baf5fd5c0b6ed33537d10b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--a7bb1d.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESTACIONAMENT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESTACIONAMENT": [
+      "40"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--593673",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 42 Reguladora – Preu públic pel servei del Telecentre a Amposta",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-42-reguladora-preu-public-pel-servei-del-telecentre-a-amposta-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-42-reguladora-preu-public-pel-servei-del-telecentre-a-amposta-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 603,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e24516bf697ecd1f5a3164629fe1bb8b0b8bebd32f1e86fe3c94446d7dda1133",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--593673.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "42"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86fd3e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 45 Reguladora – Preu públic per la venda de publicacions impreses",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-45-reguladora-preu-public-per-la-venda-de-publicacions-impreses-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-45-reguladora-preu-public-per-la-venda-de-publicacions-impreses-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 907,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "3cfc77cd49f1b61f2e649db06a58fd7beb63c08174c2b25639eaf3bce1b0e658",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--86fd3e.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "45"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cffe25",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenanca 44 reguladora preu public per lus de les installacions esportives municipals 2026",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-44-reguladora-preu-public-per-lus-de-les-installacions-esportives-municipals-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-44-reguladora-preu-public-per-lus-de-les-installacions-esportives-municipals-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2136,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "494a97bfc4a32569be191100902e97fd53fd2645e195a2f76d905d86f4733b7b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--cffe25.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS",
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "44"
+     ],
+     "PP-ACTIVITATS": [
+      "44"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "Ordenanca 44 reguladora preu public per lus de les installacions esportives municipals 2026"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8361ae",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 46 Reguladora – Preu públic utilització sales i dependències municipals",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-46-reguladora-preu-public-utilitzacio-sales-i-dependencies-municipals-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-46-reguladora-preu-public-utilitzacio-sales-i-dependencies-municipals-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1124,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "3498310c3b0f7296ab140e588b984ec72858063d25ef469dd6a4fb4c75c856cf",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8361ae.md",
+   "classificacio": {
+    "codis": [
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec006f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 47 Reguladora – Preu públic per la prestació dels serveis d’atenció domiciliària",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-47-reguladora-preu-public-per-la-prestacio-dels-serveis-datencio-domiciliaria-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-47-reguladora-preu-public-per-la-prestacio-dels-serveis-datencio-domiciliaria-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1244,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "c4fe00775606a1a46201645e41340d4dcaebdd009beade356074075349fd5a5b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--ec006f.md",
+   "classificacio": {
+    "codis": [
+     "TX-SERVEIS-SOCIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7eb598",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 49 Reguladora – Preu públic pel transport adaptat",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-49-reguladora-preu-public-pel-transport-adaptat-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-49-reguladora-preu-public-pel-transport-adaptat-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1132,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "64209642a4877005f6bad67eaacc3fd894f89ce293311c5d49704724e2fc8a61",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7eb598.md",
+   "classificacio": {
+    "codis": [
+     "PP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-GENERAL": [
+      "49"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18beaa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 52 Fiscal – Taxa per instal·lació de caixers automàtics a les vies públiques",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-52-fiscal-taxa-per-installacio-de-caixers-automatics-a-les-vies-publiques-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-52-fiscal-taxa-per-installacio-de-caixers-automatics-a-les-vies-publiques-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1689,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "936d87d3e99ca5c98ea330f55d9a6fa1be999fc65176069835988995257117e2",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--18beaa.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "52"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--835b99",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 53 Reguladora – Preu públic per la publicitat telemàtica activitats comercials, industrials o serveis",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-53-reguladora-preu-public-per-la-publicitat-telematica-activitats-comercials-industrials-o-serveis-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-53-reguladora-preu-public-per-la-publicitat-telematica-activitats-comercials-industrials-o-serveis-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 692,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "4b1beb8734d410d4febb46367ba9304952d2456af9f7d2daad90b021d26f3bed",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--835b99.md",
+   "classificacio": {
+    "codis": [
+     "TX-PUBLICITAT"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--433257",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Ordenança 51 Reguladora – Preu públic per serveis culturals i recreatius",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-51-reguladora-preu-public-per-serveis-culturals-i-recreatius-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-51-reguladora-preu-public-per-serveis-culturals-i-recreatius-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2766,
+   "pagines": 11,
+   "extraccio": "text-natiu",
+   "sha256": "b484547407b6d04ed00c5b81db4265dfeb541bb43d4188ff05e9e5d07de7d034",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--433257.md",
+   "classificacio": {
+    "codis": [
+     "PP-ACTIVITATS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "PP-ACTIVITATS": [
+      "51"
+     ]
+    }
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e534cd",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Versió 2 (actualitzada el 03/08/2026)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-54-reguladora-preu-public-del-centre-de-tecnificacio-esportiva-2026-v2-act-03-08-2026.pdf",
+   "data": "2026-08-03",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-54-reguladora-preu-public-del-centre-de-tecnificacio-esportiva-2026-v2-act-03-08-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1039,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "d900c2b007863d5bd2d4142bc84573b5dc717350367fb01b5cdb2f2d8f37e94d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e534cd.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "54"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "Versió 2 (actualitzada el 03/08/2026)"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02a6ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "43014",
+   "titol": "Versió 1 (inicial)",
+   "url": "https://amposta.cat/wp-content/uploads/documents/ordenanca-54-reguladora-preu-public-del-centre-de-tecnificacio-esportiva-2026.pdf",
+   "data": "2026",
+   "pdf": "https://amposta.cat/wp-content/uploads/documents/ordenanca-54-reguladora-preu-public-del-centre-de-tecnificacio-esportiva-2026.pdf",
+   "dins_de": "https://www.amposta.cat/informacio-oficial/normativa/ordenances-fiscals/",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1127,
+   "pagines": 6,
+   "extraccio": "text-natiu",
+   "sha256": "38537c90e13ee16b6b84b2117a678fa690a62a2d44066b77a12c290a6191b6e4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--02a6ce.md",
+   "classificacio": {
+    "codis": [
+     "PP-ESPORTS"
+    ],
+    "metode": "regla-numero",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "PP-ESPORTS": [
+      "54"
+     ]
+    },
+    "detall": "Versió 1 (inicial)"
+   }
+  }
+ ],
+ "pendents": 31,
+ "en_curs": true
+}

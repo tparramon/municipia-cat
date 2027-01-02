@@ -16,17 +16,17 @@
  },
  "revisat": "2027-01-02",
  "resum": {
-  "total": 199,
-  "amb_text": 190,
+  "total": 200,
+  "amb_text": 191,
   "sense_document": 0,
   "sense_text": 0,
   "pendent_ocr": 9,
   "errors": 0,
-  "pagines": 6695,
+  "pagines": 6743,
   "ocr": 0,
-  "pendents": 30
+  "pendents": 29
  },
- "pendents": 30,
+ "pendents": 29,
  "documents": [
   {
    "id": "AP-2026-0dccfe",
@@ -4004,6 +4004,26 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 54,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "AP-2012-6e6472",
+   "titol": "Acta del Ple extraordinària del 29 de octubre de 2012",
+   "data": "2012-10-29",
+   "url": "https://media.seu-e.cat/acteca/816910007/2012/ced07efa-e940-4c89-8285-3f1c11cf3988/Extracte%20acords%20PM%2010%20291012.pdf",
+   "pdf": "https://media.seu-e.cat/acteca/816910007/2012/ced07efa-e940-4c89-8285-3f1c11cf3988/Extracte%20acords%20PM%2010%20291012.pdf",
+   "fitxer": "documents/AP-2012-6e6472.md",
+   "pagines": 48,
+   "paraules": 25389,
+   "sha256": "84d16178a3cb0ac8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 48,
    "motor": "3",
    "fitxa": null,
    "revisat_obsolet": null
