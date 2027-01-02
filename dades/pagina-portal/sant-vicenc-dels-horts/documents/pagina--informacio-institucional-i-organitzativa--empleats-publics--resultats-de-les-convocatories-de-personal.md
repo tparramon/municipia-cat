@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "08263"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/santvicencdelshorts/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 6879
+paraules: 6880
 extraccio: "html"
 motor: "6"
 ---
@@ -17,8 +17,10 @@ Si voleu saber els resultats de les diferents convocatòries de personal, els tr
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| Borsa de treball de places d'Enginyer tècnic de la Unitat Tècnica | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22488986) | 2026-12-24T00:00:00 | 2026-11-27T00:00:00 |
+| Borsa de treball de places de Tècnic de medi ambient de la Unitat Tècnica | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22488989) | 2026-12-24T00:00:00 | 2026-11-27T00:00:00 |
+| 1 plaça de Tècnic superior - Arquitecte | 2026-12-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22483954) | 2026-12-19T00:00:00 | 2027-01-08T00:00:00 |
 | Borsa de treball de places d'Administratiu | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21698627) | 2026-12-15T00:00:00 | 2026-07-10T00:00:00 |
-| 1 plaça de Tècnic superior - Arquitecte | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22483954) | 2026-12-14T00:00:00 |  |
 | 1 plaça de Tècnic superior d'arquitectura | 2026-12-14T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22648455) | 2026-12-14T00:00:00 | 2026-12-29T00:00:00 |
 | 1 plaça de Tècnic superior d'economia i hisenda | 2026-12-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22319976) | 2026-12-11T00:00:00 | 2026-11-15T00:00:00 |
 | 2 places d'Agent de la Policia Local | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22173313) | 2026-12-09T00:00:00 | 2026-11-05T00:00:00 |
@@ -27,8 +29,6 @@ Si voleu saber els resultats de les diferents convocatòries de personal, els tr
 | Borsa de treball de places de Tècnic mitjà de sistemes d'informació | 2026-11-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22570340) | 2026-11-27T00:00:00 | 2026-12-14T00:00:00 |
 | 2 places de Tècnic superior d'economia i hisenda | 2026-11-25T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21030385) | 2026-11-25T00:00:00 | 2026-12-15T00:00:00 |
 | 1 plaça de Tècnic de participació, civisme i convivència | 2026-11-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22523712) | 2026-11-19T00:00:00 | 2026-12-03T00:00:00 |
-| Borsa de treball de places d'Enginyer tècnic de la Unitat Tècnica | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22488986) | 2026-11-13T00:00:00 | 2026-11-27T00:00:00 |
-| Borsa de treball de places de Tècnic de medi ambient de la Unitat Tècnica | 2026-11-13T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22488989) | 2026-11-13T00:00:00 | 2026-11-27T00:00:00 |
 | 1 plaça de Tècnic superior d'arxiu i gestió documental | 2026-10-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22135940) | 2026-10-15T00:00:00 | 2026-09-21T00:00:00 |
 | 1 plaça de Cap d'unitat del Departament de Serveis Socials | 2026-08-28T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21700132) | 2026-08-28T00:00:00 | 2026-07-20T00:00:00 |
 | 1 plaça de Tècnic superior CE de serveis a les persones, acció social i drets civils | 2026-07-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21030398) | 2026-07-31T00:00:00 |  |

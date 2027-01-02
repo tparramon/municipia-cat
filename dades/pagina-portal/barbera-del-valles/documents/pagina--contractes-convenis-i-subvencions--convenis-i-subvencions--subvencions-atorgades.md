@@ -6,10 +6,10 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-at
 municipi: "08252"
 titol: "Subvencions atorgades"
 url: "https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades"
-data: "2026-10-02"
+data: "2026-12-28"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 16851
+paraules: 16908
 extraccio: "html"
 motor: "6"
 ---
@@ -18,6 +18,10 @@ Es considera subvenció tota atribució patrimonial gratuïta a favor de persone
 La informació facilitada de les subvencions atorgades compleix el que estableix la Llei Orgànica 15/1999, de 13 de desembre, de protecció de dades de caràcter personal.
 
 *Article 15.1.c), d) i e) de la Llei 19/2014, del 29 de desembre, de transparència, accés a la informació pública i bon govern
+
+[Aprovació dels pagaments anticipats de les subvencions concedides per acord de Junta de Govern Local de 23 de desembre de 2026 i reconeixement de les obligacions corresponents. (segon grup)](https://participa311-barbera.diba.cat/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhiM1JrY3pCeFptY3djV1l3YTNGMk5HMTVkR2Q1Ym1obWVqRjVad1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpWTJsdWJHbHVaVHNnWm1sc1pXNWhiV1U5SWpRdUlFUmxZM0psZENBeWJpQndZV2RoYldWdWRDNXdaR1lpT3lCbWFXeGxibUZ0WlNvOVZWUkdMVGduSnpRdUpUSXdSR1ZqY21WMEpUSXdNbTRsTWpCd1lXZGhiV1Z1ZEM1d1pHWUdPd1pVT2hGamIyNTBaVzUwWDNSNWNHVkpJaFJoY0hCc2FXTmhkR2x2Ymk5d1pHWUdPd1pVT2hGelpYSjJhV05sWDI1aGJXVTZDbXh2WTJGcyIsImV4cCI6IjIwMjctMDEtMDRUMDk6MzQ6NTYuMjQ1WiIsInB1ciI6ImJsb2Jfa2V5In19--76fe4587ff599fc61f039dd748783b56a2154f82/4.%20Decret%202n%20pagament.pdf)
+
+[Aprovació dels pagaments anticipats de les subvencions concedides per acord de Junta de Govern Local de 28 d’octubre de 2026 i reconeixement de les obligacions corresponents. (primer grup)](https://participa311-barbera.diba.cat/rails/active_storage/disk/eyJfcmFpbHMiOnsibWVzc2FnZSI6IkJBaDdDVG9JYTJWNVNTSWhlamg2Y2pReWVuQm5aR1poWnpOaE0zZHZlR1p1Y0dOd1pqWnlhd1k2QmtWVU9oQmthWE53YjNOcGRHbHZia2tpUjJsdWJHbHVaVHNnWm1sc1pXNWhiV1U5SWpVdUlFUmxZM0psZEM1d1pHWWlPeUJtYVd4bGJtRnRaU285VlZSR0xUZ25KelV1SlRJd1JHVmpjbVYwTG5Ca1pnWTdCbFE2RVdOdmJuUmxiblJmZEhsd1pVa2lGR0Z3Y0d4cFkyRjBhVzl1TDNCa1pnWTdCbFE2RVhObGNuWnBZMlZmYm1GdFpUb0tiRzlqWVd3PSIsImV4cCI6IjIwMjctMDEtMDRUMDk6MzQ6NTYuMjQ2WiIsInB1ciI6ImJsb2Jfa2V5In19--d5ca4b69842671ff1e742559cef58768a2dd3bd8/5.%20Decret.pdf)
 
 [ACORD de la Resolució definitiva del procediment de revocació parcial i/o total de subvencions de l’any 2025 respecte d’una part de les entitats afectades i continuació de la instrucció respecte de l’expedient d’una entitat amb al·legacions pendents de resolució.](https://seu-e.cat/documents/28543/21712957/Subvencions+per+a+programes+d%27activitats+d%27entitats+sense+%C3%A0nim+de+lucre+en+r%C3%A8gim+de+concurr%C3%A8ncia+competitiva+durant+l%27any+2025/7f0d19ba-4906-41d1-827a-f0eed16c2d40)
 

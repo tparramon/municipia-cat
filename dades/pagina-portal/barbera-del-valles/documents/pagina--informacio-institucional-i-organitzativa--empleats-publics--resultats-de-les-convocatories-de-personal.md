@@ -6,7 +6,7 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-
 municipi: "08252"
 titol: "Resultats de les convocatòries de personal"
 url: "https://seu-e.cat/ca/web/barberadelvalles/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 3675
@@ -21,15 +21,15 @@ motor: "6"
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| 2 places de Tècnic superior - Àrea de Serveis Econòmics | 2026-12-23T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19841695) | 2026-12-23T00:00:00 | 2026-05-29T00:00:00 |
+| 1 plaça de Tècnic arxiu | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21672167) | 2026-12-22T00:00:00 | 2026-07-15T00:00:00 |
 | Borsa de treball de places de Tècnic de serveis personals | 2026-12-15T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22131371) | 2026-12-15T00:00:00 | 2026-10-02T00:00:00 |
 | Borsa de treball de places d'Auxiliar de gestió de Recursos Humans | 2026-12-09T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22249837) | 2026-12-09T00:00:00 | 2026-10-15T00:00:00 |
 | Borsa de treball de places de Tècnic superior (especialitat en dret) | 2026-11-11T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21624538) | 2026-11-11T00:00:00 | 2026-06-08T00:00:00 |
 | 6 places d'Agent de la Policia Local | 2026-11-05T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21672195) | 2026-11-05T00:00:00 | 2026-07-13T00:00:00 |
 | 1 plaça de Director de llar d'infants | 2026-11-03T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15197207) | 2026-11-03T00:00:00 | 2026-04-30T00:00:00 |
-| 1 plaça de Tècnic arxiu | 2026-09-21T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21672167) | 2026-09-21T00:00:00 | 2026-07-15T00:00:00 |
 | 4 places de Suport administratiu | 2026-08-31T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/15197174) | 2026-08-31T00:00:00 | 2026-09-29T00:00:00 |
 | Borsa de treball de places de Tècnic de Serveis Territorials, especialitat manteniment d'instal·lacions esportives | 2026-08-27T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21462663) | 2026-08-27T00:00:00 | 2026-05-08T00:00:00 |
-| 2 places de Tècnic superior - Àrea de Serveis Econòmics | 2026-08-24T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/19841695) | 2026-08-24T00:00:00 | 2026-05-29T00:00:00 |
 | 1 plaça de Tècnic superior de serveis territorials | 2026-06-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21047634) | 2026-06-22T00:00:00 | 2026-03-13T00:00:00 |
 | 1 plaça de Tècnic superior de prevenció de riscos laborals | 2026-06-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21198813) | 2026-06-19T00:00:00 | 2026-04-14T00:00:00 |
 | Borsa de treball de places de Lloc Base Nivell B | 2026-06-17T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21384820) | 2026-06-17T00:00:00 | 2026-04-24T00:00:00 |

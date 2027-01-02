@@ -6,10 +6,10 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-regu
 municipi: "08263"
 titol: "Ordenances reguladores i reglaments"
 url: "https://seu-e.cat/ca/web/santvicencdelshorts/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
-data: "2026-12-17"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 1409
+paraules: 1368
 extraccio: "html"
 motor: "6"
 ---
@@ -46,7 +46,7 @@ Podeu consultar el document original del RULC Reglament d'ús de la llengua cata
 | Pla de mesures antifrau | 2023-10-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15004813) | True |
 | Pla d'usos d'Equipament Cívic La Guàrdia | 2023-06-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15710490) | True |
 | Pla d'acció per a l'energia sostenible i el clima (PAESC) | 2023-05-19T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15428136) | True |
-| Pla d'emergència municipal en situació de sequera | 2023-05-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12847874) | True |
+| Pla d'emergència per situació de sequera | 2023-05-02T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/12847874) | True |
 | Pla director del cicle integral de l'aigua (xarxa d'aigua potable i clavegueram) | 2023-04-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14177532) | True |
 | Mapa de capacitat acústica | 2023-04-05T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/289576) | True |
 | Pla local de salut | 2023-04-04T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/15204675) | True |
@@ -89,9 +89,6 @@ Podeu consultar el document original del RULC Reglament d'ús de la llengua cata
 | Plecs de clàusules administratives generals de contractació, adequats a la Llei estatal 30/2007, de 30 d'octubre, de contractes del sector públic, aplicables als contractes de serveis, de subministraments, a altres contractes administratius i als privats (PCAG SEA) i als contractes d'obres i instal·lacions i als de concessió d'obra pública (PCAG COI-CCOP) | 2010-07-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/344496) | True |
 | Ordenança municipal reguladora dels locals de pública concurrència on s'exerceix la prostitució | 2010-06-14T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/348968) | True |
 | Reglament del serveis de subministrament d'aigua potable i del clavegueram | 2010-02-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/351536) | True |
-| Pla d'actuació municipal per incendis forestals | 2008-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/114697) | True |
-| Pla d'actuació municipal per inundacions | 2008-12-30T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/323200) | True |
-| Pla d'actuació municipal per nevades | 2008-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/321996) | True |
 | Reglament especial de protocol, honors, distincions i premis | 2005-11-28T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/164735) | True |
 | Reglament d'ús del Centre d'Innovació i Desenvolupament Econòmic i Empresarial Molí dels frares (CIDEE) | 2005-01-31T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/131105) | True |
 | Ordenança municipal reguladora del soroll | 2002-07-13T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/31080) | True |

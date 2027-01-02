@@ -6,14 +6,15 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-
 municipi: "08263"
 titol: "Acords de Junta de Govern"
 url: "https://seu-e.cat/ca/web/santvicencdelshorts/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/acords-de-junta-de-govern"
-data: "2026-12-11"
+data: "2026-12-18"
 pagines: 1
-paraules: 866
+paraules: 879
 extraccio: "html"
 motor: "6"
 ---
 | Data acord | Tipus | Enllaç acta | Codi acta |
 | --- | --- | --- | --- |
+| 18-12-2026 | Ordinària | [Enllaç acta](https://bpm.svh.cat/OAC/download/813ede9c-9591-42cf-a8de-94b2119a6109) | ACORDS ADOPTATS JGLO 18/12/26 |
 | 11-12-2026 | Ordinària | [Enllaç acta](https://bpm.svh.cat/OAC/download/6142f024-276f-4c01-979b-d8b11cb13d9e) | ACORDS ADOPTATS JGLO 11/12/26 |
 | 04-12-2026 | Ordinària | [Enllaç acta](https://bpm.svh.cat/OAC/download/488fab07-7ce0-400f-8a5a-08aed867d997) | ACORDS ADOPTATS JGLO 04/12/26 |
 | 27-11-2026 | Ordinària | [Enllaç acta](https://bpm.svh.cat/OAC/download/80ec5af2-8445-4f19-bf2a-b0e290692b39) | ACORDS ADOPTATS JGLO 27/11/26 |
