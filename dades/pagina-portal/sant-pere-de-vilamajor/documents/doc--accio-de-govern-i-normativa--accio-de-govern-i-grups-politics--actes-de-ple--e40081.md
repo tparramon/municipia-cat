@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/823460009/2026/a3c2d911-7105-40f3-aa2d-2be7
 data: "2026"
 pdf: "https://media.seu-e.cat/acteca/823460009/2026/a3c2d911-7105-40f3-aa2d-2be745f60b64/ACTA%20PLE%20extraordinari%2022%20d%27octubre%20de%202026.pdf"
 pagines: 128
-paraules: 59967
-extraccio: "text-natiu"
+paraules: 60051
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -3439,49 +3439,124 @@ NOTA: Aquests coeficients no cal que siguin multiplicadors dels de nova planta.
 
 <!-- pàgina 100 -->
 
-# **<u>Ajuntament de Sant Pere de Vilamajor</u>** 
+Ajuntament de Sant Pere de Vilamajor
 
-|- Paviments amb drenatge.|0,10|
-|---|---|
-|- Condicionament de terreny.|0,05|
+- Paviments amb drenatge. 0,10
 
+- Condicionament de terreny. 0,05
 
-Com ja s’ha dit abans, el pressupost de referència (Pr) serà la suma de les quantitats parcials que resultin de multiplicar cada mòdul de referència (Mr) per la superfície parcial a la qual s’ha d’aplicar. 
+Com ja s'ha dit abans, el pressupost de referència (Pr) serà la suma de les quantitats parcials que
+resultin de multiplicar cada mòdul de referència (Mr) per la superfície parcial a la qual s'ha d'aplicar.
 
-II.  TREBALLS D'ENDERROC 
+ll. TREBALLS D'ENDERROC
 
-El pressupost de referència dels **enderrocs** s’obtindrà de la fórmula següent: 
+El pressupost de referència dels enderrocs s'obtindrà de la fórmula seguent:
 
-## **<mark>PR = V × MB × CT × CU</mark>** 
+PR - V x MB x CT x CU
+Definicions:
 
-Definicions: 
+V: Volum de l'edifici en ms". Per a naus o magatzems d'altures de planta superiors a 4 metres, es
+considerarà el volum d'aquesta altura per planta.
 
-V: Volum de l’edifici en m³. Per a naus o magatzems d’altures de planta superiors a 4 metres, es considerarà el volum d’aquesta altura per planta. 
+Mb: Mòdul bàsic, import de l' any en curs fixat per part del COAC
 
-Mb: Mòdul bàsic, import de l’ any en curs fixat per part del COAC 
+Ct: Coeficient corrector que pondera la tipologia de la construcció, instal-lació o obra. Cu: Coeficient
+corrector que pondera l'ús projectat.
 
-Ct: Coeficient corrector que pondera la tipologia de la construcció, instal·lació o obra. Cu: Coeficient corrector que pondera l’ús projectat. 
+Pr: Pressupost de referència, que serà la suma de les valoracions parcials.
 
-Pr: Pressupost de referència, que serà la suma de les valoracions parcials. 
+1. COEFICIENT TIPOLÒGIC (Ct)
 
-## 1. COEFICIENT TIPOLÒGIC (Ct) 
+TIPOLOGIA DE L'EDIFICACIÓ Ct
+- Edificacions en zones de casc antic. 0,30
+- Edificacions entre mitgeres. 0,20
+- Edificacions aillades. 0,10
 
-|TIPOLOGIA DE L’EDIFICACIÓ||Ct|
-|---|---|---|
-|- Edificacions en zones de casc antic.|0,30||
-|- Edificacions entre mitgeres.|0,20||
-|- Edificacions aïllades.|0,10||
+2. COEFICIENT D'ÚS (Cu)
 
+USOS Cu
 
-## 2. COEFICIENT D’ÚS (Cu) 
+- Altures de menys de 10 metres. 0,10
 
-|USOS|Cu|
-|---|---|
-|- Altures de menys de 10 metres.|0,10|
-|- Altures de més de 10 metres.|0,15|
+- Altures de més de 10 metres. 0,15
 
+SETÈ. Aprovar provisionalment per a l'exercici 2027 la modificació de l'Ordenança Fiscal núm. 9 Taxa
+per utilització privativa o aprofitament especial de la via pública amb entrades de vehicles a través de
+les voreres o de qualsevol altre espai de domini públic local i les reserves de via pública per a
 
-**SETÈ** . Aprovar provisionalment per a l’exercici 2027 la modificació de l’Ordenança Fiscal núm. 9 Taxa per utilització privativa o aprofitament especial de la via pública amb entrades de vehicles a través de les voreres o de qualsevol altre espai de domini públic local i les reserves de via pública per a
+Número: 2026-0008 Data: 14/12/2026
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 100 de 128
+
+-
+N
+-
+N
+N
+o
+z
+a
+Y
+-
+E
+5)
+Na
+N
+2
+É
+0
+Z
+N
+xx
+L
+N
+a)
+o
+a
+o
+5)
+io
+po)
+Eu)
+s
+pel
+o
+6)
+
+pre)
+io
+o
+2
+5)
+ol
+z
+o
+Es
+E
+9)
+lo
+o
+
+L,
+cc
+€E
+Es)
+Es
+P:
+
+Q
+bel
+lc
+o
+5)
+io
+pol
+El
+El
+5
+T
 
 <!-- pàgina 101 -->
 

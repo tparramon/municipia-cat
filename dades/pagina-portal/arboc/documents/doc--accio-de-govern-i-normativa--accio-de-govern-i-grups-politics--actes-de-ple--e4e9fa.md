@@ -9,8 +9,8 @@ url: "https://media.seu-e.cat/acteca/4301670005/2022/fe66e5e0-84f2-4336-9ab7-0e6
 data: "2022-03-31"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2022/fe66e5e0-84f2-4336-9ab7-0e6006b1dcf6/Acta%20Ple%20ordinari%20de%2031-03-2022.pdf"
 pagines: 38
-paraules: 18778
-extraccio: "text-natiu"
+paraules: 18711
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -814,13 +814,97 @@ _4.   Des del Servei Comarcal de Joventut s'ofereix suport individualitzat a aqu
 
 <!-- pàgina 32 -->
 
-_necessàries i vetllant per la participació dels joves, en coordinació amb el personal tèc municipi, si n'hi_ • _Donar respostes adequades a les necessitats del municipi en temes de joventut i realitzar les pertinents per tramitar subvencions i trobar recursos d'altres administracions relaciones amb el món ju coordinació amb el tècnic del municipi, si n'hi ha._ 
+Ajunta ment de l'Arboç
 
-• _Desenvolupar, en coordinació amb el personal tècnic del municipi, si n'hi ha, program afavoreixin la cohesió municipal segons les necessitats del jovent, en tots els àmbits d'interès dels jove treball, formació, habitatge, cultura, associacio_ • _Donar suport en la implementació del projecte Jove Baix Penedès al municipi, si aques adherit._ • _Coordinar-se amb altres àrees del Consell Comarcal i del mateix municipi, així com poder amb xarxa amb d'altres_ • _La dedicació de la Tècnica compartida serà de dues o tres hores mensuals a cada municipi ad dedicació serà presencial si hi ha accions que ho requereixi, i la feina interna es realitzarà a l'Oficin_ **_9._** _Per poder gaudir d'aquest suport (tècnic/a compatit/da) cal complir els següents_ **_re_** • _Contacte directe amb el/la regidor/a i el/la referent tècnic de Joventut del_ • _Disposar d'un espai adequat, amb taula, cadira, telèfon, ordinador i connexió a internet. disposa d'ordinador es podrà sol·licitar al Consell C 10. L'_ **_avaluació_** _del projecte està previst de realitzar-se en tres m_ • _Avaluació de seguiment: es valorarà cada acció amb el seu propi mecanisme d'avalua seguiment: qüestionaris de valoració, reunions de coordinació amb els tècnics de joventut, reunions de se amb els responsables polítics... En aquesta avaluació hi participaran tots els agents implicats: tècnica com tècnic local si n'hi ha, tècnic del Servei Comarcal de Joventut i altres professionals que hi hagin int_ • _Avaluació local anual: es realitzarà una reunió tècnica (tècnica compartida del Consell i refere del municipi, si n'hi ha) i una altra de política (tècnic del SCJ i responsables polítics local i comarcal) per globalment les accions realitzades; d'aquesta manera es considera la seva continuïtat, les seves modific adaptacions a noves realitats, les eines i mecanismes que cal utilitzar per a modifi_ • _Avaluació final conjunta: a finals d'any es faran dues sessions, una de tècnica i u d'institucional, amb la següent meto_  _Avaluació final a nivell institucional: es realitzarà a finals d'any, la programarà el C Comarcal de Joventut i s'hi convocaran els regidors de joventut dels municipis amb tècnic compartit Penedès. La metodologia es defineix oberta, amb un guió per anar valorant de forma ordenada cada proje poder recollir les opinions pertinents i definir de forma general les línies d'actuació pel prop_ 
+necessàries ji vetllant per la participació dels joves, en coordinació amb el personal tè
+municipi, si n'hi
+. Donar respostes adequades a les necessitats del municipi en temes de joventut i realitzar les
 
- _Avaluació final a nivell institucional: es realitzarà a finals d'any, la programarà el C Comarcal de Joventut i s'hi convocaran els regidors de joventut dels municipis amb tècnic compartit Penedès. La metodologia es defineix oberta, amb un guió per anar valorant de forma ordenada cada proje poder recollir les opinions pertinents i definir de forma general les línies d'actuació pel prop_  _Avaluació final de nivell tècnic: es realitzarà una sessió d'avaluació consistent en una reun valorarà cada projecte, tenint en compte les valoracions ja fetes durant l'any a les reunions de tècnics de La reunió la programaran i dinamitzaran els tècnics de joventut del Consell Comarcal del Baix Pened convocaran els tècnics i referents de joventut municipals. En aquesta reunió es recolliran les valoracions i propostes de futur, segons les valoracions i les necessitats de cada Els ítems a avaluar_ • _La repercussió de les accions als municipis, tan a curt com a llarg_ • _Si cada acció i programa, dissenyat conjuntament, compleix les expectatives segons cada municipal._ • _Si cada acció i programa s'ha adaptat correctament, tal com estava previst, a cada m_ • _El grau de satisfacció dels representants polítics i dels referents tècnics de j_ **Ajuntament de L'Arboç** C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257 
+pertinents per tramitar subvencions i trobar recursos d'altres administracions relaciones amb el món ju
+coordinació amb el tècnic del municipi, Si n'hi ha.
 
+. Desenvolupar, en coordinació amb el personal tècnic del municipi, si n'hi ha, prograr
+afavoreixin la cohesió municipal segons les necessitats del jovent, en tots els àmbits d'interès dels jove
+treball, formació, habitatge, cultura, associaci
+. Donar suport en la implementació del projecte Jove Baix Penedès al municipi, si aques
+adherit.
+
+. Coordinar-se amb altres àrees del Consell Comarcal i del mateix municipi, així com poder
+amb Xarxa amb d'altres
+
+. La dedicació de la Tècnica compartida serà de dues o tres hores mensuals a cada municipi ac
+
+dedicació serà presencial si hi ha accions que ho requereixi, i la feina interna es realitzarà a l'Oficii
+
+9. Per poder gaudir d'aquest suport (tècnic/a compatit/da) cal complir els seguents
+
+. Contacte directe amb el/la regidor/a i el/la referent tècnic de Joventut, del
+
+L Disposar d'un espai adequat, amb taula, cadira, telèfon, ordinador i connexió a inBernet.
+
+disposa d'ordinador es podrà sol-licitar al Consell S C
+S
+
+10. L'avaluació del projecte està previst de realitzar-se en LES n
+
+. Avaluació de seguiment: es valorarà cada acció amb el seu propi mecanismel Ravalue
+
+seguiment: questionaris de valoració, reunions de coordinació amb els tècnics de joventut, reuftons de s
+
+amb els responsables polítics... En aquesta avaluació hi participaran tots els agents implicats: tèéidca cor
+
+tècnic local si n'hi ha, tècnic del Servei Comarcal de Joventut i altres professionals que ggin ini
+N
+
+)
+. Avaluació local anual: es realitzarà una reunió tècnica (tècnica compartida del Co fà refere
+del municipi, si n'hi ha) i una altra de política (tècnic del SCJ i responsables polítics local i comaròal) pe
+globalment les accions realitzades: d'aquesta manera es considera la seva continuitat, les seeszZmnodifi
+adaptacions a noves realitats, les eines i mecanismes que cal utilitzar per dd dmodif
+
+a il
+met
+
+. Avaluació final conjunta: a finals d'any es faran dues sessions, una de
+d'institucional, amb la seguent
+
+LL
+
+O.cat/
+
+OUUOUOOUOUOUULAvaluació final a nivell institucional: es realitzarà a finals d'any, la progrE— i el (
+Comarcal de Joventut i s'hi convocaran els regidors de joventut dels municipis amb tècni Bàrtit
+Penedès. La metodologia es defineix oberta, amb un guió per anar valorant de forma ordenadT— Oje
+poder recollir les opinions pertinents i definir de forma general les línies d actua le 8 PprO
+
+UOUUUUOUUUUAvaluació final de nivell tècnic: es realitzarà una sessió d'avaluació consistent Zeul
+valorarà cada projecte, tenint en compte les valoracions ja fetes durant l'any a les reunions de X 5de
+La reunió la programaran i dinamitzaran els tècnics de joventut del Consell Comarcal del E— tec
+convocaran els tècnics i referents de joventut municipals. En aquesta reunió es recolliran v— igps i
+propostes — de futur, segons — les valoracions —i les — necessitats de
+
+UL
+stiena / Pà
+
+II
+la plataforma
+
+Els ítems a avaluar —
+
+. La repercussió de les accions vals municipis, tan a curt com — Hg
+
+. Si cada acció i programa, dissenyat conjuntament, compleix les expectatives X—XQDs cad
+municipal. —l
+
+. Si cada acció i programa s'ha adaptat correctament, tal com estava previs gdla
+
+. El grau de satisfacció dels representants polítics i dels referents tè Sde
+
+Ajuntament de L'Arboç
 C/ Major, 26, L'Arboç. 43720 (Tarragona). Tel. 977670083. Fax: 977670257
+
+Codi Validació: 3H,
+Document signat
 
 <!-- pàgina 33 -->
 

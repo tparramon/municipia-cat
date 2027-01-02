@@ -6,10 +6,10 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "08234"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/santperedevilamajor/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-26"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 2485
+paraules: 2486
 extraccio: "html"
 motor: "6"
 ---
@@ -20,9 +20,9 @@ motor: "6"
 
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
-| Ajuts de prestacions socials de caràcter peremptori i no peremptori per a l'any 2026 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20889342) | Ajut | Resolt |
 | Ajuts municipals de casal d'estiu 2026 i de material, llibres, transport i menjador per al curs escolar 2026-2027 | 2026-09-16T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21620453) | Ajut | Resolt |
 | Concurs per escollir el disseny del cartell de la Vilamagore Medieval 2026 | 2026-05-12T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21565201) | Premi | Termini tancat |
+| Ajuts de prestacions socials de caràcter peremptori i no peremptori per a l'any 2026 | 2026-04-20T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/20889342) | Ajut | Termini tancat |
 | Subvencions a entitats i activitats esportives, any 2026 | 2026-03-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21174535) | Subvenció | Termini tancat |
 | Subvencions a entitats i activitats culturals i tradicionals, any 2026 | 2026-03-04T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21174548) | Subvenció | Termini tancat |
 | Concurs del disseny per al cartell de la Festa Major 2026 | 2026-02-05T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21035336) | Premi | Termini tancat |

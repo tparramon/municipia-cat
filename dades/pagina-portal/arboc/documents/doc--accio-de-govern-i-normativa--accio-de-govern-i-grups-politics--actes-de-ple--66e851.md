@@ -9,39 +9,69 @@ url: "https://media.seu-e.cat/acteca/4301670005/2013/41905369-d327-4494-b983-70e
 data: "2013"
 pdf: "https://media.seu-e.cat/acteca/4301670005/2013/41905369-d327-4494-b983-70ebcdb51b4d/Ple%203-13%20de%2025-03-13%20aprovat.pdf"
 pagines: 41
-paraules: 19953
-extraccio: "text-natiu"
+paraules: 19956
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
 
-# **ACTA DE SESSIÓ DEL PLE DE L’AJUNTAMENT** 
+333 ser)
+Es VEGUERIAPENEDÈS
+MUNICIPI ADHERIT
 
-# **IDENTIFICACIÓ DE LA SESSIÓ:** 
+Ajuntament de l'Arboç
 
-**Número:** 20130003 **Caràcter:** Ordinària **Data:** 25/03/2013 **Horari:** de les 20:10 a les 22:00 hores **Lloc:** Sala d'actes de l'Ajuntament 
+ACTA DE SESSIÓ DEL PLE DE L'AJUNTAMENT
 
-**ASSISTENTS:** 
+IDENTIFICACIÓ DE LA SESSIÓ:
 
-<u>Alcalde</u> 
+Número: 20130003
 
-Sr. Joan Sans i Freixas (PSC-PSOE) 
+Caràcter: Ordinària
 
-# **<u>Regidors assistents</u>** 
+Data: 25/03/2013
 
-Sr. Josep Raja i Molinari (PSC-PSOE) Sra. Montserrat Pérez i Gallego (PSC-PSOE) Sra. M. Gloria Molina i Doñate (PSC-PSOE) Sr. José Tauste i Olmedo (PSC-PSOE) Sr. Alfons Ribas i Pérez (PSC-PSOE) Sra. Laura Aragón i Martos (PP) Sr. Joan Plana i Pons (CiU) Sra. Olga Navarro i Ribas (CiU) Sr. Joan Serres i Murtró (CiU) Sra. Nieves Cecilia i García (CiU) Sr. Carles Ribé i Solé (ERC) 
+Horari: de les 20:10 a les 22:00 hores
 
-# **<u>Excusen la seva assitència</u>** 
+Lloc: Sala d'actes de l'Ajuntament
 
-Sra. Teresa Vallverdú i Albornà (ERC) 
+ASSISTENTS:
 
-**<u>Secretari-Interventor</u>** 
+Alcalde
 
-Sr. Alexandre Pallarès i Cervilla 
+Sr. Joan Sans i Freixas (PSC-PSOE)
 
-1 
+Regidors assistents
 
-C/Major, 26 43720-L’Arboç (Tarragona)  Telèfon 977.67.00.83 Fax 977.67.02.57  E-Mail: aj.arboc@altanet.org
+Sr. Josep Raja i Molinari (PSC-PSOE)
+
+Sra. Montserrat Pérez i Gallego (PSC-PSOE)
+Sra. M. Gloria Molina i Dofiate (PSC-PSOE)
+Sr. José Tauste i Olmedo (PSC-PSOE)
+
+Sr. Alfons Ribas i Pérez (PSC-PSOE)
+
+Sra. Laura Aragón i Martos (PP)
+
+Sr. Joan Plana i Pons (CiU)
+
+Sra. Olga Navarro i Ribas (CiU)
+
+Sr. Joan Serres i Murtró (CiU)
+
+Sra. Nieves Cecilia i García (CiU)
+
+Sr. Carles Ribé i Solé (ERC)
+
+Excusen la seva assitència
+
+Sra. Teresa Vallverdú i Albornà (ERC)
+
+Secretari-interventor
+
+Sr. Alexandre Pallarès i Cervilla
+
+C/MMajor, 26 43720-L'Arboç (Tarragona) e Telèfon 977.67.00.83 Fax 977.67.02.57 e E-Mail: aj.arboclaltanet.org 1
 
 <!-- pàgina 2 -->
 

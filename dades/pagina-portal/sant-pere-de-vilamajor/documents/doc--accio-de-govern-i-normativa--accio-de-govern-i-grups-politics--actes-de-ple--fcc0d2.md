@@ -9,8 +9,8 @@ url: "https://seu-e.cat/documents/1693525/20059805/Ple+ordinari+27+de+mar%C3%A7+
 data: "2025-03-27"
 pdf: "https://seu-e.cat/documents/1693525/20059805/Ple+ordinari+27+de+mar%C3%A7+de+2025/b026c589-98d9-4e2c-bed0-e6d7153b3006"
 pagines: 63
-paraules: 27594
-extraccio: "text-natiu"
+paraules: 28493
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -637,7 +637,117 @@ Per tot això, el Ple Municipal adopta els següents acords:
 
 <!-- pàgina 13 -->
 
-# **Ajuntament de Sant Pere de Vilamajor**
+Ajuntament de Sant Pere de Vilamajor
+
+SUPLEMENT DE CRÈDIT
+o. Lo. LL. 4 (Modificacions Crèdits
+Org.l Pro. J Eco. Descripció Crèdits inicials . totals
+de crèdit .
+consignats
+02 113000112005 (Sous vigilants del Grup E 84.338,68 843,39 85.182,07
+02 113000112006/Triennis vigilants 17.018,26 76,18 1.0604,44
+02 (113000/12100J/Complement de destinació vigilants 40.37/,99 403,78). —/40.781,77
+02 (113000/12101/Complement específic vigilants 182.552,07 1.825,52Il.184.3/7,59
+02 113000116000/Seguretat Social vigilants 100.2/5,85 1.002, /6l. 101.2/8,61
+02 1150001/12000/Sous del Grup A1 Urbanisme 12.538,15 125,38 12.663,53
+02 (15000/12001 Sous del Grup A2 Urbanisme 16.384,16 163,84 16.548,00
+02 (1150001/12003 Sous del Grup C1 Urbanisme 24.126,35 241,26 24.367,61
+02 (15000/12006/Triennis Urbanisme 7.147,73 71,48 7.219,21
+02 (15000/12100/Complement de destinació Urbanisme 38.868,72 388,69J/ —39.257,41
+02 (115000112101/Complement específic Urbanisme 50.166,07 501,66 50.667,73
+02 (115000116000/Seguretat Social Urbanisme 40.830,14 408,30/.—/41.238,44
+02 115320113000/Laborals Fixes Brigada 208. /20,50 2.08/,30l. 210.816,80
+02 115320113100/Laboral Temporal Brigada 53.550,00 11.035,50 64.585,50
+02 115320116000 Seguretat Social Brigada 84.878,51 4.348, 79 89.227,30
+02 117100112001/Sous del Grup A2 Mediambient 26.//6,01 26/,/6 2/.043,//
+02 117100112006/Triennis Mediambient 5.145,63 51,46 5.19/,09
+02 117100112100/Complement de destinació Mediambient 18.026,79 180,27 18.207,06
+02 117100112101/Complement especific Mediambient 18. 712,94 187,13 18.900,07
+02 (117100116000/Seguretat Social Mediambient 19.381,05 193,81 19.574,86
+02 132000113000/Laborals Fixes Educació 133.385,62 1.333,86/ 134./19,48
+02 132000113100/Laborals Temporals Educació 152.046,55 1.520,47I/. 153.567,02
+02 132000116000 Seguretat Social Educació 91.605,02 916,05 92.521,07
+02 133000112003 (Sous del Grup C2 12.063,17 120,63 12.183,80
+02 133000112006/Triennis Cultura 3.090,05 30,90 3.120,05
+02 133000112100/Complement de destinació Cultura 8.710,80 87,11 8.797,91
+02 133000112101/Complement específic Cultura 10.83/,95 108,38 10.946,33
+02 133000116000/Seguretat Social Cultura 9.119,68 91,20 9.210,88
+02 143200113000 Laboral Fixe turisme 33.443,54 334,44 33./7/,08
+02 143200116000/Seguretat Social Turisme 10.745,41 107,45 10.852,86
+02 (192000112000/S0us Administració General del Grup A1 71.646,60 716,47 72.363,07
+02 192000112001/Sous del Grup A2 15. /50,60 157,51 15.008,11
+02 192000112003/S0us del Grup C1 90.505,38 905,05 97.4/0,43
+02 (92000112006/Triennis Administració General 29.974,80 299,75 30.274,55
+02 (92000112100/Complement de destinació. Administració General 130.801,66 1.308,02J/132.109,68
+02 (92000112101/Complement específic. Administració General 17/.390,70 1.773,91) 179.164,61
+02 (92000116000/Seguretat Social. Administració General 149.422,94 1.494,23(/150.917,17
+02 (92000/16105/Interinatge substitucions indemnitzacions 108.120,00 15.600,00J. 123.720,00
+03 (13200162300/Càmeres seguretat i trànsit 18.410,28 11.000,00 29.410,28
+03 (113300122699/Material Trànsit 5.500,00 1.526,20 13.026,20
+05 115320121000/Manteniment via pública 14./06,21 40.000,00/. 114./06,21
+05 115320121400/Manteniment de Vehicles Obresi serveis 12.000,00 8.000, 00 20.000, 00
+05 (115501162900/Senyalització en vies públiques 10.000,00 5.000,00 15.000, 00
+05 116300122111/ Neteja Viària Subm. recanvis de maquinària 20.000,00 15.000, 00 35.000, 00
+05 117100161000/JMillora en equipaments i jardins 10.000,00 25.000,00 35.000, 00
+05 (192000121200/Manteniment Edif. Administratius i altres 13.914,63 5.000,00 18.914,63
+09 133000121200/Manteniment Edificis Cultura i Barris 20.633,99 5.000,00 25.633,99
+09 133400/63205 Arranjament edificis Culturals 5.000,00 5.000, 00 10.000,00
+09 133500122609/Activitats Musicals 29.000,00 20.000,00 49.000, 00
+09 133800122609/Vilamagore Medieval 55.601,96 35.000,00 90.601,06
+09 133800122613/Festa Major 60.000,00 15.000, 00 75.000, 00
+09 133800/48103 Subvenció nominativa Colla Gegantera 1.800,00 170,00 1.970,00
+09 133800162500/Mobiliari cultura 18.011,/6 18.000, 00 36.911, /6
+12 (32100121200JManteniment Edificis Ensenyament 22.232,58 5.000, 00 2/.232,58
+12 (132100148301/Subvenció nominativa AFA Torre Roja 26.500,00 1.800,00 28.300,00
+17 /131300122113/Gestió animals domèstics 7.000,00 5.000, 00 12.000,00
+17 131300122/99JGestió esterilització colònies de gats 15.065,06 3.000, 00 18.065,06
+
+277.865,85
+
+Número: 2025-0002 Data: 19/09/2025
+
+ACTA DEL PLE
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 13 de 63
+
+2)
+6)
+N
+El
+Ise1
+to
+I
+i
+P
+N
+o)
+Y
+LL
+z
+x
+al
+z
+mi
+o
+Le)
+o
+ó
+-
+z
+qn
+o
+
+5)
+
+io
+S
+s
+Z
+
+o
+6)
+
+Verificació: https://vilamajor.eadministracio.cat/
 
 <!-- pàgina 14 -->
 
