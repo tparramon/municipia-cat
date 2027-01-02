@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08114"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/martorell/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-29"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1971
@@ -81,9 +81,9 @@ motor: "6"
 | 2022-02-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2022/0a05be60-7c2b-416e-8060-4ab64e12c9a5/Ex_acta_ple_1_2022.pdf) | 0a05be60-7c2b-416e-8060-4ab64e12c9a5 |
 | 2022-02-21T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2022/fbd7d0b6-b1f9-409e-ae0b-7b4f67510723/Ex_acta_ple_2_2022.pdf) | fbd7d0b6-b1f9-409e-ae0b-7b4f67510723 |
 | 2022-01-17T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2022/08f49cfd-422a-41f0-b903-30fcc2d264cb/Ex_acta_ple_1_2022.pdf) | 08f49cfd-422a-41f0-b903-30fcc2d264cb |
+| 2021-12-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/7d7f00ce-3945-43f4-8396-d0190c204a18/Ex_acta_ple_13_2021.pdf) | 7d7f00ce-3945-43f4-8396-d0190c204a18 |
 | 2021-12-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/71e08eaa-025d-4fcd-87bf-a0f6dc9af644/Ex_acta_ple_13_2021.pdf) | 71e08eaa-025d-4fcd-87bf-a0f6dc9af644 |
 | 2021-12-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/82e4f994-60a0-4730-b980-8314231e01a9/Ex_acta_ple_13_2021.pdf) | 82e4f994-60a0-4730-b980-8314231e01a9 |
-| 2021-12-20T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/7d7f00ce-3945-43f4-8396-d0190c204a18/Ex_acta_ple_13_2021.pdf) | 7d7f00ce-3945-43f4-8396-d0190c204a18 |
 | 2021-12-10T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/64b3a96c-6060-41bf-a4a7-d7bbc6004270/Ex_acta_ple_12_2021.pdf) | 64b3a96c-6060-41bf-a4a7-d7bbc6004270 |
 | 2021-11-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/734f20e6-a94f-42e5-9b98-109de67361b6/Ex_acta_ple_11_2021.pdf) | 734f20e6-a94f-42e5-9b98-109de67361b6 |
 | 2021-10-18T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/811410007/2021/96aa5e05-e575-4585-b0b8-5480191c64bc/Ex_acta_ple_10_2021.pdf) | 96aa5e05-e575-4585-b0b8-5480191c64bc |
