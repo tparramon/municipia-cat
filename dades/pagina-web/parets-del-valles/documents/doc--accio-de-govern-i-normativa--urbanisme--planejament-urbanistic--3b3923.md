@@ -1,0 +1,1837 @@
+---
+id: "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3b3923"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+municipi: "08159"
+titol: "Projecte-9"
+url: "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20200210_Uns_altres_09.pdf"
+data: "2020-02-10"
+pdf: "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20200210_Uns_altres_09.pdf"
+pagines: 17
+paraules: 5591
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+EL02
+
+EL03
+
+Carrer Ernest Lluch
+
+Carrer Pedra del Diable
+
+EL05
+
+——
+1104
+EI 1101
+4 Z L.A.97.30
+R.99.17
+1105
+1106 :
+i 7
+L
+lat
+D
+a
+Q/110/
+LLEGENDA PLUVIALS LLEGENDA ENLLUMENAT —J
+——— CANONADA EXISTENT A MANTENIR 4 COLUMNA STREET MULTIPLE DE 10m D'ALÇADA AMB 3 PROJECTORS
+PROJECT 1 l LLUM Vmh 7ON
+——— COL.LECTOR UNITARI PEAD SN 8 n
+P-10 o COLUMNA DECORATIVA DE 4m D'ALÇADA AMB LLUM LEDS de 201
+. OO POU DE REGISTRE MODEL RUMA DE SIMON
+ea
+as PR SO POU DE RESSALT ——— — CONDUCTOR DE COURE UNE RV-X 0.6-1IV/ TETRAPOLAR 4X6 mm2
+PR-1 CONDUCTOR DE COURE UNE RV—H 0.6—10// TETRAPOLAR 4X16 mm2
+O — PQU EXISTENT
+——— — CONDUCTOR D'ALUMINI DE 4x240mm2 DE COMPANYIA
+BE SOS UES RED) ES en El El ERC EE met — RASA AMB CANALITZACIÓ DE POLIETILÉ DE DIÀMETRE 125 mm
+- — EMBORNAL J
+— um PERICO PER A CREUAMENT DE 0,57x0,57x1,30m
+- y re a PERICO PER A CREUAMENT DE 0,37x0,37x1,30m —
+— ny
+ls — — NOTA: EN ELS CREUAMENTS SOTA CALÇADA ELS TUBULARS ANIRAN
+— ENVOLTATS DE FORMIGÓ I TINDRAN UN TUBULAR DE RESERVA. LI
+NOTA: CADA CIRCUIT D'ENLLUMENAT ANIRÀ PER UN TUBULAR INDEPENDENT.
+es — (NN
+In
+
+ZONA 1
+
+PROJECTE:
+
+L
+UEZ1 ZGCSIRI.dug JULIOL 2015 DINA1-1/150
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 80. 08021 BARCELONA T. 8022277 55
+
+AUTOR DEL PROJECTE: ..
+
+CARLOS GMBERT FIRRER
+lapesates de Cames
+Dl rsiegida Diu
+
+PROMOTOR:
+
+Valles Business Part SL
+
+SERVEIS PLANTA (EL02)
+
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+
+sjoiNje
+
+PARETS DEL VALLES (BARCELONA)
+
+<!-- pàgina 2 -->
+
+ARBRAT PAVIMENTS
+
+PAVIMENT PEATONAL 01
+ saaaaasIanr PANOT 20x20x4cm
+
+PAVIMENT PEATONAL 01
+PANOT 20x20x8cm
+
+LC,
+
+T
+ES PAVIMENT PEATONAL 02 .
+CTTI Breinco LLosa Vulcano Gris 60x40cm a trencajuntes.
+
+Roelreuteria paniculata
+groga
+
+LI PAVIMENT PEATONAL 03. , .
+Breinco Gran Llosa Vulcano Gris 120x80cm a trencajuntes.
+
+PAVIMENT PEATONAL 04
+Formigó vist
+
+PAVIMENT CARRIL BICICLETA
+Microaglomerat asfàltic color vermell.
+
+PAVIMENT AREA DE JOCS INFANTILS
+Pav. drenant cautxú in situ color
+
+CAMI PARC COMPATIBLE VEHICLES SERVEIS o.
+Microaglomerat asfàltic color albero sobre base de formigó de 13 cm
+
+amb marc metàl:lic de confinament i cuneta de formigó
+
+iburnum-lucidum — Lavanda angustifolia Cotoneaster horizontalis
+
+ADEQUACIÓ CAMI PARC PEATONAL
+Sauló compactat sense marc metàl.lic lateral de confinament.
+
+PAVIMENT APARCAMENT
+
+VORADA GRANET 20x25cm
+
+XAPA D'ACER GALVANITZAT e-10mm ENRASADA EN PAVIMENT
+
+XAPA D'ACER GALVANITZAT es10mm
+h:10cm VIST : RODÓ SUPERIOR SOLDAT 20mm
+
+ESCOSSELL.
+Marc d'escossell de xapa d'acer galvanitzat 10mm
+Mida exterior 120x120cm
+
+X
+
+0:
+sada
+A
+COSES ós
+SH
+SL)
+
+JARDINERIA
+
+EV1 - PARTERRE AMB ARBUSTOS BAIXA DENSITAT
+Parterres amb Geotextil i barreja de triturat d'esporga i escorça.
+Arbustos en grups de 4-6 unitats
+
+a
+
+I
+
+ates,
+SI,
+SRA
+SR
+SR IA
+
+XS
+es
+X
+
+XS
+el
+os
+
+Xa
+3
+
+X
+ates
+
+onal
+So
+
+X
+o
+
+SS
+ses
+pers tas
+
+XS
+
+SS
+
+S
+S
+DS
+
+ea
+I
+
+SI
+SS
+
+EV2 - ACOND. ZONA VERDA EXISTENT
+- Hidrosembra
+- Neteja i acondiconament arbres existents
+
+EV3 - TALUS AJARDINAT
+- Terres
+- Sembra gespa
+
+EV4- PARTERRES AMB ARBUSTOS ALTA DENSITAT
+Base de geotextil i barreja 4 .
+Arbustos en grups compactes per facilitar manteniment
+(aprox. 3099 del total)
+
+EV5 - CONDICIONAMENT I MANTENIMENT PARC
+Neteja sotabosc, arbres malalts, espècies invasores.
+Conservació de la massa vegetal autòctona.
+
+Trasllat d'alguns lledoners
+
+RS ARBRE EXISTENT A CONSERVAR
+
+MOBILIARI URBA
+
+BANC - Mod. NeoRomàntico Clàsico de SANTA 8: COLE
+
+EL03 o PAPERERA
+
+i t APARCA BICICLETES
+
+FONT D'AIGUA POTABLE - Mod. Atlàntida de SANTA 8: COLE
+
+EL02 "mmna BARANA METAL'LICA Alçada - 90cm
+
+Carrer Ernest Lluch
+
+vumnams TANCA AREA DE JOCS INFANTILS
+
+Carrer Pedra del Diable
+
+EL05 mm PASSAMÀ D'ACER INOX ANCORADA A MUR DE FORMIGÓ
+
+e PILONA ABATIBLE
+
+-—-— PROTECCIÓ DE FUSTA TRACTADA Alçada - 100cm
+
+TÍTOL DEL PLÀNOL:
+
+PROMOTOR: PROJECTE:
+
+. PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 2: ZONA 1 I Ull
+Valles Business Par SL. — (PARETS DEL VALLES (BARCELONA) 3. PAVIMENTACIÓ, JARDINERIA I MOBILIARI URBÀ. PLANTA (ELO2) Men
+
+EZ A ZOPVIiR.
+
+TEC ENGINEERING S.A.
+
+E
+Av Diagonal 622. 5 08021 BARCELONA T. 9022277 55
+
+<!-- pàgina 3 -->
+
+96.18
+
+ESA
+a NS)
+CNS
+
+N
+1
+
+CNL
+
+Ne E3
+DA Is
+TN i
+
+"hi
+
+Sc'6c
+
+QS
+
+o
+
+us
+ex
+
+97.8
+
+4.00
+
+5.05
+
+SI I— en
+EP
+re)
+
+X
+
+co
+
+es)
+es)
+
+1.807
+
+98.92
+
+98.96
+98.97
+
+o HU III III
+
+99.00
+
+98.94
+
+F———eo
+
+99.09
+
+1.70,
+
+DD
+
+j
+
+09:57
+
+DINA1-1/150
+
+JULIOL 2015
+
+TÍTOL DEL PLÀNOL:
+
+ZONA 2
+
+UEZ1.Z6RP11R1.dug
+
+REPLANTEIG PLANTA Il RASANTS (EL02)
+
+6.61
+
+1.20,
+
+6.00
+
+1.20,
+
+92154
+
+XOS
+
+1:
+2.
+3.
+4.
+
+Nos,
+
+EL03
+
+Carrer Ernest Lluch
+
+9IGEIQ l9p E1pa,
+
+EL02
+ZONA 2
+
+mem mmmmma
+
+EL05
+
+d Joe
+
+PROJECTE:
+
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+
+PARETS DEL VALLES (BARCELONA)
+
+PROMOTOR:
+
+Valles Business Part SL
+
+AUTOR DEL PROJECTE: si
+
+És
+caaios GalaeaT Pren
+tpemers de Camitei
+D'ecleginia Diu
+
+TEC ENGINEERING S.A.
+Av Diagonal 622. 5 08021 BARCELONA T. 9022277 55
+
+<!-- pàgina 4 -->
+
+J Carrer Pedra del Diable
+lla 5 un EE A . J 29
+Carrer Lepant I es El ec $ Dis
+sal 49417 pia
+—n
+Ss21
+ta Pl ul: Ú
+l l de E I
+xl l 1 È it i I ent l
+ES 0 i regi È A h dl, El
+a È cil .
+lla 5 " Carrer Pedra del Diable si I i,
+A ax.
+'S22 21.09 So
+plaça ali
+Í
+ll $ "929, — 047
+lla 5
+Ss23 . 8
+
+AUTOR DEL PROJECTE: : PROMOTOR: o j PROJECTE:
+I F e hi . PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 EE ZONA 2
+emet Mos TEC ENGINEERING SA, ,, Canios calat erra Valles Business Par SL. — PARETS DEL VALLES (BARCELONA) EE RIUS a ms E UI
+
+<!-- pàgina 5 -->
+
+I T
+
+LLEGENDA PLUVIALS LLEGENDA ENLLUMENAT
+
+——— CANONADA EXISTENT A MANTENIR ag COLUMNA STREET MULTIPLE DE 10m D'ALÇADA AMB 3 PROJECTORS Des
+———— COL.LECTOR UNITARI PEAD SN 8 dal dl den ts Cl l i
+
+P-10 le) COLUMNA DECORATIVA DE 4m D'ALÇADA AMB LLUM LEDS de 201 I Mitttteee a
+(OO POU DE REGISTRE MODEL XUMA DE SIMON LI J
+
+PR-3 CO) POU DE RESSALT ——— — CONDUCTOR DE COURE UNE RV—R 0.6-1I// TETRAPOLAR 4X6 mm2 1205 CO Perea.
+
+PR-1 Lo — CONDUCTOR DE COURE UNE RV—HX 0.6—1MV/ TETRAPOLAR 4X16 mm2 :
+O POU EXISTENT Ps
+
+——— — CONDUCTOR D'ALUMINI DE 4x240mm2 DE COMPANYIA Ei : o
+
+—— ESCOMESA TUB PEAD D.315 mm SN 8, pendent 917 i
+mm pet tens — RASA AMB CANALITZACIÓ DE POLIETLÉ DE DIÀMETRE 125 mm
+- —EMBORNAL / Perea
+
+LI PERICO PER A CREUAMENT DE 0,57x0,57x1,50m
+E PERICO PER A CREUAMENT DE 0,57x0,57x1,50m I tt tt.
+
+NOTA: EN ELS CREUAMENTS SOTA CALÇADA ELS TUBULARS ANIRAN MI :
+ENVOLTATS DE FORMIGÓ I TINDRAN UN TUBULAR DE RESERVA. / Ets
+NOTA: CADA CIRCUIT D'ENLLUMENAT ANIRÀ PER UN TUBULAR INDEPENDENT. :
+
+ONEXICN A
+POZQ P8 DE VIAL
+
+DP: VV
+O FI Y
+0)
+
+NN N
+
+CONEXION ANUEVQPOZQ E
+COLEÇTO ISTENTECO)
+
+L.A.95.97
+R.97.17
+
+L.A07.02 D.315
+R.98.79
+
+EL03
+
+mi
+ua)
+CONNECTA AMB a
+ie un) mi
+1101 80 ENLLUMENAT VIARI E —
+
+Carrer Ernest Lluch
+
+A QUADRE D'ENLLUMENAT
+/ 4
+l
+
+AUTOR DEL PROJECTE: en PROMOTOR: PROJECTE: ERC U E Z2C
+I F C EA . PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 — ZONA 2
+TEC ENGINEERING S.A. caescaler ent Valles Business Part SL —IPARETS DEL VALLES (BARCELONA) - et IN,
+
+— — i Av Diagonal 622. 50. 08021 BARCELONA T- 9022277 55 SERVEIS PLANTA (EL02)
+
+EL05
+
+3
+
+ESCICS ES
+
+i - UEZ1 Z8CSURIdug DINA1-1/150
+
+<!-- pàgina 6 -->
+
+EL02
+
+EL03
+
+ZONA 2
+
+Carrer Ernest Lluch
+
+Carrer Pedra del Diable
+
+EL05
+
+ARBRAT
+
+Sibaer.
+
+Quercus Rubra
+
+Do
+
+Viburnum-lucidu Lavanda angustifolia Cotoneaster horizontalis
+
+Malus Everest
+
+Roelreuteria paniculata
+groga
+
+fe)
+
+Ra gas
+
+—
+
+FH 2
+LI do
+LIMHUELITITIZTIZCCIIX
+IMIHITIITITICCZCZZZIZICIC TH tal
+CRIITITITIICICLN FE
+De A A SS A -
+CLITITITLIILILI
+177 i
+I ma LILLLLLTLILTLTLTILLTLTLIII
+LH CLLLTICTICTITZZZZZZZ LL
+RRIILLILLITITZIZZZZIZALI
+i ET IILITTITITZZZZZZ ZD DCI LL
+(MILILCCLCICCITZZZZZZIZLILI LLI
+IHTICTITZZZCZCCC CDC DLLLLIL LLA LI
+EHCTITICCCCZIZZZZZIZZI III LILI
+HTILICCITZTZZZZZZZZIDLI LI LI
+EHIIITITLCCLILCCCITZZIZZZZILILCI LLI
+CLILCLLLILCTITZZZZZZZZZ LIC LI
+MITITCLCICICCITZZZZZZZZILI LLI
+CLLITITICIZZZZZZIIILLCI LI
+CLLLLCICITZIZZIZZIZILILI LL
+MHMILTIICCITZZZZZZZZZZ LI II LI
+I ES DS SS SS ES SS SS ES LI
+CLLLLCITZTZZZZZZ CCC CLIC LLA LI
+HITIICLLILCCCITZZZZZIILILI LI
+CLLLCLITIZTZTZZZZZZ CCC CLI LI LI
+CLLLCITLTLLCLCICTZTZZZZZZC III LI
+HITICLCLCCZZZZZZZZZ TIC LI LI LI
+CIITITITICCLCLCICZIZZZZZZZ CCC LI
+CLLLLCLCITZIZZZZZZZZZ CLICA LI
+RFIITILCLCCLCICCITZZZZZZ CI III LI
+I DS DS QS A SE DS SS
+RIITITITIIITILI LI
+I CITIITITIIIII
+
+PAVIMENTS
+
+MB En
+
+—
+
+AR
+
+ol ll Ll 'LE
+
+()
+os
+eta
+
+PAVIMENT PEATONAL 01
+PANOT 20x20x4cm
+
+PAVIMENT PEATONAL 01
+PANOT 20x20x8cm
+
+PAVIMENT PEATONAL 02
+Breinco LLosa Vulcano Gris 60x40cm a trencajuntes.
+
+PAVIMENT PEATONAL 03
+Breinco Gran Llosa Vulcano Gris 120x80cm a trencajuntes.
+
+PAVIMENT PEATONAL 04
+
+Formigó visi
+
+PAVIMENT CARRIL BICICLETA
+Microaglomerat asfàltic color vermell.
+
+PAVIMENT AREA DE JOCS INFANTILS
+Pav. drenant cautxú in situ color
+
+CAMI PARC COMPATIBLE VEHICLES SERVEIS
+Microaglomerat asfàltic color albero sobre base de formigó de 13 cm
+
+amb marc metàl:lic de confinament i cuneta de formigó
+
+ADEQUACIÓ CAMI PARC PEATONAL
+Sauló compactat sense marc metàl.lic lateral de confinament.
+
+PAVIMENT APARCAMENT
+
+VORADA GRANET 20x25cm
+XAPA D'ACER GALVANITZAT ez10mm ENRASADA EN PAVIMENT
+
+XAPA D'ACER GALVANITZAT e-10mm
+h:10cm VIST - RODÓ SUPERIOR SOLDAT 20mm
+
+ESCOSSELL. .
+Marc d'escossell de xapa d'acer galvanitzat 10mm
+Mida exterior 120x120Cm
+
+INERIA
+
+EV1 - PARTERRE AMB ARBUSTOS BAIXA DENSITAT
+Parterres amb Geotextil i barreja de triturat d'esporga i escorça.
+Arbustos en grups de 4-6 unitats
+
+EV2 - ACOND. ZONA VERDA EXISTENT
+- Hidrosembra
+- Neteja i acondiconament arbres existents
+
+EV3 - TALUS AJARDINAT
+
+- Terres
+
+- Sembra gespa
+
+EV4- PARTERRES AMB ARBUSTOS ALTA DENSITAT
+
+Base de geotextil i barreja . .
+Arbustos en guRS, compactes per facilitar manteniment
+
+(aprox. 3090
+
+RP, - CON
+eteja sotal
+
+Conserva
+
+el total)
+
+ICIONAMENT
+osc, arbres mal
+
+MANTENIMENT PARC
+alts, espècies invasores.
+
+ció de la massa vegetal autòctona.
+
+Trasllat d'alguns lledoners
+
+ARBRE EXISTENT A CONSERVAR
+
+MOBILIARI URBA
+
+ui
+
+ml)
+
+BANC - Mod. NeoRomàntico Clàsico de SANTA 8 COLE
+
+PAPERERA
+APARCA BICICLETES
+
+FONT D'AIGUA POTABLE - Mod. Atlàntida de SANTA 8: COLE
+BARANA METAL:LICA Alçada € 90cem
+
+TANCA AREA DE JOCS INFANTILS
+
+PASSAMÀ D'ACER INOX ANCORADA A MUR DE FORMIGÓ
+PILONA ABATIBLE
+
+PROTECCIÓ DE FUSTA TRACTADA Alçada - 100cm
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 80. 08021 BARCELONA T. 8022277 55
+
+AUTOR DEL PROJECTE: ..
+CAMOS Gal GENT EERRER
+hgemmers
+D'ecleginia Diu
+
+PROMOTOR:
+
+Valles Business Part SL
+
+PROJECTE:
+
+TÍTOL DEL PLÀNOL:
+
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+
+ZONA 2
+
+PARETS DEL VALLES (BARCELONA)
+
+sjoiNje
+
+PAVIMENTACIÓ, JARDINERIA I MOBILIARI URBÀ. PLANTA (EL02
+
+<!-- pàgina 7 -->
+
+P01
+
+o
+1101 7
+2.
+1100
+499 I
+198 — I I
+i ———I
+49 I
+ee : Í
+
+196 Í :
+
+pe pe
+495 f Í
+
+:
+
+ESE TE E s El 3 5 : 8 3 3 8 8 8
+L(m) 8 5 S E : 8 H EH El 3 8 El s
+
+I a z - - 3 I 8 ç H Ç
+CRE. lg 6 3 È È È È È 8 È 3 3 8
+
+Es é é È E ç El Cl é E i
+
+3 se El 3E SE SE Elx 3E Els El3 EN El E
+CSF. ls SE Els sl ss sis sE Sl SE SS SB SE El
+
+3 $È 3 5 88 pis SE SE ss SE SE SE L)
+
+TRAM-01 TRAM-02 TRAM-03 TRAM-04 TRAM-05 TRAM-06 TRAM-07 TRAM-08 TRAM-09 TRAM-10 TRAM-11 TRAM-12
+
+E COTA RASANT ESPAI LLIURE
+. — COTA SUPERIOR SABATA MUR
+
+PERFIL MUR MU-01
+
+. — COTA CORONAMEMT MUR — C.R.E40.90 m.
+
+RASANT ESPAI LLIURE
+TERRENY ACTUAL. CAP DE TALÚS
+TERRENY ACTUAL. PEU DE TA
+
+(NIVELL INTERIOR PATI EDIFICI EXISTENT)
+
+21.89
+
+.56
+
+PERFIL MUR MU-01 T
+
+s)
+5
+S
+0.20
+g—I
+C.C.M
+A ——
+o
+o
+SG
+C.R.E.
+NPUS MUR, APLICABLE A TOTA LA SEVA
+VERIFICAR GEOMETRIA IN—SITU.
+NIVELL DE RECOLZAMENT SABATA MUR SEPARADA
+Es UN 1,00 mm, RESPECTE DE TALÚS.
+CSE.
+LE
+o
+X
+SG
+
+1.00
+
+SECCIÓ TIPUS MUR MU-01
+
+ss, ARMAT MUR
+pat
+Ú X
+ARMAT SABATA
+MUR
+B
+Ú Es -
+Lu
+z
+o -—
+3 2
+PLANTA MUR MU-01 a)
+BARRES DE CONEXIÓ i
+vv o DIÀMETRE I SEPARACIÓ AR
+0.20 A IGUAL AL ARMAT DE LA IR-10401 R- Io.40 ns
+i SABATA CORREGUDA
+EXTRASDÓS 9119 INTRADÓS va — - ar Ç Te Ens
+FI FORMIGÓ DE NETEJA /AMPLE (8) NARMAT SABRA MUR
+3
+080/25 080/25
+o deci El
+o
+o
+P1 DETALL TIPUS CANVI DE NIVELL SABATA
+1 CORREGUDA MUR DE CONTENCIÓ
+910c/25 8 RECOBRIMENTS ARMADURES
+ò Recobriment en el intradós del mur: 5.0 cm
+di Recobriment en el extrasdós del mur: 5.0 cm Lu OTESIS DE CONTROL COEFICIENTS DE SEGURETAT
+x . . CONTROL D'EXE A NIVELL NORMAL 0g-1,50 6q-1,60
+s (00/25 bel DOS Recobriment superior de la fonament: 5.0 cm CONTROL ESTADÍSTIC DEL FORM g
+JL, 8100/25— Recobriment inferior de la fonament: 5.0 cm CONTROL DE L'ACER A NIVELL NORMAL Bs-10
+92/90 h Recobriment lateral de la fonament: 7.0 cm
+ci2c/25 — ta CARACTERÍSTIQUES DELS MATERIALS
+ui FORMIGÓ IN—SITU
+rere
+/05 —i EL02 RESISTÈNCIA RECOBRIMIENT
+612e/25. — poe a a Le 0120/50 ZONA 2 Carre Eretiiuc ELEMENT TIPUS CARACIERISTCA CONSISTENCIA AMBIENT NOMINAL
+— — - $È N/mm. 2 mm.
+812c/25 612c/25 L) NETEJA HL—150/P/40 PLASTICA 40 -
+1.20 Le SABATA MUR HA—25/P/20/lla 25 PLÀSTICA 40 lla VEURE TAULA ADJUNTA
+MURS HA—25/P/20/lla 25 PLASTICA 20 lla VEURE TAULA ADJUNTA
+h — ACER CARACTERÍSTIQUES DEL TERRENY
+TENSIÓ ADMISIBLE ESTIMADA: 1,00 Rg/CM2
+, Cage veus Se A CONFIRMAR EN FASE D'OBRA.
+SECCIÓ ARMAT MUR I nom
+TODOS 85008 500
+TÍTOL DEL PLÀNOL:
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 80. 08021 BARCELONA T. 8022277 55
+
+AUTOR DEL PROJECTE: ..
+
+F
+
+PROMOTOR:
+
+Valles Business Part SL
+
+PROJECTE:
+
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+
+PARETS DEL VALLES (BARCELONA)
+
+BjojNie
+
+ZONA 2. MUR LIMIT SECTOR (EL02b)
+
+UEZ2EST RT dvg
+
+I
+
+JULIOL 2015. DINA1-1/125
+
+<!-- pàgina 8 -->
+
+P02 P03 P01 P02
+497 49
+196 196
+495 495
+494 494
+195 i 493
+I Y YY
+49 49 1
+l l
+Mg, 491 T 91 1
+es 490 190
+SA: L (m) 8 El L (m) E 8 5
+I LI $ CRE E : CRE F 8 E El
+RS 4, CURS .R.E. ss RE. s El s 8
+sr / ea RS - — . E 5
+DaSE: C.RA. 5 3 C.R.A. si 8 H 5
+PAES ds 3 È 8 È E
+CMRS CS. É 8 CSF. É E E E
+dia A x In fin, — È - — - —
+IS MM 4, TRAM-01 -l - -
+EL 02 tr — Qu, EX meu as at
+- R 3 - z
+QUE /e EEES
+Eu Cia OS
+AE LS o o
+— L— MÀ si S
+ul S - El 5
+dd ds SI 2 El
+c El
+EA EA
+PERFIL MUR MU-03 / TRAM-01 PERFIL MUR MU-03 / TRAM-02 / 03 / 04
+RASANT ESPAI LLIURE
+TERRENY ACTUAL
+COTA RASANT APARCAMENT
+ARMAT MUR
+PLANTA MUR MU-03 ee Na
+ARMAT SABATA
+MUR
+-
+NLT Bes O44 fes ol o
+El 1
+pa)
+bra)
+-
+o -—
+— o
+o Lu
+mm)
+BARRES DE CONEXIÓ TT
+DIÀMETRE 1 SEPARACIÓ l A
+0.20 IGUAL AL ARMAT DE LA IM-Jo.tol B- l0.40 -
+SABATA CORREGUDA
+A—- - - - NN
+/ o
+2612 MAL ENTRE HI y H2 h ARMAT SABATA MUR
+A Jon FORMIGÓ DE NETEJA / AMPLE GB)
+sr
+H Ç 3
+98c/25 - EL d TRAM 8 (m) H (m)
+de TEST ET IETTETe DETALL TIPUS CANVI DE NIVELL SABATA
+es EE DR TEEET: CORREGUDA MUR DE CONTENCIÓ
+La Les at . .
+L. TRAM-03 1,56-1,59
+010c/25 La 0120/25 TRAM—04 1,99—2,05
+a 8 L—
+INTRADÓS EXTRADÓS
+ei RECOBRIMENTS ARMADURES
+he 010c/25 - OTESIS DE CONTROL CQEFICIENTS DE SEG
+4 éC/ 89 012c/25 Recobriment en el intradós del mur: 3.0 cm CONTROL D'EXECUCIÓ A NIVELL NORMAL $a-1,50 Ba-1,60
+PONS SA L A . - CONTROL ESTADÍS EL FO
+Ni es /1 Recobriment en el extrasdós del mur: 3.0 cm / El CNL EET DE RN h )
+010c/25 DM Z — Recobriment superior de la fonament: 5.0 cm CONTROL DE L'ACER A NIVELL NORMAL Gs-115
+ou. 7 1 Es Recobriment inferior de la fonament: 5.0 cm CARACTERÍSTIQUES DELS MATERIALS
+912c/25 Le pd o Recobriment lateral de la fonament: 7.0 cm FORMIGÓ IN—SITU
+912c/25 Ve i 619c/25 RESISTÈNCIA RECOBRIMIENT
+ú EL — ELEMENT TIPUS CARACTERISTICA I CONSISTENCIA AMBIENT NOMINAL
+B Carrer Ernest Lluch am , nn
+NETEJA HL—150/P/40 PLASTICA 40 -
+SABATA MUR HA—25/P/20/lla 25 PLÀSTICA 40 lla VEURE TAULA ADJUNTA
+EL05
+MURS HA—25/P/20/lla 25 PLASTICA 20 lla VEURE TAULA ADJUNTA
+l—— ACER CARACTERÍSTIQUES DEL TERRENY
+TENSIÓ ADMISIBLE ESTIMADA: 1,00 Mg/CM2
+, Cage veus Se A CONFIRMAR EN FASE D'OBRA.
+SECCIÓ ARMAT MUR nom
+— TODOS 85008 500
+AUTOR DEL PROJECTE: .. PROMOTOR: PROJECTE: TÍTOL DEL PLÀNOL:
+h z, 1.
+da . PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 2:
+no SS ENSINEERINS SA, pa, coelenyn l.— Valles Business Par SL. — (PARETS DEL VALLES (BARCELONA) 3: ZONA 2. MUR LIMIT SECTOR (EL024) Le cms l'EAC
+itatals Gil - VEZ2ESI2R I dg
+
+<!-- pàgina 9 -->
+
+P01 P02) P02
+
+VS
+4100 R
+,
+499—I Es
+498 1 I
+LE P1
+
+197 j FLL I Ú
+
+Vet i PI
+196 I I Í
+495 I
+194 El he s El sl i
+L (m) 4 si S : : sl 8
+
+: ss ss ss ss ss :
+TRAM-01 TRAM—02 TRAM-03 TRAM-04 TRAM—05 TRAM—07
+
+PERFIL MUR MU-02 /TRAM-01/ 02 / 03 / 04/05 / 07
+
+PO P04 P03 P01
+
+4101
+H100
+499
+L I - I
+lo —(— PPP —Irararaaraaaaet
+dl ————m /
+497 aa —
+496 ——-—— i NS
+495
+"94 la 3 -
+L (m) È s 8
+MP-01 / TRAM-O1 MP-O1 / TRAM-O1 MU-02/TRAM-06
+PERFIL MUR MU-02 /TRAM-06
+C.C.M. — COTA CORONAMEMT MUR — C.R.E40.90 m RASANT ESPAI LLIURE
+C.R.E. — COTA RASANT ESPAI LLIURE ARMAT MUR
+C.S.F. COTA SUPERIOR SABATA MUR NN,
+N
+ARMAT SABATA ò
+MUR
+- XI eq 04 A 014 o
+I N a
+a)
+Ll
+NN CCM. INTRADÓS Ql2 SCA EXTRADOS G É
+CRE 8 CRE. 3 Mi CRE. 3l . BARRES DE CONEXIÓ —Y
+h sl —— ——e le el ———— —— 88€ /20 qe PD Ei ——E DIÀMETRE 1. SEPARACIÓ CN
+88c/20 Pal DE INTRADÓS h 8) EXTRADÓS I pell inc — IGUAL AL ARMAT DE LA I R-10.401 R- J0.40 -
+Ce mim 8/0 es h . 610c/30 - af SOCIS — SABATA CORREGUDA
+— — 010c/15 o ec tec -—L
+Ll El ja — ME / X 5)
+es 03 Ro LE A DT oroe/so i Ma) ENTRE HI y, ENTRE HEM OO NARUAT SABATA MUR
+INTRADÓS ha EXTRADÓS : 910c/30 vs 9100/15 o Fa EE: RECOBRIMENTS ARMADURES FORMIGÓ DE NETEJA / AMPLE (B)
+gi DA (ls S A JL Re st2e/30 x
+ha 012c/15 S Te t Ei a — dj — a Recobriment en el intradós del mur: 3.0 cm
+ola - x 0120/30: Recobriment en el extrasdós del mur: 5.0 cm DETALL TIPUS CANVI DE NIVELL SABATA
+.l LL E S ——/— P.23 0.23 Recobriment superior de la fonament: 5.0 cm ,
+2 DT: Recobriment inferior de la fonament: 5.0 cm CORREGUDA MUR DE CONTENCIÓ
+P . 0.25 Recobriment lateral de la fonament: /.0 cm
+lb se) ci 0./5
+Es E
+b sl x
+De /30 le 8 2 / La L
+s10c/50 gi Se/ IS SECCIÓ ARMAT MUR MU-02
+Ei 812€/30 TRAM-05 / 07 HIPOTESIS DE CONTROL QCFICIENTS DE SEGURETAT
+(AA A Na IA Da CONTROL D'EXECUCIÓ A NIVELL NORMAL 9g-1,50 6q-1,60
+C.S.F , El03 CONTROL ESTADÍSTIC DEL FORMIGÓ PBe-1,50
+f s El a El F i o 2012 1 CONTROL DE L'ACER A NIVELL NORMAL Bs-115
+0120/3530 x. Nu
+912c/30 PS 8 0 N Ú CARACTERÍSTIQUES DELS MATERIALS
+es sic NA E3 RE B FORMIGÓ IN—SITU
+612c/50 VS 2 Uc/ A X 2 i
+—————/ 0.80 l 1 0.80 SECCIÓ ARMAT MUR MU-02 CSF 8o Ll 8tac/IS El Ei I RESISTÈNCIA RECOBRMENT
+1 1 Em 2c/19 fel Ll 8 ae EES LE I ELEMENT TIPUS CARACTERISTICA Í. CONSISTENCIA AMBIENT NOMINAL
+0.25 TRAM-03 / 04 —gI i Carer Emos Luca I N/mm Ll
+1.85 N912c/50 ol E I NETEJA HL-150/P/40 PLÀSTICA 40 -
+L EL05 / SABATA MUR HA—25/P/20/lla 25 PLÀSTICA 40 lla VEURE TAULA ADJUNTA
+va I MURS HA—25/P/20/lla 25 PLASTICA 20 lla VEURE TAULA ADJUNTA
+SEAT MUR MU-02 — I ACER CARACTERISTIQUES DEL TERRENY
+- un I TENSIÓ ADMISIBLE ESTIMADA: 1,00 Mg/CM2
+. UNIT A CONFIRMA SE D'OBRA
+SECCIÓ ARMAT MURET J ELEMENT TIPUS EU CON RNAR EN FASE D'OBR
+Ú N/mm. 2
+MP-01 —J
+TODOS B500S 500
+AUTOR DEL PROJECTE: PROMOTOR: PROJECTE: TÍTOL DEL PLÀNOL:
+a . PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 Es
+mos ES ENGNEERING SA... cent). Valles Busmess Parc SL (PARETS DEL VALLES (BARCELONA) : ZONA 2. MUR INTERIOR SECTOR (ELO20) ——— ME
+
+<!-- pàgina 10 -->
+
+1683
+968
+
+00'66
+
+qS
+
+15/66
+
+c6'86
+
+208/1
+
+Li 86
+1v86
+
+EL03
+
+EL02
+
+Carrer Pedra del Diable
+
+Carrer Ernest Lluch
+
+I
+1
+I
+I
+I
+I
+I
+I
+1
+I
+EL05 I
+I
+I
+1
+I
+I
+I
+I
+I
+I
+
+PROMOTOR:
+
+LL'L6
+
+Ze
+
+Sr 66
+
+1.
+
+2.
+3.
+
+TEC ENGINEERING S.A.
+1 BARCELONA T. 902227755
+
+Av Diagonal 822, 5". 08021 BARCELOI
+
+Valles Business Part SL
+
+PROJECTE:
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+PARETS DEL VALLES (BARCELONA)
+
+4.
+
+8c'e6
+
+o
+Les
+co
+LE)
+
+o VéN
+
+JULIOL 2015
+
+DINA3-1/300
+DINA1-1/150
+
+<!-- pàgina 11 -->
+
+Ú EQUIPAMENT
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 5". 08021 BARCELONA T. 90222 77 55
+
+llla 5
+1.096 1.096
+—— cate
+, 4.00 , 5.60 , 1.40 h , 1.40 , 2.50 , 3.60 ,
+9.00 11.00 7.50
+Li La LA La
+vorera parterre vialitat carril bici vorera
+S31
+El
+Mgugy ee sal I i i nn
+0
+AUTOR DEL PROJECTE: .. PROMOTOR: PROJECTE: TÍTOL DEL PLÀNOL:
+, PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 ZONA 3
+
+Valles Business Part SL
+
+PARETS DEL VALLES (BARCELONA)
+
+sfelsts
+
+REPLANTEIG. SECCIONS (EL02 - EL03)
+
+UEZ3RP31R0.dvg
+
+DESEMBRE 2014 DINA1-1/100
+
+<!-- pàgina 12 -->
+
+l
+Z4
+6L'J
+
+—--SLga
+
+I
+I
+I
+- I
+al I
+LJ
+CJ j
+I
+c I
+I
+I
+. Cl:
+GS I
+le) ha i
+o -
+— -
+———————-I I a
+I ——l Ll
+o, 6
+Li) ma
+My, —
+z Q
+Es
+— $ £
+mi e)
+s mi 2s En
+— Q
+2Z EP o —
+PS CC £
+—
+— —
+No ap
+o — — IO Ga so
+— LL ES —-lII—II— . CE
+— — o DO Elies ln
+sis SS II, Z
+—n,
+zx — PI O A
+—
+do
+i
+ie -
+—— ze) x
+e
+EI Q
+OOOaaOana
+um (ID
+LI
+LI
+LI
+aOngoaaaa HI
+LI
+ULL :
+LI
+LI
+LI
+LI
+LI
+un
+Q EI
+Mo
+TT —
+TT EÉ
+EIX
+i
+CO)
+IS
+sr
+dio dE
+IE
+ES es -—
+ze) Ey,
+(
+V
+.
+I
+G
+
+LLEGENDA ENLLUMENAT
+
+COLUMNA STREET AMB 2 BRAÇOS D'1,5m AMB LLUMINARIA STREET—210 HM
+DE /OIN A 7m D'ALÇADA I DE 35IV A S9m D'ALÇADA DE LEDINBOX
+
+EL03
+eD
+
+CONDUCTOR DE COURE UNE RV—R 0.6—1lV/ TETRAPOLAR 4X6 mm2
+
+CONDUCTOR DE COURE UNE RV—H 0.6—1hV/ TETRAPOLAR 4X16 mm2
+
+EL02 CONDUCTOR D'ALUMINI DE 4x240mm2 DE COMPANYIA
+
+Carrer Ernest Lluch i
+
+RASA AMB CANALITZACIÓ DE POLIETILÉ DE DIÀMETRE 125 mm
+
+LJ PERICO PER A CREUAMENT DE 0,57x0,59/x1,50m
+
+Carrer Pedra del Diable
+
+EL05
+E PERICO PER A CREUAMENT DE 0,57x0,5/x1,50m
+
+— NOTA: EN ELS CREUAMENTS SOTA CALÇADA ELS TUBULARS ANIRAN
+ENVOLTATS DE FORMIGÓ I TINDRAN UN TUBULAR DE RESERVA.
+
+NOTA: CADA CIRCUIT D'ENLLUMENAT ANIRÀ PER UN TUBULAR INDEPENDENT.
+
+LLEGENDA PLUVIALS
+
+——— CANONADA EXISTENT A MANTENIR
+
+——. COL.LECTOR UNITARI PEAD SN 8
+
+P0 GO POU DE REGISTRE
+PRS GS POU DE RESSALT
+PRI GS POU EXSTENT
+
+———— ESCOMESA TUB PEAD D.515 mm SN 8, pendent 51Z
+
+TÍTOL DEL PLÀNOL:
+
+ZONA 3
+
+AUTOR DEL PROJECTE: .. PROMOTOR: PROJECTE:
+
+Pes PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+
+SERVEIS PLANTA (EL02-EL03)
+
+DINA1-1/150
+
+JULIOL 2015
+
+UEZ1 Z8CSURIdug
+
+sjoiNje
+
+TEC ENGINEERING S.A. drames Valles Business Parh SL —/PARETS DEL VALLES (BARCELONA)
+
+E
+Av Diagonal 622. 5 08021 BARCELONA T. 9022277 55
+
+Mgemers
+Dl rsiegida Diu
+
+<!-- pàgina 13 -->
+
+o
+
+EL02
+
+EL03
+
+I
+
+Carrer Emest Lluch i
+I
+
+I
+
+Carrer Pedra del Diable
+
+EL05
+
+Ve)
+le)
+
+TES
+
+JARDINERIA
+
+PAVIMENTS
+
+Saisiisii PAVIMENT PEATONAL 01
+PANOT 20x20x4cm
+
+EI PAVIMENT PEATONAL 01
+PANOT 20x20x8cm
+
+PAVIMENT PEATONAL 02
+Breinco LLosa Vulcano Gris 60x40cm a trencajuntes.
+
+I I PAVIMENT PEATONAL 03. , .
+Breinco Gran Llosa Vulcano Gris 120x80cm a trencajuntes.
+
+PAVIMENT PEATONAL 04
+Formigó vist
+
+PAVIMENT CARRIL BICICLETA
+Microaglomerat asfàltic color vermell.
+
+PAVIMENT AREA DE JOCS INFANTILS
+Pav. drenant cautxú in situ color
+
+CAMI PARC COMPATIBLE VEHICLES SERVEIS
+Microaglomerat asfàltic color albero sobre base de formigó de 13 cm
+
+amb marc metàl:lic de confinament i cuneta de formigó
+
+ADEQUACIÓ CAMI PARC PEATONAL
+Sauló compactat sense marc metàl.lic lateral de confinament.
+
+PAVIMENT APARCAMENT
+
+VORADA GRANET 20x25cm
+
+EV1 - PARTERRE AMB ARBUSTOS BAIXA DENSITAT
+Parterres amb Geotextil i barreja de triturat d'esporga i escorça.
+
+Arbustos en grups de 4-6 unitats
+
+EV2- ACOND. ZONA VERDA EXISTENT
+
+- Hidrosembra
+- Neteja i acondiconament arbres existents
+
+EV3,, TALUS AJARDINAT
+- Sembra gespa
+
+EV4- PARTERRES AMB ARBUSTOS ALTA DENSITAT
+
+Base de geotextil i barreja
+Arbustos en QUARS compactes per facilitar manteniment
+
+(aprox. 3099 del total)
+
+RVe CONDICIONAMENT, MANTENIMENT PARC
+eteja sotabosc, arbres alts, espècies invasores.
+Conservació de la massa vegetal autòctona.
+Trasllat d'alguns lledoners
+
+ARBRE EXISTENT A CONSERVAR
+
+MOBILIARI URBA
+
+BANC - Mod. NeoRomàntico Clàsico de SANTA 8: COLE
+
+PAPERERA
+
+APARCA BICICLETES
+
+FONT D'AIGUA POTABLE - Mod. Atlàntida de SANTA 8: COLE
+BARANA METAL:LICA Alçada - 90cm
+
+TANCA AREA DE JOCS INFANTILS
+
+PASSAMÀ D'ACER INOX ANCORADA A MUR DE FORMIGÓ
+
+ARBRAT
+
+Quercus : ilex rotundifolia
+(Perennifoli)
+
+Liquidambar styraciflua
+(Caducifoli)
+
+EV1 PARTERRE AMB ARBUSTOS BAIXA DENSITAT
+
+Viburnum-lucidum — Lavanda angustifolia Cotoneaster horizontalis
+
+EV4 PARTERRE AMB ARBUSTOS ALTA DENSITAT
+
+EET.4 - - ú ss sui
+Lavanda angustifolia Photinia--fraseri- Rosmarinus prostratus Teucrium fruticans Feijoa sellovviana
+
+— o XAPA D'ACER GALVANITZAT e-10mm ENRASADA EN PAVIMENT
+XAPA D'ACER GALVANITZAT e-10mm e PILONA ABATIBLE :
+h-10cm VIST 4 RODÓ SUPERIOR SOLDAT 20mm ed-Robin azureum
+AUTOR DEL PROJECTE: En PROMOTOR: PROJECTE: TÍTOL DEL PLÀNOL:
+a Pi 1.
+PA . PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 2. ZONA 3
+MostECENGINEERINSSA, , , camoscaleem varen Valles Business Parhe SL. — IPARETS DEL VALLES (BARCELONA) 3: PAVIMENTACIÓ, JARDINERIA I MOBILIARI URBÀ. PLANTA (ELO2-ELO3) am, l'E
+Sseom Sl — L02-ELO
+
+<!-- pàgina 14 -->
+
+13
+
+EL02
+
+EEES
+SES
+
+EC01
+
+92.02
+4
+
+15.79
+
+Ll
+
+ci LL LL
+
+i
+
+4
+L
+
+CON,
+- ys E — ——— sl
+ries
+
+ss
+
+EC02
+
+ERL-
+
+t
+
+CLD
+as
+
+dP.
+
+Ú
+'
+'
+'
+'
+'
+
+ZONA 4
+EL03
+
+Carrer Ernest Lluch
+
+Carrer Pedra del Diable
+
+EL05
+
+EL04a
+
+Vg
+
+QUGS AL
+
+ugs Ge.
+ya i
+
+TI aa
+
+d
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 80. 08021 BARCELONA T. 8022277 55
+
+AUTOR DEL PROJECTE: PROMOTOR:
+
+catoscnlett mera Valles Business Part SL
+
+D'eciegisia Diu
+
+PROJECTE:
+
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+PARETS DEL VALLES (BARCELONA)
+
+sjoiNje
+
+TÍTOL DEL PLÀNOL:
+
+ZONA 4
+
+REPLANTEIG PLANTA I RASANTS (EL03)
+
+JULIOL 2015.
+
+UEZ1.Z6RP11R1.dug
+
+DINA1-1/400
+
+<!-- pàgina 15 -->
+
+CAMÍ PARC COMPATIBLE VEHICLES DE SERVEIS
+C. PEDRA DEL DIABLE
+ZONA 3 - EL03
+C. ERNEST LLUCH Lo4.02
+19246 EC
+Ò.T/0 i
+T
+Em a
+i Da le EÓ im
+83 l : i Eu ,
+84 l l 1 L l
+2 — a o a ec o - Tl c — - o c i o i — io
+Es z z z El z z z z z Es És És Es Es Es Es Es És És Es
+— —L — — 3 c o co — o a Le) He) in ss 5 RX
+Els El pl : ll x 5 g sl - Es i 5 sl El El RG En F É
+SE L : hrs vei : hi ul HE : a él - ç 2 hrs el ió el
+S41
+CAMÍ PARC COMPATIBLE VEHICLES DE SERVEIS
+C. ERNEST LLUCH
+02.55
+——
+- PARC FLUVIAL
+a tt — 4.82
+cs 0 10 20 30 40
+clEl a — ç L 0
+SIS all Ei si ei
+' SS El 2) ES) ES
+S 42
+I
+I
+ss
+ZONA 4
+I
+P GRAN, Tm
+EQUIPAMENT S43
+l Protecció talús amb tanca de fusta
+Vorada de xapa d'acer galvanitzat me
+Cuneta de formigo cl s41 TE aj
+CAMÍ PARC COMPATIBLE — i
+VEHICLES DE SERVEIS
+Acondicionament —microaglomerat asfàltic: — Acondicionament : 1 El
+i manteniment parc color albero i manteniment parc X /
+— Clor Th: —
+4 5
+Ju
+S 43
+ESCALA DIN—A1 1/100
+ESCALA DIN—A3 1/200
+AUTOR DEL PROJECTE: PROMOTOR: PROJECTE: TÍTOL DEL PLÀNOL:
+v P 1.
+. PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01 2: ZONA 4
+non ES ONONSEENS EA, cameenm 1. Valles Business Par SL. — (PARETS DEL VALLES (BARCELONA) Es REPLANTEIG. SECCIONS (EL03) es ame l'Oattr
+D'rolegiaia Bea - UEZ4RPS1R1 dvg
+
+<!-- pàgina 16 -->
+
+1201
+
+I CONNECTA AMB
+
+RE D'ENLLUMENAT
+
+I
+
+EL02
+
+LASS STS
+NR
+
+ENILUMENAT VIARI I
+
+POU CUNETA
+
+POU REGISTRE A EXECUTAR
+CONNEXIÓ A COL.LECTOR D.2000 mm EXISTENT 1
+
+CANALITZACIÓ
+
+TUBULAR
+
+2111
+
+2110
+
+CANALITZACIÓ 2 TUBULAR
+
+A QUADRE D'ENLLUMENAT
+
+CONNECTA AMB
+ENLLUMENAT VIARI
+——————— TT re 1 Ii
+
+ç ç ç é - i—
+— LA91.23 a Ll Es
+I— — R.92.23 a —
+
+i i GONEXIONA POZO P7 DE VIAL nn — i
+
+mn Ei Ou TT —
+LLEGENDA ENLLUMENAT
+ag COLUMNA STREET MULTIPLE DE 10m D'ALÇADA AMB 3 PROJECTORS
+
+ZONA 4
+EL03
+
+Carrer Ernest Lluch
+
+Carrer Pedra del Diable
+
+——
+
+UG RS
+
+lugar Gi
+ya i
+
+EL05 i
+
+EL04a '
+
+LLEGENDA PLUVIALS
+
+——— CANONADA EXISTENT A MANTENIR
+o. COL.LECTOR UNITARI PEAD SN 8
+
+PO Go POU DE REGSTRE
+PRS POU DE RESSALT
+PRI GO POU EXSTENT
+——— ESCOMESA TUB PEAD D.315 mm SN 8, pendent 513
+- —EMBORNAL
+
+PROJECT 1 l LLUM Vmh 70
+
+e COLUMNA STREET—1 DE 5m D'ALÇADA
+AMB LLUM Vmhc de 551
+
+CONDUCTOR D'ALUMINI DE 4x240mm2 DE COMPANYIA
+
+RASA AMB CANALITZACIÓ DE POLIETILÉ DE DIÀMETRE 125 mm
+L.J PERICO PER A CREUAMENT DE 0,57x0,57x1,50m
+Es) PERICO PER A CREUAMENT DE 0,57x0,5/x1,50m
+
+NOTA: EN ELS CREUAMENTS SOTA CALÇADA ELS TUBULARS ANIRAN
+ENVOLTATS DE FORMIGÓ I TINDRAN UN TUBULAR DE RESERVA.
+
+CONDUCTOR DE COURE UNE RV—HR 0.6—1lV/ TETRAPOLAR 4X6 mm2
+CONDUCTOR DE COURE UNE RV—HR 0.6—1hV/ TETRAPOLAR 4X16 mm2
+
+NOTA: CADA CIRCUIT D'ENLLUMENAT ANIRÀ PER UN TUBULAR INDEPENDENT.
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 80. 08021 BARCELONA T. 8022277 55
+
+AUTOR DEL PROJECTE: ..
+
+CAMOS Gal GENT EERRER
+
+Mgemers
+D'rciegiia Bea
+
+PROMOTOR:
+
+Valles Business Part SL
+
+PROJECTE:
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+PARETS DEL VALLES (BARCELONA)
+
+TÍTOL DEL PLÀNOL:
+
+ZONA 4
+
+SERVEIS PLANTA (EL03)
+
+sine
+
+UEZi 'ZECSMRI.dug
+
+DINA1-1/400
+
+JULIOL 2015
+
+<!-- pàgina 17 -->
+
+PAVIMENTS
+
+PAVIMENT PEATONAL 01
+PAN
+
+qe.
+
+ZONA 4
+
+qo.
+
+JARDINERIA
+
+MOBILIARI URBA
+
+BANC - Mod. NeoRomàntico Clàsico de SANTA 8: COLE
+
+OT 20x20x4cm
+
+PAVIMENT PEATONAL 01
+PANOT 20x20x8cm
+
+PAVIMENT PEATONAL 02
+Breinco LLosa Vulcano Gris 60x40cm a trencajuntes.
+
+PAVIMENT PEATONAL 03... .
+Breinco Gran Llosa Vulcano Gris 120x80cm a trencajuntes.
+
+PAVIMENT PEATONAL 04
+Formigó vist
+
+PAVIMENT CARRIL BICICLETA
+Microaglomerat asfàltic color vermell.
+
+EL03
+EV1 - PARTERRE AMB ARBUSTOS BAIXA DENSITAT
+Parterres amb Geotextil i barreja de triturat d'esporga i escorça.
+Arbustos en grups de 4-6 unita o PAPERERA
+j PAVIMENT AREA DE JOCS INFANTILS
+- : Pav. drenant cautxú in situ color
+EE) H Dar ACOND. ZONA VERDA EXISTENT HH APARCA BICICLETES
+EL02 È j Desembre, i CAMI PARC COMPATIBLE VEHICLES SERVEIS
+8: ——— i - Neteja i acondiconament arbres existents Microaglomerat asfàltic color albero sobre base de formigó de 13 cm
+5 i — FONT D'AIGUA POTABLE - Mod. Atlàntida de SANTA 8 COLE amb marc metàl:lic de confinament i cuneta de formigó
+- i EV3 - TALUS AJARDINAT
+J mb BARANA METAL-LICA Alçada - 90
+S 4 - Sembra gespa annnmmasans : ada — 90cm
+hi EL05 i gesp S ADEQUACIÓ CAMI PARC PEATONAL
+i EV4- PARTERRES AMB ARBUSTOS ALTA DENSITAT Sauló compactat sense marc metàl.lic lateral de confinament.
+i Base de geotextil i barreja d : mm TANCA AREA DE JOCS INFANTILS
+i Arbustos en grups compactes per facilitar manteniment
+(aprox. 304 del total) PAVIMENT APARCAMENT
+da ea qurrererraa o PASSAMÀ D'ACER INOX ANCORADA A MUR DE FORMIGÓ
+RP, - CONDICIONAMENT Il MANTENIMENT PARC
+Neteja solaposc, arbres mal alts, Sspecies invasores.
+onservació de la massa vegetal autòctona.
+Trasllat d'alguns lledoners 9 e PILONA ABATIBLE
+VORADA GRANET 20x25cm
+ARBRE EXISTENT A CONSERVAR duueee o PROTECCIÓ DE FUSTA TRACTADA Alçada — 100cm XAPA D'ACER GALVANITZAT es10mm ENRASADA EN PAVIMENT
+XADA D'ACED CALMVANITZAT o—10mm
+PROMOTOR: PROJECTE: TÍTOL DEL PLÀNOL:
+ZONA 4
+PAVIMENTACIÓ, JARDINERIA I MOBILIARI URBÀ. PLANTA (EL03 aura l'amecat
+UEZ11 Z6PVI RT dvg
+
+TEC ENGINEERING S.A.
+
+Av Diagonal 622, 80. 08021 BARCELONA T. 8022277 55
+
+AUTOR DEL PROJECTE: et
+
+CAALOS: Sehetreuen
+hpemérs de Cami
+
+Valles Business Part SL
+
+PROJECTE D'URBANITZACIÓ DEL SECTOR CENTRAL-SUBSECTOR NORD-PA01
+PARETS DEL VALLES (BARCELONA)
+
+sjoiNje
+
