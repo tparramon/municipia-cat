@@ -1,0 +1,668 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--empleats-publics--plantilla-empleats-publics--0a20e2"
+tipus: "pagina-web"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/empleats-publics/plantilla-empleats-publics"
+municipi: "08230"
+titol: "07.3 Anunci publicat al DOGC aprovacio modificacio 2-2025 plantilla i cataleg 2025"
+url: "https://www.premiadedalt.cat/ajuntament/empleats-publics/modificacions-de-plantilla-i-cataleg/modificacio-2-2025/07-3-anunci-publicat-al-dogc-aprovacio-modificacio-2-2025-plantilla-i-cataleg-2025.pdf"
+data: "2025"
+pdf: "https://www.premiadedalt.cat/ajuntament/empleats-publics/modificacions-de-plantilla-i-cataleg/modificacio-2-2025/07-3-anunci-publicat-al-dogc-aprovacio-modificacio-2-2025-plantilla-i-cataleg-2025.pdf"
+pagines: 11
+paraules: 3860
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+1/1 Diari Oficial de la Generalitat de Catalunya Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+ADMINISTRACIÓ LOCAL
+
+AJUNTAMENTS
+
+AJUNTAMENT DE PREMIÀ DE DALT
+
+Anunci sobre aprovació definitiva de la modificació núm. 2-2025 de la plantilla de personal juntament amb la modificació 2-2025 del
+catàleg retributiu de llocs de treball de la corporació per a l'exercici 2025
+
+El Ple de l'Ajuntament de Premià de Dalt, en sessió ordinària celebrada el dia 21 de juliol de 2025, va aprovar inicialment la modificació núm.
+2-2025 de la Plantilla de personal juntament amb la modificació 2-2025 del Catàleg retributiu de llocs de treball de la Corporació per a
+l'exercici 2025. Dins del termini d'exposició al públic dels acords publicats en el Butlletí Oficial de la Província de Barcelona, de data 6 d'agost
+
+de 2025 (CVE 202510136623) no s'han presentat al-legacions, pel que l'aprovació provisional ha esdevingut definitiva en data 29 d'agost de
+2025.
+
+En compliment del que estableix l'article 283 del Decret legislatiu 2/2003, de 28 d'abril pel qual s'aprova el Text refós de la llei municipal i de
+
+règim local de Catalunya, es transcriu íntegrament el contingut de la plantilla de personal i del catàleg de llocs de treball de la Corporació per
+a l'exercici 2025:
+
+PLANTILLA DE L'AJUNTAMENT DE PREMIÀ DE DALT 2025
+FUNCIONARIS DE CARRERA
+Situació
+Estructura Professional / Denominació Grup Titulació Places Ocupades Vacants
+1. COSSOS D'HABILITACIÓ NACIONAL
+SECRETARIA GENERAL A1 1 1 0
+INTERVENTOR DE FONS Al 1 0 1
+TRESORER/A A1 1 0 1
+2. ESCALA D'ADMINISTRACIÓ GENERAL
+Sot Escala Tècnica
+Tècnics Superiors
+TAG SECRETARIA Al 1 0 1
+Sot Escala Administrativa
+ADMINISTRATIUS/VEST C1 14 2 12
+X9 places amortitzaran en el mateix nombre de places d'auxiliar administratiu/va
+
+ISSN 1988-298X https:/Avvv.gencat.cat/doge DL B 38014-2007
+
+<!-- pàgina 2 -->
+
+2/1
+
+Diari Oficial de la Generalitat de Catalunya
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+Sot Escala Auxiliar
+
+AUXILIARS ADMINISTRATIUS/VESY
+
+c2
+
+XAquestes places quedaran amortitzades en el moment que quedin proveides definitivament dues places d'administratiu/va funcionari/a de carrera
+
+3. ESCALA D'ADMINISTRACIÓ ESPECIAL
+
+3.1 Sot Escala Tècnica
+
+Tècnics Superiors
+
+ARQUITECTE/A Al 1 1
+TAE SECRETARIA Al 1 0
+TAE INTERVENCIÓ Al 1 0
+TAE URBANISME Al 1 0
+ENGINYER/A Al 1 0
+TÈCNIC/A DE COMUNICACIÓ Al 1 0)
+Tècnics Grau Mig
+ARQUITECTE/A TÈCNIC A2 3 0
+ENGINYER TÈCNIC A2 0 1
+TECNIC/A DE CULTURA I FESTES A2 1 8)
+TECNIC/A INFORMATIC A2 1 0
+TÈCNIC/A SERVEIS ECONÒMICS A2 0 1
+TÈCNIC/A RECURSOS HUMANS Y A2 0 1
+TÈCNIC/A ESPORTS A2 0 1
+XEn el moment de la seva provisió definitiva, s'amortitzarà la plaça de tècnic/a recursos humans de personal laboral
+Tècnics Auxiliars
+TÈCNIC/A AUX. GESTIÓ I COORDINACIÓ C1 1 0
+TÈCNIC/A AUXILIAR OAC c1 1 0
+3.2 Sot Escala de Serveis Especials
+Policia Local i els seus auxiliars
+SERGENT c1 0 1
+CAPORALSTY C1 2 2
+
+ISSN 1988-298X
+
+https:/viyv.gencat.cat/dogc
+
+DL B 38014-2007
+
+<!-- pàgina 3 -->
+
+3/1
+
+
+Núm. 9504 - 22.9.2025
+rar rerrrryvarrrynrarrvrrrrrrrororaroraroíereororororeororoúorrorrrrrrtreírrtrrrrírírríríríítrírrrírrrrrrírrsrrroroúprúfpúúfgggrggvgaggagggagaggaggrgagggggmmmrpe99
+
+CVE-DOGC-A-25258012-2025
+
+AGENTSY
+
+C1
+
+14
+
+10
+
+Les places d'agent i caporal cobertes amb categoria C2 amb anterioritat a la modificació de la Llei 16/1991, de 10 de juliol, de les policies locals,
+
+operada per la Llei 3/2023, de 16 de març, que va entrar en vigor el 18 de març de 2023, no són objecte de requalificació automàtica.
+
+Places de Comeses Especials
+
+TÈCNIC/A AUXILIAR INFORMÀTICA C1 1 1 0
+
+Personal d'Oficis
+
+PEONS AP 1 1 0
+
+TOTAL 59 33 26
+SUBTOTAL 59 Places
+PERSONAL EVENTUAL
+Denominació PLACES
+ASSESSOR D'ALCALDIA 1 1
+ASSESSOR D'ALCALDIA 2 1
+TOTAL 2
+SUBTOTAL 2 Places
+PERSONAL LABORAL
+Situació
+
+Denominació Grup Titulació Places Ocupades Vacants
+1. DEDICACIÓ COMPLETA
+ARXIVER/A A1 1 0 1
+TÈCNIC/A SUPERIOR D'OCUPACIÓ Al 1 1 0
+TÈCNIC/A INSERCIÓ LABORAL A2 1 1 0
+TREBALLADORS/ES SOCIALS A2 3 3 0
+EDUCADOR/A SOCIAL A2 2 1 1
+MESTRES EDUCACIÓ INFANTIL A2 6 6 0
+TÈCNIC/A CULTURA A2 1 1 0
+TÈCNIC/A MIG RR.HHY A2 1 0 1
+TÈCNIC/A MIG JOVENTUT A2 1 1 0
+
+
+https:/viyv.gencat.cat/dogc
+
+<!-- pàgina 4 -->
+
+4/1
+
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+TÈCNIC MEDI AMBIENT A2 1 1 0
+PROFESSORS/RES MÚSICA A2 3 3 0
+DELINEANT C1 1 1 0
+EDUCADORS/RES INFANTILS C1 9 8 1
+ADMINISTRATIUS/VES C1 5 5 0
+TÈCNIC/A AUXILIAR INTERVENCIÓ C1 1 1 0
+TÈCNICS/QUES AUXILIARS BIBLIOTECA C1 3 2 1
+TÈCNICA AUXILIAR INFORMÀTICA C1 1 1 0
+TÈCNIC/A AUXILIAR INFÀNCIA I JOVENTUTX C1 1 0 1
+AUXILIARS ADMINISTRATIUS/VESY C2 7 7 0
+AUXILIAR LUDOTECAY C2 1 1 0
+DINAMITZADOR/A C2 1 0 1
+OFICIALS 12 AP 6 5 1
+PEONS AP 5 5 0
+PEONS DE SERVEI AP 3 2 1
+CONSERGES EDIFICIS MUNICIPALS AP 3 3 0
+TREBALLADOR/A FAMILIAR AP 1 1 0
+AGENT CÍVIC C2 1 0 1
+
+SUBTOTAL 70 60 10
+
+Les places de tècnic/a mig RRHH, auxiliars administratius/ves i auxiliar de ludoteca quedaran amortitzades en el moment que es proveeixin
+definitivament la plaça de tècnic/a RRHH funcionari/a de carrera, administratius/ves funcionari/a de carrera i la de tècnic/a auxiliar infància i joventut,
+
+respectivament.
+
+xLes dues places de peons de manteniment i neteja esports quedaran amortitzades en el moment que finalitzi la tramitació del seu expedient
+
+d'extinció.
+
+2. DEDICACIÓ PARCIAL
+
+DIRECTOR/A TÈCNIC/A SUPERIOR MUSEU Al 1 0 1
+PROFESSORS/RES MÚSICA A2 2 2 0
+PROFESSOR/A DE DANSA A2 1 0 1
+MESTRE/A D'ADULTS A2 1 1 0
+DIRECTOR/A RADIO C1 1 1 0
+AJUDANTS DE CUINA AP 2 2 0
+SUBTOTAL 8 6 2
+
+SUBTOTAL 78 Places
+
+TOTAL PLANTILLA 139 PLACES
+
+
+https:/viyv.gencat.cat/dogc
+
+<!-- pàgina 5 -->
+
+5/11
+
+ ————É
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+CATÀLEG CATÀLEG DE LLOCS DE TREBALL
+2025
+EXERCICI:
+2025
+ORGANIGRAMA:
+1
+Codi Denominació del Lloc Nivell Retrib. i C. Destí i C. Esp. — Altres (TP FP Adscripció Nivell i Formació i Observacions
+C.D C. Estudio ( Específica
+ADM GR Cos
+1 1 TÈCNIC/A AUX 16 11.884,58/ 5.890,36 116.481,77 S c1
+AMBIT GESTIO I
+COORD
+2 3 (EDUCADOR/A 00 15.517,40 12.180,87 S A2
+SOCIAL
+3 4 lTREBALLADOR/A 00 15.517,40 16.822,70 S A2
+SOCIAL
+4 5 TREBALLADOR/A 00 15.517,40 16.822,70 S A2
+SOCIAL
+5 6 i TREBALLADOR/A 00 15.517,40 16.822,70 S A2
+SOCIAL
+6 7 lTREBALLADOR/A 00 9.232,16 14.964,76 S AP
+FAMILIAR
+7 9 (ADMINISTRATIU/VAI 00 11.884,58 18.549,81 S C1
+GENERAL
+8 12 l(ADMINISTRATIU/VAI 16 (11.884,58/ 5.890,36 (12.659,76 Ss C1
+ADM. GENERAL
+9 13 (ADMINISTRATIU/VA — 00 11.884,58 18.080,76 S c1
+10 16 ADMINISTRATIU/VAI 00 11.884,58 18.549,81 S Cc1
+ADM. GRAL
+11 18 (ADMINISTRATIU/VA — 00 11.884,58 18.080,76 S c1
+12 19 TÈCNIC/A AUX 00 11.884,58 14.731,68 S c1
+BIBLIOTECA
+13 20 (TÈCNIC/A AUX 00 111.884,58 14.731,68 Ss C1
+BIBLIOTECA
+14 21 DIRECTOR/A RÀDIO 00 11.091,88 11.848,90 S c1 Jornada
+parcial
+93,3390
+15 22 (TÈCNIC/A DE 00 115.517,40 15.619,78 S A2
+CULTURA
+16 23 (CONSERGE 00 /9.232,16 11.548,55 S AP
+EDIFICIS MPALS
+17 24 (AUXILIARS 00 10.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIUS prom.interna
+administratiu
+func.carrera
+18 27 lAUXILIARS 00 (10.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIUS prom.interna
+administratiu
+func.carrera
+19 28 l AUXILIARS 00 110.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIUS prom.interna
+administratiu
+func.carrera
+20 29 l AUXILIARS 00 110.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIUS prom.interna
+
+
+https:/Avvvv.gencat.cat/dogc
+
+<!-- pàgina 6 -->
+
+6/11 Diari Oficial de la Generalitat de Catalunya Núm. 9504 - 22.9.2025
+ ————É
+
+CVE-DOGC-A-25258012-2025
+
+administratiu
+func.carrera
+
+21 30 (AUXILIARS 00 /10.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIUS prom.interna
+administratiu
+func.carrera
+
+22 31 DIRECTOR/A 00 12.604,87 14.744,55 S Al Jornada
+TÈCNIC SUPERIOR parcial
+MUSEU 71,4390
+23 32 (ARXIVER/A 00 117.646,46 15.189,87 S Ai
+24 34 (PROFESSOR/A 00 5.209,19 4.949,82 S A2 Jornada
+MUSICA parcial
+33,579
+25 35 (PROFESSOR/A 00 / 9.554,06 8.757,67 S A2 Jornada
+MUSICA parcial
+61,5790
+26 36 (PROFESSOR/A 00 115.517,40 14.279,85 S A2
+MUSICA
+27 37 lPROFESSOR/A 00 115.517,40 14.279,85 S A2
+MUSICA
+28 38 (PROFESSOR/A 00 15.517,40 14.279,85 S A2 Jornada
+MUSICA parcial
+79,5790
+(PASSA A
+10090)
+29 41 PROFESSOR/A 00 113.630,48 12.543,18 S A2 Jornada
+DANSA parcial
+87,8490
+30 43 (MESTRA D'ADULTS 00 7.654,73 8.735,37 S A2 Jornada
+parcial
+49,3390
+31 44 (CONSERGE 00 / 9.232,16 11.548,55 S AP
+EDIFICIS MPALS.
+32 45 (MESTRES , 00 15.517,40 14.551,78 S A2
+D'EDUCACIÓ
+INFANTIL
+33 46 (MESTRES , 00 115.517,40 14.551,78 S A2
+D'EDUCACIÓ
+INFANTIL
+34 47 (MESTRES , 00 115.517,40 14.551,78 S A2
+D'EDUCACIÓ
+INFANTIL
+35 48 IMESTRES , 00 15.517,40 14.551,78 S A2
+D'EDUCACIÓ
+INFANTIL
+36 49 (MESTRES , 00 115.517,40 14.551,78 Ss A2
+D'EDUCACIÓ
+INFANTIL
+37 50 (MESTRES , 00 /115.517,40 14.551,78 S A2
+D'EDUCACIÓ
+INFANTIL
+38 51 AJUDANT DE 00 7.385,73 8.098,94 S AP Jornada
+CUINA parcial 8090
+39 52 (AJUDANT DE 00 i 7.385,73 8.098,94 S AP Jornada
+CUINA parcial 8090
+40 53 (EDUCADOR/A 00 11.884,58 13.864,50 S C1
+INFANTIL
+41 54 (EDUCADOR/A 00 111.884,58 13.864,50 S C1
+INFANTIL
+
+ISSN 1988-298X https:/Avvvv.gencat.cat/dogc DL B 38014-2007
+
+<!-- pàgina 7 -->
+
+7/1
+
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+42 55 (EDUCADOR/A 00 111.884,58 13.864,50 S C1
+INFANTIL
+43 56 (EDUCADOR/A 00 111.884,58 13.864,50 S C1
+INFANTIL
+44 57 (EDUCADOR/A 00 11.884,58 13.864,50 S C1
+INFANTIL
+45 58 (EDUCADOR/A 00 111.884,58 13.864,50 S C1
+INFANTIL
+46 59 (EDUCADOR/A 00 /111.884,58 13.864,50 S C1
+INFANTIL
+47 60 (EDUCADOR/A 00 111.884,58 13.864,50 S Ci
+INFANTIL
+48 62 lAMORTITZAT 00
+49 63 (AMORTITZAT 00
+50 64 (AMORTITZAT 00 Ss
+51 65 (INTERVENTOR/A 30 /117.646,46116.306,36/141.261,55 S Al
+52 66 (TÈCNIC/A 16 11.884,58 5.890,36 16.481,77 S C1
+AUXILIAR
+INFORMÀTIC
+53 67 (TÈCNIC/A 00 111.884,58 17.656,71 S C1
+AUXILIAR
+INFORMÀTIC
+55 70 (AUXILIAR 00 10.073,72 15.030,73 S C2 Amortitzarà
+LUDOTECA prom.interna
+tècnic
+aux.infància i
+joventut
+56 73 (AUXILIAR 00 (10.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIU/VA prom.interna
+administratiu
+func.carrera
+57 74 l ARQUITECTE 22 117.646,461i 8.581,86 129.116,17 S Al
+58 76 ( ARQUITECTE 20 15.517,40 7.401,24 110.054,56 S A2
+TÈCNIC
+59 78 il PERSONAL 08 9.232,16 i 3.244,36 110.251,23 1.615,90/ S AP
+D'OFICIS
+60 80 (PEÓ LB 00 9.232,16 13.631,49 NS AP
+61 81 (PEÓ LB 00 9.232,16 11.465,27 1.615,90/ S AP
+62 83 (PEÓ LB 00 9.232,16 11.465,27 1.615,90/ S AP
+63 84 (PEÓ DE SERVEIS 00 / 9.232,16 11.061,68 S AP
+64 85 (PEÓ DE SERVEIS 00 / 9.232,16 10.856,46 1.615,90/ S AP
+65 87 (PEÓ DE SERVEIS 00 9.232,16 11.176,76 1.615,90/ S AP
+66 89 (PEÓ DE SERVEIS 00 —9.232,16 10.856,46 1.615,90/ S AP
+67 90 (PEÓ DE SERVEIS 00 9.232,16 12.526,82 1.615,90I S AP
+68 91 (OFICIALS 1a 00 9.232,16 16.981,37 1.831,94/ S AP
+69 93 (OFICIALS 1a 00 9.232,16 16.981,37 1.831,94/ S AP
+70 94 OFICIALS 1a 00 9.232,16 16.981,37 NS AP
+mn 95 lOFICIALS 1a 00 9.232,16 16.650,06 1.831,94/ S AP
+
+
+https:/viyv.gencat.cat/dogc
+
+<!-- pàgina 8 -->
+
+8/11 Diari Oficial de la Generalitat de Catalunya Núm. 9504 - 22.9.2025
+ ————É
+
+CVE-DOGC-A-25258012-2025
+
+72 96 i CONSERGE 00 9.232,16 11.548,56 S AP
+EDIFICIS MPALS.
+73 98 (TÈCNIC DE MEDI 00 15.517,40 24.670,22 S A2
+AMBIENT
+74 99 il ENGINYER 22 117.646,46i 8.581,86 i20.051,01 S Ai
+75 101 SERGENT 19 11.884,58/ 7.023,66 /24.603,34 S c1 Jornada
+flexible i
+disponibilitat.
+Promoció
+interna
+76 102 CAPORAL 17 —11.884,58 6.267,52 19.106,68/1.832,15 S C1
+77 103 CAPORAL 17 11.884,581/ 6.267,52 119.106,68 /1.832,15/ S c1
+78 104 ( CAPORAL 17 —11.884,58 6.267,52 19.106,68/1.832,15 S C1
+79 105 (CAPORAL 17 11.884,58/6.267,52 119.106,68 1.832,15/ S c1
+80 106 AGENT 15 11.884,58/ 5.511,80 116.576,39 S Ci
+81 107 AGENT 15 11.884,58 5.511,80 16.576,39 S c1
+82 108 (AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+83 109 AGENT 15 11.884,58 5.511,80 116.576,39 S C1
+84 110 AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+85 111 AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+86 112 /AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+87 113 AGENT 15 11.884,581/ 5.511,80 116.576,39 S C1
+88 114 l(AGENT 15 11.884,58 5.511,80 16.576,39 S Ci
+89 115 AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+90 116 (AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+91 117 AGENT 15 11.884,581/ 5.511,80 116.576,39 S C1
+92 118 AGENT 15 11.884,58 5.511,80 16.576,39 S C1
+93 119 AGENT 15 11.884,58 5.511,80 16.576,39 5 C1
+94 121 (TÈCNIC/A , 00 115.517,40 14.439,94 S A2
+D'INSERCIÓ
+LABORAL
+95 123 AUXILIAR 00 10.073,72 15.031,81 S C2 Amortitzarà
+ADMINISTRATIU/VA prom.interna
+administratiu
+func.carrera
+96 124 TAE SECRETARIA 22 17.646,46 8.581,86 21.822,13 S A1
+97 125 SECRETARI/A 30 110.587,881 9.783,82 126.519,29 S Al Jornada
+parcial 6090
+98 126 TRESORER/A 26 117.646,46111.752,72127.250,17 S Al LIC No
+99 128 DELINEANT 00 11.884,58 18.004,46 S c1
+100 142 (CAP GABINET, 24 117.646,461i 9.811,76 i23.037,38 S ILD Al Provisió per
+PROTOCOL I lliure
+PREMSA designació
+101 158 ( TÈCNIC/A AUX. 00 111.884,58 22.371,83 S C1
+INTERVENCIÓ
+102 167 (TÈCNIC/A DE 22 17.646,461 8.581,86 / 8.434,00 S Al
+COMUNICACIÓ
+
+ISSN 1988-298X https:/Avvvv.gencat.cat/dogc DL B 38014-2007
+
+<!-- pàgina 9 -->
+
+9/11
+
+ ————É
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+103 169 ADMINISTRATIU/VA — 00 11.884,58 18.086,82 c1
+104 177 ASSESSOR/A 00 11.541,28 13.652,75 C1
+D'ALCALDIA 1
+105 178 ASSESSOR/A 00 11.541,28 13.652,75 C1
+D'ALCALDIA 2
+106 183 TÈCNIC/A MIG 00 15.517,40 22.379,44 A2 A amortitzar
+RRHH quan s'ocupi
+funcionari
+carrera
+107 189/ TAE INTERVENCIÓ 22 117.646,46 8.581,86 127.621,93 Al
+108 191 OFICIAL 18 00 /9.232,16 16.981,37 1.831,95 AP
+109 192 EDUCADOR/A 00 15.517,40 12.180,87 A2
+SOCIAL
+110 193 ARQUITECTE 20 15.517,401 7.401,24 116.701,90 A2
+TECNIC
+111 194 AUXILIAR 12 10.073,721 4.378,08 110.653,90 C2 Amortitzarà
+ADMINISTRATIU/VA prom.interna
+administratiu
+func.carrera
+112 196 (EDUCADOR 00 11.884,58 13.864,64 C1
+INFANTIL
+113 197 TAE URBANISME 22 17.646,461 8.581,86 34.822,92 Al
+115 199 CAP SSTT I 24 17.646,46 9.811,7/6 42.297,66 LD Al Provisió per
+COORDINADOR concurs mèrits
+PLANS ESTRATÈGIC
+117 207 l COORDINADOR/A 00 15.517,40 22.790,95 LD A2 Provisió per
+SS.SS lliure
+designació
+118 208 l COORDINADOR/A 00 15.517,40 27.268,13 LD A2 Provisió per
+ENSENYAMENT lliure
+designació
+119 209 (DIRECTOR/A E. 00 15.517,40 17.776,46 LD A2 Provisió per
+BRESSOL lliure
+designació
+120 210/ TÈCNIC SUPERIOR 00 17.646,46 23.214,70 Al
+D'OCUPACIÓ
+121 211 TÈCNIC/A MIG 00 15.517,40 18.019,52 A2
+JOVENTUT
+122 213 TÈCNIC/A 16 /11.884,58 5.890,36 16.481,30 C1
+AUXILIAR OAC
+123 214 (AUXILIAR 12 (10.073,72 4.378,08 10.653,90 C2 Amortitzarà
+ADMINISTRATIU/VA prom.interna
+administratiu
+func.carrera
+124 215 ADMINISTRATIU/VA/' 16 11.884,58 5.890,36 (11.885,31 c1
+ADM. GENERAL
+125 216 ADMINISTRATIU/VA — 16 11.884,581/ 5.890,36 111.885,31 C1
+ADM. GENERAL
+126 217 ARQUITECTE 20 15.517,401 7.401,24 10.054,56 A2
+TÈCNIC
+127 218 ENCARREGAT/DA 00 9.232,16 19.768,97 /1.831,95 LD AP Provisió per
+BRIGADA lliure
+designació
+128 219/ SUPERVISOR/A 00 / 9.232,16 23.831,25 1.831,95 LD AP Provisió per
+MANTENIMENT I lliure
+COMPRES designació
+
+
+https:/viyv.gencat.cat/dogc
+
+<!-- pàgina 10 -->
+
+10/11
+
+ ————É
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+129 220 RESPONSABLE 00 11.884,58 20.589,18 LD c1 Provisió per
+ADMINISTRATIU/VA lliure
+designació
+130 221 l COORDINADOR/A 00 11.884,58 15.224,00 LD c1 Provisió per
+E.B. SANTA ANNA lliure
+designació
+131 222 COORDINADORA 00 15.517,40 15.911,41 LD A2 Provisió per
+E.B. CRISTOFOL lliure
+FERRER designació
+132 223 DIRECTOR/A E. 00 15.517,40 14.268,49 /3.554,76 LD A2 Provisió per
+MUSICA lliure
+designació
+133 2241 CAP D'ESTUDIS 00 5.209,19 4.793,84 1.012,08 LD A2 Jornada
+parcial
+33,579
+Provisió per
+lliure designació
+134 225 COORDINADOR/A 00 9.554,06 8.792,16 i 505,92 LD A2 Jornada
+PEDAGOGICA parcial 61,57
+Provisió per
+lliure designació
+135 226 DIRECTOR/A 00 13.630,48 12.543,47 505,92 LD A2 Jornada
+DANSA parcial
+87,849h
+Provisió LD
+136 228 ADMINISTRATIU/VA)' 16 11.884,581 5.890,36 11.885,31 C1
+ADM. GENERAL
+137 2321TAG SECRETARIA 22 17.646,461i 8.581,86 121.821,62 Al
+138 233 (CAP SERVEIS A LES —24 17.646,46 9.811,76 42.297,66 Al Provisió
+PERSONES I RRHH concurs mèrits
+obert a altres
+AAPP
+139 234 DIRECTOR/A 00 15.517,40 22.657,08 LD A2 Provisió per
+BIBLIOTECA lliure
+designació
+140 236 (ADMINISTRATIU/VA — 16 11.884,581/ 5.890,36 112.659,75 C1
+GENERAL
+142 240 TÈCNIC CULTURA I 20 15.517,401 7.401,24 112.217,70 A2
+FESTES
+145 242 (CAP SERVEIS 24 (17.646,46 9.811,/6 31.834,56 LD Al Provisió per
+ECONOMICS lliure
+designació
+144 243 DINAMITZADOR/A 00 /(10.073,72 14.736,01 2
+141 244 TÈCNIC. 20 115.517,40/ 7.401,24 (16.906,57 A2
+INFORMÀTICA
+146 245 lOFICIAL 1a 00 9.232,16 16.981,38 AP
+147 256 TÈCNIC/A SERVEIS 20 15.517,401 7.401,24 110.054,56 A2
+ECONÒMICS
+148 266 lAGENT CÍVIC 00 110.073,72 15.127,84 c2
+149 267 lARQUITECTE/A 22 17.646,46 8.581,86 /23.296,83 Al Jornada
+completa
+150 268 TÈCNIC/A RRHH 20 15.517,40 /7.401,24 14.977,65 A2
+
+
+https:/viyv.gencat.cat/dogc
+
+<!-- pàgina 11 -->
+
+11/11
+
+
+Núm. 9504 - 22.9.2025
+
+CVE-DOGC-A-25258012-2025
+
+151 2691 28 ACTIVITAT 15 (11.884,58 5.511,80 i16.576,39 C1
+AGENT POLICIA
+LOCAL
+152 270 TÈCNIC/A ESPORTS l. 20 115.517,401 7.401,24 (12.217,69 A2
+153 271 (TÈCNIC/A 0 11.884,58 15.165,44 C1 Promoció
+AUXILIAR interna
+INFANCIA I
+JOVENTUT
+154 272lADMINISTRATIU/VA 16 11.884,58 5.890,36 12.659,75 C1 Promoció
+GENERAL interna
+155 273lADMINISTRATIU/VA 16 11.884,58 5.890,36 12.659,75 c1 Promoció
+GENERAL interna
+156 274l ADMINISTRATIU/VA 16 11.884,58 5.890,36 12.659,75 C1 Promoció
+GENERAL interna
+157 275IlADMINISTRATIU/VA 16 11.884,58/ 5.890,36 12.659,75 C1 Promoció
+GENERAL interna
+158 276IlADMINISTRATIU/VA 16 11.884,58/ 5.890,36 12.659,75 C1 Promoció
+GENERAL interna
+159 277l ADMINISTRATIU/VA 16 11.884,58 5.890,36 12.659,75 ci Promoció
+GENERAL interna
+160 278lADMINISTRATIU/VA 16 11.884,58 5.890,36 12.659,/5 C1 Promoció
+GENERAL interna
+161 279IlADMINISTRATIU/VA 16 11.884,58 5.890,36 12.659,/5 cC1 Promoció
+GENERAL interna
+162 280 ADMINISTRATIU/VA —16 111.884,581 5.890,36 112.659,75 C1 Promoció
+GENERAL interna
+163 281 (ENGINYER/A 20 15.517,40 7.401,24 i18.146,52 A2
+TÈCNIC/A
+
+Premià de Dalt, 10 de setembre de 2025
+
+Josep Triadó Bergés
+
+Alcalde
+
+(25.258.012)
+
+
+https:/Avvvv.gencat.cat/dogc
+

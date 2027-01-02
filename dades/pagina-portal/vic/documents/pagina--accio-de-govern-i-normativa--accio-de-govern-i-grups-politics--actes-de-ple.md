@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08298"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-18"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 2191
@@ -22,8 +22,8 @@ Podeu consultar també:
 | DATA_ACORD | TIPUS | ENLLAÇ_ACTA | CODI_ACTA |
 | --- | --- | --- | --- |
 | 2026-11-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/7f342b92-1a56-45bb-b456-715b08829b6f/20261103_Notificaci%f3_Notificaci%f3_Notificaci%f3%20-%20A09024763%20(1).pdf) | 7f342b92-1a56-45bb-b456-715b08829b6f |
-| 2026-11-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/64e87d0c-9bc9-462d-b7c3-38693d252695/PLE_021126.pdf) | 64e87d0c-9bc9-462d-b7c3-38693d252695 |
 | 2026-11-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/5f52858c-ae40-4c75-8976-8d799eb29378/20261103_Certificat_Certificat%20d%27acords_Certificat%20d%27acord%20del%20Ple.pdf) | 5f52858c-ae40-4c75-8976-8d799eb29378 |
+| 2026-11-02T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/64e87d0c-9bc9-462d-b7c3-38693d252695/PLE_021126.pdf) | 64e87d0c-9bc9-462d-b7c3-38693d252695 |
 | 2026-10-05T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/6f1da336-fb5d-4881-b442-71f830dc6ef8/PLE_051026.pdf) | 6f1da336-fb5d-4881-b442-71f830dc6ef8 |
 | 2026-09-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/4215b0ea-351f-4e6a-9584-fa3c9d88f7f8/PLE_140926.pdf) | 4215b0ea-351f-4e6a-9584-fa3c9d88f7f8 |
 | 2026-07-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/829810007/2026/14d1e35a-5f02-49cf-a006-d9a610172abd/Ple_270726%20(Ple%20d%27agost).pdf) | 14d1e35a-5f02-49cf-a006-d9a610172abd |

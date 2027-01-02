@@ -1,0 +1,83 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--6b5c6d"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "11. Ple Ordinari 26-10-2026 · Ordre del Dia"
+url: "https://seu.lloret.cat/documentPublic/download/7555"
+data: "2026-10-26"
+pdf: "https://seu.lloret.cat/documentPublic/download/7555"
+pagines: 2
+paraules: 509
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN SERVEIS CENTRALS SIGNATURES 1.- ADRIÀ LAMELAS MARTÍNEZ (TCAT) (Alcalde), 21/10/2026 18:58 
+
+EXPEDIENT 10322026000012 
+
+DOCUMENT Informe Codi Segur de Verificació: b3418304-a193-4cd5-9220-cf1adf84beb2 Origen: Administració Identificador document original: ES_L01170950_2026_15756277 Data d'impressió: 21/10/2026 19:00:36 Pàgina 1 de 2 
+
+
+11/2026 - EXP. 10322026000012 
+
+## CONVOCATÒRIA DEL PLE DE LA CORPORACIÓ 
+
+Per la present us convoco a la sessió  del Ple de l’Ajuntament que es celebrarà el proper **26 d’octubre de 2026** , **a les 18:00 hores** de forma **presencial** . En cas que no poguéssiu assistir cal que, per escrit, manifesteu els motius que us ho impedeixin. 
+
+En compliment dels preceptes legals vigents, us informo que els assumptes a tractar a la sessió abans indicada, són els que figuren al següent: 
+
+# ORDRE DEL DIA 
+
+## **PART RESOLUTIVA** 
+
+- **1.- APROVACIÓ ACTA SESSIÓ ANTERIOR (28/09/2026).-** 
+
+**2.- DESPATX ALCALDIA.-** 
+
+- **3.- DONAR COMPTE DE DIVERSOS DECRETS D'ALCALDIA i ACORDS DE LA JUNTA DE GOVERN LOCAL (exp. 30952026000010).-** 
+
+- **4.- DONAR COMPTE DELS EXPEDIENTS DE MODIFICACIÓ DE CRÈDIT 20 i 21 DE 2026 (exp. 16272026000002).-** 
+
+- **5.- DONAR COMPTE DELS EXPEDIENTS DE RECONEIXEMENT DE CRÈDIT (exp. 16292026000001).-** 
+
+- **6.- DONAR COMPTE DE L’INFORME 13/2026 DE LA SINDICATURA DE COMPTES DE CATALUNYA, RELATIU AL COMPTE GENERAL DE LES CORPORACIONS LOCALS, EXERCICI 2024 (exp. 17542026000010).-** 
+
+- **7.RATIFICACIÓ DE L’ACORD DE LA MESA GENERAL DE NEGOCIACIO I APROVACIÓ DE L’ACORD COMÚ DE CONDICONS LABORALS ENTRE EL PERSONAL FUNCIONARI I LABORAL I L’AJUNTAMENT DE LLORET DE MAR 2026-2031 (exp. 15602026000016).-**
+
+<!-- pàgina 2 -->
+
+ÒRGAN SERVEIS CENTRALS SIGNATURES 1.- ADRIÀ LAMELAS MARTÍNEZ (TCAT) (Alcalde), 21/10/2026 18:58 
+
+DOCUMENT Informe Codi Segur de Verificació: b3418304-a193-4cd5-9220-cf1adf84beb2 Origen: Administració Identificador document original: ES_L01170950_2026_15756277 Data d'impressió: 21/10/2026 19:00:36 Pàgina 2 de 2 
+
+EXPEDIENT 10322026000012 
+
+
+**8.- MODIFICACIÓ CATALEG DE LLOCS DE TREBALL 2026 (exp. 14502026000002).-** 
+
+**9.- APROVACIÓ PROVISIONAL DE LA IMPOSICIÓ DE LA TAXA DEL SERVEI DE TRACTAMENT DE RESIDUS, ORDENANÇA FISCAL N. 10 (exp. 12162026000001).-** 
+
+**10.- APROVACIO MODIFICACIO ORDENANCES FISCALS EXERCICI 2027 (exp. 12132026000003).-** 
+
+**11.APROVACIÓ DEFINITIVA DE LA MODIFICACIÓ DE L’ORDENANÇA MUNICIPAL REGULADORA DE LA CONCESSIÓ DE SUBVENCIONS PEL TRACTAMENT DE FAÇANES DELS BARRIS ANTIC, DE LES TRES CREUS I DELS PESCADORS DE LLORET DE MAR (exp. 24562026000001).-** 
+
+**12.- ENCÀRREC A MITJÀ PROPI DE L’AJUNTAMENT DE LLORET DE MAR A SUMAR, SERVEIS PÚBLICS D’ACCIO SOCIAL DE CATALUNYA MP, SL PER A LA  GESTIÓ DEL SERVEI  DE RESIDÈNCIA ASSISTIDA I DE CENTRE DE  DE LLORET DE MAR (exp. 12742026000004).-** 
+
+**13.- APROVACIÓ INICIAL DE LA MODIFICACIÓ PUNTUAL DEL PLA D’ORDENACIÓ URBANÍSTICA MUNICIPAL (POUM) DE LLORET DE MAR RELATIVA ALS ARTS. 52, 115 I 284 PER A LA REGULACIÓ DE L’ÚS URBANÍSTIC D’HELIPORT (exp. 22472026000003).-** 
+
+**14.- APROVACIÓ DEL PLA DE PREVENCIÓ D'INCENDIS FORESTALS (PPIF) (exp. 24652026000001).-** 
+
+**15.- PROPOSTES D'URGÈNCIA.-** 
+
+## **PART DE CONTROL** 
+
+**16.- DONAR COMPTE DE LES RESOLUCIONS DE L’ALCALDIA, RESOLUCIONS DE LES REGIDORIES DELEGADES, i DELS ACORDS DE LA JUNTA DE GOVERN LOCAL.-** 
+
+**17.- PRECS i PREGUNTES.-** 
+
+Document signat electrònicament.
+

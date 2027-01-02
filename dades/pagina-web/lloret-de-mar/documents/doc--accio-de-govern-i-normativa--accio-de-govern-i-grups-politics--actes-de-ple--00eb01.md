@@ -1,0 +1,80 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--00eb01"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "09. Ple Ordinari 27-09-2021 · Ordre del dia"
+url: "https://seu.lloret.cat/documentPublic/download/3692"
+data: "2021-09-27"
+pdf: "https://seu.lloret.cat/documentPublic/download/3692"
+pagines: 2
+paraules: 507
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÓRGANO REFERENCIA SERVEIS CENTRALS I DE PLANIFICACIÓ SIGNATURES 1.- JAUME DULSAT RODRIGUEZ (TCAT) (L'alcalde), 22/09/2021 19:30 
+
+DOCUMENT Convocatòria Codi Segur de Verificació: 6384322b-9cf9-4fb0-9401-7b3b585055fe Origen: Ciutadà Identificador documento original: ES_L01170950_2021_6825349 Data d'impressió: 22/09/2021 19:32:05 Pàgina 1 de 2 
+
+REFERENCIA 10322021000009 
+
+
+09/2021 - EXP. 10322021000009 
+
+## CONVOCATÒRIA DEL PLE DE LA CORPORACIÓ 
+
+Us convoco a la sessió ordinària del Ple de l’Ajuntament que es celebrarà a la **Sala d’Actes** el proper **dilluns dia 27 de setembre de 2021** , **a les 18:00 hores** de forma PRESENCIAL. En cas que no poguéssiu assistir cal que, per escrit, manifesteu els motius que us ho impedeixin. 
+
+En compliment dels preceptes legals vigents, us informo que els assumptes a tractar a la sessió abans indicada, són els que figuren al següent: 
+
+# ORDRE DEL DIA 
+
+## **PART RESOLUTIVA** 
+
+**1.- APROVACIÓ ACTA SESSIÓ ANTERIOR (28/07/2021)** 
+
+- **2.- DESPATX ALCALDIA.** 
+
+- **3.- DESPATX ASSUMPTES DE TURISME.** 
+
+**4.- DONAR COMPTE DECRETS D’ALCALDIA i ACORDS DE LA JUNTA DE GOVERN LOCAL** (exp. 30952021000001). 
+
+**5.- APROVACIÓ DEL TEXT REFÓS DE LA MODIFICACIÓ PUNTUAL DEL POUM DE LLORET DE MAR RELATIVA ALS ARTS. 48 I 49, I ART. 243 PAU 30 -BAUMAN I PLÀNOL D'ORDENACIÓ G3A, EN EXECUCIÓ DE SENTÈNCIA 365/2012 DEL TSJC** (exp. 22472019000005). 
+
+**6.- PROPOSTA RESOLUCIÓ AL.LEGACIONS I APROVACIÓ DEFINITIVA OF NUM. 31 PRESTACIÓ PATRIMONIAL DE CARÀCTER PÚBLIC NO TRIBUTARI RELATIU AL SERVEI MUNICIPAL DE TRANSPORT COL.LECTIU URBÀ** (exp. 12162021000003) 
+
+**7.- RESOLUCIÓ D’AL.LEGACIONS I APROVACIÓ DEFINITIVA DE LA MODIFICACIÓ DE L’ORDENANÇA DE CIRCULACIÓ DE VIANANTS I VEHICLES DE LLORET DE MAR** (exp. 12142020000001).
+
+<!-- pàgina 2 -->
+
+ÓRGANO REFERENCIA SERVEIS CENTRALS I DE PLANIFICACIÓ SIGNATURES 1.- JAUME DULSAT RODRIGUEZ (TCAT) (L'alcalde), 22/09/2021 19:30 
+
+DOCUMENT Convocatòria Codi Segur de Verificació: 6384322b-9cf9-4fb0-9401-7b3b585055fe Origen: Ciutadà Identificador documento original: ES_L01170950_2021_6825349 Data d'impressió: 22/09/2021 19:32:05 Pàgina 2 de 2 
+
+REFERENCIA 10322021000009 
+
+**8.- AUTORITZACIÓ DE COMPATIBILITAT A UN FUNCIONARI DE CARRERA D’AQUEST AJUNTAMENT PER A L’EXERCICI D’UNA ACTIVITAT PRIVADA** (exp. 14822021000005) 
+
+**9.- PROPOSTES D’URGÈNCIA** 
+
+## **PART DE CONTROL** 
+
+**10.- MOCIÓ PRESENTADA PER LLORET EN COMÚ, SOBRE L’EXCLUSIÓ DELS SERVEIS BANCARIS DELS COL·LECTIUS NO DIGITALITZATS I TERRITORIS POC POBLATS I LA PÈRDUA DE QUALITAT DELS SERVEIS** (exp. 10292021000042). 
+
+**11.- MOCIÓ PRESENTADA PER CIUTADANS, PER A LA CREACIÓ D’APARCAMENTS DISSUASORIS EN LLORET DE MAR** (exp. 10292021000043). 
+
+**12.- MOCIÓ PRESENTADA PER JUNTSxLLORET, ERC, LLORET EN COMÚ, PSC, FORÇA LLORET i ELS REGIDORS NO ADSCRITS, SOBRE LA SITUACIÓ DE L'AFGANISTAN** (exp. 10292021000046). 
+
+**13.-  MOCIO PRESENTADA PER PSC, A FAVOR D’OBRIR A LA CIUTADANIA LA INFORMACIÓ SOBRE EL CONTRACTE DE RECOLLIDA DE RESIDUS** (exp. 10292021000047). 
+
+**14.- MOCIÓ PRESENTADA PER CIUTADANS, PER A LA CELEBRACIÓ DE FOCS ARTIFICIALS EN LA PROPERA FESTA MAJOR D’HIVERN “SANT ROMÀ 2021”** (exp. 10292021000044). 
+
+**15.- DONAR COMPTE RESOLUCIONS DE L’ALCALDIA, RESOLUCIONS DE LES REGIDORIES DELEGADES, i DELS ACORDS DE LA JUNTA DE GOVERN LOCAL.** 
+
+**16.- PRECS i PREGUNTES.** 
+
+Document signat electrònicament.
+

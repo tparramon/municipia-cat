@@ -1,0 +1,158 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--b5b2a8"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+municipi: "08230"
+titol: "OF29 PAVELLO 2020"
+url: "https://www.premiadedalt.cat/ajuntament/normativa/fiscal/2019/of29-pavello-2020.pdf"
+data: "2020"
+pdf: "https://www.premiadedalt.cat/ajuntament/normativa/fiscal/2019/of29-pavello-2020.pdf"
+pagines: 4
+paraules: 1560
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **ORDENANÇA FISCAL NÚM. 29** 
+
+# **TAXA PER LA UTILITZACIO PRIVATIVA O APROFITAMENT ESPECIAL DE LES INSTAL.LACIONS DEL PAVELLÓ POLIESPORTIU MUNICIPAL I ZONES ESPORTIVES** 
+
+**Article 1r.  Fonament i naturalesa** 
+
+A l’empara del previst als articles 57 i 20.3 del text refós de la Llei reguladora de les Hisendes Locals aprovat pel Reial Decret Legislatiu 2/2004, de 5 de març (TRHL), de conformitat amb el que disposen els articles 15  a 19 d’aquest text legal, aquest Ajuntament estableix la taxa per la utilització de les instal.lacions del Pavelló Polisportiu Municipal que es regirà per la present Ordenança fiscal. 
+
+## **Article 2. Fet Imposable** 
+
+Constitueix el fet imposable de la taxa la utilització privativa o l’aprofitament especial que resulti de la utilització de les instal·lacions i espais esportius especificats a les tarifes contingudes a l’art. 6 d’aquesta ordenança. 
+
+## **Article 3r - Subjectes passius** 
+
+Són subjectes passius de les taxes les persones físiques o jurídiques, així com les entitats a què es refereix l’article 35.4 de la Llei General Tributària a favor de les quals s’atorguin les autoritzacions, llicències o concessions per a utilitzar les instal·lacions esportives especificades a l’article 6. 
+
+## **Article 4t - Responsables** 
+
+1. Responen solidàriament de les obligacions tributàries del subjecte passiu les persones físiques o jurídiques referides als articles 42 i 43 de la Llei General Tributària. 
+
+2. Són responsables subsidiaris els administradors de les societats i els síndics, interventors o liquidadors de fallides, concursos, societats i entitats en general, en els supòsits i amb l'abast que assenyala l'article 43 de la Llei General Tributària. 
+
+3. La responsabilitat s’exigirà en tot cas en els termes i d’acord amb el procediment previst a la Llei General Tributària. 
+
+4. Les taxes liquidades a persones físiques i jurídiques que hagin sol·licitat la concessió per a gaudir dels aprofitaments especials en exercici d’explotacions i activitats econòmiques, podran exigir-se a les persones que succeeixin al deutor en l’exercici de l’activitat econòmica. 
+
+5. Quan la utilització privativa o l’aprofitament especial porti aparellada la destrucció o deteriorament del domini públic local, el beneficiari, sense perjudici del pagament de la taxa a que hagués lloc, estarà obligat al reintegrament del cost total de les respectives despeses de reconstrucció o reparació i al dipòsit previ del seu import. 
+
+Si els danys fossin irreparables, l’Ajuntament serà indemnitzat en quantia igual al valor dels bens destruïts o 
+
+Ordenances Fiscals 2020
+
+<!-- pàgina 2 -->
+
+l’import del deteriorament dels danyats. 
+
+L’Ajuntament no podrà condonar total ni parcialment les indemnitzacions i reintegrament a què es refereix el present apartat. 
+
+## **Article 5è - Beneficis fiscals** 
+
+1. L’Estat, les Comunitats Autònoms i les Entitats locals no estaran obligats al pagament de la taxa quan sol·licitin autorització per a utilitzar les instal.lacions del Pavelló Polisportiu. 
+
+2. Les escoles públiques i entitats esportives del municipi de Premià de Dalt, no estan obligats al pagament de la taxa, en els següents casos : 
+
+   - a) Les escoles quan la utilització es produeixi dins l’horari escolar i en haver-se convingut amb l’Ajuntament. 
+
+   - b) Les entitats esportives quan la utilització es faci en els dies i hores convinguts amb l’ajuntament al programar les activitats del Pavelló. 
+
+3. No s’aplicaran bonificacions ni reduccions per a la determinació del deute. 
+
+## **Article 6. Quota tributària** 
+
+1.La quota a satisfer per aquesta taxa s’obté de l’aplicació de les tarifes contingudes als apartats següents: 
+
+- A. Pavelló poliesportiu 
+
+   - 1.- Activitats esportives (bàsquet, futbol sala, voleibol) 
+
+|Sense V|estidors<br>|Amb vestidors|
+|---|---|---|
+|1.1. Pista central<br>50,00|€/hora|60,00 €/hora|
+|1.2. 1/3 Pista<br>20,00|€/hora|30,00 €/hora|
+|1.3. Pista exterior<br>36,25<br>tats no esportives, culturals, musicals, etc.|€/hora||
+|2.1. Pista central|||
+|a) Entitats sense ànim de lucre||389,00 €/dia|
+|b) Entitats amb ànim de lucre||1.325,26   €/dia|
+|2.2. Pista exterior (sense dret a vestidors)|||
+|a) Entitats sense ànim de lucre||152,64 €/dia|
+|b) Entitats amb ànim de lucre||705,00 €/dia|
+
+
+- 2.- Activitats no esportives, culturals, musicals, etc. 
+
+- 3.- Activitats esportives escolars 
+
+|Durant el curs escolar  fins a 10 h/set|3.430,00 €/curs (setembre-juny)|
+|---|---|
+|Durant el curs escolar d’ 11 a 14 h/set|4.540,00 €/curs (setembre-juny)|
+|Per cada hora de més|300,00 €/curs (setembre-juny)|
+|ai bicipark BTT|300,00 €/any|
+
+<!-- pàgina 3 -->
+
+C. Espai voleibol 1.250,00 €/any D. Camp de futbol 2.500,00 €/any 
+
+Els sol·licitants vindran obligats a dipositar una fiança per import de 300,00 € a fi de garantir l’ús correcte de les instal·lacions i atendre els possibles desperfectes. 
+
+Aquests imports únicament inclouen el lloguer de les instal.lacions, no inclouen els serveis de la brigada d'obres per l'acondicionament de les instal.lacions a les necessitats de l'acte a cel.lebrar, dels quals se n’abonarà apart el seu cost. 
+
+E) Espais publicitaris al pavelló, per cada pannell 389,00 €/any F) Utilització mitjançant concessió del Gimnàs del Pavelló Polisportiu 5.030,40 €/any 
+
+2. Quan per a l’autorització de la utilització privativa s’utilitzin procediment de licitació pública, l’import de la taxa vindrà determinat pel valor econòmic de la proposició sobre la que recaigui la concessió, autorització o adjudicació. 
+
+## 3.- Traspassos. 
+
+Quan tingui lloc el traspàs de la concessió entre familiars, ascendents o descendents dels actuals concessionaris es satisfarà en concepte de drets de traspàs, el 20 % del preu anual, per l’atorgament de la nova concessió. Quan el traspàs sigui entre estranys, es satisfarà en concepte de drets de traspàs el 80 % del preu anual, per l’atorgament de la nova concessió. 
+
+4. En cas de cessament sense l’existència d’hereus, el lloc revertirà a l’ajuntament, que convocarà una licitació a l’alça, per atorgar una nova concessió. 
+
+## **Article 7è – Acreditament** 
+
+1. La taxa s’acreditarà quan s’iniciï  la utilització privativa o aprofitament especial resultant de la utilització de les instal·lacions esportives, moment que, a aquests efectes, s’entén que coincideix amb el de l’autorització o concessió, si la mateixa fou sol·licitada. 
+
+2. Sense perjudici del previst en el punt anterior, serà precís dipositar l’import de la taxa quan es presenti la sol·licitud d’autorització per a la utilització de les instal·lacions. 
+
+3. Quan s’ha produït l’ús privatiu o l’aprofitament especial sense sol·licitar llicència, l’acreditament de la taxa té lloc en el moment  de l’inici d’aquest aprofitament. 
+
+## **Article 8è - Període impositiu** 
+
+1. Quan la utilització de les instal·lacions esportives hagi de durar menys d’un any, el període impositiu coincidirà amb aquell determinat en la concessió o autorització. 
+
+2. Quan la duració temporal de la concessió s’estengui a varis exercicis, l’acreditament de la taxa tindrà lloc l’1 de gener de cada any i el període impositiu comprendrà l’any natural, excepte en els supòsits d’inici o cessament en la utilització privativa o aprofitament especial, en què es prorratejarà per semestres. 
+
+3. Quan no s’autoritza la utilització per causes no imputables al subjecte passiu, procedirà la devolució de l’import
+
+<!-- pàgina 4 -->
+
+satisfet. 
+
+## **Article 9è - Règim de declaració i ingrés** 
+
+1. La taxa s’exigirà en règim d’autoliquidació. 
+
+1. Quan es presenta la sol·licitud d’autorització es presentarà degudament complimentat l’imprès d’autoliquidació de la taxa i s’expedirà un abonaré a l’interessat a l’objecte que pugui satisfer la quota en aquell moment. 
+
+2. Tractant-se d’utilitzacions que es realitzen al llarg de varis exercicis, el pagament de la taxa s’efectuarà en el període que determini l’Ajuntament. Amb la finalitat de facilitar el pagament, l’Ajuntament remetrà al domicili del subjecte passiu un document apte per a permetre el pagament en entitat bancària col·laboradora. 
+
+No obstant, la no recepció del document de pagament esmentat no invalida l’obligació de satisfer la taxa en el període determinat per l’Ajuntament en el seu calendari fiscal. 
+
+## **Article 10è - Notificacions de les taxes** 
+
+1. En supòsits d’aprofitaments especials continuats que s’estenguin a varis exercicis, la primera liquidació  té caràcter periòdic, es notificarà personalment al sol·licitant junt amb l’alta en el registre de contribuents. La taxa d’exercicis successius es notificarà col·lectivament, mitjançant l’exposició pública del padró en el tauler d’anuncis de l’Ajuntament, pel període que es publicarà en el Butlletí Oficial de la Província. 
+
+## **Disposició Addicional. Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors.** 
+
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts,  en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa 
+
+## **Disposició final** 
+
+Aquesta Ordenança aprovada pel ple en sessió celebrada el dia 13 d’ octubre de 2014 entrarà en vigor el dia 1 de gener de 2015 i continuarà vigent mentre no s’acordi la modificació o derogació. En cas de modificació parcial, els articles no modificats continuaran vigents.
+

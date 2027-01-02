@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-pad
 municipi: "08298"
 titol: "Calendari i padrons fiscals"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/calendari-i-padrons-fiscals"
-data: "2026-12-18"
+data: "2027-01-01"
 font_ens: "Cercador d'Informació i Documentació Oficials (CIDO) de Dipu"
 pagines: 1
 paraules: 386

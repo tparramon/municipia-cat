@@ -1,0 +1,70 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--e20523"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08114"
+titol: "Convocatòria sessió plenària 18-10-21"
+url: "https://martorell.eadministracio.cat/preview-document/812dcc39-fee1-4a7f-9e1b-c90b4b441bc9"
+pdf: "https://martorell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJviZ_-JdO4MuhjD3myVGsRb-jpnv9uFhy4rwKazJU7nPrP_YlaSHYynvDBmmtfJ1kWxBcahb6P1Bdm4H3A-xDMz1nmRlxEtppI04MV5XBY-WhYsqhTjCbEHOjkXcMuu6mIoVgnTR7HhN-l2F_vJW5PM.pdf"
+pagines: 2
+paraules: 451
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **CONVOCATÒRIA** 
+
+|**Expedient núm.:**|**Òrgan col·legiat:**|
+|---|---|
+|PLN/2021/10|El ple|
+
+
+||**DADES DE LA CONVOCATÒRIA**|
+|---|---|
+|**Tipus de**<br>**convocatòria**|Ordinària|
+|**Data i hora**|18 / d’octubre / 2021 a les 20:00|
+|**Lloc**|Sessió telemàtica per videoconferència|
+
+
+## **ASSUMPTES DE LA CONVOCATÒRIA** 
+
+## **A) Part resolutiva** 
+
+1. PROPOSTA D'APROVACIÓ DE L'ACTA DE LA SESSIÓ ORDINÀRIA (20-0921). 
+
+2. PROPOSTA D’APROVACIÓ DEL COMPTE GENERAL DE L’AJUNTAMENT CORRESPONENT A L’EXERCICI 2020 (EXP. 2516/2021). 
+
+3. PROPOSTA D’APROVACIÓ PROVISIONAL DE LES MODIFICACIONS DE LES ORDENANCES FISCALS PER A L’EXERCICI 2022. (EXP. 2567/2021). 
+
+4. PROPOSTA D’APROVACIÓ PROVISIONAL DE L’ESTABLIMENT DE LA TAXA PER DRETS D’EXAMEN I PARTICIPACIÓ EN PROCESSOS SELECTIUS, AIXÍ COM DE L’APROVACIÓ PROVISIONAL DE LA RESPECTIVA ORDENANÇA FISCAL REGULADORA (EXP. 4203/2021). 
+
+5. MOCIÓ QUE PRESENTA EL GRUP MUNICIPAL DE CIUTADANS (CS) DE MARTORELL PER A LA CREACIÓ D'UNA MESA D'AVALUACIÓ DE PROJECTES FINANÇATS A TRAVÉS DELS FONS EUROPEUS. 
+
+6. MOCIÓ QUE PRESENTA EL GRUP MUNICIPAL D'ESQUERRA REPUBLICANA DE SUPORT PER A LA INCORPORACIÓ DEL PERMÍS DE MENSTRUACIÓ I CLIMATERI A L AJUNTAMENT DE MARTORELL 
+
+7. MOCIÓ QUE PRESENTA EL GRUP MUNICIPAL DEL PSC MARTORELL EN DEFENSA DE LA VIABILITAT DEL SISTEMA DE LA SEGURETAT SOCIAL. 
+
+## **B) Activitat de control** 
+
+8. DACIÓ DE COMPTE DE LES RESOLUCIONS DE L'ALCALDIA DEL MES DE SETEMBRE DE 2021. 
+
+9. DACIÓ DE COMPTE DE LES ACTES DE LES SESSIONS DEL MES ANTERIOR DE LA JUNTA DE GOVERN LOCAL. 
+
+- 10.DACIÓ DE COMPTE DEL COMPLIMENT D’ALLÒ PREVIST SOBRE PERSONAL EVENTUAL PER L’ARTICLE 104 BIS DE LA LLEI 7/1985, DE 2 D’ABRIL, REGULADORA DE LES BASES DEL RÈGIM LOCAL.(EXP. 4015/2019). 
+
+- 11.DACIÓ DE COMPTE DE L’EXECUCIÓ DELS PRESSUPOSTOS QUE
+
+<!-- pàgina 2 -->
+
+INTEGREN EL PRESSUPOST GENERAL DE 2020, I DEL MOVIMENT DE LA TRESORERIA (PER OPERACIONS PRESSUPOSTÀRIES I NO PRESSUPOSTÀRIES) I DE LA SEVA SITUACIÓ, CORRESPONENTS AL 3r.TRIMESTRE DE 2021.(EXP. 1169/2021). 
+
+12.DACIÓ DE COMPTE DE L’INFORME TRIMESTRAL REGULAT PER L’ARTICLE QUART DE LA LLEI 15/2010, DE 5 DE JULIOL, DE MODIFICACIÓ DE LA LLEI 3/2004, DE 29 DE DESEMBRE, PER LA QUAL S’ESTABLEIXEN MESURES DE LLUITA CONTRA LA MOROSITAT EN LES OPERACIONS COMERCIALS. (EXP. 1170/2021). 13.INTERPEL·LACIONS 14.PREGUNTES 15.PRECS 
+
+## **CONFIRMACIÓ D’ASSISTÈNCIA I ACCÉS A LA DOCUMENTACIÓ** 
+
+Us demanem que accediu a la Seu Electrònica d’aquesta institució per a confirmar la vostra assistència o, en cas que no pugueu acudir-hi, ho comuniqueu per a poder excusar-vos. Us recordem que a través de la Seu Electrònica podeu consultar tota la informació referent als assumptes inclosos en l’ordre del dia. 
+
+## **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

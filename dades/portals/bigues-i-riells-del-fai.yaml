@@ -1,0 +1,56 @@
+# Graf de fonts de Bigues i Riells del Fai (Vallès Oriental).
+# Revisat a mà el 2 de gener de 2027 provant cada arengada amb el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08023"
+nom: "Bigues i Riells del Fai"
+comarca: "Vallès Oriental"
+revisat: "2027-01-02"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/biguesiriells/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.biguesiriells.cat"
+    nota: "Web municipal antiga (.htm, ISO-8859-1): no té documents propis; enllaça la seu."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://seuelectronica.biguesiriells.cat"
+    nota: "Seu electrònica «opensiac»: tauler a /opensiac/informacionpublica/infopublica.action?edictos=N; cada edicte és infopublica_ver.action?id=N i el fitxer, infopublica_descargar.action?...&idDocumento=M."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 1
+    max_pagines: 100
+    url: "https://seuelectronica.biguesiriells.cat/opensiac/informacionpublica/infopublica.action?edictos=1"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Tauler d'edictes de l'Ajuntament: 76 edictes (76 documents). Cada fitxa es baixa, uns 5 s per pàgina."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 1
+    max_pagines: 40
+    url: "https://seuelectronica.biguesiriells.cat/opensiac/informacionpublica/infopublica.action?edictos=2"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Publicacions de transparència: 15 edictes (27 documents)."
+
+notes: >
+  Els altres dos quadres del tauler (edictos=0, altres administracions, i
+  edictos=4, exposició pública) són buits. Les pàgines de la web municipal
+  (ple-lajuntament-5.htm, normativa-urbanistica-13.htm) no tenen cap document
+  propi: només enllacen la seu.

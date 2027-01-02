@@ -1,0 +1,84 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--f9c169"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2020)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2020/pressupost-inicial-de-despeses"
+data: "2020"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2020/pressupost-inicial-de-despeses"
+pagines: 2
+paraules: 428
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 03/04/2020_ 
+
+_12:00:29_ 
+
+_Pág._ 
+
+_1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.020 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación|DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|
+|CAPÍTULO|ARTÍCUL|O<br>|ARTÍCULO|CAPÍTULO :|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|677.819,58||
+||11|PERSONAL EVENTUAL.|255.169,84||
+||12|PERSONAL FUNCIONARIO.|8.540.460,78||
+||13|PERSONAL LABORAL.|4.181.204,55||
+||15|INCENTIVOS AL RENDIMIENTO.|304.728,83||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|4.409.625,31||
+|**1**||**TOTAL CAPÍTULO**<br>**1**<br>**GASTOS DE PERSONAL.**||18.369.008,89|
+||20|ARRENDAMIENTOS Y CÁNONES.|||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|2.231.256,91||
+||22|MATERIAL, SUMINISTROS Y OTROS.|17.737.133,40||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTULO**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||19.995.390,31|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|169.000,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|5.000,00||
+|**3**||**TOTAL CAPÍTULO**<br>**3**<br>**GASTOS FINANCIEROS.**||174.000,00|
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|1.696.000,00||
+||46|A ENTIDADES LOCALES.|286.317,80||
+||47|A EMPRESAS PRIVADAS.|20.000,00||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|769.283,00||
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 03/04/2020_ 
+
+_12:00:29_ 
+
+**Ajuntament de Salou** 
+
+_Pág._ 
+
+_2_ 
+
+## PRESUPUESTO DE GASTOS DE 2.020 RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi<br>CAPÍTULO|cación<br>ARTÍCUL|O|DENOMINACIÓN DE LAS APLICACIONES|Crédito<br>ARTÍCULO|s Iniciales<br>CAPÍTULO :|
+|---|---|---|---|---|---|
+|**4**||**TOTAL CAPÍTULO**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||2.771.600,80|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|490.000,00||
+|**5**||**TOTAL CAPÍTULO**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||490.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|5.320.000,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|95.000,00||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|600.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|||
+|**6**||**TOTAL CAPÍTULO**|**6**<br>**INVERSIONES REALES.**||6.015.000,00|
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|1.535.000,00||
+|**9**||**TOTAL CAPÍTULO**|**9**<br>**PASIVOS FINANCIEROS.**||1.535.000,00|
+||||**Suman los Créditos . . .**|**49.350.000,00**|**49.350.000,00**|
+

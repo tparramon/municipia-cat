@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucion
 municipi: "08298"
 titol: "Resolucions administratives i judicials rellevants"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/resolucions-administratives-judicials-i-rellevants"
-data: "2026-12-16"
+data: "2026-12-22"
 font_ens: "Propi ens"
 pagines: 1
 paraules: 31

@@ -1,0 +1,143 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--ec4fb5"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
+municipi: "08114"
+titol: "Convocatòria sessió plenària 19-04-22"
+url: "https://martorell.eadministracio.cat/preview-document/e3d844f9-de0b-437b-8d5f-ee20ab00114d"
+pdf: "https://martorell.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJtSmMtMbAGFIiJLU5RocTBTU3OQ9GxfsDQaQqYzAqbPFTMb2PaGGXBcslv37PsqUsGxBcahb6P1Bdm4H3A-xDMxbmY1wUD0y_P2VYHKuKB1-ogyvw8nUQOdsi8fi46YoKdh17ddfua6U6mEBIh4woEM.pdf"
+pagines: 2
+paraules: 701
+extraccio: "ocr"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+HASH: b2f6/94512486c0f6ed55924C6602614
+
+Xavier Fonollosa Comas (1 de 2)
+
+ALCALDE
+
+——— Data Signatura: 12/04/2022
+
+de Martorell
+CONVOCATÒRIA
+
+Expedient núm.: Òrgan col-legiat:
+PLN/2022/4 El ple
+
+DADES DE LA CONVOCATÒRIA
+Tipus de convocatòria Ordinària
+Data i hora 19 / d'abril / 2022 a les 20:00
+Lloc Sala de sessions
+
+——
+
+ASSUMPTES DE LA CONVOCATÒRIA
+
+d3db2200fa3e8777
+
+Sello de Órgano de Secretaria (2 de 2)
+
+Ajuntament de Martorell
+
+A) Part resolutiva
+
+1. PROPOSTA D'APROVACIÓ DE L'ACTA DE LA SESSIÓ ORDINÀRIA (21-03-
+22).
+
+2. PROPOSTA D'APROVACIÓ DE L'ACORD DE LA MESA GENERAL DE
+NEGOCIACIÓ DE L'AJUNTAMENT DE MARTORELL DE 21 DE MARÇ DE
+2022, RELATIU ALS PROCESSOS D'ESTABILITZACIÓ CONTEMPLATS A
+L'ARTICLE 2 I LA D.A. DE LA LLEI 20/2021, DE 28 DE DESEMBRE, DE
+MESURES URGENTS PER A LA REDUCCIÓ DE LA TEMPORALITAT EN
+L'OCUPACIÓ (EXP. 2780/2022).
+
+3. PROPOSTA D'APROVACIÓ PROVISIONAL DE LES MODIFICACIONS DE
+LES ORDENANCES FISCALS NÚMEROS, 17 (TAXA PER PRESTACIÓ DEL
+SERVEI DE LA FIRA COMERCIAL Il INDUSTRIAL) I 24 (TAXA PER L'ÚS
+PRIVATIU DE LA VIA PÚBLICA I DEL DOMINI PÚBLIC) (EXP. 2567/2021).
+
+4. PROPOSTA D'APROVACIÓ PROVISIONAL DE LA MODIFICACIÓ DE
+L'APARTAT 2, BONIFICACIONS DE CARÀCTER POTESTATIU, DE
+L'ORDENANÇA FISCAL NÚM. 1 REGULADORA DE L'IMPOST DE BENS
+IMMOBLES, EN RELACIÓ A LA BONIFICACIÓ PER INSTAL-LACIÓ DE
+SISTEMES PER L'APROFITAMENT TÈRMIC O ELÈCTRIC DE L'ENERGIA
+PROVINENT DEL SOL. (EXP. 2567/2021).
+
+5. PROPOSTA SOBRE SOL.LICITUD DE PRÒRROGA PER A L'ANY 2023 DEL
+CONVENI DE COL-LABORACIÓ INTERADMINISTRATIVA ENTRE EL
+DEPARTAMENT DE DRETS SOCIALS DE LA GENERALITAT DE
+CATALUNYA Il L'AJUNTAMENT DE MARTORELL, PER A LA PRESTACIÓ
+DELS SERVEIS DELS CENTRES DE DESENVOLUPAMENT INFANTIL I
+ATENCIÓ PRECOÇ (CDIAP) A MARTORELL. (EXP. 2956/2016).
+
+6. PROPOSTA D'APROVACIÓ INICIAL DE LA MODIFICACIÓ DE LA
+PLANTILLA I DEL QUADRE DE LLOCS DE TREBALL COM A
+CONSEQUÈNCIA DE L'APROVACIÓ DE L'OFERTA D'OCUPACIÓ PÚBLICA
+D'ESTABILITZACIÓ DE L'AJUNTAMENT DE MARTORELL, PER A
+L'EXERCICI 2022 (INCLÒS EN L'ORDRE DEL DIA EN BASE AL QUE
+
+Plaça de la Vila, 46 — 08760 Martorell — Telèfon 937750050 — Fax 937740595 — vvvvvv.martorell.cat — ajuntament EX martorell.cat
+
+Codi Validació: 5N3G7ZNDQ57JPAD2EDY9NTPCD J Verificació: https://martorell.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 1 de 2
+
+<!-- pàgina 2 -->
+
+$
+
+Ajumament
+de Martorell
+
+ESTABLEIX L'ARTICLE 82.83. DEL REGLAMENT D'ORGANITZACIÓ,
+FUNCIONAMENT I REGIM JURIDIC DE LES ENTITATS LOCALS) (EXP.
+2(81/2022).
+
+B) Activitat de control
+
+7. DACIÓ DE COMPTE DE LES RESOLUCIONS DE L'ALCALDIA DEL MES DE
+MARÇ DE 2022.
+
+8. DACIÓ DE COMPTE DE LES ACTES DE LES SESSIONS DEL MES
+ANTERIOR DE LA JUNTA DE GOVERN LOCAL.
+
+9. DACIÓ DE COMPTE DE L'INFORME TRIMESTRAL REGULAT PER
+L'ARTICLE QUART DE LA LLEI 15/2010, DE 5 DE JULIOL, DE
+MODIFICACIÓ DE LA LLEI 3/2004, DE 29 DE DESEMBRE, PER LA QUAL
+S'ESTABLEIXEN MESURES DE LLUITA CONTRA LA MOROSITAT EN LES
+OPERACIONS COMERCIALS. (EXP. 3325/2022).
+
+10.DACIÓ DE COMPTE DEL COMPLIMENT D'ALLÒ PREVIST SOBRE
+PERSONAL EVENTUAL PER L'ARTICLE 104 BIS DE LA LLEI 7/1985, DE 2
+D'ABRIL, REGULADORA DE LES BASES DEL RÈGIM LOCAL.(EXP.
+4015/2019).
+
+11.DACIÓ DE COMPTE DE L'EXECUCIÓ DELS PRESSUPOSTOS QUE
+INTEGREN EL PRESSUPOST GENERAL DE 2022, l DEL MOVIMENT DE
+LA TRESORERIA (PER OPERACIONS PRESSUPOSTÀRIES I NO
+PRESSUPOSTÀRIES) I DE LA SEVA SITUACIÓ, CORRESPONENTS AL
+1rt. TRIMESTRE DE 2022.(EXP. 3097/2022).
+
+12.INTERPEL-LACIONS
+
+13.PREGUNTES
+
+14.PRECS
+
+CONFIRMACIÓ D'ASSISTÈNCIA Il ACCÉS A LA DOCUMENTACIÓ
+
+Us demanem que accediu a la Seu Electrònica d'aquesta institució per a confirmar la
+vostra assistència o, en cas que no pugueu acudir-hi, ho comuniqueu per a poder
+excusar-vos. Us recordem que a través de la Seu Electrònica podeu consultar tota la
+informació referent als assumptes inclosos en l'ordre del dia.
+
+DOCUMENT SIGNAT ELECTRÒNICAMENT
+
+Plaça de la Vila, 46 — 08760 Martorell — Telèfon 937750050 — Fax 937740595 — vvvvvv.martorell.cat — ajuntament EX martorell.cat
+
+Codi Validació: 95N3G7ZNDQ57JPAD2EDY9N7PCD J Verificació: https://martorell.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 2 de 2
+

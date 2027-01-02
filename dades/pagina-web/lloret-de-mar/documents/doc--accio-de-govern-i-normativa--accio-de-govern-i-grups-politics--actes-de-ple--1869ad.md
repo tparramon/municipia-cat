@@ -1,0 +1,87 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--1869ad"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "08. Ple Ordinari 29-06-2026 · Ordre del Dia"
+url: "https://seu.lloret.cat/documentPublic/download/7284"
+data: "2026-06-29"
+pdf: "https://seu.lloret.cat/documentPublic/download/7284"
+pagines: 2
+paraules: 511
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN SERVEIS CENTRALS SIGNATURES 1.- ADRIÀ LAMELAS MARTÍNEZ (TCAT) (Alcalde), 23/06/2026 18:13 
+
+DOCUMENT Informe Codi Segur de Verificació: b5f5c8f1-f74a-49d4-b04f-e1275487e4cb Origen: Administració Identificador document original: ES_L01170950_2026_15467262 Data d'impressió: 23/06/2026 18:44:44 Pàgina 1 de 2 
+
+EXPEDIENT 10322026000009 
+
+
+8/2026 - EXP. 10322026000009 
+
+## CONVOCATÒRIA DEL PLE DE LA CORPORACIÓ 
+
+Per la present us convoco a la sessió  del Ple de l’Ajuntament que es celebrarà el proper **29 de juny de 2026** , **a les 18:00 hores** de forma **presencial** . En cas que no poguéssiu assistir cal que, per escrit, manifesteu els motius que us ho impedeixin. 
+
+En compliment dels preceptes legals vigents, us informo que els assumptes a tractar a la sessió abans indicada, són els que figuren al següent: 
+
+# ORDRE DEL DIA 
+
+## **PART RESOLUTIVA** 
+
+- **1.- APROVACIÓ ACTES SESSIONS ANTERIORS (25/05/2026 i 29/05/2025-EXT).-** 
+
+**2.- DESPATX ALCALDIA.-** 
+
+**3.- INFORME DEL SÍNDIC DEL CIUTADÀ ANY 2025.-** 
+
+**4.- DONAR COMPTE DECRET D'ALCALDIA.-** 
+
+- **5.- DONAR COMPTE DELS EXPEDIENTS DE MODIFICACIÓ DE CRÈDIT 09 I 11 DE 2026.-** 
+
+**6.- DONAR COMPTE DELS EXPEDIENTS DE RECONEIXEMENT DE CRÈDIT.-** 
+
+**7.- APROVACIÓ DEL COMPTE GENERAL DE L’EXERCICI 2025 QUE INTEGRA EL PRESSUPOST DE LA PROPIA CORPORACIÓ I DE LA SOCIETAT ANÒNIMA MUNICIPAL LLORET FUTUR, S.A.-** 
+
+**8.APROVACIÓ PROVISIONAL DE MODIFICACIÓ DE LES ORDENANCES FISCALS Nº 25 REGULADORA DE LA TAXA D’ESTACIONAMENT DE VEHICLES I L’OF. NUM. 33 REGULADORA DE LA PRESTACIO PATRIMONIAL DE CARÀCTER PÚBLIC NO TRIBUTARI**
+
+<!-- pàgina 2 -->
+
+ÒRGAN SERVEIS CENTRALS SIGNATURES 1.- ADRIÀ LAMELAS MARTÍNEZ (TCAT) (Alcalde), 23/06/2026 18:13 
+
+DOCUMENT Informe Codi Segur de Verificació: b5f5c8f1-f74a-49d4-b04f-e1275487e4cb Origen: Administració Identificador document original: ES_L01170950_2026_15467262 Data d'impressió: 23/06/2026 18:44:44 Pàgina 2 de 2 
+
+EXPEDIENT 10322026000009 
+
+
+**RELATIVA AL SERVEI MUNICIPAL DE TRANSPORT COL·LECTIU URBÀ PER A L’ANY 2026.-** 
+
+**9.- ESTABLIMENT DEL SERVEI DE LA RESIDÈNCIA DE LA GENT GRAN I DEL CENTRE DE DIA DE LLORET DE MAR.-** 
+
+**10.DELEGACIÓ A LA JUNTA DE GOVERN LOCAL DE LA COMPETÈNCIA PER RESOLDRE LES SOL·LICITUDS DE RECONEIXEMENT O AUTORITZACIÓ DE COMPATIBILITAT DEL PERSONAL DE LA CORPORACIÓ.-** 
+
+**11.- DESIGNACIÓ FESTES LOCALS ANY 2027.-** 
+
+**12.- RESOLUCIÓ D’AL·LEGACIONS I APROVACIÓ DEFINITIVA DEL PLA LOCAL D’HABITATGE DE LLORET DE MAR 2025-2030.-** 
+
+**13.- APROVACIÓ PROVISIONAL DE LA MODIFICACIÓ PUNTUAL DEL PLA D’ORDENACIÓ URBANÍSTICA MUNICIPAL (POUM) DE LLORET DE MAR EN L’ÀMBIT DEL PAU 24  - AVINGUDA VILA DE BLANES.-** 
+
+**14.- APROVACIÓ DEFINITIVA DE LA RELACIO DE BENS I DRETS AFECTATS PER L’EXPROPIACIO DE TERRENYS DESTINATS A VIALITAT (CLAU 1.1) A L’AVINGUDA DE VIDRERES 3-5 DE LLORET DE MAR.-** 
+
+**15.- APROVACIÓ PROPOSTA DE CONVENI MUTU ACORD PER EXPROPIACIÓ DE TERRENYS DESTINATS A VIALITAT (CLAU 1.1) A L’AVINGUDA DE VIDRERES 3-5 DE LLORET DE MAR.-** 
+
+**16.- PROPOSTES D'URGÈNCIA.-** 
+
+## **PART DE CONTROL** 
+
+**17.- DONAR COMPTE DE LES RESOLUCIONS DE L’ALCALDIA, RESOLUCIONS DE LES REGIDORIES DELEGADES, i DELS ACORDS DE LA JUNTA DE GOVERN LOCAL.-** 
+
+**18.- PRECS i PREGUNTES.-** 
+
+Document signat electrònicament.
+

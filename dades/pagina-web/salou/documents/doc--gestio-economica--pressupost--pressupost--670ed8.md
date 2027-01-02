@@ -1,0 +1,86 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--670ed8"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2021)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2021/pressupost-inicial-de-despeses"
+data: "2021"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2021/pressupost-inicial-de-despeses"
+pagines: 2
+paraules: 423
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 19/01/2021_ 
+
+_15:39:55_ 
+
+_Pág._ 
+
+_1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.021 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación|DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|
+|CAPÍTULO|ARTÍCUL|O<br>|ARTÍCULO|CAPÍTULO :|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|656.531,19||
+||11|PERSONAL EVENTUAL.|260.273,24||
+||12|PERSONAL FUNCIONARIO.|8.511.969,27||
+||13|PERSONAL LABORAL.|4.093.789,87||
+||14|OTRO PERSONAL.|||
+||15|INCENTIVOS AL RENDIMIENTO.|353.521,29||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|4.985.059,69||
+|**1**||**TOTAL CAPÍTULO**<br>**1**<br>**GASTOS DE PERSONAL.**||18.861.144,55|
+||20|ARRENDAMIENTOS Y CÁNONES.|||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|1.874.179,92||
+||22|MATERIAL, SUMINISTROS Y OTROS.|17.389.101,65||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTULO**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||19.290.281,57|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|160.750,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|4.250,00||
+|**3**||**TOTAL CAPÍTULO**<br>**3**<br>**GASTOS FINANCIEROS.**||165.000,00|
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|1.696.000,00||
+||46|A ENTIDADES LOCALES.|286.317,80||
+||47|A EMPRESAS PRIVADAS.|17.000,00||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|863.913,00||
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 19/01/2021_ 
+
+_15:39:55_ 
+
+**Ajuntament de Salou** 
+
+_Pág._ 
+
+_2_ 
+
+## PRESUPUESTO DE GASTOS DE 2.021 RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasif|icación||DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|---|
+|CAPÍTULO|ARTÍCULO|||ARTÍCULO|CAPÍTULO :|
+|**4**||**TOTAL CAPÍTULO**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||2.863.230,80|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|490.000,00||
+|**5**||**TOTAL CAPÍTULO**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||490.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|3.920.000,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|100.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|||
+|**6**||**TOTAL CAPÍTULO**|**6**<br>**INVERSIONES REALES.**||4.020.000,00|
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|1.072.843,08||
+|**9**||**TOTAL CAPÍTULO**|**9**<br>**PASIVOS FINANCIEROS.**||1.072.843,08|
+||||**Suman los Créditos . . .**|**46.762.500,00**|**46.762.500,00**|
+

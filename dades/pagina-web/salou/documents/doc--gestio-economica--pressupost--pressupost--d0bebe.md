@@ -1,0 +1,89 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--d0bebe"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2022)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2022/pressupost-inicial-de-despeses"
+data: "2022"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2022/pressupost-inicial-de-despeses"
+pagines: 2
+paraules: 440
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 03/03/2022_ 
+
+_09:40:15_ 
+
+_Pág._ 
+
+_1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.022 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación|DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|
+|CAPÍTULO|ARTÍCUL|O<br>|ARTÍCULO|CAPÍTULO :|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|672.930,19||
+||11|PERSONAL EVENTUAL.|258.104,39||
+||12|PERSONAL FUNCIONARIO.|8.692.740,63||
+||13|PERSONAL LABORAL.|4.165.864,41||
+||14|OTRO PERSONAL.|147.979,10||
+||15|INCENTIVOS AL RENDIMIENTO.|358.737,90||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|5.238.157,75||
+|**1**||**TOTAL CAPÍTULO**<br>**1**<br>**GASTOS DE PERSONAL.**||19.534.514,37|
+||20|ARRENDAMIENTOS Y CÁNONES.|||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|1.944.125,06||
+||22|MATERIAL, SUMINISTROS Y OTROS.|17.996.716,14||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTULO**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||19.967.841,20|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|154.000,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|5.000,00||
+|**3**||**TOTAL CAPÍTULO**<br>**3**<br>**GASTOS FINANCIEROS.**||159.000,00|
+||40|A LA ADMINISTRACIÓN GENERAL DE LA ENTIDAD LOCAL.|||
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|1.710.000,00||
+||46|A ENTIDADES LOCALES.|289.153,24||
+||47|A EMPRESAS PRIVADAS.|||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|1.020.691,19||
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 03/03/2022_ 
+
+_09:40:15_ 
+
+**Ajuntament de Salou** 
+
+_Pág._ 
+
+_2_ 
+
+## PRESUPUESTO DE GASTOS DE 2.022 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasif|icación||DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|---|
+|CAPÍTULO|ARTÍCULO|||ARTÍCULO|CAPÍTULO :|
+|**4**||**TOTAL CAPÍTULO**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||3.019.844,43|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|490.000,00||
+|**5**||**TOTAL CAPÍTULO**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||490.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|340.000,00||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|7.711.500,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|30.000,00||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|50.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|475.000,00||
+|**6**||**TOTAL CAPÍTULO**|**6**<br>**INVERSIONES REALES.**||8.606.500,00|
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|963.800,00||
+|**9**||**TOTAL CAPÍTULO**|**9**<br>**PASIVOS FINANCIEROS.**||963.800,00|
+||||**Suman los Créditos . . .**|**52.741.500,00**|**52.741.500,00**|
+

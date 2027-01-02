@@ -6,10 +6,10 @@ seccio: "gestio-economica/pressupost/execucio-pressupostaria-trimestral"
 municipi: "08298"
 titol: "Execució pressupostària trimestral"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/gestio-economica/pressupost/execucio-pressupostaria-trimestral"
-data: "2026-10-30"
+data: "2026-12-22"
 font_ens: "Propi ens"
 pagines: 1
-paraules: 127
+paraules: 133
 extraccio: "html"
 motor: "6"
 ---
@@ -19,7 +19,11 @@ Podeu consultar les execucions pressupostàries del pressupost vigent i dels any
 
 2026
 
-- [1r trimestre](https://seu-e.cat/documents/12240712/16744604/-+Donar+Compte+estat+d%27execuci%C3%B3+del+pressupost+1r+trimestre+2026.pdf/346353d2-0aad-4efb-b2ea-c83aef8a6d99)
+- [1r trimestre](https://seu-e.cat/documents/12240712/16744604/Estat+execucio+1r+trimestre26.pdf/617048dd-9c0c-4da9-9c74-0b6d8d960b77)
+
+- [2n trimestre](https://seu-e.cat/documents/12240712/16744604/Estat+execucio+2n+trimestre26.pdf/344f1fab-5687-4510-8da8-88e8db722ea8)
+
+- [3r trimestre](https://seu-e.cat/documents/12240712/16744604/Estat+execucio+3r+trimestre26.pdf/b3172d44-1b58-4028-8201-84cf73945ad4)
 
 #### 2025
 

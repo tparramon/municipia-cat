@@ -1,0 +1,68 @@
+# Graf de fonts d'Esparreguera (Baix Llobregat).
+# Revisat a mà el 2 de gener de 2027 provant cada arengada amb el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08076"
+nom: "Esparreguera"
+comarca: "Baix Llobregat"
+revisat: "2027-01-02"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/esparreguera/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.esparreguera.cat"
+    nota: "Web municipal; els adjunts pengen de /recursos/adjunts/document_module_document_link/document/<nom>/original/pdf."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://seu.esparreguera.cat"
+    nota: "Seu electrònica de la mateixa plataforma que la de Lloret de Mar (actesIacordsCategoriaPublic, urbanismeCategoriaPublic, documentPublic/download). El 2 de gener de 2027, des d'aquest Mac, la connexió es refusa (137.135.222.158)."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "informacio-institucional-i-organitzativa/empleats-publics/relacio-de-llocs-de-treball-rlt"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.esparreguera.cat/ajuntament/empleats-publics/"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Plantilla, catàleg de llocs de treball i pla d'ordenació dels recursos humans: 3 documents."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.esparreguera.cat/actesIacordsCategoriaPublic/listPublicacionsAmbCategoria?categoria.id=3"
+    diposits:
+      - "https://seu.esparreguera.cat/documentPublic/"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Actes i acords del ple. Enllaç donat per l'usuari; el 2 de gener de 2027 el host refusava la connexió."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.esparreguera.cat/urbanismeCategoriaPublic/listPublicacionsAmbCategoria?categoria.id=7"
+    diposits:
+      - "https://seu.esparreguera.cat/documentPublic/"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Urbanisme. Enllaç donat per l'usuari; el 2 de gener de 2027 el host refusava la connexió."
+
+notes: >
+  Els processos de convoca.online (esparreguera.convoca.online/processDetail.html?id=...)
+  es llegeixen amb l'adaptador de convoca quan el portal els enllaça; la pàgina
+  inicial és una aplicació Vue i el crawler no en treu cap enllaç. Els errors
+  vells «Cap document a .../processDetail.html» eren del motor antic i es
+  reintenten al segon cicle.

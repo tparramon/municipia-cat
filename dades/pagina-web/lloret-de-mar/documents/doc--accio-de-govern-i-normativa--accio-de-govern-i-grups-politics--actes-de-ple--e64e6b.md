@@ -1,0 +1,85 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--e64e6b"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "02. Ple ordinari 26-02-2024 · Ordre del dia"
+url: "https://seu.lloret.cat/documentPublic/download/5333"
+data: "2024-02-26"
+pdf: "https://seu.lloret.cat/documentPublic/download/5333"
+pagines: 2
+paraules: 509
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN SERVEIS CENTRALS SIGNATURES 1.- ADRIÀ LAMELAS MARTÍNEZ (TCAT) (Alcalde), 21/02/2024 19:17 
+
+REFERÈNCIA 10322024000002 
+
+DOCUMENT Informe Codi Segur de Verificació: 7ebe5dd2-71eb-4c87-a9da-eef86f33810b Origen: Administració Identificador document original: ES_L01170950_2024_12968398 Data d'impressió: 22/02/2024 08:18:56 Pàgina 1 de 2 
+
+
+2/2024 - EXP. 10322024000002 
+
+CONVOCATÒRIA DEL PLE DE LA CORPORACIÓ 
+
+Per la present us convoco a la sessió ordinària del Ple de l’Ajuntament que es celebrarà el proper dilluns **26 de febrer de 2024** , a les **18:00 hores** de forma **presencial** . En cas que no poguéssiu assistir cal que, per escrit, manifesteu els motius que us ho impedeixin. 
+
+En compliment dels preceptes legals vigents, us informo que els assumptes a tractar a la sessió abans indicada, són els que figuren al següent: 
+
+ORDRE DEL DIA 
+
+PART RESOLUTIVA 
+
+**1.- APROVACIÓ ACTA SESSIÓ ANTERIOR (29/01/2024)** 
+
+**2.- DESPATX ALCALDIA.** 
+
+- **3.- DONAR COMPTE DECRETS I ACORDS DE LA JUNTA DE GOVERN LOCAL AL PLE MUNICIPAL DE 26/02/2024** (exp. 30952024000002) 
+
+**4.- DONAR COMPTE DE L'ESTAT D'EXECUCIÓ DEL PRESSUPOST I DEL MOVIMENT DE TRESORERIA DEL 4RT TRIMESTRE DE L'ANY 2023** (exp. 17542024000007) 
+
+**5.- DONAR COMPTE DE L'INFORME DE MOROSITAT I PERÍODE MITJÀ DE PAGAMENT CORRESPONENT AL 4RT TRIM DE L'ANY 2023** (exp. 17542024000006) 
+
+**6.- DONAR COMPTE DE L' EXPEDIENT DE MODIFICACIO DE CRÈDIT 01/2024** (exp. 16272024000004) 
+
+- **7.- DONAR COMPTE DEL DECRET DEL REGIDOR DELEGAT DE SERVEIS ECONÒMICS RELATIU A L’APROVACIÓ DEL RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT N. 22** (exp. 16292023000065) 
+
+**8.- DONAR COMPTE DEL DECRET DE TINENT D'ALCALDIA RELATIU A**
+
+<!-- pàgina 2 -->
+
+ÒRGAN SERVEIS CENTRALS SIGNATURES 1.- ADRIÀ LAMELAS MARTÍNEZ (TCAT) (Alcalde), 21/02/2024 19:17 
+
+REFERÈNCIA 10322024000002 
+
+DOCUMENT Informe Codi Segur de Verificació: 7ebe5dd2-71eb-4c87-a9da-eef86f33810b Origen: Administració Identificador document original: ES_L01170950_2024_12968398 Data d'impressió: 22/02/2024 08:18:56 Pàgina 2 de 2 
+
+
+**L'APROVACIÓ DEL RECONEIXEMENT EXTRAJUDICIAL DE CRÈDIT NÚM. 24** (exp. 16592023000034) 
+
+**9.- DONAR COMPTE DE L’INFORME 36/2023 DE LA SINDICATURA DE COMPTES DE CATALUNYA, RELATIU AL SEGUIMENT DE LES RECOMANACIONS DELS INFORMES DEL COMPTE GENERAL DE LES CORPORACIONS LOCALS EXERCICIS 2004-2021** (exp. 17542024000005) 
+
+**10.- RECONEIXEMENT DE CREDIT EXERCICI ANTERIOR** (exp. 16292024000003) 
+
+**11.APROVACIÓ INICIAL DE L'ORDENANÇA MUNICIPAL REGULADORA DE LA CONCESSIÓ DE SUBVENCIONS PEL TRACTAMENT DE FAÇANES DEL CASC ANTIC DE LLORET DE MAR** (exp. 24562020000001) 
+
+**12.- RATIFICACIÓ DE L’ACORD DE LA JUNTA DE GOVERN LOCAL DE DATA 16 DE FEBRER DE 2024, RELATIU A L’APROVACIÓ I ACTIVACIÓ DEL PLA D’EMERGÈNCIA MUNICIPAL EN SITUACIONS DE SEQUERA DEL MUNICIPI DE LLORET DE MAR** (exp. 24872020000007) 
+
+**13.- APROVACIÓ PROVISIONAL DE LA MODIFICACIÓ I AMPLIACIÓ DEL PLA ESPECIAL URBANÍSTIC DE L’ÀMBIT DEL PARC AQUÀTIC WATER WORLD DE LLORET DE MAR** (exp. 22632023000001) 
+
+**14.- PROPOSTES D’URGÈNCIA.** 
+
+# PART DE CONTROL 
+
+**15.- MOCIÓ PRESENTADA PER ERC, DE SUPORT A LA PAGESIA** (exp. 10292024000003) 
+
+**16.- DONAR COMPTE RESOLUCIONS DE L’ALCALDIA, RESOLUCIONS DE LES REGIDORIES DELEGADES, I DELS ACORDS DE LA JUNTA DE GOVERN LOCAL.** 
+
+**17.- PRECS i PREGUNTES.** 
+
+Document signat electrònicament.
+

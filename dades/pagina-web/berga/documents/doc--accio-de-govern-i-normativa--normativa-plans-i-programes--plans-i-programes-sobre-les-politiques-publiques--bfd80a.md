@@ -1,0 +1,9107 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--plans-i-programes-sobre-les-politiques-publiques--bfd80a"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+municipi: "08022"
+titol: "PMU 2014 - Doc 3: Plànols Volum 2 (Annexos)"
+url: "https://www.ajberga.cat/media/repository//plans_i_campanyes/pla_mobilitat_urbana/PMUBerga_Doc_III_Vol_II_Annexos.pdf"
+data: "2014"
+pdf: "https://www.ajberga.cat/media/repository//plans_i_campanyes/pla_mobilitat_urbana/PMUBerga_Doc_III_Vol_II_Annexos.pdf"
+pagines: 200
+paraules: 13154
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+Pla de mobilitat urbana 
+de Berga 
+Document III. Annexes 
+Volum II 
+ 
+ 
+Novembre de 2012
+
+<!-- pàgina 3 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+1 / 25 
+ 
+CRÈDITS 
+Direcció facultativa 
+Diputació de Barcelona 
+Paloma Sánchez-Contador Escudero 
+Enginyera de Camins, Canals i Ports 
+Cap de l’Oficina Tècnica de Mobilitat i Seguretat Viària Local 
+Gerència de Serveis d’Infraestructures Viàries i Mobilitat 
+Hugo Moreno Moreno 
+Enginyer Tècnic d’Obres Públiques 
+Cap de la Subsecció de Mobilitat Local 
+Gerència de Serveis d’Infraestructures Viàries i Mobilitat 
+Mercè Taberna Torres 
+Enginyera de Camins, Canals i Ports 
+Oficina Tècnica de Mobilitat i Seguretat Viària Local  
+Gerència de Serveis d'Infraestructures Viàries i Mobilitat 
+ 
+Ajuntament de Berga 
+Ramon Bajona Riu 
+2on Tinent d’Alcalde 
+Regidor de Governació, Seguretat, Mobilitat i Esports 
+Equip redactor 
+ 
+Transfer Enginyeria 
+Jordi Julià i Sort 
+Enginyer de Camins, Canals i Ports 
+Mariona Garcés i Betrian 
+Llicenciada en Geografia 
+Marc Guede i March 
+Enginyer Tècnic d’Obres Públiques 
+Clara Baltà i Rosaura 
+Arquitecta 
+Nila Aranyó Regàs 
+Administració
+
+<!-- pàgina 5 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+3 / 25 
+ 
+ÍNDEX 
+ 
+A. ENQUESTES ......................................................................................................................................................................... 7 
+B. AFORAMENTS ..................................................................................................................................................................... 9 
+B.1. AFORAMENTS VIANANTS ................................................................................................................................................ 10 
+B.2. AFORAMENTS VEHICLES PRIVATS MOTORITZATS ........................................................................................................... 11 
+B.3. AFORAMENTS D’APARCAMENTS ..................................................................................................................................... 12 
+B.3.1. Aparcaments nocturns ............................................................................................................................................ 13 
+B.3.2. Aparcaments diürns ................................................................................................................................................ 14 
+B.3.3. Zones blaves ............................................................................................................................................................ 15 
+B.3.4. Càrrega i descàrrega ............................................................................................................................................. 16 
+B.3.5. PMR ......................................................................................................................................................................... 17 
+C. INFORME DEL PROCÉS PARTICIPATIU ................................................................................................................. 19 
+D. SENYALITZACIÓ ............................................................................................................................................................. 21 
+E. DÍPTIC INFORMATIU DEL PMU ................................................................................................................................. 23
+
+<!-- pàgina 7 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+5 / 25 
+ 
+DOCUMENT III. ANNEXES. VOLUM II
+
+<!-- pàgina 9 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+7 / 25 
+ 
+A. ENQUESTES
+
+<!-- pàgina 11 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+1 
+ 
+ 
+ 
+ 
+ 
+INFORME DE RESULTATS 
+ENQUESTA TELEFÒNICA DE 
+MOBILITAT A BERGA 
+ 
+ 
+ 
+ 
+ 
+ 
+CLIENT: Diputació de Barcelona
+
+<!-- pàgina 13 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+2 
+ 
+ 
+ 
+ 
+ 
+ 
+1. Fitxa Tècnica 
+ 
+ 
+Univers: Residents a Berga majors de 15 anys 
+ 
+ 
+Mostra: 415 individus 
+ 
+ 
+Mostreig: Sistema aleatori, ajustat amb quotes de gènere i edat, i control d’enquestes 
+per zona de mobilitat 
+ 
+ 
+Metodologia: Enquesta telefònica (Sistema CATI) 
+ 
+ 
+Treball de camp: Del 29 d’abril al 3 de maig 2011 
+ 
+ 
+Interval de confiança: 95% on p=q=50% 
+ 
+ 
+Error Mostral: ± 4,80% per al conjunt de la mostra 
+ 
+ 
+Empresa: Institut Opinòmetre SL
+
+<!-- pàgina 14 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+3 
+ 
+ 
+2. Informe de resultats 
+ 
+ 
+PERFIL DELS ENQUESTATS 
+ 
+ 
+SEXE 
+ 
+ 
+ 
+ 
+EDAT
+
+<!-- pàgina 15 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+4 
+ 
+ 
+ 
+ 
+ 
+TIPOLOGIA DELS DESPLAÇAMENTS 
+ 
+N. de desplaçaments globals a Berga per dia:  
+ 55.012 
+Desplaçaments per habitant:  
+ 
+ 
+     3,73 
+Desplaçaments per habitant que es mou:        
+     3,99 
+Desplaçaments interns:  
+ 
+ 
+ 
+45.784 
+Desplaçaments de connexió:  
+ 
+ 
+  9.229 
+ 
+ 
+N. de desplaçaments segons motiu:
+
+<!-- pàgina 16 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+5 
+ 
+ 
+ 
+ 
+ 
+MITJANS UTILITZATS SEGONS TIPUS DE DESPLAÇAMENT 
+ 
+ 
+ 
+ 
+MITJANS DE TRANSPORT UTILITZATS EN MODES PÚBLICS
+
+<!-- pàgina 17 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+6 
+ 
+ 
+ 
+ 
+ 
+ 
+DISTRIBUCIÓ HORÀRIA DELS DESPLAÇAMENTS A OLESA
+
+<!-- pàgina 18 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+7 
+ 
+Distribució horària dels deplaçaments segons el motiu 
+ 
+ 
+ 
+ 
+ 
+Durada mitjana dels desplaçaments (en minuts)
+
+<!-- pàgina 19 -->
+
+Informe Enquesta Telefònica de mobilitat a Berga, Maig’11 
+ 
+8 
+ 
+ 
+ 
+Anàlisi dels fluxos externs 
+Desplaçaments a municipis
+Casos
+%
+Desplaçaments a municipis
+Casos
+%
+Avià
+712
+14,9%
+Borredà
+46
+1,0%
+Gironella
+694
+14,5%
+Castellar del Vallès
+46
+1,0%
+Manresa
+628
+13,2%
+Saldes
+46
+1,0%
+Barcelona
+428
+9,0%
+Santpedor
+46
+1,0%
+Cercs
+327
+6,8%
+Sant Jaume de Frontanyà
+46
+1,0%
+Olvan
+184
+3,9%
+Vallcebre
+46
+1,0%
+Puig‐reig
+178
+3,7%
+Girona
+46
+1,0%
+Castellar de n'Hug
+168
+3,5%
+Bellver de Cerdanya
+46
+1,0%
+Bagà
+152
+3,2%
+Espunyola (L')
+36
+0,7%
+Sallent
+141
+3,0%
+Sabadell
+36
+0,7%
+Casserres
+138
+2,9%
+Torelló
+35
+0,7%
+Navàs
+92
+1,9%
+Solsona
+35
+0,7%
+Vilada
+71
+1,5%
+Castellar del Riu
+32
+0,7%
+Castell‐Platja d'Aro
+56
+1,2%
+Montmajor
+30
+0,6%
+Pont de Vilomara i Rocafort (El)
+52
+1,1%
+Nou de Berguedà (La)
+30
+0,6%
+Súria
+52
+1,1%
+Coma i la Pedra (La)
+26
+0,5%
+Puigcerdà
+51
+1,1%
+Sant Llorenç de Morunys
+26
+0,5%
+Total
+4.774
+100,0%
+
+<!-- pàgina 21 -->
+
+CODIS
+ID
+Registre
+DD
+Dia  
+MM
+Mes
+INE
+Codi INE
+P2
+P2.És la seva residència habitual?
+P3
+P3. Número de persones que conviuen amb vostè?
+ZONA
+Zona
+SEXO
+Estic parlant amb un home o una dona?
+EDADQ
+Em podria dir quina edat tè?
+SEXEDA
+Sexe i edat
+f_exp
+P6
+P6.Quina és la seva situació professional actual?
+P6X
+Especifiqueu quina és la seva situació professional
+P7
+P7.Estudia o treballa fora de casa?
+P8
+P8.Té vostè carnet de conduir cotxe?
+P9
+P9.Pot disposar normalment de cotxe o moto per als seus desplaçaments?
+P10
+P10.Té plaça d’aparcament?
+P11
+P11.Té dificultat per trobar aparcament a prop de casa?
+V02_1
+Dia de la semana
+V02A_2
+Va ahir sortir de casa?
+AUXV02B
+No es va moure en tot ahir del seu domicili?
+V02B
+Per quin motiu no va sortir de casa ahir?
+V02C
+Quants desplaçaments va realitzar ahir
+QV02C
+Desplaç respon
+V02D
+I d'aquests, quants són relacionats amb la feina?
+P13
+P13.Fa servir l'autobús urbà de Berga alguna vegada?
+P13A_REC1
+P13a.Utilitza el autobús urbà de Berga per anar a on?
+P13A_REC2
+P13a.Utilitza el autobús urbà de Berga per anar a on?
+P13A_REC_INT1
+Lloc interès on va amb el bus
+P13A_REC_INT2
+Lloc interès on va amb el bus
+P13C
+P13c.Amb quina freqüència fa servir l'autobús urbà de Berga?
+P13D
+P13d.Per quin motiu fa servir l'autobús urbà de Berga?
+P13E
+P13e.Quina puntuació de l’1 al 10 dóna al servei actual d'autobusos ubans?
+P14
+P14.Fa servir l'autobús interurbà alguna vegada?
+P14A_rec1
+P14a.Utilitza el autobús interurbà per anar a on?
+P14_rec2
+P14a.Utilitza el autobús interurbà per anar a on?
+P14C
+P14c.Amb quina freqüència fa servir l'autobús interurbà?
+P14D
+P14d.Per quin motiu fa servir l'autobús interurbà?
+P14E
+P14e.Quina puntuació de l’1 al 10 dóna al servei actual d'autobusos interubans?
+P16S1
+16.Per quin/s motius fa servir el transport públic? ‐ 1
+P16S2
+16.Per quin/s motius fa servir el transport públic? ‐ 2
+P16S3
+16.Per quin/s motius fa servir el transport públic? ‐ 3
+P17S1
+16.Per quin/s motius no fa servir el transport públic? ‐ 1
+P17S2
+16.Per quin/s motius no fa servir el transport públic? ‐ 2
+P17S3
+16.Per quin/s motius no fa servir el transport públic? ‐ 3
+P18
+P18.Vol fer algun suggeriment en relació a la mobilitat del municipi?
+OBSERVA
+INTRODUIR INFORMACIÓ QUE PUGUI SER D'IMPORTÀNCIA PER L'ESTUDI
+
+<!-- pàgina 23 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+<!-- pàgina 26 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+dUKPEyOQFG
+
+
+dUOoUDCT
+
+
+0QTGURQP
+
+
+dUKPEyOQFG &GECOs
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+dUKPEyOQFG
+
+
+dUKPEyOQFG 2TGHGTGKZ
+
+
+ 6TKIQOCUUCVGORUGPGN
+
+
+dUKPEyOQFG
+
+
+ 0QEQPGEGNUUGTXGKUFG
+
+
+dUOCUUCECT
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 'NDWUPQCTTKDCCNCOGX 6TKIQOCU 'NDWUVo
+
+
+ 0QRCUUCSWCPJQPGEGU
+
+
+ 'NDWUVoDCKZCHTGSpPEK
+
+
+ 'NDWUPQCTTKDCCNCOGX 0QRCUUC 6TKIQOCU
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+dURTQWEy
+
+
+ 0QRCUUCSWCPJQPGEGU &GECOs
+
+ 0QRCUUCSWCPJQPGEGU
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 6TKIQOCUUCVGORUGPGN
+
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+OGUGEQPQOKEOKLQTUJQTCTKUOKLQTNKP
+'PECTCSWGLQPQGNUWVKNKV\QUQPPGEGU
+WPUFGNECTTGTUGPUGPVKVWPKERGTCRCE
+OGP[U\QPGUDNCXGURGTCRCTECT
+GNKPVGTDWTDiNhICHCRGTCPCTHKPUCOCPT
+CORNKCEKxFGFGUVsOoUHTGEWpPEKCCD
+DCLCTRTGEKQFGCWVQDWUGUCDCTEGNQPC
+SWGUGJCWTKCFGCXCTCVKTGNVTCPURQTKPV
+GNEQUVFGNVTCPURQTVR}DNKEoUOCUUCGN
+OGUHTGEWGPEKCCNCWVQDWUQUKPVGTWTDCP
+OKNNWTCTNCOQXKNKVCVFGFKPUFGNDWUGU PQUCXKCNCUGP[QTCSWGKCXKCGNKPVGTWTD
+JKJCOCUUGUECTTGTUGUVTGVUFGFQDNG
+GNVTCPURQTVGGUOW[ECTQNQUCWVQDWUGU
+HCNVCOCUVTCPURQTVGRWDNKEQ[OCUHTGE
+JQVTQDCDG
+GUVCOQNVFCEQTFCODGNDWUWTDCKRG
+NCECTTGVGTCFGTKDGUNGUKPEQTRQTCEKQPU
+JQVTQDCDGGNHCOKNKCTSWGGNHCPUGTDKT HGKCOCNVGORUKPQXCPUQTVKTFGECUC
+GUWPHCUVKERGTVQV
+
+<!-- pàgina 27 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+<!-- pàgina 30 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+2CUUCUQXK
+
+
+dURTQWEy
+
+
+dUKPEyOQFG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 6TKIQOCUUCVGORUGPGN 'NDWUVo
+
+
+0QTGURQP
+
+
+ 6TKIQOCUUCVGORUGPGN 6KPENGUV
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+dUOCUUCECT
+
+
+ 'NDWUPQCTTKDCCNCOGX 6KPENGUV
+
+ &GECOsUGORTGHCKICNVTG
+
+
+dUOCUUCECT 6TKIQOCU
+
+
+0QTGURQP
+
+
+ 'NDWUVoDCKZCHTGSpPEK
+
+
+dUKPEyOQFG
+
+
+dUOCUUCECT
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ 0QRCUUCSWCPJQPGEGU &GECOs
+
+
+ 6KPENGUVCEKxRCTCFCOQN 0QEQPGE
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ 6TKIQOCUUCVGORUGPGN
+
+
+.CEEoUCN
+
+
+0QTGURQP
+
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+TGDCKZGPNCVCTLGVCFGNVTCPURQTVFGDCTE
+NQGPEWGPVTCDKGP
+JQVTQDCOQNVDGUQDTGVQVRGTNCURGTU
+OGUUGOCHQTU
+NCXKIKNCPEKCFGNQUCRCTECOKGPVQUFGNQ
+GZEGUFGXGNQEKVCVFGNUEQVZGURCTVKEWNCTU
+GPNCECNNGRGTGVGTEGTJC[OWEJQEQNCR
+ECTTGTRGTGVGTEGTVCPVTGVFQDNGUGPVKVQ
+CWVQDWUGUGNUCDCFQRQTNCVCTFGWTDCP
+GNDWUKPVGTÄWTDCVKPFTKGPSWGCDCKZCTO
+HCNVCHGTWPGUVWFKUQDTGGNVTiPUKVLCSWG
+RGTCPCTCHQTCFGNOWPKEKRKCPCTC$CTE
+UGVGSWGOKNNQTCTGNVTCPUKVRGTG+++JKC
+OCUHTGEWGPEKCFGRCUQFGNCWVQDWUKP
+/oURNCEGUFCRCTECOGPVITCVWKVKNKOKV
+CPKTKDGGNDWURCUCECFCJQTCKVKPFTKC
+HCNVCHGTWPGUVWFKFGNUUGPVKVUFGEKTEWN
+/KNNQTCTNCEKTEKNWNCEKxFGTFKPUFG$GTIC
+OGURCTCFGUFGDWUOQXKNKVCVRTNCIG
+GUVGOOQNVCTTCEQPCVUFGDCTEGNQPCNC
+VKMGVFGCWVQDWUOCUDCTCVQ[VTC[GEVQ
+PQUGJCRNCPVGCFQPWPECEQIGTGNVTCP
+
+<!-- pàgina 31 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 2TQHG
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+<!-- pàgina 34 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+ 'NDWUVoDCKZCHTGSpPEK
+
+
+6oEQVZGÄOQVQ
+
+
+6KPERTQDNG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+dUKPEyOQFG
+
+
+ 'NDWUPQCTTKDCCNCOGX 0QRCUUC dUOCUU
+ &GECOsUGORTGHCKICNVTG
+
+
+2CUUCUQXK
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+dUOoUUQ
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ 6KPENGUVCEKxRCTCFCOQN
+
+
+dUKPEyOQFG
+
+
+ &GECOsUGORTGHCKICNVTG 'NDWUPQ
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ 'NDWUVoDCKZCHTGSpPEK
+
+
+2CUUCUQXK
+
+
+ 0QRCUUCSWCPJQPGEGU &GECOs 'NDWUVo
+
+0QTGURQP
+
+
+2TGHGTGKZECOKPCT
+
+
+ 6TKIQOCUUCVGORUGPGN
+
+
+0QTGURQP
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+2TGHGTGKZECOKPCT
+
+
+dUOCUUCECT
+
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+GNVTCPURQTVWTDCXCOQNVDGOGUHTGSWG
+JKJCEQNCRUGFGEQVZGUCNGUJQTGURW
+/KNNQTCTGNVTCPUKVFKPUNCEKWVCV
+OGUHTCEWGPUKCCODFQDNGUGPVKVGORNK
+JKJCRQECHTGEWGPEKCFGRCUFGNCWVQD
+KPVGTWTDCGNRTGWGUOQNVECTVFGDGTEGN
+SWGGNEQVZGFGNKPGCRGTCPCTCDCTEGNQ
+OGLQTGUCRCTECOKGPVQU[PQVCPVC\QPC
+GNCWVQDWUKPVGTWTDCOGUEQPEKFGPEKCC
+OGUDCTCVUGNURTGWUFGNGUVWFKCPVURGT
+JKCOCUCEQVZGURGTCRCTECTKJKCOCU
+CDCTCVKTÄPGGNEQUV
+VGEQVZGKPQWVKNKV\CGNVTCURQTVRWDNKE
+
+<!-- pàgina 35 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+#DTKN
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+<!-- pàgina 36 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+2
+2
+2
+8A
+8#A
+#7:8$
+8$
+
+
+0Q 0QG
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+
+
+FKLQWU
+5s
+
+
+0Q %QVZ
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+0Q %QVZ
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+0Q 0QGUXCSW
+#NVTGU
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+0Q %QVZ
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+0Q
+5s
+FKXGPFTGU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+0Q
+0Q
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+0Q 0QG
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+0Q
+5s
+FKLQWU
+5s
+
+
+5s %QVZ
+
+
+FKLQWU
+5s
+
+
+0Q 0QG
+
+
+FKLQWU
+5s
+
+
+0Q 0QG
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+0Q %QVZ
+
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKXGPFTGU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+0Q
+5s
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKLQWU
+5s
+
+
+5s %QVZ
+5s
+
+FKXGPFTGU
+5s
+
+
+5s %QVZ
+5s
+
+FKXGPFTGU
+5s
+
+
+0Q 0QG
+
+
+FKXGPFTGU
+0Q 0QGUXCSW
+/CNCNVKC
+2/
+
+KPFGZGPSWGUVCUCX
+8%
+38%
+8&
+2
+2#A4'% 2#A4'% 2#A4'%A+
+06
+
+
+ 5sNCI &KUVTKEVG
+
+#ODWNCVQTK
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+ 5sUQ
+050%
+
+
+0Q
+
+
+0Q
+
+
+ 5sNCI &KUVTKEVG
+
+*QURKVCN
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+ 5sNCI
+050%
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+<!-- pàgina 39 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0QTG
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+<!-- pàgina 43 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 2TQHG
+0Q
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+<!-- pàgina 46 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+ 0QRCUUCSWCPJQPGEGU &GECOs
+
+
+ 6TKIQOCUUCVGORUGPGN 6KPENGUV
+
+
+2TGHGTGKZECOKPCT
+
+
+dUOCUUCECT 'NDWUVo
+
+ &GECOsUGORTGHCKICNVTG
+
+
+dUKPEyOQFG
+
+
+'NVTCLGEVG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+0QTGURQP
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+0QTGURQP
+
+
+dUKPEyOQFG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+'NVTCLGEVG
+
+
+0QTGURQP
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+0QVKPEECT
+
+
+2CUUCUQXK
+
+
+0QTGURQP
+
+
+ 0QRCUUCSWCPJQPGEGU 'NDWUPQ
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+2TGHGTGKZECOKPCT
+
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+RTQJKDKTCRCTECTCNEGPVTGKEKTEWNCTKRQU
+OoUUGOCHQTUKSWGNCIGPVTGURGEVKGNN
+DCLGPRTGEKQFGNQUCWVQDWUGURCTCDCT
+OGUHTGEWpPEKCGPGNCWVQD}UKPVGTWTDi
+UGTXGKRWDNKEGUFQNGPVGPEQORCTCEKxC
+EQPUKFGTCDQPCKFGCGNCWVQDW}UWTDiR
+GNKPVGTWTDCGNDKNNGVGUOQNVECTVKPQR
+NQUCEEEGUQUCNCUCEGTCUGPEQEJGEKV
+RQTDGTICUKGORTGXCCRKG
+SWGVGSWGUGTITCVWKVKOGUHTGEWGPUKC
+SWGJKCIKOGUVTCPURQTRQDNKE
+JQVQDCDG
+GZEoUFGVTiHKE
+CSWKVCFQNQURCUQUFG\GDTCFQPFGJC
+PQWVKNKV\CGNVTCPURQTVRGTSWGVoNCOQVQ
+SWGNCWVQD}UWTDiCTTKDKHKPUCNCRQTVC
+GNUCRCTECOGPRQFGPOKNNQTCTOGUCRCT
+
+<!-- pàgina 47 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ #VWTC
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0QTG
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+<!-- pàgina 49 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+2#A4'%A
+06
+2%
+2&
+2'
+2
+2#ATGE
+2ATGE
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+ /GPQTHT /GVIG
+ 5sUQ
+
+
+0Q
+
+
+ 5sNCI
+$CTEGNQPC
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+ /GPQTHT /GVIG
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+ /GPQTHT /GVIG
+ 5sNCI
+$CTEGNQPC
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+ /GPQTHT 2CUUGLC
+
+0Q
+
+
+ /GPQTHT /GVIG
+
+0Q
+
+
+0Q
+
+
+0Q
+
+
+#ODWNCVQTK /GPQTHT /GVIG
+
+0Q
+
+
+0Q
+
+
+ /GPQTHT #NVTGUO
+
+0Q
+
+
+ 5sNCI
+2WKIÄTGKI
+
+
+0Q
+
+
+0Q
+
+
+2/
+
+KPFGZGPSWGUVCUCX
+2%
+2&
+2'
+25
+25
+
+
+6QVUGNU
+
+ 0QVKPEECTPGVQPQFKURQUQFGEQVZ
+
+
+/GPQTHT /GVIG
+
+dUOoUDCTCVSWGGNEQVZG 6KPERTQDNGOG
+
+
+ 0QVKPEECTPGVQPQFKURQUQFGEQVZ
+
+
+/GPQTHT 8KUKVCC
+
+dURTQWEyOQFG
+
+
+ 0QVKPEECTPGVQPQFKURQUQFGEQVZ
+
+
+ 0QVKPEECTPGVQPQFKURQUQFGEQVZ
+
+
+ 6KPERTQDNGOGUFCRCTECOGPVCODG dUOoUDCTCV
+
+
+ 0QVKPEECTPGVQPQFKURQUQFGEQVZ
+
+ÄFKGU 2TiEVKEC
+ 0QVKPEECTPGVQPQFKURQUQFGEQVZ
+
+
+<!-- pàgina 50 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+ &GECOsUGORTGHCKICNVTG 0QRCUUC 'NDWUVo
+
+dUKPEyOQFG
+
+
+0QTGURQP
+
+
+ &GECOsUGORTGHCKICNVTG 'NDWUVo
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 0QRCUUCSWCPJQPGEGU
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+2TGHGTGKZECOKPCT
+
+
+ 0QRCUUCSWCPJQPGEGU &GECOs 'NDWUVo
+ 'NDWUPQCTTKDCCNCOGX
+
+
+6oEQVZGÄOQVQ
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 0QEQPGEGNUUGTXGKUFG
+
+
+dUKPEyOQFG
+
+
+6oEQVZGÄOQVQ
+
+
+ &GECOsUGORTGHCKICNVTG 2TGHGTGKZ 6oEQVZGÄ
+ &GECOsUGORTGHCKICNVTG
+
+
+dUKPEyOQFG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 6KPENGUVCEKxRCTCFCOQN 'NDWUVo
+
+ 'NDWUPQCTTKDCCNCOGX 0QRCUUC dUOCUU
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 6TKIQOCUUCVGORUGPGN 'NDWUVo
+
+
+0QTGURQP
+
+
+.CEEoUCN
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 0QRCUUCSWCPJQPGEGU &GECOs
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+PQCICHCGNVTCURQTVR}DNKERGTSWGXKWCN
+RCTMKPIFGRCICOGPVRGTGNEGPVTG
+SWGJCIKOOGUECTTGTFGUQNUUGPVKVU
+OKNNQTGUGPGNVTCURQTVKPVGTWTDhSWGCTTK
+OoURCUFCWVQDWUQUKJCOCUUCIGPV
+SWGKPVGTWTDCUKIWKOGUDCTCVQ
+LCJKJCPOCUUCEQVZGUCNGUJQTGURWPVC
+JQVTQDCDG
+/oUUGOCHQTU
+OCUCWVQECTGURCTCNCIGPVGOC[QTRCT
+JCUGPVKVCRCTNCTFGSWGVTGWTCPNCWVQD
+NQJGPEWGPVTCDKGPRCTCNCURGTUQPCUO
+GNCWVQD}UWTDiFQPCOQNVCXQNVCRGTC
+
+<!-- pàgina 51 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+<!-- pàgina 54 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+2TGHGTGKZECOKPCT
+
+
+0QTGURQP
+
+
+ 0QRCUUCSWCPJQPGEGU
+
+
+ &GECOsUGORTGHCKICNVTG 'NDWUPQ
+
+ &GECOsUGORTGHCKICNVTG 'NDWUVo
+
+
+6oEQVZGÄOQVQ
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+2TGHGTGKZECOKPCT 6oEQVZGÄ
+
+'NVTCLGEVG
+
+
+2TGHGTGKZECOKPCT
+
+
+2TGHGTGKZECOKPCT 6oEQVZGÄ
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 0QRCUUCSWCPJQPGEGU 'NDWUVo
+
+ 6KPENGUVCEKxRCTCFCOQN &GECOs
+
+ &GECOsUGORTGHCKICNVTG
+
+
+dUKPEyOQFG
+
+
+2TGHGTGKZECOKPCT
+
+
+0QTGURQP
+
+
+ 0QEQPGEGNUUGTXGKUFG
+
+
+ &GECOsUGORTGHCKICNVTG 2TGHGTGKZ 6oEQVZGÄ
+
+
+dUOCUUCECT
+
+
+0QTGURQP
+
+
+dUKPEyOQFG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+6oEQVZGÄOQVQ
+
+
+2TGHGTGKZECOKPCT
+
+
+dUKPEyOQFG 0QRCUUC
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+8'&'$%0+'56%106'06.#)'
+JQVQDCDG
+OGURCTMKPIU
+RTQDNGOGUFCRCTECOGPV
+JQHGKCUGTXKTHCOQNVUCP[USWCPPQVGPK
+CTTGINCTGNUECTTGTUNGUFKTGEEKQPUSWGP
+GNEQNCRUGFGJQTGURWPVGURGTG+++COD
+JQQVTQDCDG
+PGEGUKVCC[WFCTUGFGQVTCURGTUQPCUR
+JQVTQDCDG
+GNDWUWTDiPQEQORNGKZGNUJQTCTKUGUV
+8+)+.#4,18'537'%+4%7.'0'0
+PQEQIGVTCURQTVGRsWDNKEQRQTGPHGTOGF
+FGURNCnCOGPVFG$GTICC0CXiUGUOo
+CNIWPURWPVFGEKTEWNCUKQRCUGIFGRCU
+PQUCDGRGTQETGGSWGGUVCDKGP
+CNIWPGUTQVQPFCUPQNKCITCFCPUQPRGVK
+
+<!-- pàgina 55 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+
+#NVTGU RTGLWDKNCV
+0QTG
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ /GUV
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+
+#NVTGU VoKPECRC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ #VWTC
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+<!-- pàgina 59 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+0Q
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+*QOGFGCCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+
+#NVTGU FGDCLC
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+<!-- pàgina 63 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
++&
+&&
+//
++0'
+2
+2
+<10#
+5':1
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+&QPC
+
+
+/CKI
+$GTIC
+5s
+ &KUVTKEVG
+*QOG
+2/
+
+KPFGZGPSWGUVCUCX
+'&#&3
+5':'&#
+HAGZR
+2
+2:
+2
+
+
+&QPCFGCCP[U
+ /GUV
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'UVW
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGKOoUCP[U
+ /GUV
+
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ ,WDKN
+
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 2TQHG
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+&QPCFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ 'ORN
+5s
+
+*QOGFGCCP[U
+ #VWTC
+0Q
+
+*QOGFGCCP[U
+ #VWTC
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+*QOGFGCCP[U
+ 'UVW
+5s
+
+&QPCFGCCP[U
+ 'ORN
+5s
+
+*QOGFGKOoUCP[U
+ ,WDKN
+
+
+<!-- pàgina 66 -->
+
+2/
+
+KPFGZGPSWGUVCUCX
+25
+25
+25
+25
+
+
+ 'NDWUPQCTTKDCCNCOGX &GECOs
+
+
+2TGHGTGKZECOKPCT
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 6KPENGUVCEKxRCTCFCOQN 'NDWUPQ
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ 'NDWUPQCTTKDCCNCOGX &GECOs 'NDWUVo
+
+
+ 'NDWUVoDCKZCHTGSpPEK
+
+
+dUOCUUCECT
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+2TGHGTGKZECOKPCT
+
+
+ 6KPENGUVCEKxRCTCFCOQN 'NDWUPQ
+
+ &GECOsUGORTGHCKICNVTG
+
+
+ 'NDWUPQCTTKDCCNCOGX
+
+
+ &GECOsUGORTGHCKICNVTG 6KPENGUV 6TKIQOCU
+
+
+0QTGURQP
+
+
+0QTGURQP
+
+
+0QTGURQP
+
+
+dURTQWEy
+
+
+ 0QEQPGEGNUUGTXGKUFG
+
+
+ 0QRCUUCSWCPJQPGEGU 6TKIQOCU &GECOs
+
+dUKPEyOQFG
+
+
+ 0QRCUUCSWCPJQPGEGU dUOCUU 'NDWUVo
+
+6oEQVZGÄOQVQ
+
+
+6oEQVZGÄOQVQ
+
+
+6oEQVZGÄOQVQ
+
+
+0QTGURQP
+
+
+ &GECOsUGORTGHCKICNVTG
+
+
+2/
+
+KPFGZGPSWGUVCUCX
+2
+1$5'48#
+
+
+HCNVCPRNCEGUFCRCTECOGPVKSWGPQUKI
+SWGGUVKIWKGPEQORVGSWGVCODXGJKJ
+CNCUJQTCURWPVCUOCUCWVQDWUGUWTDC PQVKGPGECTPGV[GNVTGPPQNNGICCDGTI
+5QNNKEKVCSWGNCWVQD}USWGXCRTFKPUF
+DWUWTDCOGUTWVGU
+SWGRQFKCXKPFTGHKPUCNGUWTDCPKV\CEKQP
+SWGPQJCIKOGU\QPCUDNCDGUKJCIKO
+HCNVCFGCRCTECOGPVUKSWGUKIWKPITCVWv
+UGORTGVoCNI}SWGNCRQTVC
+CWVQDWUWTDCVGPFTKCPSWGRQPGTOCUNK
+JQVTQDCDGGNDWUSWGJCJKPOGUCRGT
+'NRTGWFGNVTCLGEVGFG$GTICC$CTEGNQ
+CWVQD}UQUOoUHTGSWGPEKCFGRCU
+JQVTQDCDG
+HTGEWGPEKCFGRCUSWGOKNNQTGUOoUCXK
+JQVTQDCDG
+8##2'75'/24'
+
+<!-- pàgina 67 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+9 / 25 
+ 
+B. AFORAMENTS
+
+<!-- pàgina 69 -->
+
+10 
+DOCUMENT III. ANNEXES. Volum II 
+B.1. Aforaments vianants
+
+<!-- pàgina 71 -->
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+Aforaments vianants
+
+<!-- pàgina 73 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+PUNT 1
+C/ Cervantes
+C/ del Roser
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+Aforaments vianants
+PUNT 1
+Dia
+Hora
+Persona
+C/ del Roser
+C/ Cervantes
+28 d’abril del 2011
+10.45h - 11.00h
+Clara
+
+<!-- pàgina 74 -->
+
+PUNT 2
+C/ del Roser
+C/ Fra Frederic
+     de Berga
+W
+D
+C
+X
+B
+F
+A
+Z
+E 
+1
+2
+5
+6
+3
+4
+Aforaments vianants
+PUNT 2
+Dia
+Hora
+Persona
+C/ del Roser
+28 d’abril del 2011
+11.15h - 11.30h
+Clara
+C/ Fra Frederic de Berga
+
+<!-- pàgina 75 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+PUNT 3
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+C/ de la Gran Via
+Crtra de Sant Fruitós
+Aforaments vianants
+PUNT 3
+Dia
+Hora
+Persona
+28 d’abril del 2011
+11.30h - 11.45h
+Clara
+C/ de la Gran Via
+Ctra de Sant Fruitós
+
+<!-- pàgina 76 -->
+
+W
+D
+C
+X
+B
+F
+E
+A
+Z
+PUNT 4
+C/ Cervantes
+1
+2
+5
+4
+3
+6 
+Ctra de Sant
+Fruitós
+Aforaments vianants
+PUNT 4 
+Dia
+Hora
+Persona
+28 d’abril del 2011
+11.45h - 12.00h
+Clara
+Ctra de Sant Fruitós
+C/ Cervantes
+
+<!-- pàgina 77 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+PUNT 5
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+Ctra de Sant
+Fruitós
+C/ d’Aurora
+     Bertrana
+Aforaments vianants
+PUNT 5
+Dia
+Hora
+Persona
+28 d’abril del 2011
+12.15h - 12.30h
+Clara
+Ctra de Sant Fruitós
+C/ d’Aurora Bertrana
+
+<!-- pàgina 78 -->
+
+D
+X
+C 
+Y
+B
+F
+A
+Z
+E
+PUNT 6
+1
+2
+6
+5
+3
+4
+Ctra de Sant
+Fruitós
+C/ Francesc
+     Macià
+Aforaments vianants
+PUNT 6
+Dia
+Hora
+Persona
+28 d’abril del 2011
+12.30h - 12.45h
+Clara
+C/ Francesc Macià
+Ctra de Sant Fruitós
+
+<!-- pàgina 79 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+PUNT 7
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+C/ Pere III
+Pg de la Pau 
+Aforaments vianants
+PUNT 7
+Dia
+Hora
+Persona
+Pg de la Pau
+28 d’abril del 2011
+12.45h - 13.00h
+Clara
+C/ de Pere III
+
+<!-- pàgina 80 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+PUNT 8
+Pg de la Pau
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+C/ de la Gran
+     Via
+Aforaments vianants
+PUNT 8
+Dia
+Hora
+Persona
+28 d’abril del 2011
+13.15h - 13.30h
+Clara
+Pg de la Pau
+C/ de la Gran Via
+
+<!-- pàgina 81 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+PUNT 9
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+Ronda del 
+Rector Moreta
+Ronda de
+Queralt
+C/ de Barcelona
+Aforaments vianants
+PUNT 9
+Dia
+Hora
+Persona
+28 d’abril del 2011
+13.00h - 13.30h
+Marc
+C/ de Barcelona
+Ronda del Rector Moreta
+Ronda de Queralt
+
+<!-- pàgina 82 -->
+
+D
+X
+C 
+Y
+B
+F
+A
+Z
+E
+C/ del Roser
+1
+2
+6
+5
+3
+4
+PUNT 10
+Pg de la Pau
+Ronda del 
+Rector Moreta
+Aforaments vianants
+PUNT 10
+Dia
+Hora
+Persona
+C/ del Roser
+Pg de la Pau
+28 d’abril del 2011
+12.45h - 13.00h
+Marc
+Ronda del Rector Moreta
+
+<!-- pàgina 83 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+PUNT 11
+Ronda de
+Queralt
+C/ de Pinsania
+Pg de les
+Estaselles
+Aforaments vianants
+PUNT 11
+Dia
+Hora
+Persona
+28 d’abril del 2011
+13.15h - 14.00h
+Marc
+Pg de les Estaselles
+Ronda de Queralt
+
+<!-- pàgina 84 -->
+
+W
+D
+C
+F
+Y
+B
+A
+Z
+E
+2
+1
+5
+3
+4
+PUNT 12
+6
+Pg de l’Onze
+de Setembre
+Pg de Lledó
+Aforaments vianants
+PUNT 12
+Dia
+Hora
+Persona
+Pg del Lledó
+28 d’abril del 2011
+13.30h - 13.45h
+Marc
+Pg de l’Onze de Setembre
+
+<!-- pàgina 85 -->
+
+W
+D
+C
+X
+B
+F
+A
+Z
+E 
+1
+2
+5
+6
+3
+4
+PUNT 13
+Ronda del
+Rector Moreta
+Pg Indœstria
+(escales)
+(Pl de Viladomat)
+Aforaments vianants
+PUNT 13
+Dia
+Hora
+Persona
+28 d’abril del 2011
+10.45h - 11.00h
+Marc
+Pg de la Indœstria
+ 
+Moreta
+Ronda del Rector
+
+<!-- pàgina 86 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+PUNT 14
+(escales)
+(escales)
+Pg Indœstria
+Aforaments vianants
+PUNT 14
+Dia
+Hora
+Persona
+28 d’abril del 2011
+11.00h - 11.15h
+Marc
+Pg de la Indœstria
+
+<!-- pàgina 87 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+C/ de la Gran
+     Via
+PUNT 15
+C/ Lluís Millet 
+Aforaments vianants
+PUNT 15
+Dia
+Hora
+Persona
+28 d’abril del 2011
+12.15h - 12.30h
+Marc
+C/ de la Gran Via
+C/ de Lluís Millet
+
+<!-- pàgina 88 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+PUNT 16
+Av del Canal
+Industrial
+Pg Indœstria
+Aforaments vianants
+PUNT 16
+Dia
+Hora
+Persona
+28 d’abril del 2011
+11.15h - 11.30h
+Marc
+Av del Canal Industrial 
+Pg de la Indœstria
+
+<!-- pàgina 89 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+PUNT 17
+Av del Canal
+Industrial
+C/ de Mestre
+     Pedret
+C/ de Salvador
+     Espriu
+(carrer peatonal)
+Aforaments vianants
+PUNT 17
+Dia
+Hora
+Persona
+28 d’abril del 2011
+12.00h - 12.15h
+Marc
+Av del Canal Industrial 
+C/ de Salvador Espriu
+C/ del Mestre Pedret
+
+<!-- pàgina 90 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+PUNT 18
+Pg Indœstria
+C/ de Pere II
+Pg de la Vila
+de Casserres
+Aforaments vianants
+PUNT 18
+Dia
+Hora
+Persona
+28 d’abril del 2011
+11.30h - 11.45h
+Marc
+Pg de la Indœstria
+C/ de Pere II
+
+<!-- pàgina 91 -->
+
+W
+E
+D
+X
+C 
+H
+Y
+B
+G
+A
+Z
+F
+1
+2
+3
+12
+11
+10
+9
+8
+7
+4
+5
+6
+PUNT 19
+C/ de Pere II
+C/ del Mestre
+     Pedret
+Aforaments vianants
+PUNT 19
+Dia
+Hora
+Persona
+28 d’abril del 2011
+11.45h - 12.00h
+Marc
+C/ de Pere II
+C/ del Mestre Pedret
+
+<!-- pàgina 93 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+11 / 25 
+ 
+B.2. Aforaments vehicles privats motoritzats
+
+<!-- pàgina 97 -->
+
+A
+B
+C
+D
+E
+F
+G
+H
+Z
+Y
+X
+W
+C-26 Berga
+C-26 Avià
+Carretera
+de Solsona
+C/Garreta
+1
+2
+3
+7
+8
+9
+4 5 6
+101112
+PUNT 1
+Aforaments vehicles
+PUNT 1
+Dia
+Hora
+Persona
+16 de març del 2011
+14.15h - 14.30h
+C-26
+Ctra de Solsona
+Marc, Mariona i Nila
+
+<!-- pàgina 98 -->
+
+A
+B
+D
+F
+E
+D
+Z
+X
+W
+Y
+1
+2
+3
+4
+5 6
+PUNT 2
+Carretera
+de Solsona
+C/del Roser
+C/Comte Oliba
+C/Rasa 
+del Canyet
+Aforaments vehicles
+PUNT 2
+Dia
+Hora
+Persona
+13.30h - 13.45h
+C/ del Roser
+Ctra de Solsona
+C/ del Compte Oliva
+C/ Rasa del Canyet
+16 de març del 2011
+Marc i Nila
+
+<!-- pàgina 99 -->
+
+A
+B
+D
+E
+C
+Z
+2
+PUNT 3
+3 4
+1
+Gran Via
+Gran Via
+5
+Ctra de Sant
+Fruitós 
+Ctra de Sant
+Fruitós 
+Aforaments vehicles
+PUNT 3
+Dia
+Hora
+Persona
+13.30h - 13.45h
+C/ de la Gran Via 
+16 de març del 2011
+Mariona
+Ctra de Sant Fruitós
+
+<!-- pàgina 100 -->
+
+3
+A
+C
+B
+D
+Z
+2
+PUNT 4
+1
+C/Santa 
+Joaquima
+de Vedruna
+Pg. de les
+Estaselles
+Pg. de les
+Estaselles
+Aforaments vehicles
+PUNT 4
+Dia
+Hora
+Persona
+12.45h - 13.00h
+Pg de les Estaselles
+C/ Santa Joaquima de Vedruna
+16 de març del 2011
+Mariona
+
+<!-- pàgina 101 -->
+
+C
+A
+B
+E
+D
+Z
+4
+5
+PUNT 5
+1 2 3
+Passeig de la Pau
+C/del Roser
+Ronda Moreta
+Aforaments vehicles
+PUNT 5
+Dia
+Hora
+Persona
+C/ del Roser
+Pg de la Pau
+Ronda del rector Moreta
+16 de març del 2011
+12.45h - 13.00h
+Marc i Nila
+
+<!-- pàgina 102 -->
+
+A
+B
+C
+H
+G
+F
+D
+Z
+Y
+X
+E
+2
+3
+4
+10
+11
+12
+6 7 8
+PUNT 6
+1
+9
+5
+C/Pere III
+Crtra. de
+Sant Fruitós
+Crtra. de
+Sant Fruitós
+C/Francesc Macià
+Pg. de la Pau
+Aforaments vehicles
+PUNT 6
+Dia
+Hora
+Persona
+12.00h - 12.15h
+Pg de la Pau
+Ctra de Sant Fruitós
+C/ de Francesc Macià
+C/ de Pere III
+Ctra de Sant Fruitó s
+Marc, Mariona i Nila
+16 de març del 2011
+
+<!-- pàgina 103 -->
+
+A
+B
+C
+D
+H
+G
+F
+E
+Z
+Y
+X
+W
+1
+2
+3
+9
+8
+7
+4 5 6
+101112
+PUNT 7
+C-26/C-16
+C-26
+C-1411a
+Pg. de la Pau
+Aforaments vehicles
+PUNT 7
+Dia
+Hora
+Persona
+17.45h - 18.00h
+C-26
+C-1411a
+C-26 / C-16
+Marc, Mariona i Nila
+16 de març del 2011
+Pg de la Pau
+
+<!-- pàgina 104 -->
+
+C
+E
+B
+D
+A
+Z
+Y
+PUNT 8
+1
+2
+3
+4
+Ronda Moreta
+Pg. de la Indœstria
+Pl. Viladomat
+Aforaments vehicles
+PUNT 8
+Dia
+Hora
+Persona
+Pg de la Indœstria
+Ronda Moreta
+Plaça
+Viladomat
+Marc, Mariona i Nila
+16 de març del 2011
+8.00h - 8.15h
+
+<!-- pàgina 105 -->
+
+A
+D
+B
+C
+Z
+PUNT 9
+1
+2
+4
+C/M. BoixadØ
+C/M. BoixadØ
+C/l’Harmonia
+Aforaments vehicles
+PUNT 9
+Dia
+Hora
+Persona
+C/ M. BoixadØ
+C/ de l’harmonia
+Marc, Mariona i Nila
+16 de març del 2011
+8.00h - 8.15h
+
+<!-- pàgina 106 -->
+
+A
+E
+C
+F
+X
+D
+Z
+B
+Y
+1
+2
+3
+4
+5 6
+PUNT 10
+C/Salvador
+Espriu
+Canal Industrial
+7
+C/Mestre Pedret
+Aforaments vehicles
+PUNT 10
+Dia
+Hora
+Persona
+11.15h - 11.30h
+Pg de la  Indœstria
+C/ Salvador Espriu
+C/ Mestre Pedret
+Av del Canal Industrial 
+16 de març del 2011
+Marc i Mariona
+
+<!-- pàgina 107 -->
+
+A
+F
+B
+C
+E
+D
+Z
+Y
+2
+4
+5 6
+PUNT 11
+C/Pere II
+C/Pere II
+C/Mestre
+de Pedret
+C/Mestre
+de Pedret 
+1
+3
+7
+Aforaments vehicles
+PUNT 11
+Dia
+Hora
+Persona
+C/ Mestre Pedret
+C/ Pere II
+Marc, Mariona i Nila
+16 de març del 2011
+9.30h - 9.45h
+
+<!-- pàgina 108 -->
+
+A
+F
+G
+B
+H
+C
+I
+D
+E
+Z
+Y
+X
+W
+PUNT 12
+1
+2
+3
+4 5 6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+AccØs C-16
+Pg. de la Vila 
+de Casserres
+Camí de Pedret
+C/Pere II
+C/Pere Coma
+Aforaments vehicles
+PUNT 12
+Dia
+Hora
+Persona
+10.00h - 10.15h
+Pg de la Vila de Casserres
+C/ Pere Coma
+Camí de Pedret
+AccØs a la C-16
+C/ Pere II
+Marc, Mariona i Nila
+16 de març del 2011
+
+<!-- pàgina 109 -->
+
+A
+E
+F
+B
+G
+A
+H
+D
+Z
+W
+Y
+X
+1
+2
+3
+4 5 6
+7 8 9
+10
+11
+12
+Crtra. de Ribes
+C/Gresolet
+AccØs C-16
+C-1411a
+PUNT 13
+Aforaments vehicles
+PUNT 13
+Dia
+Hora
+Persona
+17.15h - 17.30h
+Ctra de Ribes
+C-1411a
+AccØs a la C-16
+C/ Gresolet
+Marc, Mariona i Nila
+16 de març del 2011
+
+<!-- pàgina 110 -->
+
+A
+B
+C
+G
+F
+E
+D
+Z
+Y
+X
+C/Pere II
+1
+2
+3
+4
+5
+6
+9 8 7
+PUNT 14
+Pg. de la
+Indœstria
+Pg. de la
+Indœstria
+C/Quim Serra
+10
+Aforaments vehicles
+PUNT 14
+Dia
+Hora
+Persona
+C/ Quim Serra 
+C/ Pere II
+Pg de la Indœstria
+Marc, Mariona i Nila
+16 de març del 2011
+8.45h - 9.00h
+
+<!-- pàgina 111 -->
+
+A
+B
+C
+D
+Z
+1
+4
+PUNT 15
+Gran Via
+Gran Via
+Rasa dels Molins
+2
+3
+Aforaments vehicles
+PUNT 15
+Dia
+Hora
+Persona
+11.15h - 11.30h
+C/ de la Gran Via 
+Rasa dels Molins
+16 de març del 2011
+Nila
+
+<!-- pàgina 113 -->
+
+12 
+DOCUMENT III. ANNEXES. Volum II 
+B.3. Aforaments d’aparcaments
+
+<!-- pàgina 115 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+13 / 25 
+ 
+B.3.1. Aparcaments nocturns
+
+<!-- pàgina 117 -->
+
+Títol de l’estudi:
+Títol del plànol:
+0
+Escala:
+Data:
+300 m
+50
+100
+200
+A3:1/10.000
+GerŁncia de Serveis d’Infraestructures Viàries i Mobilitat
+Àrea d’Infraestructures, Urbanisme i Habitatge
+PLA DE MOBILITAT URBANA
+DE BERGA
+Octubre 2012 
+Districte
+Secció
+1
+3 
+Districte
+Secció
+2
+4
+Districte
+Secció
+2
+2
+Districte
+Secció
+2
+1
+Districte
+Secció
+2
+5
+Districte
+Secció
+2
+3
+Districte
+Secció
+1
+5
+Districte
+Secció
+1
+6
+Districte
+Secció
+1
+4
+Districte
+Secció
+1
+1
+Districte
+Secció
+1
+2
+Districte4
+Districte3
+LLEGENDA 
+DEMANDA D’APARCAMENT NOCTURNA
+Demanda d’aparcament
+Anàlisi de la demanda
+90-100%
+80-90%
+70-80%
+60-70%
+50-60%
+Ocupació nocturna
+< 50%
+Ocupació 92%
+Ocupació 38%
+Ocupació 88%
+Ocupació 88%
+Ocupació 50%
+Ocupació 59%
+Ocupació 62%
+Ocupació 54%
+Ocupació 60%
+Ocpuació 56%
+Ocupació 59%
+46-1
+
+<!-- pàgina 118 -->
+
+14 
+DOCUMENT III. ANNEXES. Volum II 
+B.3.2. Aparcaments diürns
+
+<!-- pàgina 132 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+15 / 25 
+ 
+B.3.3. Zones blaves
+
+<!-- pàgina 134 -->
+
+18,38%
+14,96%
+Demanda d’aparcament - ZONA BLAVA
+Indisciplina mitjana en els límits horaris
+(principi i fi de la zona blava)
+Indisciplina mitjana durant la resta del dia
+
+<!-- pàgina 141 -->
+
+16 
+DOCUMENT III. ANNEXES. Volum II 
+B.3.4. Càrrega i descàrrega
+
+<!-- pàgina 145 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+17 / 25 
+ 
+B.3.5. PMR
+
+<!-- pàgina 149 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+19 / 25 
+ 
+C. INFORME DEL PROCÉS PARTICIPATIU
+
+<!-- pàgina 151 -->
+
+Pla de mobilitat urbana de Berga 
+ 
+7 / 19 
+ 
+A. INFORME DEL PLA DE PARTICIPACIÓ  
+A.1. Antecedents 
+Al 2011, l’Ajuntament de Berga va iniciar els estudis de mobilitat de la ciutat amb la participació de 
+la Diputació de Barcelona, resultant amb el Pla de Mobilitat Urbana de Berga (PMU).  
+Paral·lelament a la realització dels estudis tècnics, es va dissenyar i desenvolupar un pla de 
+participació amb l’objectiu de sotmetre a debat, estudi i comunicació la diagnosi i les propostes del 
+Pla de Mobilitat Urbana entre la ciutadania, els grups d’interès i els representants polítics presents 
+al consistori municipal.  
+A.2. Objecte i metodologia 
+L’objecte del Pla de participació és informar i debatre sobre el Pla de Mobilitat Urbana que s’ha 
+desenvolupat i participar en l’elaboració d’objectius i propostes per incloure d’aquesta manera les 
+opinions de les persones participants. 
+El procés de participació va constar de dues sessions de participació, les quals varen ser 
+dinamitzades per l’empresa lavola i van comptar amb l’assistència tècnica de la Diputació de 
+Barcelona i de l’empresa encarregada de l’elaboració del PMU Transfer Enginyeria.  
+Les sessions es van realitzar en espais cedits per l’Ajuntament de Berga durant el mes de febrer: 
+ 
+ 
+Data 
+Horari 
+Assistents 
+Sessió de participació interna 
+Ajuntament de Berga 
+08/02/2012 
+de 20 a 
+22.15h 
+Representants de tots els partits 
+polítics 
+amb 
+representació 
+a 
+l’Ajuntament i tècnics municipals 
+Sessió de participació dels grups 
+d’interès i de la ciutadania 
+15/02/2012 
+de 19.30 a 
+20.45h 
+Representants de diverses entitats i 
+organitzacions 
+del 
+municipi 
+i 
+ciutadania en general 
+La metodologia utilitzada, va ser la mateixa en ambdues sessions, consistent en: 
+• Proporcionar informació completa del PMU; des de la seva definició i marc fins a l’anàlisi 
+o diagnosi obtinguda de Berga, objectius que persegueix i propostes tècniques 
+• El debat s’organitza entorn a un mapa o plànol per a cada una de les tipologies de 
+transport (a peu i camins escolars, en bicicleta, en vehicle privat, en transport públic i 
+també, aparcaments).  
+• Es divideixen les persones assistents en diferents grups de forma heterogènia, i al llarg 
+de la sessió aquests grups es van canviant per tal de limitar la monopolització del debat 
+en mans d’una única persona i assegurant així també un major intercanvi d’opinions 
+entre les persones assistents.  
+• Per tal de recollir les diverses opinions, el debat i les propostes que cada persona i grup 
+realitza, es proporcionen diversos bolígrafs per tal que siguin els mateixos interessats els 
+que dibuixin i expliquin, en els mateixos plànols quines són les seves propostes.
+
+<!-- pàgina 152 -->
+
+8 
+DOCUMENT III. ANNEXES. Volum II 
+• Al llarg del procés, els dinamitzadors de lavola ordenen el debat i demanen aclariments i 
+claredat a les propostes i opinions que es van recollint. 
+• Els representants de la Diputació de Barcelona i de l’empresa que realitza el PMU 
+aclareixen els dubtes que sorgeixen al llarg de la sessió. 
+També es va realitzar una sessió de retorn del procés de participació realitzat el 20 d’abril de 2012 
+amb representants de tots els partits polítics amb representació a l’Ajuntament de Berga.  
+L’informe de la sessió de participació dels grups d’interès i de la ciutadania  es va fer accessible a 
+través d ela web de l’Ajuntament i es va enviar per correu electrònic a les persones que varen 
+assistir a la sessió de participació. 
+A.3. Convocatòria 
+La convocatòria es va realitzar des del mateix Ajuntament, convidant a diferents entitats, 
+associacions, tècnics i agrupacions de Berga per assolir una màxima i diversa assistència.  
+A.4. Sessions de participació 
+A.4.1. Sessió de participació interna Ajuntament de Berga 
+El dimecres 8 de febrer de 2012 va tenir lloc a la Sala de Plens de l’Ajuntament de Berga, a les 8 
+del vespre, la sessió de participació interna dels representants de tots els partits polítics amb 
+representació a l’Ajuntament així com alguns tècnics municipals.  
+L’objectiu de la sessió va ser, per una banda, donar a conèixer i informar sobre els treballs tècnics 
+realitzats i els diferents objectius i propostes formulats per l’empresa encarregada del 
+desenvolupament del PMU. En segon lloc, la sessió també tenia per objectiu recollir les diverses 
+opinions i propostes que els diferents representants dels partits polítics presents a l’Ajuntament i 
+dels tècnics municipals per enriquir i millorar el PMU de Berga.  
+A la sessió hi van assistir 13 persones.  
+El desenvolupament de la sessió va ser el següent: 
+• Benvinguda del Regidor dels Serveis interns, Seguretat i Mobilitat  
+ 
+Ramon Bajona 
+• Presentació del PMU  
+ 
+Mariona Garcés, Transfer Enginyeria 
+ 
+• Torn obert de preguntes 
+• Presentació del procés de participació 
+ 
+Biel Quer, lavola 
+• Desenvolupament de la sessió de participació 
+• Torn obert de preguntes
+
+<!-- pàgina 153 -->
+
+Pla de mobilitat urbana de Berga 
+ 
+9 / 19 
+ 
+ 
+A continuació es presenten les diferents propostes i opinions que es varen recollir al llarg de la 
+sessió. Per tal de facilitar-ne la lectura i comprensió, aquestes es presenten sobre els plànols 
+utilitzats a la sessió.
+
+<!-- pàgina 154 -->
+
+Pla de mobilitat urbana de Berga
+Propostes - mobilitat a peu i camins escolars
+Objectius del pla
+• Incrementar la participació dels models no motoritzats 
+i el transport públic en els desplaçaments interns 
+afavorint un transvasament modal d’usuaris del cotxe 
+vers els transports més sostenibles. 
+• Recuperar espai públic destinat actualment als 
+vehicles. Augmentar la superfície i qualitat de la xarxa 
+viària dedicada als vianants. 
+• Garantir l’accessibilitat a la via pública i als transports 
+a les persones amb mobilitat reduïda. 
+• Reduir l’accidentalitat. 
+• Reduir la contaminació acústica i atmosfèrica derivada 
+del transport.
+Proposta general
+• Es proposa voreres elevades a les cruïlles dels itineraris 
+principals de vianants.
+Llegenda
+Xarxa itineraris principals de vianants 
+Equipaments
+Zona de prioritat invertida
+Ampliar vorera
+Arreglar vorera
+Plataforma única
+Proposta xarxa itineraris 
+principals de vianants
+Proposta de nova connexió per a 
+vianants 
+La Salle-Berga
+Vedruna-Berga
+Escola de la Valldan 
+Xarxa
+
+<!-- pàgina 155 -->
+
+Pla de mobilitat urbana de Berga
+Propostes - mobilitat en bicicleta
+Llegenda
+Itinerari principal bicicletes - 
+convivència zona 30
+Carril bici segregat
+Equipaments
+Zona de prioritat invertida
+Pàrking bicicletes
+Resta de vials - 
+convivència zona 20 i 30
+Proposta d’eliminar el carril de 
+bici segregat
+Llegenda
+Objectius del pla
+• Incrementar la participació dels models no motoritzats i el transport 
+públic en els desplaçaments interns afavorint un transvasament 
+modal d’usuaris del cotxe vers els transports més sostenibles. 
+• Fomentar l’ús de la bicicleta com a mode de transport. 
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+amb mobilitat reduïda. 
+• Reduir l’accidentalitat. 
+• Reduir la contaminació acústica i atmosfèrica derivada del transport. 
+Proposta nou 
+aparcament bici
+Proposta nou 
+aparcament bici
+Proposta nou 
+aparcament bici
+
+<!-- pàgina 156 -->
+
+Polígon nord
+Hospital
+Pl. Guernika
+Santa Eulàlia
+Res. St. Bernabé
+Pg. de la Pau
+Roca de la Pila
+Redissenyar 
+àmbit parada
+Pla de mobilitat urbana de Berga
+Propostes - mobilitat TP interurbà i urbà
+Llegenda
+Millora accessibilitat a la parada
+Proposta d’ubicació provisional 
+de l’estació de busos interurbans
+Millora de la circulació del bus
+Itinerari del bus urbà
+Itinerari del bus interurbà
+Park and ride
+Parades bus urbà
+Parades bus interurbà
+Ubicació prevista pel planejament per a
+la futura estació de busos interurbans 
+Objectius del pla
+• Incrementar la participació dels models no motoritzats i el transport 
+públic en els desplaçaments interns afavorint un transvasament 
+modal d’usuaris del cotxe vers els transports més sostenibles. 
+• Incrementar la participació del transport públic en els desplaçaments 
+de connexió. 
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+amb mobilitat reduïda. 
+• Reduir l’accidentalitat. 
+• Reduir la contaminació acústica i atmosfèrica derivada del transport.
+Crtra. Solsona
+Polígon centre
+Zona Esportiva
+Pl. Viladomat
+Hisenda
+La Valldan 1
+Polígon sud
+La Valldan 2
+Font del Ros
+Zona comercial sud
+Rasa dels Molins
+Centre Cívic
+Ambulatori
+Crtra. de Ribes
+Mercat municipal
+Centre comercial
+Sta. Joaquima Vedruna
+Polígon
+No hi ha acord 
+municipal sobre 
+què fer amb 
+aquesta proposta 
+de redisseny
+Caldrà preveure 
+parada de taxis
+
+<!-- pàgina 157 -->
+
+Carretera de Sant 
+Fruitós de Bages
+Carretera de Solsona
+C-26
+Autopista E-9/C-16
+Sortida Berga - 
+La Valldan, Solsona, Avià
+Sortida Berga centre
+Carrer Vila   
+de Caserres
+BV-4241
+BP-4654
+C-1411a
+Sortida Berga nord, 
+Sant Llorenç de Morunys
+Carrer de 
+Pere Costa
+BV-4242
+Escola de
+Sant Joan
+Proposta
+Proposta millora 
+del disseny de la 
+intersecció 
+(creuament de vianants)
+Proposta 
+d’estudiar un 
+disseny diferent 
+d’intersecció
+Pla de mobilitat urbana de Berga
+Propostes - mobilitat vehicle motoritzat
+Objectius del pla
+• Incrementar la participació dels models no motoritzats i el transport 
+públic en els desplaçaments interns afavorint un transvasament 
+modal d’usuaris del cotxe vers els transports més sostenibles. 
+• Fomentar un ús més eﬁcient del vehicle privat. 
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+amb mobilitat reduïda.
+• Reduir l’accidentalitat.
+• Reduir la contaminació acústica i atmosfèrica derivada del transport.
+Proposta general
+• Indicadors d’entrada, sortida i recordatori de la zona de velocitat 30 
+pintats a terra, sense elements que ressaltin. Model Barcelona.
+Proposta de recordatori zona velocitat 30
+Proposta de sortida zona velocitat 30
+Proposta d’entrada zona velocitat 20 
+o zona de prioritat invertida
+Proposta d’entrada a zona velocitat 30
+Proposta de vial que es con-
+verteix en xarxa viària bàsica 
+a la zona dels Pedregals. 
+Això reconﬁgura la jerarquit-
+zació viària.
+Proposta de vial 
+que es converteix 
+en xarxa viària 
+secundària.
+Llegenda
+Vies intermunicipals i accessos
+Xarxa viària bàsica
+Xarxa viària secundària (20-30 km/h) 
+Zona de prioritat invertida (20 km/h)
+Nou disseny de la intersecció 
+recomanat al Pla de Seguretat viària
+Nou disseny de la intersecció
+Semàfor existent
+Semàfor proposat
+Eliminar semàfor
+Direcció del trànsit per a l’entrada 
+i la sortida de la xarxa secundària
+Proposta de pilona d’entrada i sortida 
+de l’escola de Sant Joan
+Proposta de conversió a via intermunicipal
+Proposta de conversió a xarxa viària 
+bàsica
+Proposta de conversió a xarxa viària 
+secundària
+Proposta de conversió a xarxa viària secundària
+
+<!-- pàgina 158 -->
+
+Pla de mobilitat urbana de Berga
+Propostes - aparcaments
+Llegenda
+Aparcaments no regulats
+Zona de càrrega i descàrrega
+Zona reservada PMR
+Bossa d’aparcament
+Zona blava
+Noves places d’aparcament no regulat
+Noves places zona blava
+Noves places per a residents
+Noves places d’aparcament sotarrat en 
+estudi
+Objectius del pla
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+amb mobilitat reduïda. 
+Proposta anul·lar 
+zona càrrega i 
+descàrrega
+Proposta reserva 
+places PMR
+Proposta reserva 
+places PMR
+Comentari
+• No hi ha acord municipal pel que fa als aparcaments soterrats 
+previstos per a l’Ajuntament.
+
+<!-- pàgina 159 -->
+
+Pla de mobilitat urbana de Berga 
+ 
+13 / 19 
+ 
+A.4.2. Sessió de participació dels grups d’interès i de la ciutadania 
+El dimecres 15 de febrer de 2012 va tenir lloc al Casal de la Gent Gran de Berga, a dos quarts de 8 
+del vespre, la sessió de participació dels grups d’interès i de la ciutadana en general.  
+L’objectiu de la sessió també va ser doble: per una banda, donar a conèixer i informar sobre els 
+treballs tècnics realitzats i els diferents objectius i propostes formulats per l’empresa encarregada 
+del desenvolupament del PMU. En segon lloc, es va sotmetre a debat el pla presentat i es van 
+proporcionar les eines necessàries per tal que les persones assistents poguessin donar la seva 
+opinió i formular propostes així com sotmetre a discussió i debat les diverses opinions formulades.  
+A la sessió hi van assistir 23 persones.  
+El desenvolupament de la sessió va ser el següent: 
+• Benvinguda del Regidor dels Serveis interns, Seguretat i Mobilitat  
+ 
+Ramon Bajona 
+• Presentació del PMU  
+ 
+Mariona Garcés, Transfer Enginyeria 
+ 
+• Torn obert de preguntes 
+• Presentació del procés de participació 
+ 
+Biel Quer, lavola 
+• Desenvolupament de la sessió de participació 
+• Torn obert de preguntes  
+ 
+ 
+ 
+ 
+ 
+A continuació es presenten les diferents propostes i opinions que es varen recollir al llarg de la 
+sessió. Per tal de facilitar-ne la lectura i comprensió, aquestes es presenten sobre els plànols 
+utilitzats a la sessió.
+
+<!-- pàgina 160 -->
+
+Pla de mobilitat urbana de Berga
+Propostes de la ciutadania - mobilitat a peu i camins escolars
+Objectius del pla
+• Incrementar la participació dels models no motoritzats 
+i el transport públic en els desplaçaments interns 
+afavorint un transvasament modal d’usuaris del cotxe 
+vers els transports més sostenibles. 
+• Recuperar espai públic destinat actualment als 
+vehicles. Augmentar la superfície i qualitat de la xarxa 
+viària dedicada als vianants. 
+• Garantir l’accessibilitat a la via pública i als transports 
+a les persones amb mobilitat reduïda. 
+• Reduir l’accidentalitat. 
+• Reduir la contaminació acústica i atmosfèrica derivada 
+del transport.
+Llegenda
+Xarxa itineraris principals de vianants 
+Equipaments
+Zona de prioritat invertida
+Ampliar vorera
+Arreglar vorera
+Plataforma única
+Proposta de Xarxa itineraris 
+principals de vianants 
+Proposta d’ampliar vorera 
+La Salle-Berga
+Vedruna-Berga
+Escola de la Valldan 
+Xarxa
+Es demana 
+adequar un itinerari 
+per a vianants 
+Es proposa redissenyar l’espai del passeig
+
+<!-- pàgina 161 -->
+
+Pla de mobilitat urbana de Berga
+Propostes de la ciutadania - mobilitat en bicicleta
+Objectius del pla
+• Incrementar la participació dels models no motoritzats i el transport 
+Propostes generals
+• La majoria d’assistents consideren que hi 
+ha altres prioritats de mobilitat al municipi 
+públic en els desplaçaments interns afavorint un transvasament 
+modal d’usuaris del cotxe vers els transports més sostenibles. 
+• Fomentar l’ús de la bicicleta com a mode de transport. 
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+amb mobilitat reduïda. 
+• Reduir l’accidentalitat. 
+• Reduir la contaminació acústica i atmosfèrica derivada del transport. 
+Es proposa modiﬁcar
+el recorregut del carril
+bici a causa del pendent
+Adequant aquesta via
+no caldria fer el carril bici
+segregat a la carretera
+Carril bici segregat
+Convivència zona 30: itinerari principal
+Convivència zona 30: resta de vials 
+Llegenda
+Equipaments
+Zona de prioritat invertida
+Pàrking bicicletes
+Proposta de carril bici segregat
+Proposta de convivència zona 30: 
+resta de vials
+Proposta de pàrking per bicicletes
+
+<!-- pàgina 163 -->
+
+Carretera de Sant 
+Fruitós de Bages
+Carretera de Solsona
+C-26
+Autopista E-9/C-16
+Sortida Berga - 
+La Valldan, Solsona, Avià
+Sortida Berga centre
+Carrer Vila   
+de Caserres
+BV-4241
+BP-4654
+C-1411a
+Sortida Berga nord, 
+Sant Llorenç de Morunys
+BV-4242
+Escola de
+Sant Joan
+Pla de mobilitat urbana de Berga
+Propostes de la ciutadania - mobilitat vehicle motoritzat
+Llegenda
+Objectius del pla
+• Incrementar la participació dels models no motoritzats i el transport 
+públic en els desplaçaments interns afavorint un transvasament 
+modal d’usuaris del cotxe vers els transports més sostenibles. 
+• 
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+amb mobilitat reduïda.
+• Reduir l’accidentalitat.
+• Reduir la contaminació acústica i atmosfèrica derivada del transport.
+Vies intermunicipals i accessos
+Xarxa viària bàsica
+Xarxa viària secundària (30 km/h) 
+Zona de prioritat invertida (20 km/h)
+Nou disseny de la intersecció 
+recomanat al Pla de Seguretat viària
+Nou disseny de la intersecció
+Semàfor existent
+Semàfor proposat
+Eliminar semàfor
+Direcció del trànsit per a l’entrada 
+i la sortida de la xarxa secundària
+Proposta de pilona d’entrada i sortida 
+de l’escola de Sant Joan
+Proposta de xarxa viària bàsica
+Proposta de nou disseny viari
+Es proposa un nou 
+disseny d’intersecció
+Es proposa redissenyar l’espai del passeig
+Carrer de 
+Pere Costa
+
+<!-- pàgina 164 -->
+
+Pla de mobilitat urbana de Berga
+Propostes de la ciutadania - aparcaments
+Objectius del pla
+• Garantir l’accessibilitat a la via pública i als transports a les persones 
+Propostes generals
+• 
+amb mobilitat reduïda. 
+Llegenda
+Aparcaments no regulats
+Zona de càrrega i descàrrega
+Zona reservada PMR
+Bossa d’aparcament
+Zona blava
+Noves places d’aparcament no regulat
+Noves places zona blava
+Noves places per a residents
+Noves places d’aparcament sotarrat en 
+estudi
+Proposta de bossa d’aparcament
+Proposta 
+d’aparcament
+soterrat
+Proposta de 
+traslladar l’oferta 
+d’aparcament a 
+l’altre costat
+Es proposa la gestió 
+per part de 
+l’ajuntament de les 
+places d’aparcament 
+privades
+Proposta d’adequar la tarifa de zona blava a trams horaris
+Eliminar les places d’aparcament 
+del Pg. de la Indústria entre la Pl. 
+Viladomat i el Canal Industrial per 
+tal d’ampliar la vorera sud.
+
+<!-- pàgina 165 -->
+
+Pla de mobilitat urbana de Berga 
+ 
+19 / 19 
+ 
+A.4.3.  Sessió de retorn 
+El divendres 20 d’abril de 2012 es va convocar a tots els representants dels partits polítics i tècnics 
+municipals a una sessió de retorn del procés de participació, per tal de donar a conèixer les 
+propostes i opinions expressades per les diverses entitats i organitzacions així com la ciutadania en 
+general que havien participat en el procés de participació del PMU.  
+Aquesta reunió es va realitzar a través de l’empresa Transfer Energia, responsable del 
+desenvolupament del PMU i d’una representant de la Diputació de Barcelona amb l’assessorament 
+de lavola.  
+La sessió va consistir en una presentació de les diferents propostes i opinions recollides i, 
+mitjançant un sistema de valoració, van ser classificades segons la seva factibilitat tècnica i 
+presentades a través d’una sistema de semàfor:  
+• 
+en color verd, quan es tracta d’una proposta tècnicament viable que es recolza i es 
+recomana; 
+• 
+en color groc, quan es tracta d’una proposta tècnicament viable però que no es recomana; 
+• 
+i, en color vermell, quan es tracta d’una proposta tècnicament inviable  
+Per altra banda, i per tal de realitzar un retorn a les persones que havien assistit a la sessió de 
+participació dels grups d’interès i de la ciutadania i contribuir també a una major difusió del propi 
+PMU es va enviar per correu electrònic i es va fer accessible a través de la web de l’Ajuntament 
+l’informe de la sessió de participació que recollia les diverses propostes i opinions recollides al llarg 
+de la sessió.  
+A.5. Documentació generada 
+Al llarg del procés de participació, s’ha realitzat un informe per a cada una de les sessions, així 
+com un informe final del Pla de participació que recull tota la documentació generada al llarg del 
+procés: 
+• Informe de la sessió interna de l’Ajuntament 
+• Informe de la sessió dels grups d’interès i de la ciutadania 
+• Document de retorn del procés de participació 
+• Informe del Pla de participació  
+La documentació s’ha entregat tant a la Diputació de Barcelona i l’Ajuntament de Berga com també 
+a l’empresa Transfer Energia per tal que les diferents propostes i opinions recollides fossin 
+valorades i poguessin ser incorporades o desestimades en la proposta definitiva del PMU de 
+Berga. 
+També es va dissenyar i publicar (200 còpies) un tríptic informatiu sobre el PMU de Berga i de 
+marcat caràcter comunicatiu amb informació sobre els objectius dels plans de mobilitat i informació 
+específica sobre la mobilitat a Berga (diagnosi i principals característiques de la mobilitat a la ciutat) 
+així com diverses propostes de millora per a les diferents tipologies de transport.
+
+<!-- pàgina 167 -->
+
+RETORN DEL PROCÉS DE PARTICIPACIÓ
+RETORN DEL PROCÉS DE PARTICIPACIÓ
+DEL PLA DE MOBILITAT URBANA DE BERGA
+Abril de 2012
+1
+
+<!-- pàgina 168 -->
+
+Índex
+1. Caracterització de la mobilitat
+2. Diagnosi de la situació actual
+3. Objectius del Pla
+4. Propostes
+2
+
+<!-- pàgina 169 -->
+
+1. Informació de la sessió
+Informació de la sessió
+Participació interna Ajuntament
+Participació grups ciutadania
+Data
+dimecres 8 de febrer
+dimecres 15 de febrer
+Hora
+de 20 a 22:15h
+de 19:30 a 21:45h
+representants de tots els partits polítics 
+representants de diverses entitats i 
+Assistents
+p
+p
+p
+amb representació a l'ajuntament i 
+tècnics municipals
+p
+organitzacions del municipi i ciutadania 
+en general
+Nombre assistents
+13
+23
+3
+
+<!-- pàgina 170 -->
+
+2. Ordre del dia
+•Presentació tècnica del Pla de Mobilitat Urbana a càrrec dels 
+representants de l’empresa Transfer enginyeria (Ajuntament 30 min
+representants de l empresa Transfer enginyeria (Ajuntament 30 min, 
+ciutadania 40 min)
+P
+t
+ió d l
+é d
+ti i
+ió i i
+t
+i
+b
+l
+•Presentació del procés de participació i instruccions sobre el 
+funcionament de la sessió (5 min)
+•Debat de les propostes del PMU. El debat es fa entorn a un mapa per a 
+cada tipologia de transport (Ajuntament 100 min, ciutadania 90 min)
+•Propostes de Mobilitat a Peu i camins escolars
+•Propostes de mobilitat en bicicleta
+•Propostes de mobilitat en transport públic
+Propostes de mobilitat en transport públic
+•Propostes de mobilitat en vehicle motoritzat
+•Propostes d’aparcament
+4
+
+<!-- pàgina 171 -->
+
+3. Metodologia
+•Presentació tècnica. Es proporciona la informació del PMU; des de la 
+seva definició i marc fins a l’anàlisi o diagnosi obtinguda de Berga, 
+objectius que persegueix i propostes tècniques proposades.
+j
+q
+p
+g
+p
+p
+q
+p
+p
+•Per tal de recollir les opinions i propostes que els representants del 
+grups d’interès del municipi i la ciutadania en general realitzen el debat
+grups d interès del municipi i la ciutadania en general realitzen, el debat 
+s’organitza a partir d’un mapa per a cada una de les tipologies de 
+transport.
+•Grups de treball:
+•Ajuntament: treballen tots els assistents en un únic grup.
+Ci t d
+i
+di id i
+l
+i t
+t
+4
+d
+6
+•Ciutadania: es divideixen les persones assistents en 4 grups de 6 
+persones cada un. Els grups no són fixes, d’aquesta manera s’evita 
+la monopolització del debat i s’assegura un major intercanvi d’opinió 
+entre les persones assistents.
+•Amb un temps estimat de 18 minuts per mapa, es proporcionen 
+b u
+e
+ps es
+a de
+8
+u s pe
+apa, es p opo c o e
+bolígrafs per tal que siguin les mateixes persones participants les que 
+identifiquin i realitzin propostes en el mateix mapa.
+5
+•Els dinamitzadors presents, ordenen el debat i demanen aclariments i 
+claredat a les propostes fetes.
+
+<!-- pàgina 172 -->
+
+4. Propostes recollides
+•Plànols. Per tal de facilitar-ne la lectura i comprensió, les propostes que 
+es varen recollir per a cada una de les modalitat de transport es 
+presenten sobre el mateix mapa. D’aquesta manera s’identifiquen les 
+p
+p
+q
+q
+novetats recollides i les modificacions fetes a la proposta tècnica inicial. 
+En total doncs, es presenten 5 mapes:
+•Propostes de Mobilitat a Peu i camins escolars
+•Propostes de mobilitat en bicicleta
+•Propostes de mobilitat en transport públic
+•Propostes de mobilitat en transport públic
+•Propostes de mobilitat en vehicle motoritzat
+•Propostes d’aparcament
+•Quadre: s’anoten les propostes que varen sorgir per a cadascuna de les 
+modalitats de transport. Les propostes s’han valorat tècnicament amb un 
+semàfor verd, taronja o vermell. 
+Per altra banda algunes de les propostes van acompanyades d’una 
+observació En les observacions es justifica o s’amplia la informació
+6
+observació. En les observacions es justifica o s amplia la informació 
+sobre el criteri tècnic que s’ha tingut en compte a l’hora de valorar la 
+proposta.
+
+<!-- pàgina 183 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+21 / 25 
+ 
+D. SENYALITZACIÓ
+
+<!-- pàgina 197 -->
+
+Pla de mobilitat urbana de <municipi> 
+ 
+23 / 25 
+ 
+E. DÍPTIC INFORMATIU DEL PMU
+
+<!-- pàgina 199 -->
+
+Pla de mobilitat 
+urbana de Berga
+L’Ajuntament de Berga, amb el suport de la 
+Diputació de Barcelona, ha desenvolupat 
+el Pla de Mobilitat Urbana de Berga, amb 
+l’objectiu de crear les estratègies de mobilitat 
+sostenible per a la ciutat, d’acord amb la Llei  
+de Mobilitat de la Generalitat de Catalunya 
+(Llei 9/2003 de 13 de juny) i amb les Directrius 
+Nacionals de Mobilitat.
+Amb aquest Pla s’estableixen els objectius 
+i els criteris municipals per gestionar la 
+mobilitat, tant de les persones com del 
+transport de mercaderies. El Pla està orientat 
+cap a la sostenibilitat i la seguretat viària, 
+i determina els instruments necessaris per 
+garantir l’accessibilitat ciutadana amb mitjans 
+de transport sostenibles.
+A Berga, es realitzen més de 55.000 
+desplaçaments diaris, que equivalen a 3,73 
+viatges per persona i dia. Més del 80% dels 
+desplaçaments es fan dins dels límits urbans. 
+El 58% dels desplaçaments urbans es fan 
+a peu, el 41% en vehicle privat i només 
+el 0,5% en transport públic. La majoria 
+dels desplaçaments interurbans es fan en 
+vehicle privat. De fet, anar a peu és el mitjà 
+de transport més utilitzat per a la mobilitat 
+no obligada (oci, passeig, visites a familiars 
+i amistats, compres, etc.), mentre que el 
+vehicle privat s’utilitza especialment pel 
+transport relacionat amb els estudis o el 
+treball.
+L’hora punta té lloc entre les 8 h i les 9 h del 
+matí i les 17 h i les 19 h de la tarda. Aquesta 
+distribució horària està fortament lligada a les 
+hores d’entrada i sortida de les escoles i la 
+feina i a la mobilitat no obligada per compres 
+i altres activitats que es duen a terme després 
+de la feina i les activitats escolars.
+Propostes mobilitat 
+vehicle motoritzat
+• 	Establir zones de velocitat 50 km/h i zones 
+de velocitat 30 km/h.
+• 	Pacificació dels carrers al nucli antic.
+• 	Eliminar sentits de circulació i fer canvis de 
+sentit de diversos carrers de la ciutat.
+Propostes mobilitat a peu
+• 	Ampliació i adequació d’algunes voreres.
+• 	Creació de nous passos de vianants i 
+adaptació dels guals.
+• 	Ampliació de les zones de prioritat invertida 
+i de vianants. 
+• 	Creació de nous camins escolars a les 
+escoles que actualment no en tenen.
+Propostes bicicleta
+• 	Crear un passeig amb voreres amples, 
+arbrat i mobiliari urbà als carrers Ronda 
+Moreta i del Roser.
+• 	Es faran vials de convivència amb el vianant 
+i el vehicle privat.
+• 	Creació de nous aparcaments per a 
+bicicletes.
+Propostes mobilitat transport 
+públic
+• 	Redisseny de la parada del Passeig de la 
+Pau.
+• 	Ajustar l’horari del bus urbà per tal de 
+captar nous usuaris.
+• 	Millores en les infraestructures i 
+l’accessibilitat de les parades.
+• 	Noves parades pel transport públic urbà.
+Propostes seguretat viària
+• 	Les propostes busquen una millora de la 
+senyalització, la visibilitat i el disseny de 
+l’espai vial d’aquelles cruïlles i aquells punts 
+en els que s’han produït accidents.
+Propostes d’aparcaments
+• 	Noves places d’aparcament de zona blava.
+• 	Creació de noves places de càrrega i 
+descàrrega i també per a persones amb 
+mobilitat reduïda.
+Propostes
+
+<!-- pàgina 200 -->
+
+Diagnosi de la mobilitat a peu
+• 	En alguns carrers, els obstacles a les 
+voreres trenquen la continuïtat dels trajectes 
+dels vianants.
+• No hi ha continuïtat en els itineraris amb 
+passos de vianants amb guals adaptats.
+• En hores punta d’entrada i sortida de les 
+escoles, molts vehicles aparquen sobre les 
+voreres dificultant el pas dels caminants.
+• Existeix  certa inseguretat en els  viatges a 
+peu, ocasionada per la manca de passos de 
+vianants, les voreres amb estretes, en mal 
+estat o inexistents, la falta de visibilitat i la 
+poca claredat de les indicacions.
+Diagnosi de la mobilitat 
+en bicicleta
+• 	Els pendents del territori fan que Berga 
+sigui un municipi complicat per als 
+desplaçaments en bicicleta.
+• 	No existeix espai reservat per a les 
+bicicletes. Tan sols hi ha una via ciclista 
+senyalitzada sobre una vorera de només 
+un metre d’amplada pels dos sentits de la 
+marxa.
+• 	Tampoc hi ha itineraris per a la bicicleta que 
+connectin el municipi amb l’entorn.
+Diagnosi de la mobilitat 
+en transport col·lectiu
+Autobús interurbà
+• A la parada del Passeig de la Pau, l’espai 
+reduït dificulta l’estacionament de l’autobús 
+i el trànsit de viatgers. També s’observa una 
+manca d’infraestructura, com ara panells 
+d’informació o marquesines.
+• El Berguedà està pendent de la integració 
+tarifària en l’àmbit de l’ATM de Barcelona. 
+Ara com ara, es pateix un greuge 
+comparatiu en els preus dels bitllets per a 
+determinats recorreguts.
+• Els avantatges de l’autobús interurbà 
+respecte al vehicle privat són escassos, tant 
+pel que fa al temps de recorregut com per la 
+proximitat amb els usuaris.
+Autobús urbà
+• Els horaris i la freqüència de pas no semblen 
+estar coordinats amb els horaris dels 
+centres escolars.
+• Algunes parades són de difícil accés i 
+necessiten millores en els itineraris d’accés i 
+en el mobiliari urbà.
+• En alguns punts els vehicles mal aparcats 
+dificulten el pas de l’autobús o bé n’ocupen 
+els espais reservats. 
+Diagnosi de la mobilitat 
+en vehicle motoritzat
+• 	No existeix una jerarquia del viari clara 
+en la que s’estableixin les funcions de 
+cada carrer; xarxa bàsica (vials d’entrada i 
+sortida a la ciutat), la xarxa local (vials per 
+a recorreguts dins de la ciutat), i la xarxa 
+veïnal (carrers més petits que utilitzen els 
+veïns).
+Diagnosi dels aparcaments
+• 	No hi ha dèficit de places d’aparcament 
+durant la nit per als residents ni tampoc 
+durant el dia per als forans en cap de les 
+zones estudiades.
+• 	Alguns dels aparcaments provoquen 
+problemes de segureta, atès que el 
+disseny deficient o la ubicació inadequada 
+obstaculitzen el pas i la visibilitat dels 
+vianants i dificulten la circulació de 
+l’autobús.
+• 	Els vehicles són força indisciplinats en 
+l’aparcament (sovint són mal aparcats per 
+comoditat i no pas per manca de places 
+d’aparcament, excepte en hora punta 
+d’entrada i sortida dels centres escolars). 
+Tanmateix, hi ha un alt nivell de permissivitat 
+(la vigilància contra l’aparcament il·legal és 
+baixa).
+Diagnosi de la seguretat viària
+• 	S’observen trams amb accidentalitat, tant 
+pels vianants com pels vehicles.
+• 	En algunes interseccions es detecta un 
+disseny inadequat i una senyalització 
+dolenta, insuficient o inexistent.
+• 	En alguns punts s’observa una falta de 
+visibilitat.
+Objectius del pla
+• 	Promoure  l’ús del transport públic i els 
+desplaçaments a peu i en bicicleta dins de 
+la ciutat, i fomentar l’ús més eficient del 
+vehicle privat.  
+• Augmentar la utilització del transport públic 
+en els desplaçaments entre el municipi i 
+l’exterior.
+• Recuperar part de l’espai públic destinat al 
+trànsit motoritzat per augmentar la xarxa 
+viària dedicada als vianants. 
+• Garantir l’accessibilitat a la via pública i als 
+transports a les persones amb mobilitat 
+reduïda.
+• Reduir l’accidentalitat, la contaminació 
+atmosfèrica i la contaminació acústica 
+derivades del transport, per tal de millorar 
+la salut pública i la qualitat ambiental del 
+municipi.
+Diagnosi
+L’anàlisi de la mobilitat a Berga ha permès detectar i descriure diversos aspectes que poden 
+ser millorats amb les eines que proposa el Pla de Mobilitat. Tot seguit se’n presenten alguns.
+

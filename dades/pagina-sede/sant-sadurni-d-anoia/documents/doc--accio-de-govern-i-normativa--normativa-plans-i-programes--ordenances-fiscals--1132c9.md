@@ -1,0 +1,89 @@
+---
+id: "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--1132c9"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+municipi: "08240"
+titol: "ORDENANÇA_FISCAL_NUM._14_TAXA LLICENCIES TAXIS"
+url: "https://santsadurni.eadministracio.cat/preview-document/1c7266ba-683d-4f58-882f-3655b57a6762"
+pdf: "https://santsadurni.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgq4eb3kxMLQT77mUIqBKtTM2LI10VA9pqwk4LcY_FYoumfQkEuZRpa78cwX0c3qSWxBcahb6P1Bdm4H3A-xDMw75TypEltDZQ5ze7y_wzc7ldHIng57-7dpKvF9ZK8PDi8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 2
+paraules: 824
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Ordenança fiscal número 14_ 
+
+
+# **ORDENANÇA FISCAL NÚMERO 14 TAXA PER A L’ATORGAMENT DE LLICÈNCIES O AUTORITZACIONS ADMINISTRATIVES D’AUTO-TAXIS I ALTRES VEHICLES DE LLOGUER** 
+
+# **Article 1. Fet imposable** 
+
+Constitueix el fet imposable d’aquesta Taxa la prestació dels serveis i la realització de les activitats que, en relació amb les llicències i autoritzacions administratives per a la prestació del servei urbà de taxi a què es refereix la Llei del Parlament de Catalunya 19/2003, de 4 de juliol, del taxi, s’assenyalen a continuació: 
+
+a) Atorgament, expedició i registre de llicències per a la prestació del servei urbà de taxi. 
+
+b) Atorgament, expedició i registre de l’autorització administrativa per a la transmissió de llicències per a la prestació del servei urbà de taxi. 
+
+c) Atorgament de l’autorització per a la substitució dels vehicles afectes a les llicències, ja sigui el canvi de tipus voluntari o per imposició legal. 
+
+# **Article 2. Subjecte passiu** 
+
+Estan obligats al pagament de la taxa en concepte de subjectes passius contribuents: 
+
+1. La persona física o jurídica, en forma, aquesta última, de societat mercantil, societat laboral o cooperativa de treball associat, a favor de la qual s’atorgui, expedeixi i registri la llicència per a la prestació del servei urbà de taxi. 
+
+2. La persona física o jurídica, en forma, aquesta última, de societat mercantil, societat laboral o cooperativa de treball associat, a favor de la qual s’atorgui, expedeixi i registri l’autorització administrativa per a la transmissió de llicències per a la prestació del servei urbà de taxi. 
+
+3. La persona física o jurídica, en forma, aquesta última, de societat mercantil, societat laboral o cooperativa de treball associat, titular de la llicència el vehicle del qual sigui objecte de substitució autoritzada. 
+
+# **Article 3. Quota tributària** 
+
+La quota tributària es determinarà per una quantitat fixa assenyalada segons la naturalesa del servei o activitat, d'acord amb la següent tarifa: 
+
+|a) Atorgament, expedició i registre de llicències|114,74 €|
+|---|---|
+|b) Atorgament, expedició i registre de l'autorització administrativa per a la||
+|transmissió de llicències|70,06 €|
+|c) Atorgament d'autorització per a la substitució de vehicles|38,21 €|
+
+
+# **Article 4. Meritació** 
+
+Es merita la taxa, i sorgeix l’obligació de contribuir, en el moment de la realització del fet imposable. 
+
+# **Article 5. Denegació, desistiment i renúncia** 
+
+1. Les activitats tècnic - administratives portades a terme per l’Ajuntament com a conseqüència de les sol·licituds en relació amb les llicències i autoritzacions administratives per a la prestació del servei urbà de taxi no donen lloc a meritació de la taxa si la resolució final de l’expedient és denegatòria de la llicència o de l’autorització administrativa sol·licitada. 
+
+2. Sol·licitada, tramitada i obtinguda la llicència o autorització administrativa, el desistiment d’aquesta no genera el dret a l’anul·lació de la taxa. 
+
+NIF P0824000D · Plaça Ajuntament, 1 · 08770 Sant Sadurní d'Anoia · Tel. 938 910 325 · Fax. 938 183 470 · www.santsadurni.cat
+
+<!-- pàgina 2 -->
+
+_Ordenança fiscal número 14_ 
+
+
+3. Sol·licitada, tramitada i obtinguda la llicència o autorització administrativa, la renúncia a aquesta no genera el dret a l’anul·lació de la taxa. 
+
+# **Article 6. Normes de gestió** 
+
+1. En virtut de l’article 106.3 de la Llei 7/1985, de 2 d’abril, reguladora de les Bases del Règim Local, és competència d’aquesta entitat local la gestió, recaptació i inspecció de la Taxa per a l’atorgament, modificació o transmissió de llicències i autoritzacions administratives per a la prestació del servei urbà de taxi. 
+
+2. Finalitzada l’activitat municipal i un cop dictada la resolució municipal per la qual s’atorgui la llicència o l’autorització administrativa sol·licitada, es practicarà la liquidació corresponent, que serà notificada al subjecte passiu perquè dugui a terme el ingrés directe a les arques municipals, utilitzant els mitjans de pagament i els terminis que assenyala el Reglament General de Recaptació. 
+
+# **Disposició Addicional** 
+
+Modificació dels preceptes de l'ordenança i de les referències que fa a la normativa vigent, amb motiu de la promulgació de normes posteriors 
+
+Els preceptes d'aquesta Ordenança fiscal que, per raons sistemàtiques reprodueixin aspectes de la legislació vigent i altres normes de desenvolupament, i aquells en què es facin remissions a preceptes d'aquesta, s'entendrà que són automàticament modificats i/o substituïts, en el moment en què es produeixi la modificació dels preceptes legals i reglamentaris de què porten causa. 
+
+# **Disposició final** 
+
+Aquesta Ordenança fiscal, aprovada provisionalment pel Ple de la Corporació en sessió celebrada el dia 30 d'octubre de 2013, i que ha quedat aprovada definitivament en data 17 de desembre de 2013 entrarà en vigor el dia següent al de publicació en el Butlletí Oficial de la Província (BOPB 24/12/2013) i regirà fins la seva modificació o derogació expressa. 
+
+NIF P0824000D · Plaça Ajuntament, 1 · 08770 Sant Sadurní d'Anoia · Tel. 938 910 325 · Fax. 938 183 470 · www.santsadurni.cat
+

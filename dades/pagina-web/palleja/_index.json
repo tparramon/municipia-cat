@@ -4,7 +4,7 @@
   "nom": "Pallejà",
   "comarca": "Baix Llobregat",
   "provincia": "Barcelona",
-  "web": "http://www.palleja.cat",
+  "web": "https://www.palleja.cat",
   "slug_portal": "palleja"
  },
  "font": {
@@ -26,7 +26,7 @@
    }
   ]
  },
- "revisat": "2026-12-17",
+ "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
   "total": 23,
@@ -46,6 +46,41 @@
   "pagines_pdf": 444
  },
  "documents": [
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9df43",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Ordenança fiscal núm 0. Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANcA_GENERAL_DE_GESTIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "data": null,
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANcA_GENERAL_DE_GESTIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-0-ordenanca-general-de-gestio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 16832,
+   "pagines": 43,
+   "extraccio": "text-natiu",
+   "sha256": "5d721e7fe23a04b4b1a62609a2c9d70358538da69018d3867b262b19fbe227d8",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9df43.md",
+   "classificacio": {
+    "codis": [
+     "OGGIR"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "OGGIR": [
+      "0"
+     ]
+    },
+    "detall": "Ordenança fiscal núm 0. Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals"
+   }
+  },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--3c0a74",
    "classe": "document",
@@ -180,38 +215,38 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9df43",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41520c",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08157",
-   "titol": "Ordenança fiscal núm 0. Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANcA_GENERAL_DE_GESTIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
+   "titol": "Ordenança fiscal núm. 2 sobre activitats econòmiques",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_2_REGULADORA_DE_LIMPOST_SOBRE_ACTIVITATS_ECONoMIQUES.pdf",
    "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/ORDENANcA_GENERAL_DE_GESTIo__INSPECCIo_I_RECAPTACIo_DELS_INGRESSOS_DE_DRET_PuBLIC_MUNICIPALS.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-0-ordenanca-general-de-gestio-inspeccio-i-recaptacio-dels-ingressos-de-dret-public-municipals.html",
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_2_REGULADORA_DE_LIMPOST_SOBRE_ACTIVITATS_ECONoMIQUES.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-2-sobre-activitats-economiques.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 16832,
-   "pagines": 43,
+   "paraules": 4123,
+   "pagines": 10,
    "extraccio": "text-natiu",
-   "sha256": "5d721e7fe23a04b4b1a62609a2c9d70358538da69018d3867b262b19fbe227d8",
+   "sha256": "295b0cdcf874504773fd97107b962d7328a2e7f5f281e08acb712ed04b912f8f",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f9df43.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41520c.md",
    "classificacio": {
     "codis": [
-     "OGGIR"
+     "IAE"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "OGGIR": [
-      "0"
+     "IAE": [
+      "2"
      ]
     },
-    "detall": "Ordenança fiscal núm 0. Ordenança general de gestió, inspecció i recaptació dels ingressos de dret públic municipals"
+    "detall": "Ordenança fiscal núm. 2 sobre activitats econòmiques"
    }
   },
   {
@@ -250,76 +285,6 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41520c",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08157",
-   "titol": "Ordenança fiscal núm. 2 sobre activitats econòmiques",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_2_REGULADORA_DE_LIMPOST_SOBRE_ACTIVITATS_ECONoMIQUES.pdf",
-   "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_2_REGULADORA_DE_LIMPOST_SOBRE_ACTIVITATS_ECONoMIQUES.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-2-sobre-activitats-economiques.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 4123,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "295b0cdcf874504773fd97107b962d7328a2e7f5f281e08acb712ed04b912f8f",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--41520c.md",
-   "classificacio": {
-    "codis": [
-     "IAE"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IAE": [
-      "2"
-     ]
-    },
-    "detall": "Ordenança fiscal núm. 2 sobre activitats econòmiques"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--816df4",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08157",
-   "titol": "Ordenança fiscal núm. 3 vehicles de tracció mecànica IVTM",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_3_Reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica.pdf",
-   "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_3_Reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-3-sobre-vehicles-de-traccio-mecanica-ivtm.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 3802,
-   "pagines": 10,
-   "extraccio": "text-natiu",
-   "sha256": "7ae84eabb8e8c71ade5411c8563236be74096a6b866fda9c70d23c7fe8c104bb",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--816df4.md",
-   "classificacio": {
-    "codis": [
-     "IVTM"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "IVTM": [
-      "3"
-     ]
-    },
-    "detall": "Ordenança fiscal núm. 3 vehicles de tracció mecànica IVTM"
-   }
-  },
-  {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f97c3e",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
@@ -355,74 +320,38 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0aa12",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--816df4",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08157",
-   "titol": "Ordenança fiscal núm. 5 sobre construccions, instal·lacions i obres",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_5_SOBRE_L_IMPOST_DE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES.pdf",
+   "titol": "Ordenança fiscal núm. 3 vehicles de tracció mecànica IVTM",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_3_Reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica.pdf",
    "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_5_SOBRE_L_IMPOST_DE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-5-sobre-construccions-installacions-i-obres.html",
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_3_Reguladora_de_l_Impost_sobre_vehicles_de_traccio_mecanica.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-3-sobre-vehicles-de-traccio-mecanica-ivtm.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 4308,
-   "pagines": 12,
-   "extraccio": "mixt",
-   "sha256": "b341d6061a38e3c82f3e5357a8e7f665722bbe017003de0b8a7ee98bb35bd75b",
+   "paraules": 3802,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "7ae84eabb8e8c71ade5411c8563236be74096a6b866fda9c70d23c7fe8c104bb",
    "format": "pdf",
-   "avisos": "1 de 12 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0aa12.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--816df4.md",
    "classificacio": {
     "codis": [
-     "ICIO"
+     "IVTM"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "ICIO": [
-      "5"
+     "IVTM": [
+      "3"
      ]
     },
-    "detall": "Ordenança fiscal núm. 5 sobre construccions, instal·lacions i obres"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9c95",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08157",
-   "titol": "Ordenança fiscal núm 6. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_6_TAXA_PEROCUPACIONS_DEL_SUBSOL__EL_SOL_I_LA_VOLADA_DE_LA_VIA_PUBLICA.pdf",
-   "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_6_TAXA_PEROCUPACIONS_DEL_SUBSOL__EL_SOL_I_LA_VOLADA_DE_LA_VIA_PUBLICA.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-6-taxa-per-ocupacions-del-subsol-el-sol-i-la-volada-de-la-via-publica.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 2340,
-   "pagines": 8,
-   "extraccio": "text-natiu",
-   "sha256": "e7bcf5b4b540256613d2527c68547346b03c11718090243a044bf4e15c626b2b",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9c95.md",
-   "classificacio": {
-    "codis": [
-     "TX-OVP-GENERAL"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 0.8,
-    "contingut": "base",
-    "numeros": {
-     "TX-OVP-GENERAL": [
-      "6"
-     ]
-    },
-    "detall": "Ordenança fiscal núm 6. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
+    "detall": "Ordenança fiscal núm. 3 vehicles de tracció mecànica IVTM"
    }
   },
   {
@@ -496,73 +425,39 @@
    }
   },
   {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f939",
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0aa12",
    "classe": "document",
    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
    "ine": "08157",
-   "titol": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_9_TAXA_PER_OCUPACIo_DE_TERRENYS_US_PuBLIC_AMB_MERCADERIES__MATERIALS_DE_CONSTRUCCIo__RUNES__TANQUES__PUNTALS__ESTiNTOLS__BASTIDES_I_ALTRES_INSTALACIONS_ANaLOGUES.pdf",
+   "titol": "Ordenança fiscal núm. 5 sobre construccions, instal·lacions i obres",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_5_SOBRE_L_IMPOST_DE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES.pdf",
    "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_9_TAXA_PER_OCUPACIo_DE_TERRENYS_US_PuBLIC_AMB_MERCADERIES__MATERIALS_DE_CONSTRUCCIo__RUNES__TANQUES__PUNTALS__ESTiNTOLS__BASTIDES_I_ALTRES_INSTALACIONS_ANaLOGUES.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-9-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-i-altres-installacions-analogues.html",
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_5_SOBRE_L_IMPOST_DE_CONSTRUCCIONS__INSTAL.LACIONS_I_OBRES.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-5-sobre-construccions-installacions-i-obres.html",
    "tipus": "pagina-web",
    "node": "web",
-   "paraules": 1638,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "9a22de08f238d12031919cac9424a8cb825b456316440ba21a7721af14f8d484",
+   "paraules": 4308,
+   "pagines": 12,
+   "extraccio": "mixt",
+   "sha256": "b341d6061a38e3c82f3e5357a8e7f665722bbe017003de0b8a7ee98bb35bd75b",
    "format": "pdf",
+   "avisos": "1 de 12 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f939.md",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--e0aa12.md",
    "classificacio": {
     "codis": [
-     "TX-OVP-MATERIALS"
+     "ICIO"
     ],
     "metode": "regla-titol",
     "versio_cataleg": 2,
     "confianca": 1.0,
     "contingut": "base",
     "numeros": {
-     "TX-OVP-MATERIALS": [
-      "9"
+     "ICIO": [
+      "5"
      ]
     },
-    "detall": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
-   }
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df6052",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
-   "ine": "08157",
-   "titol": "Ordenança fiscal núm. 10 Taxa per entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
-   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF10_REGULADORA_DE_LA_TAXA_PER_LES_ENTRADES_DE_VEHICLES_VORERES.pdf",
-   "data": null,
-   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF10_REGULADORA_DE_LA_TAXA_PER_LES_ENTRADES_DE_VEHICLES_VORERES.pdf",
-   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-10-taxa-per-entrada-de-vehicles-a-traves-de-les-voreres-i-les-reserves-de-via-publica-per-a-aparcament-carrega-i-descarrega-de-mercaderies-de-qualsevol-mena.html",
-   "tipus": "pagina-web",
-   "node": "web",
-   "paraules": 1812,
-   "pagines": 5,
-   "extraccio": "text-natiu",
-   "sha256": "69da61615e46aea08036e6bd9ddc3cddaff015d81cb2c1e67ffac5b2985328db",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df6052.md",
-   "classificacio": {
-    "codis": [
-     "TX-GUALS"
-    ],
-    "metode": "regla-titol",
-    "versio_cataleg": 2,
-    "confianca": 1.0,
-    "contingut": "base",
-    "numeros": {
-     "TX-GUALS": [
-      "10"
-     ]
-    },
-    "detall": "Ordenança fiscal núm. 10 Taxa per entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
+    "detall": "Ordenança fiscal núm. 5 sobre construccions, instal·lacions i obres"
    }
   },
   {
@@ -919,6 +814,111 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--0a5b85.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9c95",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Ordenança fiscal núm 6. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_6_TAXA_PEROCUPACIONS_DEL_SUBSOL__EL_SOL_I_LA_VOLADA_DE_LA_VIA_PUBLICA.pdf",
+   "data": null,
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_6_TAXA_PEROCUPACIONS_DEL_SUBSOL__EL_SOL_I_LA_VOLADA_DE_LA_VIA_PUBLICA.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-6-taxa-per-ocupacions-del-subsol-el-sol-i-la-volada-de-la-via-publica.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 2340,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "e7bcf5b4b540256613d2527c68547346b03c11718090243a044bf4e15c626b2b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df9c95.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "6"
+     ]
+    },
+    "detall": "Ordenança fiscal núm 6. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f939",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_9_TAXA_PER_OCUPACIo_DE_TERRENYS_US_PuBLIC_AMB_MERCADERIES__MATERIALS_DE_CONSTRUCCIo__RUNES__TANQUES__PUNTALS__ESTiNTOLS__BASTIDES_I_ALTRES_INSTALACIONS_ANaLOGUES.pdf",
+   "data": null,
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF_9_TAXA_PER_OCUPACIo_DE_TERRENYS_US_PuBLIC_AMB_MERCADERIES__MATERIALS_DE_CONSTRUCCIo__RUNES__TANQUES__PUNTALS__ESTiNTOLS__BASTIDES_I_ALTRES_INSTALACIONS_ANaLOGUES.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-9-taxa-per-locupacio-de-terrenys-dus-public-amb-mercaderies-materials-de-construccio-runes-tanques-puntals-estintols-bastides-i-altres-installacions-analogues.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1638,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "9a22de08f238d12031919cac9424a8cb825b456316440ba21a7721af14f8d484",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--71f939.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-MATERIALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-MATERIALS": [
+      "9"
+     ]
+    },
+    "detall": "Taxa per l'ocupació de terrenys d'ús públic amb mercaderies, materials de construcció, runes, tanques, puntals, estintols, bastides i altres instal·lacions anàlogues"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df6052",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "08157",
+   "titol": "Ordenança fiscal núm. 10 Taxa per entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena",
+   "url": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF10_REGULADORA_DE_LA_TAXA_PER_LES_ENTRADES_DE_VEHICLES_VORERES.pdf",
+   "data": null,
+   "pdf": "https://www.palleja.cat/media/repository/documents_oficials/normativa_fiscal/OF10_REGULADORA_DE_LA_TAXA_PER_LES_ENTRADES_DE_VEHICLES_VORERES.pdf",
+   "dins_de": "https://www.palleja.cat/ajuntament/normativa--ordenances-generals/ordenances-fiscals-i-preus-publics/ordenanca-fiscal-num-10-taxa-per-entrada-de-vehicles-a-traves-de-les-voreres-i-les-reserves-de-via-publica-per-a-aparcament-carrega-i-descarrega-de-mercaderies-de-qualsevol-mena.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 1812,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "69da61615e46aea08036e6bd9ddc3cddaff015d81cb2c1e67ffac5b2985328db",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--df6052.md",
+   "classificacio": {
+    "codis": [
+     "TX-GUALS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-GUALS": [
+      "10"
+     ]
+    },
+    "detall": "Ordenança fiscal núm. 10 Taxa per entrada de vehicles a través de les voreres i les reserves de via pública per a aparcament, càrrega i descàrrega de mercaderies de qualsevol mena"
+   }
   }
  ],
  "pendents": 0

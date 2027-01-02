@@ -6,10 +6,10 @@ seccio: "informacio-institucional-i-organitzativa/empleats-publics/convocatories
 municipi: "08298"
 titol: "Convocatòries de personal"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/convocatories-de-personal"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 5013
+paraules: 5026
 extraccio: "html"
 motor: "6"
 ---
@@ -17,6 +17,8 @@ Podeu consultar la informació de les convocatòries de selecció de personal, e
 
 | RESUM | DATA_PUB | ENLLAÇ | DATA_DARRER_ANUNCI | TERMINI_PRESENTACIO |
 | --- | --- | --- | --- | --- |
+| 2 places de Treballador social | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818636) | 2026-12-29T00:00:00 | 2027-01-28T00:00:00 |
+| 6 places d'Administratiu | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22696388) | 2026-12-22T00:00:00 |  |
 | 1 plaça de Tècnic de protecció civil | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818657) | 2026-12-01T00:00:00 | 2026-12-31T00:00:00 |
 | Borsa de treball de places de Tècnic mitjà de joventut | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22589028) | 2026-12-01T00:00:00 | 2026-12-09T00:00:00 |
 | Borsa de treball de places de Tècnic auxiliar especialitzat en tècniques al servei de l'espectacle | 2026-11-19T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/22523828) | 2026-11-19T00:00:00 | 2026-12-03T00:00:00 |
@@ -39,7 +41,6 @@ Podeu consultar la informació de les convocatòries de selecció de personal, e
 | 1 plaça de Tècnic d'administració General (TAG) | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818624) | 2026-06-29T00:00:00 |  |
 | 4 places de Tècnic mitjà de gestió | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818627) | 2026-06-29T00:00:00 |  |
 | 1 plaça d'Arquitecte | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818633) | 2026-06-29T00:00:00 |  |
-| 2 places de Treballador social | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818636) | 2026-06-29T00:00:00 |  |
 | 1 plaça d'Educador social | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818639) | 2026-06-29T00:00:00 |  |
 | 1 plaça d'Arquitecte tècnic | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818642) | 2026-06-29T00:00:00 |  |
 | 1 plaça de Mediador | 2026-06-29T00:00:00 | [enllaç](https://cido.diba.cat/oposicions/21818645) | 2026-06-29T00:00:00 |  |

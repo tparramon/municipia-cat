@@ -6,7 +6,7 @@ esquema: 1
 ine: "08033"
 nom: "Caldes de Montbui"
 comarca: "Vallès Oriental"
-revisat: "2026-12-25"
+revisat: "2027-01-02"
 
 base: "cataleg"
 
@@ -23,8 +23,21 @@ nodes:
     tipus: "dataset-aoc"
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
+  - id: "seu"
+    tipus: "sede"
+    url: "https://seu.caldesdemontbui.cat"
+    nota: "Seu electrònica amb el tauler d'anuncis."
 
 arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "seu"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.caldesdemontbui.cat/siac/Tablon.aspx"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "108 documents trobats amb el crawler el 2027-01-02."
+
   - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
     node: "web"
     metode: "crawl-web"

@@ -1,0 +1,91 @@
+---
+id: "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e4704b"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions"
+municipi: "43013"
+titol: "DECRET 2022-0008 [Decret alcaldia omissió]"
+url: "https://ametllamar.eadministracio.cat/preview-document/18ada4f7-c08f-481d-80b8-7e0f7c9eceed"
+pdf: "https://ametllamar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJiin1oCoxFkvM7YmzIe5nXpk_ko3b0wUCeLZkddEcoSChDjGIcgvbr3xpPlSLwWggWxBcahb6P1Bdm4H3A-xDMwVnMJ8uGuyVEq6Dn7F_y_lb9bYbspnDdnocErWMbwymoNJvUkuNzWCvqQCa4L_uEU.pdf"
+pagines: 2
+paraules: 981
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+<u>, SL</u> 
+
+Expedient núm.: 5121/2021 
+
+Procediment: Omissió de la Funció Interventora 
+
+# **DECRET D'ALCALDIA** 
+
+Vist l'informe de la Intervenció de data  31-12-21 sobre l'omissió de la fiscalització observada en l'expedient 5121/2021, segons relació adjunta, per un import de 58.733,28 euros. 
+
+Examinada la documentació que l'acompanya, d'acord amb aquesta i de conformitat amb allò que s'ha fixat en l'article 28.2 del Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local, 
+
+# **RESOLC** 
+
+**PRIMER** . Reconèixer i liquidar les obligacions contretes a favor dels proveïdors i el detall de la relació adjunta per un import total de 58.733,28 euros: 
+
+
+|**N. d'entrada**|**Data**|**N. de document**|**Data doc.**|**Import**<br>**total**|**Situació**|**Nom**|
+|---|---|---|---|---|---|---|
+|F/2021/2017|16/12/2021|TG21/3096|30/11/2021|2.352,24|FL|AMBIENT SERVEI DE CONTROL DE PLAGUES,SL|
+|F/2021/2018|15/12/2021|210153|15/12/2021|300,69|FL|CENTRAL OPERATIVA COMERCIAL 3000,SL|
+|F/2021/2020|15/12/2021|2118589|15/12/2021|62,88|FL|HERRAIZ MAQUINARIA ICA,S.A|
+|F/2021/2021|15/12/2021|21-004061|03/12/2021|797,54|FL|SOCOMOR,S.A.|
+|F/2021/2022|15/12/2021|3699|01/11/2021|7.884,36|FL|EXCAVACIONS VICENT GIL,S.L.|
+|F/2021/2023|15/12/2021|2021/74|15/12/2021|1.645,60|FL|PLATAFORMA-PRO,SCP|
+|F/2021/2024|15/12/2021|2021/CO/3241|15/12/2021|637,07|FL|1PCSNET,S.L.|
+|F/2021/2025|16/12/2021|APSN000202100003409|15/12/2021|133,29|FL|SEGUROS CATALANA OCCIDENTE,S.A|
+|F/2021/2026|16/12/2021|3688|15/12/2021|3.089,86|FL|DINAHOSTING,SL|
+|F/2021/2028|19/07/2021|2100001268|19/07/2021|171,77|FL|TALLERES DENIS,S.A.|
+|F/2021/2029|20/12/2021|4748|30/11/2021|2.174,65|FL|ESTABLIMENTS SERAFI,S.L.|
+|F/2021/2030|20/12/2021|5243|30/11/2021|124,86|FL|ESTABLIMENTS SERAFI,S.L.|
+|F/2021/2031|17/12/2021|21147334|15/12/2021|122,83|FL|RECAMBIOS AICRAG,SA|
+|F/2021/2032|17/12/2021|146545|30/11/2021|393,01|FL|BLINKER ESPAÑA,S.A.U|
+
+<!-- pàgina 2 -->
+
+|F/2021/2034|17/12/2021|202119985|17/12/2021|1.055,27|FL|ESPUBLICO SERVICIOS PARA LA ADMINI|STRACIÓN,SA|
+|---|---|---|---|---|---|---|---|
+|F/2021/2035|18/12/2021|212901|15/12/2021|63,16|FL|ALFONSO TEJERO E HIJOS,S.L.||
+|F/2021/2040|20/12/2021|18039|20/12/2021|484,00|FL|ASSOCIACIÓ REFUGI CURA ANIMALS||
+|F/2021/2072|21/12/2021|2021-VN/FV00007960|21/12/2021|94,85|FL|WOLTERS KLUWER ESPAÑA,S.A.||
+|F/2021/2073|21/12/2021|215/2021|14/12/2021|53,70|FL|AYTES MENESES AGUSTI||
+|F/2021/2074|21/12/2021|801|30/11/2021|1.146,78|FL|INSTAL·LACIONS PARTDECALA,S.L.||
+|F/2021/2075|22/12/2021|58|22/12/2021|6.993,80|FL|PERFORACIONES VINAROS,SL||
+|F/2021/2076|22/12/2021|13080|17/12/2021|96,70|FL|TECNILAB ELECTROMEDICINA,SL||
+|F/2021/2077|22/12/2021|13078|17/12/2021|446,13|FL|TECNILAB ELECTROMEDICINA,SL||
+|F/2021/2078|22/12/2021|F21002792|22/12/2021|146,11|FL|MIRACLE GLOBAL,SL||
+|F/2021/2080|27/12/2021|216/2021|15/12/2021|17,75|FL|AYTES MENESES AGUSTI||
+|F/2021/2089|27/12/2021|9|02/12/2021|67,16|FL|MARGALEF SAMARRA MARIA CINTA||
+|F/2021/2090|27/12/2021|CI0918777417|22/12/2021|2.474,14|FL|VODAFONE ESPAÑA,SAU||
+|F/2021/2091|27/12/2021|HI21-000018169|22/12/2021|146,82|FL|VODAFONE ESPAÑA,SAU||
+|F/2021/2092|27/12/2021|4639|27/12/2021|360,71|FL|PALLARES SUB. PER A LA CONSTRUCCIO|,S.L.|
+|F/2021/2093|28/12/2021|60-L155-002075|28/12/2021|423,86|FL|TELEFONICA DE ESPAÑA SAU||
+|F/2021/2094|28/12/2021|TM-202131188|14/12/2021|610,84|FL|E-PORTS,SL||
+|F/2021/2095|28/12/2021|FV2105456|28/12/2021|1.187,87|FL|INSIGNA UNIFORMES,SL|22|
+|F/2021/2096|28/12/2021|2021/VN/21010681|27/12/2021|1.088,03|FL|KLINER PROFESIONAL,S.A.|1/20|
+|F/2021/2097|29/12/2021|21/CT0009835|17/12/2021|1.740,00|FL|PETROLIS DE BARCELONA|4/0|
+|F/2021/2098|29/12/2021|211103490037|29/12/2021|71,50|FL|VIVA AQUA SERVICE SPAIN,S.A.|a: 0|
+|F/2021/2100|31/12/2021|APSN000202100003515|29/12/2021|298,22|FL|SEGUROS CATALANA OCCIDENTE,S.A|Dat|
+|F/2021/2102|31/12/2021|2113596|29/12/2021|888,77|FL|OFIGRAFIC SERVEIS PER L'OFICINA,SL|8|
+|F/2021/2103|31/12/2021|FAV-21100-005627|31/12/2021|2.189,43|FL|AYTOS SOLUCIONES INFORMÁTICAS,SL|U<br>T<br>-000|
+|F/2021/2016|15/12/2021|A/350|10/12/2021|80,88|SP|NUÑEZ PIÑOL ALBERTO|E<br>022|
+|F/2021/2039|20/12/2021|316582501|17/12/2021|778,80|SP|FRIT RAVICH,SL|R<br>o: 2|
+|F/2021/2071|21/12/2021|18|20/12/2021|15.837,35|SP|CRIS-MOLI LA CALA,SL|EC<br>mer|
+|||||**58.733,28**|||D<br>Nú|
+
+
+**SEGON** . Ordenar el pagament de la relació de despeses, d’acord amb el Pla de Disposició de Fons, en càrrec a les aplicacions pressupostàries indicades. 
+
+**TERCER** . Donar compte de la present Resolució a Intervenció i a Tresoreria, a l'efecte de practicar les anotacions comptables corresponents al present reconeixement i liquidació d'obligacions. 
+
+Ho mana i signa l’alcalde, davant meu la secretaria que dona fe 
+
+# **DOCUMENT SIGNAT ELECTRÒNICAMENT**
+

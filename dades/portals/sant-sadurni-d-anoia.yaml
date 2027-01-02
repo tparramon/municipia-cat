@@ -6,7 +6,7 @@ esquema: 1
 ine: "08240"
 nom: "Sant Sadurní d'Anoia"
 comarca: "Alt Penedès"
-revisat: "2026-12-25"
+revisat: "2027-01-02"
 
 base: "cataleg"
 
@@ -23,6 +23,14 @@ nodes:
     tipus: "dataset-aoc"
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://santsadurni.eadministracio.cat"
+    nota: "Portal de transparència d'espublico/Gestiona (actes i convocatòries de ple, juntes de govern, ordenances...). La seu vella (seuelectronica.santsadurni.cat/siac) ja no respon."
+  - id: "etauler"
+    tipus: "etauler"
+    url: "https://tauler.seu.cat/inici.do?idens=824010007"
+    nota: "Tauler d'edictes de l'AOC (eTauler)."
 
 arengades:
   - seccio: "accio-de-govern-i-normativa/gestio-documental-i-arxiu/instruments-de-descripcio-documental"
@@ -53,6 +61,10 @@ arengades:
     nota: "9 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
 
 notes: >
+  El portal de transparència és a eadministracio.cat (espublico); la passada
+  `cli sede 08240` el llegeix des del node `sede`. El web municipal
+  (santsadurni.cat, ISO-8859-1) ja no publica documents del ple: enllaça
+  eadministracio.
   Generat automàticament simulant el rastreig del web municipal amb el crawler de
   la ingesta (profunditat 2, dipòsits de documents declarats). Cal revisar-lo si
   el web canvia d'estructura; `revisat` força una nova passada web.

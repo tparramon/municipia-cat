@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
 municipi: "08298"
 titol: "Estatuts"
 url: "https://seu-e.cat/ca/web/vic/govern-obert-i-transparencia/accio-de-govern-i-normativa/normativa-plans-i-programes/estatuts"
-data: "2026-12-18"
+data: "2026-12-30"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 132

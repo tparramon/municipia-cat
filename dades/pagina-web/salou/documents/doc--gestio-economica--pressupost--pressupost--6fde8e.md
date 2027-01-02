@@ -1,0 +1,87 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--6fde8e"
+tipus: "pagina-web"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43905"
+titol: "Pressupost inicial de despeses (2023)"
+url: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2023/pressupost-inicial-de-despeses"
+data: "2023"
+pdf: "https://transparencia.salou.cat/la-transparencia/informacio-economico-financera/pressupostos-generals-1/2023/pressupost-inicial-de-despeses"
+pagines: 2
+paraules: 443
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+_Fecha Obtención 09/02/2023_ 
+
+_13:08:15_ 
+
+_Pág._ 
+
+_1_ 
+
+# **Ajuntament de Salou** 
+
+## PRESUPUESTO DE GASTOS DE 2.023 
+
+## RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasifi|cación|DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|
+|CAPÍTULO|ARTÍCUL|O<br>|ARTÍCULO|CAPÍTULO :|
+||10|ÓRGANOS DE GOBIERNO Y PERSONAL DIRECTIVO.|672.930,19||
+||11|PERSONAL EVENTUAL.|231.548,07||
+||12|PERSONAL FUNCIONARIO.|9.520.370,97||
+||13|PERSONAL LABORAL.|4.302.250,45||
+||14|OTRO PERSONAL.|122.828,00||
+||15|INCENTIVOS AL RENDIMIENTO.|368.547,05||
+||16|CUOTAS, PRESTACIONES Y GASTOS SOCIALES A CARGO DEL<br>EMPLEADOR|5.460.792,31||
+|**1**||**TOTAL CAPÍTULO**<br>**1**<br>**GASTOS DE PERSONAL.**||20.679.267,04|
+||20|ARRENDAMIENTOS Y CÁNONES.|287.032,00||
+||21|REPARACIONES, MANTENIMIENTO Y CONSERVACIÓN.|2.099.424,15||
+||22|MATERIAL, SUMINISTROS Y OTROS.|19.437.084,89||
+||23|INDEMNIZACIONES POR RAZÓN DEL SERVICIO.|27.000,00||
+|**2**||**TOTAL CAPÍTULO**<br>**2**<br>**GASTOS CORRIENTES EN BIENES Y**<br>**SERVICIOS.**||21.850.541,04|
+||31|DE PRÉSTAMOS Y OTRAS OPERACIONES FINANCIERAS EN<br>EUROS.|94.000,00||
+||35|INTERESES DE DEMORA Y OTROS GASTOS FINANCIEROS.|50.000,00||
+|**3**||**TOTAL CAPÍTULO**<br>**3**<br>**GASTOS FINANCIEROS.**||144.000,00|
+||40|A LA ADMINISTRACIÓN GENERAL DE LA ENTIDAD LOCAL.|||
+||41|A ORGANISMOS AUTÓNOMOS DE LA ENTIDAD LOCAL.|1.710.000,00||
+||46|A ENTIDADES LOCALES.|266.540,90||
+||47|A EMPRESAS PRIVADAS.|||
+||48|A FAMILIAS E INSTITUCIONES SIN FINES DE LUCRO.|1.096.691,19||
+
+<!-- pàgina 2 -->
+
+_Fecha Obtención 09/02/2023_ 
+
+_13:08:15_ 
+
+**Ajuntament de Salou** 
+
+_Pág._ 
+
+_2_ 
+
+## PRESUPUESTO DE GASTOS DE 2.023 RESUMEN POR CAPÍTULO Y ARTÍCULO 
+
+|Clasif|icación||DENOMINACIÓN DE LAS APLICACIONES|Crédito|s Iniciales|
+|---|---|---|---|---|---|
+|CAPÍTULO|ARTÍCULO|||ARTÍCULO|CAPÍTULO :|
+|**4**||**TOTAL CAPÍTULO**|**4**<br>**TRANSFERENCIAS CORRIENTES.**||3.073.232,09|
+||50|FONDO DE CONTING|ENCIA Y OTROS IMPREVISTOS|490.000,00||
+|**5**||**TOTAL CAPÍTULO**|**5**<br>**FONDO DE CONTINGENCIA Y OTROS**<br>**IMPREVISTOS**||490.000,00|
+||60|INVERSIÓN NUEVA E<br>DESTINADOS AL U|N INFRAESTRUCTURAS Y BIENES|||
+||61|INVERSIONES DE RE<br>BIENES DESTI|POSICIÓN DE INFRAESTRUCTURAS Y|6.040.000,00||
+||62|INVERSIÓN NUEVA A<br>OPERATIVO DE LOS|SOCIADA AL FUNCIONAMIENTO|399.000,00||
+||63|INVERSIÓN DE REPO<br>OPERATIVO|SICIÓN ASOCIADA AL FUNCIONAMIENTO|3.322.186,44||
+||64|GASTOS EN INVERSI|ONES DE CARÁCTER INMATERIAL.|135.000,00||
+||68|GASTOS EN INVERSI|ONES DE BIENES PATRIMONIALES.|||
+|**6**||**TOTAL CAPÍTULO**|**6**<br>**INVERSIONES REALES.**||9.896.186,44|
+||91|AMORTIZACIÓN DE P<br>EUROS.|RÉSTAMOS Y DE OPERACIONES EN|1.435.239,83||
+|**9**||**TOTAL CAPÍTULO**|**9**<br>**PASIVOS FINANCIEROS.**||1.435.239,83|
+||||**Suman los Créditos . . .**|**57.568.466,44**|**57.568.466,44**|
+

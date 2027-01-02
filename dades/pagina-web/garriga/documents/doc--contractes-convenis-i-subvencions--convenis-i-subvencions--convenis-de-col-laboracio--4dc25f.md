@@ -1,0 +1,86 @@
+---
+id: "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--convenis-de-col-laboracio--4dc25f"
+tipus: "pagina-web"
+classe: "document"
+seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convenis-de-col-laboracio"
+municipi: "08088"
+titol: "Relació convenis exercici 2019"
+url: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/convenis/2019/convenis_2019.pdf"
+data: "2019"
+pdf: "https://www.lagarriga.cat/media/repository/documents/informacio-oficial/convenis/2019/convenis_2019.pdf"
+pagines: 2
+paraules: 1165
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+|**Núm.**<br>**Expedient**|**Àrea**|**Tipus de conveni**<br>**(col·laboració, marc,**<br>**addendaetc)**|**Entitat/Persona**|**NIF/CIF**|**Objecte**|
+|---|---|---|---|---|---|
+|694/2019|SALUT|**,**<br>COL·LABORACIÓ|TERRES URBANITZACIONS SL|B62525142|Conveni de cessió temporal dels terrenys emplaçats a la Plaça Narcissa Freixas S/N|
+|882/2019|ACCIÓ SOCIAL|COL·LABORACIÓ|ASSOCIACIO GARRIGUENCA D ACOMPANYAMENT COMUNITARI|G67388801|Conveni Rober|
+|927/2019|ACCIÓ SOCIAL|COL·LABORACIÓ|SOREA SOCIEDAD GENERAL ABASTECIMIENTO DE AGUAS|A08146367|Conveni de col·laboració entre l'Ajuntament de la Garriga i Sorea S.A.U. per a la generació d'ajuts<br>i mesures socials al servei municipal de subministrament d'aigua|
+|993/2019|JOVENTUT|COL·LABORACIÓ|CONSELL COMARCAL DEL VALLES ORIENTAL|P5800010J|Conveni col·laboració execucióprojecte matèria ocupaciójuveni|
+|1149/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO CULTURAL GATZARA LA GARRIGA|G65854028|Conveni de col·laboració i bestreta 50% subvenció "Associació Cultura Gatzara La Garriga"|
+|1681/2019|TURISME|COL·LABORACIÓ|ASSOCIACIO CORPUS DE LA GARRIGA<br>PARROQUIA DE SANT ESTEVE DE LA GARRIGA|G64416167<br>R0800203B|Conveni col·laboració Corpus|
+||||||Conveni de col·laboració per realitzar l’activitat “Liceu|
+|2584/2019|JOVENTUT|COL·LABORACIÓ|FUNDACIO DEL GRAN TEATRE DEL LICEU|G60754223|<br>a la Fresca”|
+|2903/2019|ENSENYAMENT|COL·LABORACIÓ|CONSELL COMARCAL DEL VALLES ORIENTAL|P5800010J|Conveni col·laboracióparticipació Fira Guia't|
+|2923/2019|GENT GRAN|COL·LABORACIÓ|FUNDACIO BANCARIA LA CAIXA<br>ASSOCIACIO DE GENT GRAN ESPLAI|G58899998<br>G08996381|Conveni pel desenvolupament dels projectes del programa de gent gran|
+|4098/2019|COMERÇ|COL·LABORACIÓ|ASIC LA GARRIGA|G58991167|Conveni col·laboració ASIC|
+|4102/2019|MEDI AMBIENT|COL·LABORACIÓ|ASSOCIACIO AGRARIA LA GARRIGA|G66041625|Conveni de col·laboració amb l'Associació Agrària de la Garriga|
+|4318/2019|TURISME|COL·LABORACIÓ|ASSOCIACIO CORPUS DE LA GARRIGA<br>SOREA SOCIEDAD GENERAL ABASTECIMIENTO DE AGUAS|G64416167<br>A08146367|Conveni col·laboració Corpus|
+|4374/2019|RECURSOS HUMANS|MARC|DEPARTAMENT EDUCACIÓ GENERALITAT DE CATALUNYA|S0811001G|Conveni depràctiques en formació DUAL|
+|4494/2019|ENSENYAMENT|COL·LABORACIÓ|GRANOLLERS ESCENA SL|B62722442|Conveni de col·laboracióprojecte Cantania|
+|6300/2019|RECURSOS HUMANS|COL·LABORACIÓ|DEPARTAMENT EDUCACIÓ GENERALITAT DE CATALUNYA|S0811001G|Conveni de col·laboració de formació FP DUAL amb el senyor PCC.|
+|6932/2019|CULTURA|COL·LABORACIÓ|SOREA SOCIEDAD GENERAL ABASTECIMIENTO DE AGUAS|A08146367|Conveni SOREA Festa Major 2019|
+|7172/2019|CULTURA|COL·LABORACIÓ|PARROQUIA DE SANT ESTEVE DE LA GARRIGA|R0800203B|Conveni de col·laboració amb Càritas la Garriga|
+|8502/2019|TURISME|COL·LABORACIÓ|CONSELL COMARCAL DEL VALLES ORIENTAL|P5800010J|Conveni Col·laboració Treball i Formació 2019|
+|||COL·LABORACIÓ|||Conveni per a la realització de pràctiques acadèmiques de dos alumnes de l'Institut Vil·la|
+|9493/2019|ENSENYAMENT||DEPARTAMENT EDUCACIÓ GENERALITAT DE CATALUNYA|S0811001G|Romana|
+|9976/2019|JOVENTUT|COL·LABORACIÓ|ASSOCIACIO PROJECTE MEXCLA'T|G64520372|Conveniper la celebració del capd'anyamb l'entitat Mexcla't|
+||||ASSOCIACIO D'EMPRESARIS I PROPIETARIS DELS POLIGONS|||
+|2936/2019|COMERÇ|ADDENDA|INDUSTRIALS DE LA GARRIGA|G67060004|Addenda conveni Creació webpolígons La Garriga|
+|310/2019|SALUT|COL·LABORACIÓ|ONCOVALLES LA GARRIGA|G64107188|Conveni col·laboració Oncovallès|
+|332/2019|SALUT|COL·LABORACIÓ|ASSOCIACIO EL FAR|G65192650|Conveni col·laboració Associació El Far|
+|536/2019|JOVENTUT|COL·LABORACIÓ|ASSOCIACIO DE JOVES ASSEMBLEARIS DEL POBLE LA BORDALLA|G65528440|Conveni Associació Joves Assemblearis del Poble,la Bordalla|
+|723/2019|SALUT|COL·LABORACIÓ|PROGAT LA GARRIGA|G63956361|Conveni PROGAT|
+|795/2019|SALUT|COL·LABORACIÓ|HOSPITALITAT DE LA MARE DE DEU DE LOURDES|G08696478|Conveni amb l'entitat Hospitalitat Mare de Déu de Lourdes|
+|877/2019|ACCIÓ SOCIAL|COL·LABORACIÓ|PARROQUIA DE SANT ESTEVE DE LA GARRIGA|R0800203B|Conveni Càritas REBOST|
+|942/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO DE PUNTAIRES DE LA GARRIGA|G62408224|Conveni Associació Puntaires|
+|992/2019|CULTURA<br>|COL·LABORACIÓ<br>|ASSOCIACIO CINE CLUB LA GARRIGA|G61491924|Conveni col·laboració amb el Cimena Alhambra|
+|1255/2019|PARTICIPACIÓ|COL·LABORACIÓ|ASSOCIACIO CASAL POPULAR LA TORRE DEL FANAL|G66298704|Conveni Casal Popular la Torre del Fanal|
+|1365/2019|PARTICIPACIÓ|COL·LABORACIÓ|COMISSIO DE FESTES DEL BARRI DE SANT RAMON|V61415220|Conveni Festa barri Sant Ramon el dia 31/08/2019|
+|1434/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO CULTURAL RECREATIVA FRONT DIABOLIC|G64571052|Conveni Front Diabòlic|
+|1593/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO TRES TOMBS DE LA GARRIGA|G63333892|Conveni associació Tres Tombs|
+|1752/2019|SALUT|COL·LABORACIÓ|ASSOCIACIO DISMINUITS PSIQUICS I FISICS ELS DOFINS|G62452750|Conveni de col·laboració Associació "Dofins"|
+|1835/2019|PARTICIPACIÓ|COL·LABORACIÓ|ASSOCIACIO VEINS I  COMERCIANTS DEL BARRI DE DALT|G61375796|Conveni amb l'Assoc. veins i comerciants Barri de Dalt|
+|1868/2019|PARTICIPACIÓ|COL·LABORACIÓ|ASSOCIACIO DE FESTES BARRI CAN NOGUERA|G66581729|Conveniper la Festa del barri i taller de Nada|
+|1935/2019|PARTICIPACIÓ|COL·LABORACIÓ|BARRI DE SANTA RITA|G65080012|Conveni Barri Santa Rita|
+|2307/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO AGRUPACIO SARDANISTA LA GARRIGA|G59024208|Conveni Agrupació Sardanista La Garriga|
+||||ASSOCIACIO DE VEINS DEL BARRI DE LA MARE DE DEU DE||Conveni  Associació de Veïns del Barri de la Mare de Déu de Montserrat i festa del Barri|
+|2361/2019|PARTICIPACIÓ|COL·LABORACIÓ|<br>MONTSERRAT|G59539106|<br>25//04/2019|
+|2500/2019|PARTICIPACIÓ|COL·LABORACIÓ|LA GARRIGA SOCIETAT CIVIL|G62010723|Conveni La Garriga Societat Civil|
+|2689/2019|ENSENYAMENT|COL·LABORACIÓ|AMPA ESCOLA PUIGGRACIOS|G08854655|Conveni AMPA de l'Escola Puiggraciós servei menjador alumnat aula SIEI|
+|2966/2019|CULTURA|COL·LABORACIÓ|<br>FUNDACIO PRIVADA FORNELLS PLA I CONXA SISQUELLA|G60418118|<br>Conveni Fundació Fornells Pla i Conxa Sisquella|
+|2969/2019|ENSENYAMENT|COL·LABORACIÓ|CIA DE TEATRE FREC A FREC|G65306367|Conveni Associació Frec a frec Teatre i educació|
+|3536/2019|ACCIÓ SOCIAL|COL·LABORACIÓ|<br>CREU ROJA GRANOLLERS|Q2866001G|<br>Conveni Projecte Higiene Personal La Garriga|
+|4295/2019|CULTURA|COL·LABORACIÓ<br>|ASSOCIACIO ARTS ESCENIQUES EL GREMI|G65884322|Conveniper la subvenció del festival d'estiu elpuntet dels dimecres|
+|4524/2019<br>5307/2019|JOVENTUT<br>ACCIÓ SOCIAL|COL·LABORACIÓ<br>COL·LABORACIÓ|ASSOCIACIO CULTURAL EL BROU DEL MESTRE<br>AEE INSTITUT MANUEL BLANCAFORT DE LA GARRIGA|G63414304<br>G64870942|Conveni Assoc. Cultura El Brou del Mestre<br>Conveni vetlladorspel casal d'estiu del Institut Manuel Blancafort|
+
+<!-- pàgina 2 -->
+
+|5898/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO GRALLARRIGA|G67207480|Conveni Grallarriga|
+|---|---|---|---|---|---|
+|5979/2019|JOVENTUT|COL·LABORACIÓ|AGRUPACIO ESCOLTA I GUIA MOSSEN JAUME OLIVERAS EL CAU|G08931974|Conveni activitatsgenerals|
+|5980/2019|JOVENTUT|COL·LABORACIÓ|AGRUPACIO ESCOLTA I GUIA MOSSEN JAUME OLIVERAS EL CAU|G08931974|Conveni materialpel curs i campaments|
+|6275/2019|IGUALTAT|COL·LABORACIÓ|ASSOCIACIO DONES D ARA|G62844758|Conveni Dones d'Ara|
+|6522/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO SALIGARDA|G67219410|Conveni Saligarda|
+|6759/2019|JOVENTUT|COL·LABORACIÓ|ASSOCIACIO PROJECTE MEXCLA'T|G64520372|Conveni Associació Projecte Mexcla't|
+|6765/2019|JOVENTUT|COL·LABORACIÓ|ASSOCIACIO PROJECTE MEXCLA'T|G64520372|Conveni Associació Projecte Mexcla't|
+|6837/2019|CULTURA|COL·LABORACIÓ|ASSOCIACIO CINE CLUB LA GARRIGA|G61491924|Conveni Associació Cinema Club la Garriga|
+|7187/2019|CULTURA|COL·LABORACIÓ|ROCA CANO,ORIOL||Conveni Festival Silenci. Festival de música en espais singulars.|
+|9027/2019|CULTURA|COL·LABORACIÓ|FUNDACIO MAURI|G59502971|Conveni Fundació Maurí|
+|9068/2019|JOVENTUT|COL·LABORACIÓ|GRUP NO FORMAL "HORTIGA"||Conveni Projecte Hortiga|
+|9808/2019|ENSENYAMENT|COL·LABORACIÓ|FUNDACIO AUTONOMA SOLIDARIA|G61884359|Conveniper a laparticipació en elprojecte Campus Ítaca|
+
