@@ -1,0 +1,85 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--ec07e2"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "07. Ple Ordinari 01-08-2022 · Ordre del dia"
+url: "https://seu.lloret.cat/documentPublic/download/4266"
+data: "2022-08-01"
+pdf: "https://seu.lloret.cat/documentPublic/download/4266"
+pagines: 2
+paraules: 540
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÓRGANO SERVEIS CENTRALS I DE PLANIFICACIÓ SIGNATURES 1.- JAUME DULSAT RODRIGUEZ (SIG) (L'alcalde), 27/07/2022 17:46 
+
+REFERENCIA 10322022000007 
+
+DOCUMENT Informe Codi Segur de Verificació: a47eef92-8fa7-474e-9fc5-69bea66c79db Origen: Administració Identificador documento original: ES_L01170950_2022_9536326 Data d'impressió: 27/07/2022 17:47:54 Pàgina 1 de 2 
+
+
+7/2022 - EXP. 10322022000007 
+
+CONVOCATÒRIA DEL PLE DE LA CORPORACIÓ 
+
+Per la present us convoco a la sessió ordinària del Ple de l’Ajuntament que es celebrarà el proper dilluns **1 d’agost de 2022, a les 18:00 hores** de forma **presencial** . En cas que no poguéssiu assistir cal que, per escrit, manifesteu els motius que us ho impedeixin. 
+
+En compliment dels preceptes legals vigents, us informo que els assumptes a tractar a la sessió abans indicada, són els que figuren al següent: 
+
+# **ORDRE DEL DIA** 
+
+**PART RESOLUTIVA** 
+
+- **1.- APROVACIÓ ACTA SESSIÓ ANTERIOR (27/06/2022)** 
+
+- **2.- DESPATX ALCALDIA.** 
+
+- **3.- DESPATX ASSUMPTES DE TURISME** 
+
+- **4.- DONAR COMPTE DE DECRETS i D’ACORDS DE LA JUNTA GOVERN LOCAL AL PLE DE 01-08-2022** (exp. 30952022000007) 
+
+- **5.- DONAR COMPTE DE DIVERSOS DECRETS RELATIUS A L’ADOPCIÓ DE MESURES PROVISIONALS I D’EMERGÈNCIA PER GARANTIR L’ABASTAMENT D’AIGUA POTABLE A LES URB. LLORET RESIDENCIAL I MONT LLORET** (exp. 23782022000001) 
+
+- **6.- APROVACIÓ INICIAL DE LA MODIFICACIÓ PUNTUAL DEL PLA D’ORDENACIÓ URBANÍSTICA MUNICIPAL (POUM) DE LLORET DE MAR EN RELACIÓ A L’ART. 53 I PLÀNOLS D4c I D4d DE MODIFICACIÓ DE L’ÀMBIT 1.4.H* EN SÒL NO URBANITZABLE** (exp. 22472020000003) 
+
+- **7.- APROVACIO INICIAL PROJECTE DE CAMI DE RONDA DE CALA GRAN A CALA TRONS** (exp. 23882022000017)
+
+<!-- pàgina 2 -->
+
+ÓRGANO SERVEIS CENTRALS I DE PLANIFICACIÓ SIGNATURES 1.- JAUME DULSAT RODRIGUEZ (SIG) (L'alcalde), 27/07/2022 17:46 
+
+DOCUMENT Informe Codi Segur de Verificació: a47eef92-8fa7-474e-9fc5-69bea66c79db Origen: Administració Identificador documento original: ES_L01170950_2022_9536326 Data d'impressió: 27/07/2022 17:47:54 Pàgina 2 de 2 
+
+REFERENCIA 10322022000007 
+
+
+**8.- APROVACIÓ RECONEIXEMENTS EXTRAJUDICIALS DE CREDIT, PLE JULIOL 2022** (exp. 16292022000030) 
+
+**9.- APROVACIÓ DE LA MODIFICACIO DE CREDIT 15/2022** (exp. 16272022000017) 
+
+- **10.- MODIFICACIO PLANTILLA I CATALEG LLOCS DE TREBALL AJUNTAMENT DE LLORET DE MAR** (exp. 30142022000002) 
+
+**11.- RATIFICACIO DE L’ACORD APROVAT PER LA MESA GENERAL DE NEGOCIACIÓ DE DATA 22 DE JUNY i 6 DE JULIOL DE 2022 EN RELACIÓ A LA MODIFICACIÓ DE DIVERSOS ARTICLES DE L’ACORD ENTRE EL PERSONAL FUNCIONARI I LABORAL I L’AJUNTAMENT DE LLORET DE MAR** (exp. 15602022000008) 
+
+**12.- APROVACIÓ DEL II PLA D’IGUALTAT D’OPORTUNITATS DE DONES I HOMES DE L’AJUNTAMENT DE LLORET DE MAR 2022-2026** (exp. 12872022000004) 
+
+**13.- RATIFICACIÓ DE LA MODIFICACIÓ DELS ESTATUTS DE LA ASOCIACIÓN DE MUNICIPIOS DE SOL Y PLAYA** (exp. 12042022000002) 
+
+**14.- PROPOSTES D’URGÈNCIA.** 
+
+# **PART DE CONTROL** 
+
+**15.- MOCIÓ PRESENTADA PER CIUTADANS, PER A LA CREACIÓ D’UN PROTOCOL D’ÚS DE LES XARXES SOCIALS DE L’AJUNTAMENT DE LLORET DE MAR** (exp. 10292022000027) 
+
+**16.- MOCIÓ PRESENTADA PER PSC, PER DOTAR D’UN ARC DE SEGURETAT DETECTOR DE METALS LA COMISARIA DE POLICIA LOCAL DE LLORET DE MAR** (exp. 10292022000028) 
+
+**17.- DONAR COMPTE RESOLUCIONS DE L’ALCALDIA, RESOLUCIONS DE LES REGIDORIES DELEGADES, I DELS ACORDS DE LA JUNTA DE GOVERN LOCAL.** 
+
+**18.- PRECS i PREGUNTES.** 
+
+Document signat digitalment.
+
