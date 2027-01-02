@@ -23,8 +23,8 @@
   ],
   "pagines": 106,
   "publicacions": 8,
-  "publicacions_text": 7,
-  "amb_text": 7
+  "publicacions_text": 8,
+  "amb_text": 8
  },
  "exercicis": [
   2024,
@@ -300,13 +300,13 @@
    "data": "2024-08-07",
    "url": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240807&anyp=2024&num=06910&v=i",
    "pdf": "https://www.diputaciodetarragona.cat/ebop/index.php?op=dwn&tipus=i&data=20240807&anyp=2024&num=06910&v=i",
-   "fitxer": null,
+   "fitxer": "documents/OF-2024-1ebd99.md",
    "pagines": 93,
-   "paraules": 13803,
+   "paraules": 66576,
    "sha256": "c071a869aa3ee2e9",
-   "extraccio": "text-natiu",
-   "estat": "pendent-ocr",
-   "error": "Passada ràpida: 93 pàgines escanejades sense llegir. Pendent d'OCR en la segona onada.",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "93 de 93 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": 93,
@@ -314,11 +314,124 @@
    "fitxa": "https://cido.diba.cat/normativa_local/16285804",
    "revisat_obsolet": null,
    "classificacio": {
-    "codis": [],
-    "metode": "cap",
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-SUBMINISTRAMENTS",
+     "TX-RASES",
+     "TX-GRUA",
+     "TX-PUBLICITAT",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-ENSENYAMENT",
+     "TX-AUTOTAXI",
+     "TX-ANIMALS",
+     "TX-CASAMENTS",
+     "TX-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
     "versio_cataleg": 2,
-    "confianca": 0.0,
-    "contingut": "resum",
+    "confianca": 0.85,
+    "contingut": "annex",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "27"
+     ],
+     "IVTM": [
+      "2"
+     ],
+     "ICIO": [
+      "3"
+     ],
+     "IIVTNU": [
+      "4"
+     ],
+     "CE": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "12"
+     ],
+     "TX-CLAVEGUERAM": [
+      "11"
+     ],
+     "TX-AIGUA": [
+      "24"
+     ],
+     "TX-CEMENTIRI": [
+      "10"
+     ],
+     "TX-DOCUMENTS": [
+      "6"
+     ],
+     "TX-ACTIVITATS": [
+      "9"
+     ],
+     "TX-GUALS": [
+      "22"
+     ],
+     "TX-TAULES": [
+      "18"
+     ],
+     "TX-OVP-MATERIALS": [
+      "17"
+     ],
+     "TX-PARADES": [
+      "19",
+      "26"
+     ],
+     "TX-SUBMINISTRAMENTS": [
+      "14"
+     ],
+     "TX-RASES": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "13"
+     ],
+     "TX-PUBLICITAT": [
+      "20"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "30"
+     ],
+     "TX-ESPORTS": [
+      "28",
+      "32"
+     ],
+     "TX-ENSENYAMENT": [
+      "33"
+     ],
+     "TX-AUTOTAXI": [
+      "7"
+     ],
+     "TX-ANIMALS": [
+      "31"
+     ],
+     "TX-CASAMENTS": [
+      "34"
+     ],
+     "TX-EQUIPAMENTS": [
+      "14"
+     ]
+    },
     "exercici": 2024,
     "fase": "definitiva",
     "modificacio": true,
