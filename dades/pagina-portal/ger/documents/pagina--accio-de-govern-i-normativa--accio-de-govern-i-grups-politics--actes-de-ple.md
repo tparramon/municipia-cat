@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/ger/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-26"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 1620
@@ -24,11 +24,11 @@ motor: "6"
 | 2024-10-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/013c2244-abb9-4a88-b58d-a5db878a5d2b/20241016_Acta_ACTA%20DEL%20PLE%202024-0008%20[Esborrany%20d%27acta].pdf) | 013c2244-abb9-4a88-b58d-a5db878a5d2b |
 | 2024-10-15T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/e1c28764-a209-41f1-bb28-bd17b0a9ad84/20241016_Acta_ACTA%20DEL%20PLE%202024-0008%20[Esborrany%20d%27acta].pdf) | e1c28764-a209-41f1-bb28-bd17b0a9ad84 |
 | 2024-08-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/a97465c8-e25c-4df2-be5a-781c7a854d5c/20241016_Acta_ACTA%20DEL%20PLE%202024-0007%20[Esborrany%20d%27acta].pdf) | a97465c8-e25c-4df2-be5a-781c7a854d5c |
-| 2024-08-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/b453366e-1256-47dc-b4ec-8a212788b25b/20241016_Acta_ACTA%20DEL%20PLE%202024-0007%20[Esborrany%20d%27acta].pdf) | b453366e-1256-47dc-b4ec-8a212788b25b |
 | 2024-08-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/b6c6d8ae-99f9-4893-848e-96d9e2968d58/20240816_Acta_ACTA%20DE%20JUNTA%20DE%20GOVERN%202024-0016%20[Esborrany%20d%27acta].pdf) | b6c6d8ae-99f9-4893-848e-96d9e2968d58 |
+| 2024-08-12T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/b453366e-1256-47dc-b4ec-8a212788b25b/20241016_Acta_ACTA%20DEL%20PLE%202024-0007%20[Esborrany%20d%27acta].pdf) | b453366e-1256-47dc-b4ec-8a212788b25b |
 | 2024-07-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/81e396b4-91d2-4438-b70f-96ace93601bc/20240725_Acta_ACTA%20DEL%20PLE%202024-0006%20[Esborrany%20d%27acta].pdf) | 81e396b4-91d2-4438-b70f-96ace93601bc |
-| 2024-07-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/30031efe-5723-4a27-9212-0cd5c4b485d3/20240725_Acta_ACTA%20DEL%20PLE%202024-0006%20[Esborrany%20d%27acta].pdf) | 30031efe-5723-4a27-9212-0cd5c4b485d3 |
 | 2024-07-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/2f0e9376-cb41-46d6-a214-276fda69ccc0/20240725_Acta_ACTA%20DEL%20PLE%202024-0006%20[Esborrany%20d%27acta].pdf) | 2f0e9376-cb41-46d6-a214-276fda69ccc0 |
+| 2024-07-25T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/30031efe-5723-4a27-9212-0cd5c4b485d3/20240725_Acta_ACTA%20DEL%20PLE%202024-0006%20[Esborrany%20d%27acta].pdf) | 30031efe-5723-4a27-9212-0cd5c4b485d3 |
 | 2024-06-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/a6415adc-be10-4d4f-a43e-3ba1d597e23e/20240716_Acta_ACTA%20DEL%20PLE%202024-0005%20[Esborrany%20d%27acta].pdf) | a6415adc-be10-4d4f-a43e-3ba1d597e23e |
 | 2024-06-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/99388613-df9a-4087-ba87-65785e4bb3c6/20240716_Acta_ACTA%20DEL%20PLE%202024-0005%20[Esborrany%20d%27acta].pdf) | 99388613-df9a-4087-ba87-65785e4bb3c6 |
 | 2024-06-10T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2024/802147fc-9baa-4c64-8435-86747cd4217a/20240716_Acta_ACTA%20DEL%20PLE%202024-0005%20[Esborrany%20d%27acta].pdf) | 802147fc-9baa-4c64-8435-86747cd4217a |
@@ -101,8 +101,8 @@ motor: "6"
 | 2019-06-15T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/a28fdcd7-0614-434b-9c2b-4d51bde09489/20190808_ACTA%20DEL%20PLE%202019-0006%20[Esborrany%20d%27acta].pdf) | a28fdcd7-0614-434b-9c2b-4d51bde09489 |
 | 2019-06-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/6e36a06a-0b5b-44db-a755-79e877ceb091/20190603_ACTA%20DEL%20PLE%202019-0004%20[Esborrany%20d%27acta].pdf) | 6e36a06a-0b5b-44db-a755-79e877ceb091 |
 | 2019-04-28T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/3d6082c3-fc0d-4ada-97b5-8f3cd90755c0/20190603_Acta_Acta%20de%20sessi%f3_Esborrany%20d%27acta-3.pdf) | 3d6082c3-fc0d-4ada-97b5-8f3cd90755c0 |
-| 2019-04-08T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/9841b26a-4510-45a8-bfc1-35893c9ae1c4/20190411_ACTA%20DEL%20PLE%202019-0002%20[Esborrany%20d%27acta].pdf) | 9841b26a-4510-45a8-bfc1-35893c9ae1c4 |
 | 2019-04-08T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/925a563f-d924-4774-ad81-c60eac04a30e/20190411_ACTA%20DEL%20PLE%202019-0002%20[Esborrany%20d%27acta].pdf) | 925a563f-d924-4774-ad81-c60eac04a30e |
+| 2019-04-08T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/9841b26a-4510-45a8-bfc1-35893c9ae1c4/20190411_ACTA%20DEL%20PLE%202019-0002%20[Esborrany%20d%27acta].pdf) | 9841b26a-4510-45a8-bfc1-35893c9ae1c4 |
 | 2019-04-03T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/3e0db049-efb8-40cd-9ebe-117754360bed/20190424_ACTA%20DEL%20PLE%202019-0003%20[Esborrany%20d%27acta].pdf) | 3e0db049-efb8-40cd-9ebe-117754360bed |
 | 2019-02-11T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2019/6b6815b3-bf23-49be-80ec-a12eb60ae87d/20190403_Acta_ACTA%20DEL%20PLE%202019-0001%20[Esborrany%20d%27acta].pdf) | 6b6815b3-bf23-49be-80ec-a12eb60ae87d |
 | 2018-12-21T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/1707890004/2018/9cadd5ec-3e86-4368-96a8-02dfe73c1c06/20181227_ACTA%20DEL%20PLE%202018-0005%20[Esborrany%20d%27acta].pdf) | 9cadd5ec-3e86-4368-96a8-02dfe73c1c06 |

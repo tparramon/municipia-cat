@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2022/f96d53d4-30c2-47f0-ae50-d832f9d660ed/20220809_Acta_ACTA%20DEL%20PLE%202022-0008%20[Esborrany%20d%27acta].pdf"
-data: "2022"
+data: "2022-08-09"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2022/f96d53d4-30c2-47f0-ae50-d832f9d660ed/20220809_Acta_ACTA%20DEL%20PLE%202022-0008%20[Esborrany%20d%27acta].pdf"
 pagines: 7
-paraules: 2896
-extraccio: "text-natiu"
+paraules: 2944
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -165,57 +165,91 @@ Es dona compte de les actes de les sessions de Junta de Govern Local celebrades 
 
 <!-- pàgina 6 -->
 
-# **Ajuntament de Ger** 
+Ajuntament de Ger
 
-El Ple es dona per assabentat. 
+El Ple es dona per assabentat.
 
-## **Dació de compte dels Decrets de l'Alcaldia.** 
+Dació de compte dels Decrets de l'Alcaldia.
 
-Es dona compte dels Decrets de l’Alcaldia dictats des de la convocatòria de la última sessió plenària fins a la convocatòria de la present sessió, i que són els següents:   DECRET 2022-0112 DECRET ALTA PADRO CARLOTA NIETO 
+Es dona compte dels Decrets de l'Alcaldia dictats des de la convocatòria de la última
+sessió plenària fins a la convocatòria de la present sessió, i que són els seguents:
 
-- DECRET 2022-0111 decret sollicitar a la Generalitat de Catalunyas. 
+DECRET 2022-0112 DECRET ALTA PADRO CARLOTA NIETO
 
-- DECRET 2022-110 ALTA PADRO ARLO CARRIO.pdf. 
+DECRET 2022-0111 decret sollicitar a la Generalitat de Catalunyas.
 
-- DECRET 2022-0109 Decret sollicitar Programa dass. 
+DECRET 2022-110 ALTA PADRO ARLO CARRIO.podf.
 
-- DECRET 2022-0108 Contractacio monitors Casal Estiu 2022-.   DECRET 2022-0107 APROVACIÓ FACTURES (<3000 €) ALCALDE JUNY 2022 I RELACIONS "O" -- IMPORT BRUT 20.544,14 € 
+DECRET 2022-0109 Decret sollicitar Programa dass.
 
-- DECRET 2022-0106 ALTA PADRO MARIA HELENA FLAUSINO 
+DECRET 2022-0108 Contractacio monitors Casal Estiu 2022-.
 
-- DECRET 2022-0105 ALTA PADRO SR. ANGEL HUMBERTO TORRES 
+DECRET 2022-0107 APROVACIÓ FACTURES (23000 €) ALCALDE JUNY 20221
+RELACIONS "O" -- IMPORT BRUT 20.544,14 €
 
-- DECRET 2022-0104 DECRET Delegacio de funcions del sr. Alcalde. 
+DECRET 2022-0106 ALTA PADRO MARIA HELENA FLAUSINO
 
-- DECRET 2022-0102 Contracte menor realaització obres gestió forestal Annex 5 -. 
+DECRET 2022-0105 ALTA PADRO SR. ANGEL HUMBERTO TORRES
 
-- DECRET 2022-0103  Contracte menor realaització obres gestió forestal Annex 4   DECRET 2022-0101 APROVACIÓ FACTURES (<3000 €) ALCALDE 1A QUINZENA JUNY 2022 . IMPORT TOTAL 29.618,84 €. 73 
+DECRET 2022-0104 DECRET Delegacio de funcions del sr. Alcalde.
 
-- DECRET 2022-0100 contractacio AMBIFIT SL 
+DECRET 2022-0102 Contracte menor realaització obres gestió forestal Annex 5 -.
 
-- DECRET 2022-0099 NÒMINES JUNY 2022 
+DECRET 2022-0103 Contracte menor realaització obres gestió forestal Annex 4
 
-- DECRET 2022-0098 NÒMINES JUNY 2022 
+DECRET 2022-0101 APROVACIÓ FACTURES (23000 €) ALCALDE 1A
+QUINZENA JUNY 2022 . IMPORT TOTAL 29.618,84 €. 73
 
-- DECRET 2022-0097 Contractacio monitors Casal Estiu 2022.-.pdf. 
+DECRET 2022-0100 contractacio AMBIFIT SL
 
-- DECRET 2022-0096 Crida sr. Cristian Llobet Socorrista piscina. 
+DECRET 2022-0099 NÒMINES JUNY 2022
 
-- DECRET 2022-0095 Contractacio sra. Laia Carrera - Llar Infants. 
+DECRET 2022-0098 NÒMINES JUNY 2022
 
-- DECRET 2022-0094 – Nòmines Juny Extres 2022 -- IMPORT BRUT 23.390,63 €   DECRET 2022-0093 APROVACIÓ RELACIÓ O/2022/8 (SEGONA QUINZENA MAIG) IMPORT TOTAL 7.141,28 €   DECRET 2022-0092 APROVACIÓ FACTURES (<3000 €) ALCALDE 1a QUINZENA MAIG 2022 IMPORT 13.599,81 € 
+DECRET 2022-0097 Contractacio monitors Casal Estiu 2022.-.pdf.
 
-- DECRET 2022-0091 Sol·licitud  cessió desfibrilladors a la Diputació de Girona. 
+DECRET 2022-0096 Crida sr. Cristian Llobet Socorrista piscina.
 
-- DECRET 2022-0090 Contractacio sr. Adam Oliu per control accessos piscina.   DECRET 2022-0089 DECRET Contractacio de la sra. Roser Vendrell Directora Casal Estiu. 
+DECRET 2022-0095 Contractacio sra. Laia Carrera - Llar Infants.
 
-- DECRET 2022-0088 Contractacio sr. Pau GanlindoBaixa IT sra.G.B.   DECRET 2022-0087 Sol·licitud càlcul volum per excés, comptador jardí, a nom del Sr. José del Rio Fdez. amb motiu d'una fuita en la instal·lació de l'habitatge -- 
+DECRET 2022-0094 — Nòmines Juny Extres 2022 -- IMPORT BRUT 23.390,63 €
 
-- DECRET 2022-0086 Contractacio espectacle El Petit. 
+DECRET 2022-0093 APROVACIÓ RELACIÓ 0/2022/8 (SEGONA QUINZENA
+MAIG) IMPORT TOTAL 7.141,28 €
 
-- DECRET 2022-0085 Crida del sr. Antoni Comermapersonal laborl.   DECRET 2022-0084  Baixa rebut aigua municipal, 2n semestre de 2021, a nom del Sr. Leopoldo Martí Vila 
+DECRET 2022-0092 APROVACIÓ FACTURES (23000 €) ALCALDE 1a
+QUINZENA MAIG 2022 IMPORT 13.599,81 €
 
-El Ple es dona per assabentat, ratificant el contingut dels Decrets que així ho requereixin.
+DECRET 2022-0091 Sol-licitud cessió desfibrilladors a la Diputació de Girona.
+
+DECRET 2022-0090 Contractacio sr. Adam Oliu per control accessos piscina.
+
+DECRET 2022-0089 DECRET Contractacio de la sra. Roser Vendrell Directora
+Casal Estiu.
+
+DECRET 2022-0088 Contractacio sr. Pau GanlindoBaixa IT sra.G.B.
+
+DECRET 2022-0087 Sol:licitud càlcul volum per excés, comptador jardí, a nom del
+Sr. José del Rio Fdez. amb motiu d'una fuita en la instal-lació de l'habitatge --
+
+DECRET 2022-0086 Contractacio espectacle El Petit.
+
+DECRET 2022-0085 Crida del sr. Antoni Comermapersonal laborl.
+
+DECRET 2022-0084 Baixa rebut aigua municipal, 2n semestre de 2021, a nom
+del Sr. Leopoldo Martí Vila
+
+El Ple es dona per assabentat, ratificant el contingut dels Decrets que així ho
+requereixin.
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+BARCA EE AM RETA DES RE rr
+
+Codi Validació: 534MFJ6VVTEASSVVXRMVVEGLZDST / Verificació: https://ajger.eadministracio.cat/
+
+Document signat electrònicament des de la plataforma esPublico Gestiona / Pàgina 6 de 7
 
 <!-- pàgina 7 -->
 

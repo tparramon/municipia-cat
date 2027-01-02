@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2021/a74aa223-65d8-427f-b457-a2c5d375d4de/20210823_Acta_ACTA%20DEL%20PLE%202021-0007%20[Esborrany%20d%27acta]-1.pdf"
-data: "2021"
+data: "2021-08-23"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2021/a74aa223-65d8-427f-b457-a2c5d375d4de/20210823_Acta_ACTA%20DEL%20PLE%202021-0007%20[Esborrany%20d%27acta]-1.pdf"
 pagines: 24
-paraules: 7879
-extraccio: "text-natiu"
+paraules: 8227
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -491,5 +491,69 @@ El sr. Alcalde informa al Ple del contingut del Decret d'aprovació de la Liquid
 
 <!-- pàgina 24 -->
 
-# **Ajuntament de Ger**
+Ajuntament de Ger
+
+(i de Z
+
+RN DOS mames
+
+aun
+qe
+
+$
+
+v
+Ajuntament de Ger
+
+Expedient núm.: 2276/2021
+
+Resolució amb número i data establerts al marge
+Procediment: Liquidació del Pressupost 2020
+Data d'iniciació: 06/04/2021
+
+RESOLUCIÓ D'ALCALDIA
+
+Vist que, a data 7 d'abril de 2021, es va incoar procediment per aprovar la liquidació del
+Pressupost de l'exercici 2020.
+
+Vist que va ser emés mforme de Intervenció, de conformitat amb l'article 191.3 del Text Refós
+de la Llei d'Hisendes Locals aprovat per Reial decret Legislatiu 2/2004, de 5 de març.
+
+Vist que el 30 d'abml de 2020, s'ha emés Informe d'Avaluació del Compliment de l'Objectiu
+d'Estabilitat Pressupostària i l'informe de l'acompliment de la Regla de la Despesa.
+
+De conformitat amb l'article 191.3 del Text Refós de la Llei Reguladora de les Hisendes Locals
+aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i amb l'article 90.1 del Reial decret
+3500/1990, sobre matèria pressupostària.
+
+2019, s'ha comprovat la informació exigida per l'article 93.1 del Reial decret 500/1990, de 20
+d'abril, amb el seguent resultat:
+
+4) LIQUIDACIÓ DEL PRESSUPOST DE DESPESES
+
+— Crèdits inicials: 1.716.306,80 euros.
+— Modificacions de crèdits: 374.883,03 euros.
+— Crèdits definitius: 2.091.189,83 euros.
+— Obligacions reconegudes netes: 1.513.277,36 euros
+— Pagaments liquids: 1.434.88251 euros.
+— Romanents de crèdit compromesos: 337.680,57 euros.
+— Romanents de crèdit no compromesos: 240.231,90 euros.
+— Romanents de crèdit totals: 577.912,47 euros.
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+Mo a da guer
+
+acti cert des de h datat nia muda Ge dio ra Pàgina 7" de 4
+
+IME PERE a o ses
+
+ACA NOT 1 ICO PFIONGF GARL CI
+
+LLULL
+BARRA AAAEAAEA LARA LLA RETA DES EE mo
+
+Codi Validació: SEJSSEDZ5MQH6TMRLQ5HZ4T2E J Verificació: https://ajger.eadministracio.cat/
+Document signat electrònicament des de la plataforma esPublico Gestiona J Pàgina 24 de 24
 

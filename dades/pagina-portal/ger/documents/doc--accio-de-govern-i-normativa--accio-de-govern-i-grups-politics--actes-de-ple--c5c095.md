@@ -6,11 +6,11 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "17078"
 titol: "enllaç"
 url: "https://media.seu-e.cat/acteca/1707890004/2020/6ab6628b-8fab-415f-b7a2-f213585d7477/20200612_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0004%20[Esborrany%20d%27acta].pdf"
-data: "2020"
+data: "2020-06-12"
 pdf: "https://media.seu-e.cat/acteca/1707890004/2020/6ab6628b-8fab-415f-b7a2-f213585d7477/20200612_Acta_Acta%20ple_ACTA%20DEL%20PLE%202020-0004%20[Esborrany%20d%27acta].pdf"
 pagines: 18
-paraules: 3558
-extraccio: "text-natiu"
+paraules: 3732
+extraccio: "mixt"
 motor: "6"
 ---
 <!-- pàgina 1 -->
@@ -101,15 +101,57 @@ Es dona compte al Ple del contingut del Decret 51/2020, de 27 d'abril, d'aprovac
 
 <!-- pàgina 3 -->
 
-# **Ajuntament de Ger**
+Ajuntament de Ger
+
+00/90/27 :e3eQ v000-0Z0c :0JSLUNN
+
+dld I4Q VIOV
+
+8L 2p Ç euifed J euonse5 oolgndse euvoygye/d el 8p sep jusLueoIUQN99/9 JLUBIS JUSLUNIOQ
+
+heo'orensiuivupes 196/e//:sduy
+
+EDMUSA I E8HD.L3C8064HQVXOGOdS.L26L :9019EPIJLA Ip0S
+
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
 
 <!-- pàgina 4 -->
 
-# **Ajuntament de Ger**
+Ajuntament de Ger
+
+00/90/27 :0)eQ v000-0Z0c :0JSLUNN
+
+dld I4Q VIOV
+
+8L 2p p euifed / euonse5 oo1gndse euvoyejeld el 8p sep jusvueoiUQN09J9 JLUBIS JUSLUNIOQ
+
+heo'orensiuivupes 196/e//:sduy
+
+EDMUSA I E8HD.13C8064HQVXOGOdS.LC6L :919EPIJLA Ip05
+
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
 
 <!-- pàgina 5 -->
 
-# **Ajuntament de Ger**
+Ajuntament de Ger
+
+00/90/27 :e3eQ v000-0Z0c :0JSLUNN
+
+dld I4Q VIOV
+
+8L 8p ç euifed / euonse5 oo1gndse euuvoyeje/d el 8p Sep jusvueoIUQN99/9 JLUBIS JUSLUNIOQ
+
+heo'olensiuivupes 196/e//:sduy
+
+EDMUSA I E8HD.13C8064HQVXOGOdS.LZ6L :919EPIJLA Ip05
+
+. Telf: 972 89 40 01. Fax: 972 14 70 41 NIF. P1708400E
+
+AJUNTAMENT DE GER Carrer quatre Cantons, 2 17539 - GER
 
 <!-- pàgina 6 -->
 
