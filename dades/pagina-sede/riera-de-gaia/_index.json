@@ -184,42 +184,23 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 118,
+  "total": 120,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 118,
-  "documents_text": 115,
+  "documents": 120,
+  "documents_text": 117,
   "sense_text": 0,
   "errors": 0,
-  "paraules": 1048490,
+  "paraules": 1151611,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 2379
+  "pagines_pdf": 2678
  },
  "documents": [
-  {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--eacac6",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43126",
-   "titol": "BAN PUBLICITAT SUBVENCIONS activitats culturals",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/7366f969-c9ea-4a62-b834-cfa1d01a847f",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 56,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "91c2ab71fd1966026dd4f23e6d327f1647f4affdb87eb24ed949f2916f821e93",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--eacac6.md"
-  },
   {
    "id": "doc--contractes-convenis-i-subvencions--relacio-de-contractes--licitacions-en-tramit-perfil-de-contractant--109322",
    "classe": "document",
@@ -259,6 +240,25 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f53400.md"
   },
   {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--eacac6",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43126",
+   "titol": "BAN PUBLICITAT SUBVENCIONS activitats culturals",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/7366f969-c9ea-4a62-b834-cfa1d01a847f",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 56,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "91c2ab71fd1966026dd4f23e6d327f1647f4affdb87eb24ed949f2916f821e93",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--eacac6.md"
+  },
+  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--49d549",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -276,25 +276,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--49d549.md"
-  },
-  {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3a3839",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43126",
-   "titol": "ANUNCI ELECCIO JUTGE DE PAU",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/f2f03f93-a971-4e80-999b-3dc34993f968",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 635,
-   "pagines": 2,
-   "extraccio": "text-natiu",
-   "sha256": "d1cb629f4b93a6d4dbc3bfb0cee4f75faf337b95f4a4190e3d840c1430f9e746",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3a3839.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--186db5",
@@ -400,7 +381,8 @@
       "23"
      ],
      "TX-ESPORTS": [
-      "25"
+      "25",
+      "28"
      ],
      "TX-AUTOTAXI": [
       "21"
@@ -412,6 +394,26 @@
     "exercici": 2020,
     "detall": "ORDENANCES FISCALS 2020"
    }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b98ba",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
+   "ine": "43126",
+   "titol": "ANUNCI BOP A.DEF.O.F 2020",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/1b6e4e79-3901-4cd0-912b-291238fe625b",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/ba104498-0aaa-4d6a-aa1b-c7e464048f7a/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 13118,
+   "pagines": 26,
+   "extraccio": "ocr",
+   "sha256": "42331f63b9acf20ddbae441e92e1d0daa482fe6c5da9aadda8e1ef75ab1e21cb",
+   "format": "pdf",
+   "avisos": "26 de 26 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b98ba.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9e2f0f",
@@ -526,26 +528,6 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f64de5.md"
-  },
-  {
-   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b98ba",
-   "classe": "document",
-   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments",
-   "ine": "43126",
-   "titol": "ANUNCI BOP A.DEF.O.F 2020",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/1b6e4e79-3901-4cd0-912b-291238fe625b",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/ba104498-0aaa-4d6a-aa1b-c7e464048f7a/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 13118,
-   "pagines": 26,
-   "extraccio": "ocr",
-   "sha256": "42331f63b9acf20ddbae441e92e1d0daa482fe6c5da9aadda8e1ef75ab1e21cb",
-   "format": "pdf",
-   "avisos": "26 de 26 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-reguladores-i-reglaments--6b98ba.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--8b5b28",
@@ -700,25 +682,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--f25f7a.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--16e276",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43126",
-   "titol": "DECRET 2019-0168 [RESOLUCIÓ D]",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/30610392-79ed-4923-8b64-9af30e8b4048",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/da4d44f7-ad8d-4a05-8aef-02b52b39697f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 206,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "38f32bde3715ea2bde4ca9d9d94071500b4546cee3e0b7eb68f5c2fd0977514e",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--16e276.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0b4113",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -737,6 +700,25 @@
    "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--0b4113.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3a3839",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43126",
+   "titol": "ANUNCI ELECCIO JUTGE DE PAU",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/f2f03f93-a971-4e80-999b-3dc34993f968",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 635,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "d1cb629f4b93a6d4dbc3bfb0cee4f75faf337b95f4a4190e3d840c1430f9e746",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3a3839.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3930d5",
@@ -817,26 +799,6 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--3b4ea7.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c8cb6",
-   "classe": "document",
-   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
-   "ine": "43126",
-   "titol": "RESULTAT BORSA TAE RIERA DE GAIA",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/7e95afe9-f83c-42ec-89ab-c87c1fa4d4e3",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/da4d44f7-ad8d-4a05-8aef-02b52b39697f/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 145,
-   "pagines": 1,
-   "extraccio": "ocr",
-   "sha256": "9660e984c01dd8ac61a33d2e534851cf4066b8f137de8c8b0c4958e6f491176f",
-   "format": "pdf",
-   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
-   "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c8cb6.md"
-  },
-  {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--11afa5",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
@@ -856,23 +818,24 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--11afa5.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c2c32f",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c8cb6",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43126",
-   "titol": "EDICTE RLT RIERA DE GAIA",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/8137035a-ef20-42af-a0b6-441d5f5b6a17",
+   "titol": "RESULTAT BORSA TAE RIERA DE GAIA",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/7e95afe9-f83c-42ec-89ab-c87c1fa4d4e3",
    "data": null,
    "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/da4d44f7-ad8d-4a05-8aef-02b52b39697f/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 1394,
-   "pagines": 3,
-   "extraccio": "text-natiu",
-   "sha256": "505bd1cd9615affd58955ea1f297f9bf004551d4c067f5381892fcc131bd8895",
+   "paraules": 145,
+   "pagines": 1,
+   "extraccio": "ocr",
+   "sha256": "9660e984c01dd8ac61a33d2e534851cf4066b8f137de8c8b0c4958e6f491176f",
    "format": "pdf",
+   "avisos": "1 de 1 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c2c32f.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--5c8cb6.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e1bbf5",
@@ -895,23 +858,23 @@
    "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--e1bbf5.md"
   },
   {
-   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--71a596",
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c2c32f",
    "classe": "document",
    "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
    "ine": "43126",
-   "titol": "DECRET 2022-0562 [Resolució Alcaldia Bases i conv. selecció Borsa Treball Aux. Adm. Ajunt. la Riera 2022 (concurs)]",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/3c2cdf9c-141a-4b23-b7fe-1a405617fbd8",
+   "titol": "EDICTE RLT RIERA DE GAIA",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/8137035a-ef20-42af-a0b6-441d5f5b6a17",
    "data": null,
    "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/da4d44f7-ad8d-4a05-8aef-02b52b39697f/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 5033,
-   "pagines": 15,
+   "paraules": 1394,
+   "pagines": 3,
    "extraccio": "text-natiu",
-   "sha256": "b9471434ec732fb25e47bd56130a9dc1dc7ea76e32b5d7611d034042c4f4ff1f",
+   "sha256": "505bd1cd9615affd58955ea1f297f9bf004551d4c067f5381892fcc131bd8895",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--71a596.md"
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--c2c32f.md"
   },
   {
    "id": "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--65b51a",
@@ -931,6 +894,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--convocatories-de-sessions-del-ple--65b51a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--71a596",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43126",
+   "titol": "DECRET 2022-0562 [Resolució Alcaldia Bases i conv. selecció Borsa Treball Aux. Adm. Ajunt. la Riera 2022 (concurs)]",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/3c2cdf9c-141a-4b23-b7fe-1a405617fbd8",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/da4d44f7-ad8d-4a05-8aef-02b52b39697f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 5033,
+   "pagines": 15,
+   "extraccio": "text-natiu",
+   "sha256": "b9471434ec732fb25e47bd56130a9dc1dc7ea76e32b5d7611d034042c4f4ff1f",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--71a596.md"
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--7456c4",
@@ -1028,25 +1010,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--f62f2e.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--364007",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43126",
-   "titol": "BAN PUBLICITAT SUBVENCIONS",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/85ded25d-e769-494e-abcc-f18ababfdbc0",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/9f0661b1-741f-4c7c-a6e8-1e287836e746/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 96,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "7b453350de5ef30b477377ca28decbce87d19c74c276c8d4254fcaeb43adbcc8",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--364007.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--b2f50c",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -1066,23 +1029,23 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--b2f50c.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d2d74c",
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--364007",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
    "ine": "43126",
    "titol": "BAN PUBLICITAT SUBVENCIONS",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/1fad89ef-a5cb-460c-9309-ddcec423b759",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/85ded25d-e769-494e-abcc-f18ababfdbc0",
    "data": null,
    "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/9f0661b1-741f-4c7c-a6e8-1e287836e746/",
    "tipus": "pagina-sede",
    "node": "sede",
-   "paraules": 95,
+   "paraules": 96,
    "pagines": 1,
    "extraccio": "text-natiu",
-   "sha256": "4f53443fba7141697abcdcfcbe0a3fbd9edf64aa2e097459ef5c5e78c98ee34b",
+   "sha256": "7b453350de5ef30b477377ca28decbce87d19c74c276c8d4254fcaeb43adbcc8",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d2d74c.md"
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--364007.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--747d50",
@@ -1102,6 +1065,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--747d50.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d2d74c",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43126",
+   "titol": "BAN PUBLICITAT SUBVENCIONS",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/1fad89ef-a5cb-460c-9309-ddcec423b759",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/9f0661b1-741f-4c7c-a6e8-1e287836e746/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 95,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4f53443fba7141697abcdcfcbe0a3fbd9edf64aa2e097459ef5c5e78c98ee34b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d2d74c.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--d98240",
@@ -1218,25 +1200,6 @@
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--5bba2c.md"
   },
   {
-   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--278508",
-   "classe": "document",
-   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
-   "ine": "43126",
-   "titol": "BAN PUBLICITAT SUBVENCIONS",
-   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/0c9aad02-50bd-4eff-ad76-689dfa7d01fd",
-   "data": null,
-   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/9f0661b1-741f-4c7c-a6e8-1e287836e746/",
-   "tipus": "pagina-sede",
-   "node": "sede",
-   "paraules": 113,
-   "pagines": 1,
-   "extraccio": "text-natiu",
-   "sha256": "ec291978bf07270b09cd52d53768e0452c2732d8c2659a87afb0f7d5ed2d70da",
-   "format": "pdf",
-   "estat": "extret",
-   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--278508.md"
-  },
-  {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--95f943",
    "classe": "document",
    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
@@ -1254,6 +1217,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--95f943.md"
+  },
+  {
+   "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--278508",
+   "classe": "document",
+   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/subvencions-atorgades",
+   "ine": "43126",
+   "titol": "BAN PUBLICITAT SUBVENCIONS",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/0c9aad02-50bd-4eff-ad76-689dfa7d01fd",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/9f0661b1-741f-4c7c-a6e8-1e287836e746/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 113,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "ec291978bf07270b09cd52d53768e0452c2732d8c2659a87afb0f7d5ed2d70da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--278508.md"
   },
   {
    "id": "doc--contractes-convenis-i-subvencions--convenis-i-subvencions--subvencions-atorgades--86e44e",
@@ -1444,6 +1426,25 @@
    "format": "pdf",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--82ea26.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--16e276",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43126",
+   "titol": "DECRET 2019-0168 [RESOLUCIÓ D]",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/30610392-79ed-4923-8b64-9af30e8b4048",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/da4d44f7-ad8d-4a05-8aef-02b52b39697f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 206,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "38f32bde3715ea2bde4ca9d9d94071500b4546cee3e0b7eb68f5c2fd0977514e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--16e276.md"
   },
   {
    "id": "doc--gestio-economica--pressupost--pressupost--c0a185",
@@ -2171,7 +2172,15 @@
    "sha256": "7e9536662dec15c79d9d2caf0f2d97f37d91439d48d5ca02c2a4f2cfd6f2383d",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34efa2.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--34efa2.md",
+   "classificacio": {
+    "codis": [],
+    "metode": "cap",
+    "versio_cataleg": 2,
+    "confianca": 0.0,
+    "contingut": "fora",
+    "detall": "EDICTE A.INICIAL"
+   }
   },
   {
    "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--50a997",
@@ -2190,7 +2199,106 @@
    "sha256": "0ebd32edf1a5d5224dfa22d4bd2782862e5d057f0c09495d950ee88af5764525",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--50a997.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--50a997.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-CLAVEGUERAM": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "20"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "15",
+      "26"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "25",
+      "28"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ],
+     "TX-CASAMENTS": [
+      "24"
+     ]
+    },
+    "exercici": 2022,
+    "detall": "ORDENANCES FISCALS DEFINITIVES 2022"
+   }
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a82c57",
@@ -2285,7 +2393,115 @@
    "sha256": "1517842f889dbbe40cd3a265245dabd8f9987fd29faf44881baa2a2492962eea",
    "format": "pdf",
    "estat": "extret",
-   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95e582.md"
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95e582.md",
+   "classificacio": {
+    "codis": [
+     "IBI",
+     "IAE",
+     "IVTM",
+     "ICIO",
+     "IIVTNU",
+     "CE",
+     "TX-RESIDUS",
+     "TX-CLAVEGUERAM",
+     "TX-AIGUA",
+     "TX-CEMENTIRI",
+     "TX-DOCUMENTS",
+     "TX-URBANISME",
+     "TX-ACTIVITATS",
+     "TX-GUALS",
+     "TX-TAULES",
+     "TX-OVP-MATERIALS",
+     "TX-PARADES",
+     "TX-GRUA",
+     "TX-ESCOLA-BRESSOL",
+     "TX-ESPORTS",
+     "TX-AUTOTAXI",
+     "TX-CASAMENTS",
+     "TX-ESPECTACLES",
+     "PP-EQUIPAMENTS"
+    ],
+    "metode": "regla-cos",
+    "versio_cataleg": 2,
+    "confianca": 0.85,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ],
+     "IAE": [
+      "2"
+     ],
+     "IVTM": [
+      "3"
+     ],
+     "ICIO": [
+      "4"
+     ],
+     "IIVTNU": [
+      "5d"
+     ],
+     "TX-RESIDUS": [
+      "13"
+     ],
+     "TX-CLAVEGUERAM": [
+      "12"
+     ],
+     "TX-AIGUA": [
+      "20"
+     ],
+     "TX-CEMENTIRI": [
+      "11"
+     ],
+     "TX-DOCUMENTS": [
+      "8"
+     ],
+     "TX-URBANISME": [
+      "9"
+     ],
+     "TX-ACTIVITATS": [
+      "10",
+      "30"
+     ],
+     "TX-GUALS": [
+      "18"
+     ],
+     "TX-TAULES": [
+      "15",
+      "26"
+     ],
+     "TX-OVP-MATERIALS": [
+      "22"
+     ],
+     "TX-PARADES": [
+      "16"
+     ],
+     "TX-GRUA": [
+      "14"
+     ],
+     "TX-ESCOLA-BRESSOL": [
+      "23"
+     ],
+     "TX-ESPORTS": [
+      "25",
+      "28"
+     ],
+     "TX-AUTOTAXI": [
+      "21"
+     ],
+     "TX-CASAMENTS": [
+      "24"
+     ],
+     "TX-ESPECTACLES": [
+      "30"
+     ],
+     "PP-EQUIPAMENTS": [
+      "29"
+     ]
+    },
+    "exercici": 2026,
+    "detall": "ORDENANCES FISCALS 2026"
+   }
   },
   {
    "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--2fb151",
@@ -2557,9 +2773,48 @@
    "avisos": "3 de 3 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--1b0b3f.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--307126",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "43126",
+   "titol": "DECRET 2019-0051 [DECRET 032019]",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/ce28798a-cb09-483b-9e2f-57fe52bcbafe",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/a153f0fc-9aec-4db4-9ec0-c1f422bd7c8f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 178,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "4b75ca2d1a0b3cdaa22eb4bc0d19cbdb4f0e8d8a75c713a7019801bd2bbc6a8d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--307126.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fe38c",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "43126",
+   "titol": "projecte executiu 2026df",
+   "url": "https://ajuntamentlarieradegaia.eadministracio.cat/preview-document/207ca844-b6d6-4999-8048-e2a7a437860c",
+   "data": null,
+   "dins_de": "https://ajuntamentlarieradegaia.eadministracio.cat/transparency/7831b65d-3d53-4eb2-a9e8-7505300c8604/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 102943,
+   "pagines": 298,
+   "extraccio": "mixt",
+   "sha256": "d677f1411483ca6866d11531a60d111d0c71f8e8b7c3f11910cc8c652493c944",
+   "format": "pdf",
+   "avisos": "7 de 298 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--9fe38c.md"
   }
  ],
- "pendents": 243,
+ "pendents": 241,
  "avisos": [
   "riera-de-gaia: 241 dels 301 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]
