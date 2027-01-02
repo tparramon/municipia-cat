@@ -1,0 +1,161 @@
+# Graf de fonts de Figueres (Alt Empordà).
+# Revisat a mà el 2 de gener de 2027 provant cada arengada amb el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "17066"
+nom: "Figueres"
+comarca: "Alt Empordà"
+revisat: "2027-01-02"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/figueres/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.figueres.cat"
+    nota: "Web municipal (Plone, eCityclic). El motor la llegeix; un curl amb User-Agent propi rep 403 de CloudFront."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/ajuntament/organitzacio-institucional/el-ple-municipal/ordres-del-dia-2023-2027"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Ordres del dia del mandat 2023-2027: 65 documents."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.figueres.cat/ajuntament/organitzacio-institucional/el-ple-municipal/ordres-del-dia-2019-2023"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "10 documents; els enllaços són pàgines `.pdf/view` de Plone que porten `@@download/file/<nom>.pdf`."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/ordenances-fiscals"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Ordenances fiscals vigents: 35 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/preus-publics"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Preus públics: 15 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-anys-anteriors"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Ordenances fiscals d'anys anteriors: 25 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/ordenances-fiscals/ordenances-fiscals-en-tramitacio"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Ordenances fiscals en tramitació: 9 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/ordenances-generals"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Ordenances generals: 22 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/reglaments"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Reglaments: 22 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/altra-normativa"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Altra normativa: 6 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-reguladores-i-reglaments"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/estatuts"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Estatuts: 3 documents."
+
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/tramits/normativa/bans"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Bans d'Alcaldia: 8 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.figueres.cat/tramits/normativa/plia"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Protocols, plans i programes: 23 documents."
+
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/plans-i-programes-sobre-les-politiques-publiques"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://www.figueres.cat/ajuntament/accio-de-govern/pam"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Pla d'Acció Municipal 2023-2027: 2 documents."
+
+  - seccio: "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic"
+    node: "web"
+    metode: "crawl-web"
+    profunditat: 1
+    url: "https://www.figueres.cat/temes/urbanisme/planejament-urbanistic"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Plans, estudis i projectes de planejament urbanístic: 45 documents."
+
+notes: >
+  El tauler d'anuncis de la web (/tramits/tauler-danuncis) és una aplicació
+  JavaScript de l'AOC (eTauler) i el crawler no en treu documents; el tauler
+  s'ha de llegir per l'API de l'eTauler quan el portal hi apunti.
+  Les pàgines de personal, selecció, pressupost i normativa només enllacen els
+  dos PDFs del peu de pàgina (fora de la seva carpeta) i no tenen documents
+  propis. `seu.figueres.cat` és el mateix web que `www.figueres.cat`, no una
+  seu electrònica a part.

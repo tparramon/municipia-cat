@@ -1,0 +1,45 @@
+# Graf de fonts de Pineda de Mar (Maresme).
+# Revisat a mà el 2 de gener de 2027 provant cada arengada amb el crawler del web municipal.
+# Contracte: dades/portals/README.md · Model: docs/graf-portals.md
+---
+esquema: 1
+ine: "08163"
+nom: "Pineda de Mar"
+comarca: "Maresme"
+revisat: "2027-01-02"
+
+base: "cataleg"
+
+nodes:
+  - id: "aoc"
+    tipus: "portal-aoc"
+    url: "https://seu-e.cat/ca/web/pinedademar/govern-obert-i-transparencia"
+    nota: "Portal de transparència de l'AOC."
+  - id: "web"
+    tipus: "web-municipal"
+    url: "https://www.pinedademar.cat"
+    nota: "Web municipal (Plone). Les pàgines de normativa i de transparència no enllacen cap document propi."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://seu.pinedademar.cat"
+    nota: "Seu electrònica «SedeV6»: tauler a /eAdmin/tablon, amb el document al botó «Veure document» (onclick abrirOriginal → /eAdmin/validar?...&tipo=doc&mode=ori)."
+  - id: "aoc-dades"
+    tipus: "dataset-aoc"
+    url: "https://dadesobertes.seu-e.cat"
+    nota: "Catàleg CKAN de l'AOC."
+
+arengades:
+  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.pinedademar.cat/eAdmin/tablon"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "Tauler d'anuncis de la SedeV6: 402 anuncis amb títol, data i document."
+
+notes: >
+  La seu antiga (seu.pinedademar.org/siac/Tablon_ver_doc.aspx) ja no respon; els
+  errors que hi havia són enllaços morts. Els 10 enllaços
+  seu.pinedademar.cat/documentos/<HASH>.PDF també són morts: la ruta bona és
+  /eAdmin/documentos/<HASH>.pdf i s'hi arriba des de /eAdmin/validar.

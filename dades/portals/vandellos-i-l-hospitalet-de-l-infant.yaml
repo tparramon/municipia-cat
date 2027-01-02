@@ -6,7 +6,7 @@ esquema: 1
 ine: "43162"
 nom: "Vandellòs i l'Hospitalet de l'Infant"
 comarca: "Baix Camp"
-revisat: "2026-12-25"
+revisat: "2027-01-02"
 
 base: "cataleg"
 
@@ -31,57 +31,11 @@ arengades:
   - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
     node: "web"
     metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia/ordres-del-dia-2026/convocatoria-ple-2026-01"
+    profunditat: 1
+    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia"
     confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia/ordres-del-dia-2026/convocatoria-ple-2026-02"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia/ordres-del-dia-2026/convocatoria-ple-2026-03"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia/ordres-del-dia-2026/convocatoria-ple-2026-05"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia/ordres-del-dia-2026/convocatoria-ple-2026-06"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
-  - seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/convocatories-de-sessions-del-ple"
-    node: "web"
-    metode: "crawl-web"
-    profunditat: 0
-    url: "https://www.vandellos-hospitalet.cat/lajuntament/ple-municipal/ordres-del-dia/ordres-del-dia-2026/convocatoria-ple-2026-07"
-    confianca: "verificat"
-    comprovat: "2026-12-25"
-    nota: "1 documents enllaçats des d'aquesta pàgina i les seves filles (HTTP 200 el 2026-12-25)."
-
+    comprovat: "2027-01-02"
+    nota: "Ordres del dia de 2019 a 2026: 118 documents; substitueix les arengades per convocatòria individual."
   - seccio: "informacio-institucional-i-organitzativa/organitzacio-politica-i-retribucions/carrecs-electes"
     node: "web"
     metode: "crawl-web"

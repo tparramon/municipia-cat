@@ -1,0 +1,11657 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--eebe41"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "08240"
+titol: "LLISTATS LIQUIDACIÓ C.G. 2025 AJUNTAMENT"
+url: "https://santsadurni.eadministracio.cat/preview-document/8a23256b-3315-4d6d-b9c1-13ddafe78ce2"
+pdf: "https://santsadurni.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJgcQ2Du3cThNS0HLEWNybtnP4bioKK7_TR2vyqvjonMsmHjkuTUrg-ItUAInAMFep2xBcahb6P1Bdm4H3A-xDMyPusAHbL9HH2FrWQ1odwXie37kU47jdG4kjF1SQIna3C8Mw-H0CjB4Ak1SYLjEBz0.pdf"
+pagines: 286
+paraules: 115160
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+17/06/2026 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+1 
+
+|||**NOTES EN**|**EXE**|**BALANÇ**<br>**RCICI**<br>**2025**|||**NOTES EN**|||
+|---|---|---|---|---|---|---|---|---|---|
+|**COMPTES**|**ACTIU**|<br>**MEMÒRIA**|**Ex. 2025**|**Ex. 2024**|**COMPTES**|**PATRIMONI NET I PASSIU**|<br>**MEMÒRIA**|**Ex. 2025**|**Ex. 2024**|
+||**A) Actiu no corrent**<br>||**24.802.408,52**<br>|**24.469.187,30**<br>||**A) Patrimoni net**||**27.919.711,80**|**26.389.090,16**|
+||**I) Immobilitzat intangible**||**55.799,04**|**558.147,53**||**I) Patrimoni**||**18.165.675,77**|**18.165.675,77**|
+|203,(2803),(2903)<br>|2. Propietat industrial i intel·lectual<br>||18.307,64<br>|23.514,45<br>|100,101|1. Patrimoni||18.165.675,77|18.165.675,77|
+|206,(2806),(2906)|3. Aplicacions informàtiques||3.959,93|10.914,68||**II) Patrimoni enerat**||**556116105**||
+|207,(2807),(2907)|4. Inversions sobre actius utilitzats en règim<br>d'arrendament o cedits||33.531,47|36.734,35|120|**g**<br>1. Resultats d'exercicis anteriors||**..,**<br>3.139.800,38|**3.213.280,75**<br>2.930.978,31|
+|208,209,(2809),(2909)|5. Un altre immobilitzat intangible|||486.984,05|129|2. Resultat de l'exercici||2.421.360,67|282.302,44|
+||**II) Immobilitzat material**||**24.028.949,96**|**23.153.303,61**||**IV) Subvencions rebudes pendents**||**419287498**||
+|210,(2810),(2910),(2990)|1. Terrenys||458.164,13|440.276,09||<br>**d'imputació a resultats**||**..,**|**5.010.133,64**|
+|211,(2811),(2911),(2991)|2. Construccions||20.977.981,52|17.248.949,44|130,131,132|1. Subvencions rebudes pendents<br>||4.192.874,98|5.010.133,64|
+|212,(2812),(2912),(2992)|3. *Inraestructuras||1.331.605,43|998.381,24||d'imputació a resultats||||
+|213,(2813),(2913),(2993)|4. Béns del patrimoni històric||69.754,41|69.754,41||**B) Passiu no corrent**||**2.271.611,31**|**2.663.501,41**|
+|214,215,216,217<br>|5. Un altre immobilitzat material||1.184.130,94|1.208.991,59||**II) Deutes a llarg termini**||**2.271.611,31**|**2.663.501,41**|
+|,218,219,(2814),(2815)<br>(2816)(2817)(2818)(2819)|||||170,177|2. Deutes amb entitats de crèdit||1.816.026,36|2.298.941,21|
+|,,,,<br>,(2914),(2915),(2916),(2917)|||||173,174,178,179<br>|4. Altres deutes||455.584,95|364.560,20|
+|,(2918),(2919),(2999)|||||,180,185|||||
+|2300,2310,232,233|6. Immobilitzat material en curs i bestretes||7.313,53|3.186.950,84||**C) Passiu corrent**||**3.803.241,21**|**4.113.910,88**|
+|,234,235,237,238<br>||||||**I) Provisions a curt termini**||**21.381,00**|**77.701,75**|
+|,2390|**III) Inversions immobiliàries**|||**62.314,60**|58|1. Provisions a curt termini||21.381,00|77.701,75|
+|2301,2311,2391|3. Inversions immobiliàries en curs i bestretes|||62.314,60||**II) Deutes a curt termini**||**1.565.272,77**|**1.867.822,97**|
+||**V) Inversions financeres a llarg termini en**||**552.541,72**|**530.303,76**|520,521,527|2. Deutes amb entitats de crèdit||462.163,88|486.505,16|
+|2501,2511,(259),(2941)|**entitats del grup, multigrup i associades**<br>2. Inversions financeres en patrimoni de<br>societats||552.541,72|530.303,76|4003,4013,41313,4183<br>,523,524,528,529<br>,560,561|4. Altres deutes<br>||1.103.108,89|1.381.317,81|
+||**VI) Inversions financeres a llarg termini**||**165.117,80**|**165.117,80**||**IV) Creditors i altres comptes a pagar a**||**2.216.587,44**|**216838616**|
+|261,2620,2629,264|2. Crèdits i valors representatius de deute||165.117,80|165.117,80||<br>**curt termini**|||**..,**|
+|,266,267,(297),(2980)|||||4000,4010,4130,41310|1. Creditors per operacions de gestió<br>||1.638.439,14|1.656.297,29|
+||**B) Actiu corrent**||**9.192.155,80**|**8.697.315,15**|,416,4180,522|||||
+||**III) Deutors i altres comptes a cobrar**||**1.282.884,41**|**1.164.748,29**|4001,4011,410,41311<br>|2. Altres comptes a pagar||351.370,36|319.078,46|
+|4300,4310,4430,446<br>(4900)|1. Deutors per operacions de gestió||1.169.687,19|1.059.816,21|,414,4181,419,550<br>,554,559|||||
+|,<br>4301,4311,4431,440|2. Altres comptes a cobrar||89.319,44|79.447,28|475,476,477|3. Administracions públiques||226.777,94|193.010,41|
+|,441,442,449,(4901)||||||||||
+|,550,555,558||||||||||
+|470,471,472|3. Administracions públiques||23.877,78|25.484,80||||||
+||**IV) Inversions financeres a curt termini en**<br>||**5.519,13**|**5.519,13**||||||
+||**entitats del grup, multigrup i associades**|||||||||
+|4302,4312,4432,(4902)<br>,532,533,535,(595)<br>,(5960)|<br>2. Crèdits i valors representatius de deute||5.519,13|5.519,13||||||
+||**V) Inversions financeres a curt termini**||**12.005,62**|**10.044,15**||||||
+|4303,4313,4433,(4903)|2. Crèdits i valors representatius de deute||9.723,41|7.761,94||||||
+|,541,542,544,546||||||||||
+|,547,(597),(5980)||||||||||
+|545,548,565,566<br>,(5981),(5982)|4. Altres inversions financeres||2.282,21|2.282,21||||||
+
+<!-- pàgina 2 -->
+
+17/06/2026 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+2 
+
+|||**NOTES EN**|**EXER**|**BALANÇ**<br>**CICI**<br>**2025**|||**NOTES EN**|||
+|---|---|---|---|---|---|---|---|---|---|
+|**COMPTES**|**ACTIU**|**MEMÒRIA**|**Ex. 2025**|**Ex. 2024**|**COMPTES**|**PATRIMONI NET I PASSIU**|**MEMÒRIA**|**Ex. 2025**|**Ex. 2024**|
+|556,570,571,573<br>,574,575|**VII) Efectiu i altres actius líquids equivalents**<br>2. Tresoreria<br>TOTA|L ACTIU (A+B)|**7.891.746,64**<br>7.891.746,64<br>33.994.564,32|**7.517.003,58**<br>7.517.003,58<br>33.166.502,45||TOTAL PATRIMONI NE|T I PASSIU (A+B+C)|33.994.564,32|33.166.502,45|
+
+<!-- pàgina 3 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+17/06/2026 
+
+1 
+
+# **COMPTES DEL RESULTAT ECONÒMIC-PATRIMONIAL** 
+
+# **EXERCICI 2025** 
+
+|**COMPTES**|**NOTES EN**<br>**MEMÒRIA**|**Ex.: 2025**|**Ex.: 2024**|
+|---|---|---|---|
+|**1. Ingressos tributaris i urbanístics**||**13.143.511,17**|**11.236.351,64**|
+|72,73 a) Impostos||9.096.262,39|**8.198.975,42**|
+|740,742 b) Taxes||4.047.248,78|**3.037.376,22**|
+|744 c) Contribucions especials<br>||||
+|745,746 d) Ingressos urbanístics||||
+|**2. Transferències i subvencions rebudes**||**7.674.928,44**|**7.044.836,42**|
+|a) De l'exercici||6.528.056,49|**6.428.751,73**|
+|751 a.1) Subvencions rebudes per finançar despeses<br>de l'exercici||2.181.420,37|**1.490.430,75**|
+|750 a.2) Transferències||4.346.636,12|**4.938.320,98**|
+|752 a.3) Subvencions rebudes per a cancel·lació de<br>passius que no suposin finançament específic d'un<br>element patrimonial||||
+|7530 b) Imputació de subvencions per a l'immobilitzat no<br>financer||671.844,69|**240.968,81**|
+|754 c) Imputació de subvencions per a actius corrents i<br>altres||475.027,26|**375.115,88**|
+|**3. Vendes i prestacions de serveis**||**262.076,47**|**285.950,89**|
+|700,701,702,703<br>,704<br>a) Vendes||20.062,37|**19.540,45**|
+|741,705 b) Prestació de serveis||242.014,10|**266.410,44**|
+|707 c) Imputació d'ingressos per actius construïts o<br>adquirits per a altres entitats||||
+|71,7940,(6940)**4. Variació d'existències de productes acabats i**<br>**en curs de fabricació i deterioració de valor**||||
+|780,781,782,783<br>,784<br>**5. Treballs realitzats per l'entitat per al seu**<br>**immobilitzat**||||
+|776,777**6. Altres ingressos de gestió ordinària**||**191.782,61**|**200.744,44**|
+|795 **7. Excessos deprovisions**||||
+|**A) TOTAL INGRESSOS DE GESTIÓ ORDINÀRIA**<br>**(1+2+3+4+5+6+7)**||**21.272.298,69**|**18.767.883,39**|
+|**8. Despeses de personal**||**-9.135.470,75**|**-8.672.754,92**|
+|(640),(641) a) Sous, salaris i assimilats||-7.101.454,07|**-6.665.669,01**|
+|(642),(643),(644),(645) b) Càrregues socials||-2.034.016,68|**-2.007.085,91**|
+|(65) **9. Transferències i subvencions concedides**<br>**10. Aprovisionaments**||**-2.480.610,42**|**-2.476.059,72**|
+|(600),(601),(602),(605)<br>,(607),61<br>a) Consum de mercaderies i altres<br>aprovisionaments||||
+|(6941),(6942),(6943),7941<br>,7942,7943<br>b) Deterioració de valor de mercaderies, matèries<br>primeres i altres aprovisionaments||||
+|**11. Altres despeses de gestió ordinària**||**-6.317.069,71**|**-6.560.519,60**|
+|(62) a) Subministraments i serveis exteriors||-6.315.452,80|**-6.557.698,68**|
+|(63) b) Tributs||-1.616,91|**-2.820,92**|
+|(676) c) Altres||||
+|(68) **12. Amortització de l'immobilitzat**||**-1.356.022,14**|**-897.912,90**|
+|**B) TOTAL DESPESES DE GESTIÓ ORDINÀRIA**||**-19.289.173,02**|**-18.607.247,14**|
+|**(8+9+10+11+12)**||||
+|**I. Resultat (estalvi o *desahorro) de la gestió**<br>**ordinària (A+B)**||**1.983.125,67**|**160.636,25**|
+
+<!-- pàgina 4 -->
+
+17/06/2026 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+2 
+
+# **COMPTES DEL RESULTAT ECONÒMIC-PATRIMONIAL** 
+
+# **EXERCICI 2025** 
+
+|**COMPTES**|**NOTES EN**<br>**MEMÒRIA**|**Ex.: 2025**|**Ex.: 2024**|
+|---|---|---|---|
+|**13. Deterioració de valor i resultats per**<br>**alienació de l'immobilitzat no financer i actius**<br>**en estat de venda**||**-1.136,01**|**-3.440,70**|
+|(690),(691),(692),(693)<br>,(6948),790,791,792<br>,793,7948,799<br>a) Deterioració de valor||||
+|770,771,772,773<br><br>b) Baixes i alienacions||-1.136,01|**-3.440,70**|
+|,774,(670),(671),(672)<br>||||
+|,(673),(674)||||
+|7531 c) Imputació de subvencions per a l'immobilitzat no<br>financer||||
+|**14. Altres partides no ordinàries**||**347.059,24**|**33.733,10**|
+|775,778 a) Ingressos||347.445,22|**34.046,00**|
+|(678) b) Despeses||-385,98|**-312,90**|
+|**II. Resultat de les operacions no financeres**<br>**(I+13+14)**||**2.329.048,90**|**190.928,65**|
+|**15. Ingressos financers**||**214.485,61**|**209.747,80**|
+|a) De participacions en instruments de patrimoni||7.960,99|**9.917,37**|
+|7630 a.1) En entitats del grup, multigrup i associades<br>760 a.2) En altres entitats||7.960,99|**9.917,37**|
+|b) De valors representatius de deute, de crèdits i<br>d'altres inversions financeres||206.524,62|**199.830,43**|
+|7631,7632 b.1) En entitats del grup, multigrup i associades<br>761,762,769,76454<br>b.2) Altres||206.524,62|**199.830,43**|
+|,(66454)||||
+|**16. Despeses financeres**||**-79.241,87**|**-141.582,70**|
+|(663) a) Per deutes amb entitats del grup, multigrup i<br>associades||||
+|(660),(661),(662),(669)<br><br>b) Altres||-79.241,87|**-141.582,70**|
+|,76451,(66451)||||
+|785,786,787,788<br>,789<br>**17. Despeses financeres imputades a l'actiu**||||
+|**18. Variació del valor raonable en actius i**<br>**passius financers**||||
+|7646,(6646),76459,(66459)a) Derivats financers||||
+|7640,7642,76452,76453<br>,(6640),(6642),(66452),(664<br>53)<br>b) Altres actius i passius a valor raonable amb<br>imputació en resultats||||
+|7641,(6641) c) Imputació al resultat de l'exercici per actius<br>financers disponibles per a la venda<br>768,(668)**19. Diferències de canvi**||||
+|**20. Deterioració de valor, baixes i alienacions**<br>**d'actius i passius financers**||**-50.757,93**|**17.084,95**|
+|796,7970,766,(6960)<br>a) D'entitats del grup, multigrup i associades||||
+|(6961)(6962)(6970)(666)||||
+|,,,,<br>,7980,7981,7982,(6980)||||
+|,(6981),(6982),(6670)<br>765,7971,7983,7984<br>b) Altres||-50.757,93|**17.084,95**|
+|,7985,(665),(6671),6963)||||
+|,(6971),(6983),(6984),(6985<br>)||||
+
+<!-- pàgina 5 -->
+
+17/06/2026 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+3 
+
+# **COMPTES DEL RESULTAT ECONÒMIC-PATRIMONIAL** 
+
+**EXERCICI 2025** 
+
+|**COMPTES**||**NOTES EN**<br>**MEMÒRIA**|**Ex.: 2025**|**Ex.: 2024**|
+|---|---|---|---|---|
+||755,756**21. Subvencions per al finançament**<br>**d'operacions financeres**||**7.825,96**|**6.123,74**|
+||**III. Resultat de les operacions financeres**<br>**(15+16+17+18+19+20+21)**||**92.311,77**|**91.373,79**|
+||**IV. Resultat (estalvi o *desahorro) net de**<br>**l´exercici(II+ III)**||**2.421.360,67**|**282.302,44**|
+||**+ Ajustos en el compte del resultat de l´exercici**<br>**anterior**||||
+||**Resultat de l´exercici anterior ajustat**<br>**(IV+Ajustos)**|||**282.302,44**|
+
+<!-- pàgina 6 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+# **ESTAT DE FLUXOS D´EFECTIU** 
+
+|**2025**<br>**EXERCICI:**||Data o|1<br>Pàg.<br>btenció<br>17/06/2026|
+|---|---|---|---|
+||**NOTES EN**<br>**MEMÒRIA**|**2025**|**2024**|
+|I. Fluxos d'Efectiu de les activitats de Gestió||2.708.921,78|1.939.221,10|
+|A) Cobraments:||29.438.027,64|27.641.095,68|
+|1. Ingressos tributaris i urbanístics||9.078.292,26|8.055.076,22|
+|2. Transferències i subvencions rebudes||6.777.605,31|8.325.831,70|
+|3. Vendes i prestacions de serveis||4.507.528,29|3.332.294,49|
+|5. Interessos i dividends cobrats||211.173,17|256.202,20|
+|6. Altres Cobraments||8.863.428,61|7.671.691,07|
+|B) Pagaments:||26.729.105,86|25.701.874,58|
+|7. Despeses de personal||9.135.193,37|8.670.858,40|
+|8. Transferències i subvencions concedides||2.671.672,24|2.733.698,91|
+|10. Altres despeses de gestió||6.170.552,46|6.626.823,95|
+|12. Interessos pagats||87.435,28|141.469,39|
+|13. Altres pagaments||8.664.252,51|7.529.023,93|
+|Fluxos nets d'efectiu per activitats de gestió (+A-B)||2.708.921,78|1.939.221,10|
+|II. Fluxos d'Efectiu de les activitats d'Inversió||-1.952.548,18|-2.560.323,45|
+|C) Cobraments:||16.390,56|15.824,90|
+|2. Venda d'actius financers||16.390,56|15.824,90|
+|D) Pagaments:||1.968.938,74|2.576.148,35|
+|5. Compra d'inversions reals||1.928.348,75|2.564.972,35|
+|6. Compra d'actius financers||40.589,99|11.176,00|
+|Fluxos nets d'efectiu per activitats d'inversió (+C-D)||-1.952.548,18|-2.560.323,45|
+|III. Fluxos d'Efectiu de les activitats de Finançament||-416.588,39|-464.200,26|
+|G) Cobraments per emissió de passius financers||200.004,88|74.353,56|
+|4. Préstecs rebuts||200.004,88|74.353,56|
+|H) Pagaments per reemborsament de passius financers:||616.593,27|538.553,82|
+|7.Préstecs rebuts||616.593,27|538.553,82|
+|Fluxos nets d'efectiu per activitats de finançament (+I-F+G-H)||-416.588,39|-464.200,26|
+|IV. Fluxos d'Efectiu Pendents de Classificació||34.957,85|-60.869,37|
+|I) Cobraments pendents d'aplicació||16.859.982,23|15.314.978,67|
+|J) Pagaments pendents d'Aplicació||16.825.024,38|15.375.848,04|
+|Fluxos nets d'efectiu pendents de classificació (+I-J)||34.957,85|-60.869,37|
+|VI. Increment/Disminució Neta de l'Efectiu i Actius Líquids equivalents a<br>l'efectiu (I+II+III+IV+V)||374.743,06|-1.146.171,98|
+|Efectiu i actius líquids equivalents a l'efectiu a l'inici de l'exercici||7.517.003,58|8.663.175,56|
+|Efectiu i actius líquids equivalents a l'efectiu al final de l'exercici||7.891.746,64|7.517.003,58|
+
+<!-- pàgina 7 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+Data Obtenció: 17/06/2026 
+
+# **2. ESTAT D´INGRESSOS I DESPESES RECONEGUTS** 
+
+|COMPTE P.G.C||NOTES EN<br>MEMÒRIA|2025|2024|
+|---|---|---|---|---|
+|**129**|**I.  Resultat econòmic patrimonial**||2.421.360,67|282.302,44|
+||**Ingressos i despeses reconegudes**<br>**directament en el patrimoni net:**<br>**II.**<br>**1. Immobilitzat no financer**||||
+|**920**|1.1 Ingressos||||
+|**(820),(821),(822)**|1.2 Despeses<br>**2. Actius i passius financers**||||
+|**900,991**|2.1 Ingressos||||
+|**(800),(891)**|2.2 Despeses||||
+||**3. Cobertures comptables**||||
+|**910**|3.1 Ingressos||||
+|**(810)**|3.2 Despeses||||
+|**94**|**4. Subvencions rebudes**||337.439,25|2.030.070,97|
+||**Total (1+2+3+4)**||337.439,25|2.030.070,97|
+||**III. Transferències al compte del resultat**<br>**econòmic patrimonial o al valor inicial**<br>**de la partida coberta:**||||
+|**(823)**|**1. Immobilitzat no financer**||||
+|**(802),902,993**|**2. Actius i passius financers**<br>**3. Cobertures comptables**||||
+|**(8110),9110**|3.1 <sup>Imports transferits al compte del</sup><br>resultat econòmic patrimonial||||
+|**(8111),9111**|3.2 Imports transferits al valor inicial de la<br>partida coberta||||
+|**(84)**|**4. Subvencions rebudes**||-1.154.697,91|-622.208,43|
+||**Total (1+2+3+4)**||-1.154.697,91|-622.208,43|
+||**IV. TOTAL ingressos i despeses**<br>**reconegudes (I+II+III) ...................**||1.604.102,01|1.690.164,98|
+
+<!-- pàgina 8 -->
+
+**Data obtenció 17/06/2026 Pàg. 1** 
+
+### ESTAT DE LIQUIDACIÓ DEL PRESSUPOST 
+
+### **III. RESULTAT PRESSUPOSTARI** 
+
+**EXERCICI 2025** 
+
+|CONCEPTES|DRETS RECONEGUTS<br>NETS|OBLIGACIONS<br>RECONEGUDES NETES|AJUSTOS|RESULTAT<br>PRESSUPOSTARI|
+|---|---|---|---|---|
+|a. Operacions corrents|20.797.504,81|17.740.199,20||3.057.305,61|
+|b) Operacions de capital|212.637,91|1.762.054,38||-1.549.416,47|
+|1.Total operacions no financeres (a+b)|21.010.142,72|19.502.253,58||1.507.889,14|
+|c) Actius financers|18.352,03|40.589,99||-22.237,96|
+|d) Passius financers|200.004,88|616.593,27||-416.588,39|
+|2. Total operacions financeres (c+d)|218.356,91|657.183,26||-438.826,35|
+|I. RESULTAT PRESSUPOSTARI DE L´EXERCICI (I=1+2)|21.228.499,63|20.159.436,84||1.069.062,79|
+|AJUSTOS|||||
+|3. Crèdits gastats finançats amb romanent de tresoreria per a despeses generals|||813.554,07||
+|4. Desviacions de finançament negatives del exercici|||1.130.951,73||
+|5. Desviacions de finançament positives del exercici|||435.230,29||
+|II. TOTAL AJUSTOS (II=3+4-5)|||1.509.275,51||
+|RESULTAT PRESSUPOSTARI AJUSTAT (I+II)||||2.578.338,30|
+
+<!-- pàgina 9 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+||**ESTAT DE**|**CANVIS EN EL PATRIM**|**ONI NET**||**Pàg**<br>**Data obten**<br>**EXERCI**|**1**<br>**.**<br>**17/06/2026**<br>**ció**<br>**CI**<br>**2025**|
+|---|---|---|---|---|---|---|
+||**NOTES EN**<br>**MEMÒRIA**|**I. Patrimoni**|**II. Patrimoni**<br>**generat**|**III. Ajustos**<br>**per canvis**<br>**de valor**|**IV.**<br>**Subvencions**<br>**rebudes**|**TOTAL**|
+|**PATRIMONI NET AL FINAL DE L´EXERCICI 2024**||**18.165.675,77**|**3.213.280,75**|**0,00**|**5.010.133,64**|**26.389.090,16**|
+|**AJUSTOS PER CANVIS DE CRITERIS COMPTABLES I**<br>**CORRECCIÓ D´ERRORS**||0,00|19.969,48|0,00|0,00|19.969,48|
+|**PATRIMONI NET INICIAL AJUSTAT DE L´EXERCICI 2025 (A+B)**||**18.165.675,77**|**3.233.250,23**|**0,00**|**5.010.133,64**|**26.409.059,64**|
+|**VARIACIONS DEL PATRIMONI NET EXERCICI 2025**||**0,00**|**2.327.910,82**|**0,00**|**-817.258,66**|**1.510.652,16**|
+|1. Ingressos i despeses reconeguts en l´exercici||0,00|2.421.360,67|0,00|-817.258,66|1.604.102,01|
+|2. Operacions patromoniales amb l´entitat o entitats propietàries||0,00|0,00|0,00|0,00|0,00|
+|3. Altres variacions del patrimoni net||0,00|-93.449,85|0,00|0,00|-93.449,85|
+|**PATRIMONI NET AL FINAL DE L´EXERCICI 2025 (C+D)**||**18.165.675,77**|**5.561.161,05**|**0,00**|**4.192.874,98**|**27.919.711,80**|
+
+<!-- pàgina 10 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_1_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|000|3200|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>EDUCACIÓ<br>|141.850,41|19.696,66|161.547,07|149.859,20|149.859,20|149.859,20||11.687,87|
+|000|3200|13002|ALTRES REMUNERACIONS EDUCACIÓ|||||||||
+|000|3200|16001|SEGURETAT SOCIAL AD. GENERAL<br>EDUCACIÓ|58.954,49||58.954,49|41.936,22|41.936,22|41.936,22||17.018,27|
+|000|3200|22400|PRIMES ASSEGURANCES ESCOLES<br>BRESSOL|512,26||512,26|||||512,26|
+|000|3200|22706|MANTENIMENT PROGRAMARI<br>INFORMATIC|2.000,00||2.000,00|1.982,46|1.982,46|1.982,46||17,54|
+|000|3200|48900|BECA EDUCACIÓ I PROMOCIÓ<br>ECONÒMICA - PROJECTE IMPULS||5.000,00|5.000,00|||||5.000,00|
+|000|3200|62300|INVERSIÓ NOVA MAQUINARIA EDIFICIS<br>EDUCATIUS||18.500,00|18.500,00|18.140,97|18.140,97|18.140,97||359,03|
+|000|3200|62301|INSTRUMENTS PROJECTE "VIU LA<br>MÚSICA"|6.000,00||6.000,00|5.899,19|5.899,19|5.899,19||100,81|
+|000|3200|62500|INSTAL·LACIÓ CAMINS ESCOLARS<br>SEGURS|30.000,00||30.000,00|||||30.000,00|
+|000|3210|22110|PRODUCTES DE NETEJA I LAVABO<br>ESCOLES BRESSOL MUNICIPALS|900,00||900,00|915,66|915,66|695,75|219,91|-15,66|
+|000|3231|13000|RETRIBUCIONS BÀSIQUES ESCOLA<br>BRESSOL FIL·LOXERETA|262.720,63||262.720,63|258.855,12|258.855,12|258.855,12||3.865,51|
+|000|3231|13002|ALTRES REMUNERACIONS ESCOLA<br>BRESSOL FIL·LOXERETA|2.359,90||2.359,90|1.469,59|1.469,59|1.469,59||890,31|
+|000|3231|16001|SEGURETAT SOCIAL ESCOLA BRESSOL<br>FIL.LOXERETA|87.496,04||87.496,04|84.548,12|84.548,12|84.548,12||2.947,92|
+|000|3231|21200|MANTENIMENT ESCOLA BRESSOL<br>FIL·LOXERETA|3.000,00|48,18|3.048,18|1.189,75|1.189,75|1.189,75||1.858,43|
+|000|3231|22100|ENERGIA ELÈCTRICA ESCOLA BRESSOL<br>FIL·LOXERETA|2.200,00||2.200,00|1.813,83|1.813,83|1.813,83||386,17|
+|000|3231|22101|AIGUA ESCOLA BRESSOL FIL·LOXERETA|300,00||300,00|238,98|238,98|238,98||61,02|
+|000|3231|22104|VESTUARI ESCOLA BRESSOL<br>FIL·LOXERETA|300,00||300,00|||||300,00|
+|000|3231|22199|AIGUA ENVASADA FIL·LOXERETA|350,00||350,00|296,60|296,60|296,60||53,40|
+|000|3231|22699|DESPESES ESCOLA BRESSOL<br>FIL·LOXERETA|5.500,00||5.500,00|4.689,24|4.689,24|3.149,52|1.539,72|810,76|
+|000|3231|22700|NETEJA ESCOLA BRESSOL<br>FIL·LOXERETA|27.116,69||27.116,69|24.848,31|24.848,31|17.686,95|7.161,36|2.268,38|
+|000|3231|22795|CALDERA DE BIOMASSA FIL·LOXERETA|4.000,00|2.655,63|6.655,63|4.517,25|4.517,25|3.912,09|605,16|2.138,38|
+|000|3231|22799|MENJADOR ESCOLA BRESSOL<br>FIL·LOXERETA|35.000,00||35.000,00|17.203,82|17.203,82|12.005,07|5.198,75|17.796,18|
+|000|3232|13000|RETRIBUCIONS BÀSIQUES ESCOLA<br>BRESSOL ESPURNA|257.892,60|9.444,58|267.337,18|259.983,50|259.983,50|259.983,50||7.353,68|
+|000|3232|13002|ALTRES REMUNERACIONS ESCOLA<br>BRESSOL ESPURNA|8.941,64||8.941,64|7.454,49|7.454,49|7.454,49||1.487,15|
+||||**Suma**|1.025.523,73|58.484,85|1.084.008,58|967.421,76|967.421,76|952.696,86|14.724,90|116.586,82|
+
+<!-- pàgina 11 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3232<br>000|16001|SEGURETAT SOCIAL ESCOLA BRESSOL<br>ESPURNA|88.129,07|3.139,80|91.268,87|81.579,46|81.579,46|81.579,46||9.689,41|
+|3232<br>000|21200|MANTENIMENT ESCOLA BRESSOL<br>ESPURNA|3.000,00|45,11|3.045,11|1.554,05|1.554,05|1.554,05||1.491,06|
+|3232<br>000|22100|ENERGIA ELÈCTRICA ESCOLA BRESSOL<br>ESPURNA|4.200,00||4.200,00|3.582,19|3.582,19|3.582,19||617,81|
+|3232<br>000|22101|AIGUA ESCOLA BRESSOL ESPURNA|400,00||400,00|325,06|325,06|325,06||74,94|
+|3232<br>000|22102|GAS ESCOLA BRESSOL ESPURNA|3.826,21||3.826,21|2.572,23|2.572,23|2.572,23||1.253,98|
+|3232<br>000|22104|VESTUARI ESCOLA BRESSOL ESPURNA|300,00||300,00|||||300,00|
+|3232<br>000|22199|AIGUA ENVASADA ESPURNA|250,00||250,00|133,32|133,32|133,32||116,68|
+|3232<br>000|22699|DESPESES ESCOLA BRESSOL ESPURNA|5.500,00||5.500,00|4.119,83|4.119,83|3.214,39|905,44|1.380,17|
+|3232<br>000|22700|NETEJA ESCOLA BRESSOL ESPURNA|27.116,69||27.116,69|17.686,95|17.686,95|17.686,95||9.429,74|
+|3232<br>000|22799|MENJADOR ESCOLA BRESSOL ESPURNA|35.000,00|1.626,90|36.626,90|25.193,72|25.193,72|19.625,41|5.568,31|11.433,18|
+|3233<br>000|21200|MANTENIMENT CEIP JACINT<br>VERDAGUER|7.701,80|201,23|7.903,03|3.176,07|3.176,07|3.176,07||4.726,96|
+|3233<br>000|22100|ENERGIA ELÈCTRICA CEIP JACINT<br>VERDAGUER|16.000,00||16.000,00|13.537,63|13.537,63|13.537,63||2.462,37|
+|3233<br>000|22101|AIGUA CEIP JACINT VERDAGUER|2.320,00||2.320,00|2.054,28|2.054,28|2.054,28||265,72|
+|3233<br>000|22700|NETEJA CEIP JACINT VERDAGUER|96.734,88||96.734,88|95.804,29|95.804,29|63.095,71|32.708,58|930,59|
+|3233<br>000|22795|CALDERA DE BIOMASSA JACINT<br>VERDAGUER|24.000,00|2.229,61|26.229,61|13.116,71|13.116,71|13.064,38|52,33|13.112,90|
+|3233<br>000|63200|INVERSIO DE REPOSICIO EDIFICI JACINT<br>VERDAGUER|4.000,00|-4.000,00|||||||
+|3234<br>000|20300|ARRENDAMENT DE MAQUINARIA,<br>INSTAL. O UTILLATGE RENTIG LA PAU|||||||||
+|3234<br>000|21200|MANTENIMENT CEIP LA PAU|7.701,80|124,44|7.826,24|11.541,29|11.541,29|7.940,55|3.600,74|-3.715,05|
+|3234<br>000|22100|ENERGIA ELÈCTRICA CEIP LA PAU|18.000,00||18.000,00|13.557,42|13.557,42|13.557,42||4.442,58|
+|3234<br>000|22101|AIGUA CEIP LA PAU|4.600,00|4.000,00|8.600,00|5.671,59|5.671,59|5.671,59||2.928,41|
+|3234<br>000|22102|GAS CEIP LA PAU|47.829,53|-5.824,27|42.005,26|26.943,11|26.943,11|26.943,11||15.062,15|
+|3234<br>000|22700|NETEJA CEIP LA PAU|103.239,53||103.239,53|67.338,38|67.338,38|67.338,38||35.901,15|
+|3234<br>000|63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS||28.333,34|28.333,34|28.333,34|28.333,34|28.333,34|||
+|3260<br>000|22699|PROJECTE CAMINS ESCOLARS SEGURS|7.200,00||7.200,00|||||7.200,00|
+|3260<br>000|22706|PROJECTE SEXUALITAT A LES ESCOLES|5.445,00||5.445,00|5.445,00|5.445,00|5.445,00|||
+|3261<br>000|22699|PROGRAMES D'ACCIO EDUCATIVA I<br>FORMACIÓ|13.027,00|6.257,31|19.284,31|14.180,84|14.180,84|14.180,84||5.103,47|
+|3261<br>000|48911|CONVENI PROJECTE MAGNET|7.000,00||7.000,00|7.000,00|7.000,00|7.000,00|||
+|3265<br>000|48904|AMPA ESCOLA MUNICIPAL DE MÚSICA|500,00||500,00|500,00|500,00|500,00|||
+|3265<br>000|48905|AMPA ESCOLA BRESSOL FIL.LOXERETA|500,00||500,00|500,00|500,00|500,00|||
+|3265<br>000|48906|AMPA ESCOLA BRESSOL L'ESPURNA|500,00||500,00|500,00|500,00|500,00|||
+|3265<br>000|48907|AMPA ESCOLA EL CARME|1.000,00|1.200,00|2.200,00|2.200,00|2.200,00|2.200,00|||
+|||**Suma**|1.472.416,17|92.678,52|1.565.094,69|1.333.989,06|1.333.989,06|1.276.428,76|57.560,30|231.105,63|
+
+<!-- pàgina 12 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3265<br>000|48908|AMPA ESCOLA LA PAU|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|3265<br>000|48909|AMPA ESCOLA JACINT VERDAGUER|1.000,00||1.000,00|1.000,00|1.000,00||1.000,00||
+|3265<br>000|48910|AMPA ESCOLA INTERMUNICIPAL DEL<br>PENEDÉS|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|3265<br>000|48950|BEQUES ESCOLARITZACIÓ|23.430,00|20.539,00|43.969,00|21.038,09|21.038,09|20.077,09|961,00|22.930,91|
+|4411<br>000|22799|SUPORT A LA MOBILITAT EQUITATIVA||8.000,00|8.000,00|||||8.000,00|
+|3371<br>001|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>JOVENTUT|35.588,10||35.588,10|34.901,39|34.901,39|34.901,39||686,71|
+|3371<br>001|13001|HORES EXTRES JOVENTUT AD.<br>GENERAL JOVENTUT|1.346,91||1.346,91|||||1.346,91|
+|3371<br>001|13002|ALTRES REMUNERACIONS JOVENTUT||||710,73|710,73|710,73||-710,73|
+|3371<br>001|16001|SEGURETAT SOCIAL AD. GENERAL<br>JOVENTUT|11.744,07||11.744,07|11.535,82|11.535,82|11.535,82||208,25|
+|3371<br>001|23120|LOCOMOCIO JOVENTUT|||||||||
+|3371<br>001|46500|CONSELL COMARCAL JOVENTUT|2.892,00||2.892,00|2.892,00|2.892,00|2.892,00|||
+|3372<br>001|22700|NETEJA CASAL D'ESTIU|4.369,79||4.369,79|4.040,69|4.040,69|4.040,69||329,10|
+|3372<br>001|22799|SERVEI DE CASAL D'ESTIU|198.000,00||198.000,00|167.041,48|167.041,48|167.041,48||30.958,52|
+|3373<br>001|13000|RETRIBUCIONS BÀSIQUES INDEX|28.768,17|-10.000,00|18.768,17|12.736,69|12.736,69|12.736,69||6.031,48|
+|3373<br>001|13002|ALTRES REMUNERACIONS INDEX|||||||||
+|3373<br>001|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL INDEX|24.884,61|-12.000,00|12.884,61|12.065,43|12.065,43|12.065,43||819,18|
+|3373<br>001|16001|SEGURETAT SOCIAL  INDEX|17.705,42|-8.000,00|9.705,42|8.178,25|8.178,25|8.178,25||1.527,17|
+|3373<br>001|21200|MANTENIMENT INDEX|2.700,00|51,26|2.751,26|2.212,35|2.212,35|1.838,96|373,39|538,91|
+|3373<br>001|22100|ENERGIA ELÈCTRICA INDEX|5.000,00||5.000,00|3.058,63|3.058,63|3.058,63||1.941,37|
+|3373<br>001|22101|AIGUA INDEX|260,00||260,00|125,88|125,88|125,88||134,12|
+|3373<br>001|22102|GAS INDEX|6.377,03||6.377,03|3.472,89|3.472,89|3.472,89||2.904,14|
+|3373<br>001|22199|AIGUA ENVASADA INDEX|100,00||100,00|13,33|13,33|13,33||86,67|
+|3373<br>001|22609|ACTIVITATS JUVENILS INDEX|32.600,00||32.600,00|30.002,09|30.002,09|30.002,09||2.597,91|
+|3373<br>001|22700|NETEJA EDIFICI INDEX|7.912,82|659,42|8.572,24|7.253,40|7.253,40|7.253,40||1.318,84|
+|3374<br>001|21200|MANTENIMENT CAN MAS DE LA RIERA|1.600,00|39,97|1.639,97|1.467,96|1.467,96|866,46|601,50|172,01|
+|3374<br>001|22100|ENERGIA ELÈCTRICA CAN MAS DE LA<br>RIERA|1.600,00||1.600,00|1.312,42|1.312,42|1.312,42||287,58|
+|3374<br>001|22101|AIGUA CAN MAS DE LA RIERA|250,00||250,00|117,14|117,14|117,14||132,86|
+|3374<br>001|22700|NETEJA EDIFICI CAN MAS DE LA RIERA|690,84||690,84|575,70|575,70|518,13|57,57|115,14|
+|3262<br>002|22699|DESPESES DIVERSES NORMALITZACIÓ<br>LINGÜISTICA|1.500,00||1.500,00|916,52|916,52|916,52||583,48|
+|4910<br>003|12001|RETIBUCIONS BÀSIQUES A2<br>COMUNICACIÓ|47.483,41|3.458,91|50.942,32|50.216,34|50.216,34|50.216,34||725,98|
+|4910<br>003|12006|TRIENNIS PREMSA|6.553,15||6.553,15|6.367,60|6.367,60|6.367,60||185,55|
+|4910<br>003|12100|COMPLEMENT DE DESTINACIÓ PREMSA|25.056,39|1.670,31|26.726,70|26.303,15|26.303,15|26.303,15||423,55|
+|||**Suma**|1.963.828,88|97.097,39|2.060.926,27|1.745.545,03|1.745.545,03|1.684.991,27|60.553,76|315.381,24|
+
+<!-- pàgina 13 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_4_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|003|4910|12101|COMPLEMENT ESPECÍFIC PREMSA|28.406,68||28.406,68|28.312,94|28.312,94|28.312,94||93,74|
+|003|4910|15100|GRATIFICACIONS COMUNICACIÓ I<br>PREMSA|9.000,00|4.900,00|13.900,00|10.850,78|10.850,78|10.850,78||3.049,22|
+|003|4910|16000|SEGURETAT SOCIAL FUNCIONARIS<br>PREMSA|29.024,90|600,00|29.624,90|31.753,04|31.753,04|31.753,04||-2.128,14|
+|003|4910|22602|COMUNICACIO SOCIAL I CASA DE LA<br>VILA|6.540,05|424,70|6.964,75|2.768,66|2.768,66|2.768,66||4.196,09|
+|003|4910|22694|EL FIL|22.094,60|3.102,03|25.196,63|15.760,41|15.760,41|15.760,41||9.436,22|
+|003|4910|22699|DESPESES DIVERSES EN COMUNICACIO<br>I PARTICIPACIO|13.000,00|1.120,58|14.120,58|12.139,60|12.139,60|12.139,60||1.980,98|
+|003|4910|22792|PUBLICITAT MITJANS COMARCALS|3.200,00||3.200,00|6.859,04|6.859,04|6.859,04||-3.659,04|
+|003|4910|22793|PENEDES TV|6.000,00||6.000,00|4.416,50|4.416,50|4.416,50||1.583,50|
+|003|4911|21300|MANTENIMENT INSTAL·LACIONS<br>TÈCNIQUES I UTILLATGE RADIO|3.000,00||3.000,00|2.999,59|2.999,59|2.999,59||0,41|
+|003|4911|22199|AIGUA ENVASADA RADIO|350,00||350,00|244,03|244,03|244,03||105,97|
+|003|4911|22699|ALTRES DESPESES DIVERSES RADIO|1.000,00||1.000,00|1.099,46|1.099,46|1.099,46||-99,46|
+|003|4911|22706|SUPORT I ASSISTÈNCIA TÈCNICA RADIO|9.000,00||9.000,00|4.235,00|4.235,00|4.235,00||4.765,00|
+|003|4911|22799|DRETS PROPIETAT INTEL·LECTUAL<br>RADIO|1.700,00||1.700,00|201,16|201,16|201,16||1.498,84|
+|003|4911|23120|LOCOMOCIÓ RADIO|1.000,00||1.000,00|||||1.000,00|
+|003|4911|47900|APORTACIÓ XARXA AUDIOVISUAL LOCAL|850,00||850,00|726,00|726,00|726,00||124,00|
+|003|9200|22300|DISTRIBUCIÓ I REPARTIMENT<br>CARTELLERIA|13.310,00|-13.250,26|59,74|||||59,74|
+|003|9200|22699|DESPESES IMPRESSIÓ|35.262,42|-7.500,00|27.762,42|||||27.762,42|
+|004|4910|46700|CONSORCIS NOVES TECNOLOGIES|1.600,00||1.600,00|1.514,57|1.514,57|1.514,57||85,43|
+|004|9200|20300|RENTING EQUIPS PER PROCESSOS<br>D'INFORMACIÓ - SERVIDORS|46.047,96||46.047,96|42.210,63|42.210,63|34.535,97|7.674,66|3.837,33|
+|004|9200|21600|CONSUM TOTES FOTOCOPIADORES|11.200,00||11.200,00|4.766,48|4.766,48|3.611,71|1.154,77|6.433,52|
+|004|9200|22200|SERVEI DE TELECOMUNICACIONS<br>ADMINISTRACIÓ GENERAL|65.812,00||65.812,00|57.685,10|57.685,10|42.807,02|14.878,08|8.126,90|
+|004|9204|13000|RETRIBUCIONS BÀSIQUES INFORMÀTICA|74.874,87|374,37|75.249,24|69.633,36|69.633,36|69.633,36||5.615,88|
+|004|9204|13001|HORES EXTRAORDINÀRIES<br>INFORMÀTICA|686,75|784,78|1.471,53|1.302,42|1.302,42|1.302,42||169,11|
+|004|9204|13002|ALTRES REMUNERACIONS<br>INFORMÀTICA|||||||||
+|004|9204|16001|SEGURETAT SOCIAL INFORMATICA|24.708,71|390,32|25.099,03|23.511,18|23.511,18|23.511,18||1.587,85|
+|004|9204|20600|RENTING SISTEMA DE SEGURETAT|32.007,16||32.007,16|32.007,12|32.007,12|26.672,60|5.334,52|0,04|
+|004|9204|20601|RENTING EQUIPS PER A PROCESSOS<br>D'INFORMACIÓ - SOBRETAULES|11.431,89|8.325,55|19.757,44|18.033,33|18.033,33|14.585,05|3.448,28|1.724,11|
+|004|9204|20602|LLOGUER ANUAL LLICÈNCIES<br>AUTOEDICIÓ|3.500,00||3.500,00|2.934,25|2.934,25|2.934,25||565,75|
+||||**Suma**|2.424.936,87|96.369,46|2.521.306,33|2.129.201,03|2.129.201,03|2.036.156,96|93.044,07|392.105,30|
+
+<!-- pàgina 14 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|9204<br>004|22002|MATERIAL INFORMÀTIC NO<br>INVENTARIABLE.|6.500,00||6.500,00|7.691,35|7.691,35|7.691,35||-1.191,35|
+|9204<br>004|22699|ALTRES DESPESES INFORMATIQUES|1.500,00||1.500,00|789,64|789,64|658,62|131,02|710,36|
+|9204<br>004|22706|MANTENIMENT INFORMATIC|24.000,00|334,75|24.334,75|18.177,24|18.177,24|13.967,70|4.209,54|6.157,51|
+|9204<br>004|22799|SUPORT ALTRES EMPRESES<br>INFORMATIQUES|10.000,00||10.000,00|8.230,86|8.230,86|8.230,86||1.769,14|
+|9204<br>004|62601|INVERSIÓ CIBERSEGURETAT|15.000,00||15.000,00|||||15.000,00|
+|3266<br>005|12003|RETRIBUCIONS BÀSIQUES FUNCIONARIS<br>ESCOLA DE MÚSICA C1|12.122,31||12.122,31|11.939,01|11.939,01|11.939,01||183,30|
+|3266<br>005|12006|TRIENNIS ESCOLA DE MÚSICA|1.230,00||1.230,00|1.333,81|1.333,81|1.333,81||-103,81|
+|3266<br>005|12100|COMPLEMENT DE DESTÍ ESCOLA DE<br>MÚSICA|4.851,30||4.851,30|4.778,01|4.778,01|4.778,01||73,29|
+|3266<br>005|12101|COMPLEMENT ESPECÍFIC ESCOLA DE<br>MÚSICA|9.889,41||9.889,41|9.740,17|9.740,17|9.740,17||149,24|
+|3266<br>005|13000|RETRIBUCIONS BÀSIQUES LABORAL FIX<br>ESCOLA DE MÚSICA|276.729,33||276.729,33|294.043,62|294.043,62|294.043,62||-17.314,29|
+|3266<br>005|13001|HORES EXTRAORDINÀRIES ESCOLA DE<br>MÚSICA|10.050,00||10.050,00|7.197,96|7.197,96|7.197,96||2.852,04|
+|3266<br>005|13002|ALTRES REMUNERACIONS ESCOLA DE<br>MÚSICA|12.385,24||12.385,24|||||12.385,24|
+|3266<br>005|16000|SEGURETAT SOCIAL FUNCIONARIS<br>ESCOLA DE MÚSICA|7.585,12||7.585,12|13.458,94|13.458,94|13.458,94||-5.873,82|
+|3266<br>005|16001|SEGURETAT SOCIAL LABORAL FIX<br>ESCOLA DE MÚSICA|95.509,99||95.509,99|71.147,44|71.147,44|71.147,44||24.362,55|
+|3266<br>005|21200|MANTENIMENT EDIFICIS ESCOLA DE<br>MUSICA|1.850,00|13,34|1.863,34|896,13|896,13|896,13||967,21|
+|3266<br>005|21900|REPARACIONS INSTRUMENTS MUSICALS|1.100,00||1.100,00|884,36|884,36|119,35|765,01|215,64|
+|3266<br>005|22000|MATERIAL D'OFICINA ORDINARI NO<br>INVENTARIABLE ESCOLA DE MUSIC|350,00||350,00|282,38|282,38|282,38||67,62|
+|3266<br>005|22100|ENERGIA ELÈCTRICA ESCOLA DE<br>MUSICA|4.200,00||4.200,00|3.290,95|3.290,95|3.290,95||909,05|
+|3266<br>005|22102|GAS ESCOLA DE MUSICA|2.550,81|3.024,27|5.575,08|4.345,95|4.345,95|4.345,95||1.229,13|
+|3266<br>005|22111|SUBMINISTRAMENTS MATERIAL D'AULA<br>ESCOLA DE MÚSICA|800,00||800,00|842,63|842,63|809,18|33,45|-42,63|
+|3266<br>005|22199|AIGUA ENVASADA ESCOLA DE MUSICA|350,00||350,00|297,06|297,06|297,06||52,94|
+|3266<br>005|22609|MUSICOTERÀPIA|6.165,00|274,00|6.439,00|6.370,50|6.370,50|4.315,50|2.055,00|68,50|
+|3266<br>005|22698|ACTIVITATS FORMATIVES|800,00||800,00|||||800,00|
+|3266<br>005|22699|ALTRES DESPESES DIVERSES ESCOLA<br>DE MUSICA|6.200,00|272,25|6.472,25|6.119,56|6.119,56|6.119,56||352,69|
+|3266<br>005|22700|NETEJA ESCOLA DE MUSICA|14.107,40||14.107,40|12.927,31|12.927,31|9.201,61|3.725,70|1.180,09|
+|3266<br>005|22706|MANTENIMENT PROGRAMARI<br>INFORMATIC|1.000,00||1.000,00|963,16|963,16|963,16||36,84|
+|3266<br>005|48002|QUOTA ACEM ESOCLA DE MÚSICA|455,00||455,00|455,00|455,00|455,00|||
+|||**Suma**|2.945.717,78|100.288,07|3.046.005,85|2.607.712,72|2.607.712,72|2.503.748,93|103.963,79|438.293,13|
+
+<!-- pàgina 15 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_6_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3266<br>005|63200|INVERSIO DE REPOSICIO EDIFICI<br>ESCOLA DE MÚSICA<br>|10.500,00||10.500,00|9.851,63|9.851,63|9.851,63||648,37|
+|3270<br>008|22699|DESPESES DIVERSES INFÀNCIA|2.000,00||2.000,00|||||2.000,00|
+|3270<br>008|62500|MOBILIARI JOCS INFANTILS|20.000,00||20.000,00|||||20.000,00|
+|9310<br>010|12000|RETRIBUCIONS BÀSIQUES INTERVENCIÓ<br>I SERVEIS ECO. A1|71.997,80|-19.688,18|52.309,62|45.766,44|45.766,44|45.766,44||6.543,18|
+|9310<br>010|12001|RETRIBUCIONS BÀSIQUES INTERVENCIÓ<br>I SERVEIS ECO.A2|15.827,80||15.827,80|14.555,93|14.555,93|14.555,93||1.271,87|
+|9310<br>010|12003|RETRIBUCIONS BÀSIQUES INTERVENCIÓ<br>I SERVEIS ECO. C1|72.733,84||72.733,84|72.997,34|72.997,34|72.997,34||-263,50|
+|9310<br>010|12004|RETRIBUCIONS BÀSIQUES INTERVENCIÓ<br>I SERVEIS ECO. C2|10.275,26||10.275,26|8.455,89|8.455,89|8.455,89||1.819,37|
+|9310<br>010|12006|TRIENNIS INTERVENCIÓ I SERVEIS<br>ECONÒMICS|22.681,43||22.681,43|21.887,18|21.887,18|21.887,18||794,25|
+|9310<br>010|12100|COMPLEMENT DE DESTINACIO<br>INTERVENCIÓ I SERVEIS ECONÒMICS|99.190,36|-8.000,00|91.190,36|80.810,87|80.810,87|80.810,87||10.379,49|
+|9310<br>010|12101|COMPLEMENT ESPECÍFIC INTERVENCIÓ<br>I SERVEIS ECONÒMICS|187.688,83|-15.000,00|172.688,83|161.614,18|161.614,18|161.614,18||11.074,65|
+|9310<br>010|12103|ALTRES COMPLEMENTS INTERVENCIÓ I<br>SERVEIS ECONÒMICS|9.565,79||9.565,79|9.653,00|9.653,00|9.653,00||-87,21|
+|9310<br>010|15100|GRATIFICACIONS INTERVENCIÓ|5.960,00||5.960,00|2.526,65|2.526,65|2.526,65||3.433,35|
+|9310<br>010|16000|SEGURETAT SOCIAL FUNCIONARIS<br>INTERVENCIÓ I SERVEIS ECONÒMICS|132.354,07||132.354,07|136.770,31|136.770,31|136.770,31||-4.416,24|
+|9310<br>010|22502|TRIBUTS PROPIS|250,00||250,00|184,07|184,07|184,07||65,93|
+|9310<br>010|22706|ESTUDIS I TREBALLS TÈCNICS<br>ADMINISTRACIÓ FINANCERA|5.495,00||5.495,00|||||5.495,00|
+|9320<br>010|21200|MANTENIMENT EDIFICI ORGT|200,00|16,40|216,40|||||216,40|
+|9320<br>010|22100|ENERGIA ELÈCTRICA ORGT|2.200,00||2.200,00|4.600,32|4.600,32|4.600,32||-2.400,32|
+|9320<br>010|22101|AIGUA ORGT|150,00||150,00|106,42|106,42|106,42||43,58|
+|9320<br>010|22690|DESPESES COMUNITAT DE VEINS ORGT|550,00||550,00|235,25|235,25|235,25||314,75|
+|9320<br>010|22700|NETEJA LOCAL ORGT CR. HOSPITAL|7.630,32||7.630,32|6.358,60|6.358,60|5.722,74|635,86|1.271,72|
+|9320<br>010|22708|SERVEI RECAPTACIÓ ORG.RECAPTACIO<br>VOLUNTARIA I EXECUTIVA|160.000,00|47.620,00|207.620,00|180.768,80|180.768,80|180.768,80||26.851,20|
+|2410<br>012|12003|RETRIBUCIONS BÀSIQUES SERVEI<br>D'OCUPACIÓ C1|12.122,31|672,94|12.795,25|11.942,93|11.942,93|11.942,93||852,32|
+|2410<br>012|12006|TRIENNIS|2.288,60||2.288,60|2.254,83|2.254,83|2.254,83||33,77|
+|2410<br>012|12100|COMPLEMENT DE DESTÍ SERVEI<br>D'OCUPACIÓ|5.237,32||5.237,32|5.159,83|5.159,83|5.159,83||77,49|
+|2410<br>012|12101|COMPLEMENT ESPECÍFIC SERVEI<br>D'OCUPACIÓ|5.910,77||5.910,77|6.100,34|6.100,34|6.100,34||-189,57|
+|2410<br>012|12103|ALTRES COMPLEMENTS|833,70||833,70|531,90|531,90|531,90||301,80|
+|2410<br>012|13000|RETRIBUCIONS BÀSIQUES SERVEI<br>D'OCUPACIÓ|108.195,79||108.195,79|106.588,20|106.588,20|106.588,20||1.607,59|
+|||**Suma**|3.917.556,77|105.909,23|4.023.466,00|3.497.433,63|3.497.433,63|3.392.833,98|104.599,65|526.032,37|
+
+<!-- pàgina 16 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|2410<br>012|13002|ALTRES REMUNERACIONS SERVEI<br>D'OCUPACIÓ|||||||||
+|2410<br>012|16000|SEG SOCIAL PROM ECONOMICA<br>FUNCIONARIS|7.131,65|214,18|7.345,83|5.821,05|5.821,05|5.821,05||1.524,78|
+|2410<br>012|16001|SEGURETAT SOCIAL SERVEI<br>D'OCUPACIÓ|35.704,61||35.704,61|35.326,63|35.326,63|35.326,63||377,98|
+|2410<br>012|22706|TREBALLS TECNICS D'OCUPACIO|3.860,00|874,00|4.734,00|2.660,00|2.660,00|2.660,00||2.074,00|
+|2410<br>012|46300|APORTACIO MANCOMUNITAT OFICINES<br>INICIATIVES ECONOMIQUES|15.553,95|1.088,43|16.642,38|15.346,19|15.346,19|15.346,19||1.296,19|
+|1532<br>013|22699|EXECUCIÓ SENTÈNCIA PLAÇA PONT<br>ROMÀ||27.876,03|27.876,03|27.876,03|27.876,03|27.876,03|||
+|9200<br>013|20300|ARRENDAMENT MAQUINÀRIA, INSTAL. O<br>UTILLATGE - RENTING|653,40|424,71|1.078,11|653,40|653,40|544,50|108,90|424,71|
+|9200<br>013|21200|MANTENIMENT I REPARACIO EDIFICI<br>CONSISTORIAL|3.250,00|131,47|3.381,47|1.533,81|1.533,81|1.462,50|71,31|1.847,66|
+|9200<br>013|22000|MATERIAL D'OFICINA AD GENERAL|7.600,00||7.600,00|3.603,49|3.603,49|2.959,79|643,70|3.996,51|
+|9200<br>013|22001|SUBSCRIPCIONS PUBLICACIONS|3.566,95|3.601,47|7.168,42|7.139,00|7.139,00|7.139,00||29,42|
+|9200<br>013|22100|ENERGIA ELÈCTRICA EDIFICI<br>CONSISTORIAL|14.400,00||14.400,00|11.736,77|11.736,77|11.736,77||2.663,23|
+|9200<br>013|22101|AIGUA EDIFICI CONSISTORIAL|450,00||450,00|752,12|752,12|752,12||-302,12|
+|9200<br>013|22102|GAS EDIFICI CONSISTORIAL|9.716,88||9.716,88|3.986,89|3.986,89|3.986,89||5.729,99|
+|9200<br>013|22103|COMBUSTIBLES I CARBURANTS<br>ADMINISTRACIÓ GENERAL|125,00||125,00|17,34|17,34|17,34||107,66|
+|9200<br>013|22199|AIGUA ENVASADA EDIFICI<br>CONSISTORIAL|1.000,00||1.000,00|742,79|742,79|742,79||257,21|
+|9200<br>013|22201|SERVEIS POSTALS|15.413,30||15.413,30|7.601,76|7.601,76|5.849,63|1.752,13|7.811,54|
+|9200<br>013|22300|TRANSPORTS I MISSATGERIA|500,00||500,00|17,85|17,85|17,85||482,15|
+|9200<br>013|22400|PRIMES ASSEGURANCES<br>ADMINISTRACIÓ GENERAL|65.459,99||65.459,99|63.879,81|63.879,81|63.879,81||1.580,18|
+|9200<br>013|22690|RESPONSABILITAT PATRIMONIAL|1.500,00|7.500,00|9.000,00|3.037,89|3.037,89|3.037,89||5.962,11|
+|9200<br>013|22699|ALTRES DESPESES DIVERSES|1.000,00||1.000,00|6.611,81|6.611,81|5.159,81|1.452,00|-5.611,81|
+|9200<br>013|22700|NETEJA EDIFICI CONSISTORIAL|32.656,08||32.656,08|27.213,40|27.213,40|27.213,40||5.442,68|
+|9200<br>013|22709|REGLAMENT PROTECCIÓ DE DADES|13.310,00||13.310,00|13.310,00|13.310,00||13.310,00||
+|9200<br>013|22799|SISTEMA VIDEOACTA|6.872,32|254,90|7.127,22|6.382,32|6.382,32|5.318,60|1.063,72|744,90|
+|9200<br>013|62300|ADQUISICIÓ MAQUINÀRIA I<br>INSTAL·LACIONS TÈCNIQUES||2.172,15|2.172,15|1.957,78|1.957,78|1.957,78||214,37|
+|9200<br>013|62301|INVERSIÓ MAQUINARIA I UTILLATGE<br>SERVEIS GENERALS|10.000,00||10.000,00|9.870,41|9.870,41|9.870,41||129,59|
+|9200<br>013|62500|ADQUISICIÓ MOBILIARI||127.120,60|127.120,60|84.138,99|84.138,99|84.138,99||42.981,61|
+|9200<br>013|62501|ADQUISICIÓ MOBILIARI|||||||||
+|9201<br>013|12000|RETRIBUCIONS BÀSIQUES SECRETARIA<br>I SERVEIS JURÍDICS A1|35.998,90||35.998,90|35.485,74|35.485,74|35.485,74||513,16|
+|||**Suma**|4.203.279,80|277.167,17|4.480.446,97|3.874.136,90|3.874.136,90|3.751.135,49|123.001,41|606.310,07|
+
+<!-- pàgina 17 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_8_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|9201<br>013|12001|RETRIBUCIONS BÀSIQUES SECRETARIA<br>I SERVEIS JURÍDICS A2<br>|31.655,61|2.579,35|34.234,96|30.995,41|30.995,41|30.995,41||3.239,55|
+|9201<br>013|12003|RETRIBUCIONS BÀSIQUES SECRETARIA<br>I SERVEIS JURÍDICS C1<br>|12.122,31||12.122,31|8.173,39|8.173,39|8.173,39||3.948,92|
+|9201<br>013|12004|RETRIBUCIONS BÀSIQUES SECRETARIA<br>I SERVEIS JURÍDICS C2|20.550,51||20.550,51|20.374,07|20.374,07|20.374,07||176,44|
+|9201<br>013|12006|TRIENNIS SECRETARIA I SERVEIS<br>JURÍDICS|6.448,63||6.448,63|10.217,59|10.217,59|10.217,59||-3.768,96|
+|9201<br>013|12100|COMPLEMENT DE DESTINACIÓ<br>SECRETARIA I SERVEIS JURÍDICS|65.062,04|1.534,36|66.596,40|63.083,81|63.083,81|63.083,81||3.512,59|
+|9201<br>013|12101|COMPLEMENTS ESPECÍFICS<br>SECRETARIA I SERVEIS JURÍDICS|133.126,66|2.945,25|136.071,91|131.867,68|131.867,68|131.867,68||4.204,23|
+|9201<br>013|12103|ALTRES COMPLEMENTS SECRETARIA I<br>SERVEIS JURÍDICS|2.104,34||2.104,34|3.671,19|3.671,19|3.671,19||-1.566,85|
+|9201<br>013|13002|ALTRES REMUNERACIONS SECRETARIA<br>I SERVEIS JURÍDICS|||||||||
+|9201<br>013|15100|GRATIFICACIONS SECRETARIA|5.940,00|-4.000,00|1.940,00|1.596,96|1.596,96|1.596,96||343,04|
+|9201<br>013|16000|SEGURETAT SOCIAL SECRETARIA I<br>SERVEIS JURÍDICS|82.922,84|-6.969,18|75.953,66|77.069,19|77.069,19|77.069,19||-1.115,53|
+|9201<br>013|22603|PUBLICACIÓ EN DIARIS OFICIALS|10.000,00||10.000,00|9.080,37|9.080,37|8.853,12|227,25|919,63|
+|9201<br>013|22604|JURÍDICS, CONTENCIOSOS.|1.000,00||1.000,00|1.868,62|1.868,62|1.868,62||-868,62|
+|9203<br>013|21200|MANTENIMENT ALTRES EDIFICIS|16.850,00|128,72|16.978,72|8.278,93|8.278,93|5.325,63|2.953,30|8.699,79|
+|9203<br>013|22100|ENERGIA ELÈCTRICA EDIFICIS ANNEXOS|1.200,00||1.200,00|97,74|97,74|97,74||1.102,26|
+|9203<br>013|22101|AIGUA ALTRES EDIFICIS|600,00||600,00|332,42|332,42|332,42||267,58|
+|9203<br>013|22699|DESPESES COMUNITAT DE<br>PROPIETARIS PARQUING PASSEIG DEL|100,00||100,00|||||100,00|
+|9209<br>013|22100|ENERGIA ELETRICA EDIFICI JUTJAT|1.600,00||1.600,00|1.705,42|1.705,42|1.705,42||-105,42|
+|9209<br>013|22101|AIGUA EDIFICI JUTJAT|200,00||200,00|108,43|108,43|108,43||91,57|
+|9209<br>013|22699|DESPESES COMUNITAT DE<br>PROPIETARIS PASSEIG DEL PARC -|600,00||600,00|||||600,00|
+|9209<br>013|22700|NETEJA JUTJAT DE PAU|2.500,00||2.500,00|1.723,50|1.723,50|1.551,15|172,35|776,50|
+|9209<br>013|62500|MOBILIARI SERVEIS GENERALS|38.946,73|20.000,00|58.946,73|26.878,47|26.878,47|14.088,77|12.789,70|32.068,26|
+|9210<br>013|22101|AIGUA QUIOSC PARC DE LA RAMBLA|10,00||10,00|||||10,00|
+|9210<br>013|61000|INVERSIO ENDERROC CASERNA||70.000,00|70.000,00|||||70.000,00|
+|9210<br>013|62200|ADQUISICIÓ EDIFICI "CASA QUARTEL"|10.750,00|210.000,00|220.750,00|210.000,00|210.000,00|210.000,00||10.750,00|
+|9211<br>013|21200|MANTENIMENT EDIFICI CAN GUINEU|100,00||100,00|||||100,00|
+|9211<br>013|22100|ENERGIA ELÈCTRICA CAN GUINEU|800,00||800,00|||||800,00|
+|9211<br>013|22101|AIGUA CAN GUINEU|260,00||260,00|66,21|66,21|66,21||193,79|
+|9250<br>013|12001|RETRIBUCIONS BÀSIQUES OAC A2|15.827,80|-15.826,80|1,00|||||1,00|
+|9250<br>013|12003|RETRIBUCIONS BÀSIQUES OAC C1|12.122,31||12.122,31|11.315,70|11.315,70|11.315,70||806,61|
+|9250<br>013|12006|TRIENNIS OAC|1.933,10||1.933,10|1.718,06|1.718,06|1.718,06||215,04|
+|||**Suma**|4.678.612,68|557.558,87|5.236.171,55|4.494.360,06|4.494.360,06|4.355.216,05|139.144,01|741.811,49|
+
+<!-- pàgina 18 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|013|9250|12100|COMPLEMENT DE DESTÍ OAC|12.786,71|-7.549,39|5.237,32|4.888,84|4.888,84|4.888,84||348,48|
+|013|9250|12101|COMPLEMENT ESPECÍFIC OAC|19.035,29|-8.162,90|10.872,39|10.149,09|10.149,09|10.149,09||723,30|
+|013|9250|13000|RETRIBUCIONS BÀSIQUES OAC|63.771,01||63.771,01|62.450,47|62.450,47|62.450,47||1.320,54|
+|013|9250|13002|ALTRES REMUNERACIONS OAC|||||||||
+|013|9250|16000|SEG SOCIAL OAC FUNCIONARIS|16.660,41|-8.308,12|8.352,29|6.416,94|6.416,94|6.416,94||1.935,35|
+|013|9250|16001|SEGURETAT SOCIAL OAC|21.044,43||21.044,43|21.572,96|21.572,96|21.572,96||-528,53|
+|013|9290|22700|NETEGES EXTRA PER CRISI COVID|4.710,57||4.710,57|9.064,47|9.064,47|6.452,01|2.612,46|-4.353,90|
+|013|9430|46300|APORTACIO MANCOMUNITAT SERVEIS<br>GENERALS|67.160,42|4.279,31|71.439,73|65.843,01|65.843,01|65.843,01||5.596,72|
+|014|2411|20200|LLOGUER VIVER D'EMPRESES|23.000,00||23.000,00|17.424,00|17.424,00||17.424,00|5.576,00|
+|014|2411|21200|MANTENIMENT EDIFICI VIVER<br>D'EMPRESES|1.000,00|48,18|1.048,18|||||1.048,18|
+|014|2411|22100|ENERGIA ELÈCTRICA VIVER<br>D'EMPRESES|6.000,00||6.000,00|5.502,85|5.502,85|5.502,85||497,15|
+|014|2411|22101|AIGUA VIVER D'EMPRESES|200,00||200,00|123,20|123,20|123,20||76,80|
+|014|2411|22199|AIGUA ENVASADA VIVER D'EMPRESES|500,00||500,00|409,47|409,47|409,47||90,53|
+|014|2411|22699|DESPESES DIVERSES PROMOCIO<br>ECONOMICA|2.000,00||2.000,00|761,27|761,27|761,27||1.238,73|
+|014|2411|22700|NETEJA VIVER D'EMPRESES|7.755,84||7.755,84|7.109,52|7.109,52|6.463,20|646,32|646,32|
+|014|2411|22706|ESTUDIS I TREBALLS TÈCNICS<br>PROMOCIO ECONOMICA|18.691,92|11.780,58|30.472,50|28.634,77|28.634,77|23.997,64|4.637,13|1.837,73|
+|014|2411|46501|TRANSFERÈNCIES CONSELL COMARCAL|8.248,00||8.248,00|7.220,92|7.220,92|7.220,92||1.027,08|
+|014|2411|63900|ALTRES INVERSIONS REPOSICIÓ<br>PROMOCIÓ ECONÒMICA|1.000,00||1.000,00|||||1.000,00|
+|015|0110|31041|INTERESSOS PRÉSTEC PCL/ 2016  *<br>650.000,00 EUROS|5.452,74||5.452,74|3.234,01|3.234,01|3.234,01||2.218,73|
+|015|0110|31042|INTERESSOS PRESTECS INVERSIONS<br>2018|24.920,35|-5.500,00|19.420,35|14.287,27|14.287,27|14.287,27||5.133,08|
+|015|0110|31043|INTERESSOS PRESTEC PCL BBVA<br>250.000,00 INVERSIONS 2020|7.690,28||7.690,28|4.878,29|4.878,29|4.878,29||2.811,99|
+|015|0110|31044|INTERESSOS PRESTEC PCL 2022 - BBVA<br>2.334.884,15|92.044,37||92.044,37|59.625,93|59.625,93|59.625,93||32.418,44|
+|015|0110|35200|INTERESSOS DE DEMORA|5.000,00||5.000,00|625,38|625,38|624,21|1,17|4.374,62|
+|015|0110|35700|DESPESES FINANCERES AVALS<br>BANCARIS|750,00||750,00|727,26|727,26|727,26||22,74|
+|015|0110|35900|ALTRES DESPESES FINANCERES|15.000,00||15.000,00|2.975,12|2.975,12|2.975,12||12.024,88|
+|015|0110|91130|AMORTITZACIO CAIXA CRÈDIT 36/2019<br>175.000,00 EUROS|34.390,00||34.390,00|34.390,00|34.390,00|34.390,00|||
+|015|0110|91132|<br>AMORTITZACIO CAIXA CRÈDIT CCCL<br>12/2021 - 200.000 - ANY 2021|19.663,15||19.663,15|19.663,15|19.663,15|19.663,15|||
+|015|0110|91133|CAIXA CRÈDIT ANY 2022 . 200.000,00<br>CC/118/2022|20.000,00||20.000,00|20.000,00|20.000,00|20.000,00|||
+||||**Suma**|5.177.088,17|544.146,53|5.721.234,70|4.902.338,25|4.902.338,25|4.737.873,16|164.465,09|818.896,45|
+
+<!-- pàgina 19 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_10_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>PRE|CIÓ<br>P|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RENEDE|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SS|.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|COGUS<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|015|0110|91134|AMORTITZACIÓ AJUT CAIXA 2023  CCL<br>46/2023 PRÉSTEC RENOVABLES|7.435,36||7.435,36|7.435,36|7.435,36|7.435,36|||
+|015|0110|91341|AMORTITZACIÓ DE PRÉSTEC BANC<br>SABADELL 650000|71.202,90|1.000,00|72.202,90|71.810,60|71.810,60|71.810,60||392,30|
+|015|0110|91342|AMORTITZACIO PRESTEC 1.165.000.00<br>EUROS|120.082,10|28.587,63|148.669,73|148.318,36|148.318,36|148.318,36||351,37|
+|015|0110|91343|AMORITIZACUI PCL - BBVA 250.000,00<br>INVERSIONS 2020|26.859,76||26.859,76|26.859,74|26.859,74|26.859,74||0,02|
+|015|0110|91344|AMORTITZACIÓ PCL 2022 - BBVA<br>2.334.884,15 INVERSIONS|253.156,04||253.156,04|253.156,04|253.156,04|253.156,04|||
+|015|0110|91345|AMORTITZACIÓ PRÉSTEC PCL B.<br>SABADELL EDIFICI SOCIAL I GESPA||34.960,02|34.960,02|34.960,02|34.960,02|34.960,02|||
+|015|9340|31100|DESPESES FORMALITACIO|10,00||10,00|||||10,00|
+|020|1320|22706|ESTUDIS I TREBALLS TÈCNICS -<br>CONSTRUCCIÓ COMISSARIA POLICIA|5.000,00|-876,03|4.123,97|||||4.123,97|
+|020|1500|12000|RETRIBUCIONS BÀSIQUES SERVEIS<br>TÈCNICS A1|17.999,45||17.999,45|19.475,51|19.475,51|19.475,51||-1.476,06|
+|020|1500|12001|RETRIBUCIONS BÀSIQUES SERVEIS<br>TÈCNIC A2|79.139,02||79.139,02|77.962,11|77.962,11|77.962,11||1.176,91|
+|020|1500|12003|RETRIBUCIONS BÀSIQUES SERVEIS<br>TÈCNICS C1|24.244,61||24.244,61|23.702,03|23.702,03|23.702,03||542,58|
+|020|1500|12006|TRIENNIS SERVEIS TÈCNICS|33.091,29||33.091,29|24.740,81|24.740,81|24.740,81||8.350,48|
+|020|1500|12100|COMPLEMENT DE DESTINACIÓ SERVEIS<br>TÈCNICS|70.077,08||70.077,08|69.766,60|69.766,60|69.766,60||310,48|
+|020|1500|12101|COMPLEMENT ESPECÍFIC SERVEIS<br>TÈCNICS|111.331,28||111.331,28|112.625,45|112.625,45|112.625,45||-1.294,17|
+|020|1500|12103|ALTRES COMPLEMENTS SERVEIS<br>TÈCNICS|1.120,42||1.120,42|1.144,92|1.144,92|1.144,92||-24,50|
+|020|1500|13000|RETRIBUCIONS BÀSIQUES SERVEIS<br>TÈCNICS|27.868,06||27.868,06|27.812,13|27.812,13|27.812,13||55,93|
+|020|1500|16000|SEGURETAT SOCIAL FUNCIONARIS<br>SERVEIS TÈCNICS|90.998,41||90.998,41|92.118,01|92.118,01|92.118,01||-1.119,60|
+|020|1500|16001|SEGURETAT SOCIAL SERVEIS TÈCNICS|9.196,46||9.196,46|6.663,34|6.663,34|6.663,34||2.533,12|
+|020|1500|20601|MANTENIMENT SISTEMA D'INFORMACIÓ<br>ENERGÈTIC|6.276,27||6.276,27|5.977,40|5.977,40|5.977,40||298,87|
+|020|1500|21400|MANTENIMENT I REPARACIÓ BICI<br>SERVEIS TÈCNICS|600,00||600,00|48,74|48,74|48,74||551,26|
+|020|1500|22001|PREMSA, REVISTES, LLIBRES I ALTRES<br>PUBLICACIONS SERVEIS TECN|250,00||250,00|||||250,00|
+|020|1500|22100|ENERGIA ELÈCTRICA ENLLUMENAT<br>PUBLIC|194.800,00||194.800,00|153.735,11|153.735,11|153.735,11||41.064,89|
+|020|1500|22502|TAXA CONSELL COMARCAL<br>INTERVENCIO INTEGRAL|1.500,00||1.500,00|343,84|343,84|343,84||1.156,16|
+|020|1500|22699|DESPESES DIVERSES SERVEIS TÈCNICS|2.000,00||2.000,00|844,68|844,68|844,68||1.155,32|
+|020|1500|22706|ESTUDIS I TREBALLS TÈCNICS.|63.793,21|12.583,86|76.377,07|38.898,55|38.898,55|16.338,72|22.559,83|37.478,52|
+||||**Suma**|6.395.119,89|620.402,01|7.015.521,90|6.100.737,60|6.100.737,60|5.913.712,68|187.024,92|914.784,30|
+
+<!-- pàgina 20 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_11_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|1500<br>020|22709|PLA VERIFICACIÓ ACTIVITATS<br>COMUNICADES|20.000,00||20.000,00|19.989,20|19.989,20|19.989,20||10,80|
+|1500<br>020|22799|MANTENIMENT PROGRAMARI<br>INFORMATIC SERVEIS TECNICS|38.840,79|-20.000,00|18.840,79|9.171,69|9.171,69|6.152,74|3.018,95|9.669,10|
+|1501<br>020|22100|ENERGIA ELÈCTRICA ELEMENTS VIA<br>PÚBLICA|9.000,00||9.000,00|13.972,67|13.972,67|13.972,67||-4.972,67|
+|1532<br>020|61900|ENTORN I APARCAMENT CEMENTIRI||190.000,00|190.000,00|||||190.000,00|
+|1610<br>020|63300|MILLORA XARXES ABASTAMENT D'AIGUA|92.000,00||92.000,00|||||92.000,00|
+|1650<br>020|62300|ESCOMESA ELÈCTRICA PARC LLUIS<br>COMPANYS|15.000,00|9.575,90|24.575,90|5.396,64|5.396,64|5.396,64||19.179,26|
+|3374<br>020|63200|INVERSIO CAN MAS DE LA RIERA||70.000,00|70.000,00|15.353,40|15.353,40|15.353,40||54.646,60|
+|3422<br>020|63200|INVERSIO DE REPOSICIO PAVELLÓ<br>ATENEU|||||||||
+|4250<br>020|62301|ACTUACIONS ENERGIA SOLAR|||||||||
+|4500<br>020|60900|ALTRES ACTUACIONS VINCULADES A LA<br>MOBILITAT "CAMI BICI"<br>|178.817,20||178.817,20|||||178.817,20|
+|4500<br>020|62500|MOBILIARI GENÈRIC|||||||||
+|4500<br>020|63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS GENÈRI|||||||||
+|4540<br>020|61901|MILLORA DE CAMINS MUNICIPALS<br>(XARXA GOVERNS LOCALS 2022-2023|||||||||
+|9200<br>020|61900|ALTRES INVERSIONS REFORMA EDIFICIS<br>MUNICIPALS||50.000,00|50.000,00|||||50.000,00|
+|9203<br>020|22799|MANTENIMENT EDIFICIS MUNICIPALS|105.870,00|79.130,00|185.000,00|28.415,40|28.415,40|21.437,37|6.978,03|156.584,60|
+|9203<br>020|63900|INVERSIÓ DE REPOSICIÓ EDIFICIS<br>CONTRACTE MANTENIMENT|64.130,00|-39.900,00|24.230,00|2.337,72|2.337,72||2.337,72|21.892,28|
+|3322<br>025|12000|RETRIBUCIONS BÀSIQUES ARXIU A1|17.999,45|543,88|18.543,33|11.098,50|11.098,50|11.098,50||7.444,83|
+|3322<br>025|12001|RETRIBUCIONS BÀSIQUES ARXIU A2|15.827,80||15.827,80|15.593,51|15.593,51|15.593,51||234,29|
+|3322<br>025|12003|RETRIBUCIONS BÀSIQUES ARXIU C1|12.122,31||12.122,31|18.577,41|18.577,41|18.577,41||-6.455,10|
+|3322<br>025|12006|TRIENNIS ARXIU|8.514,98||8.514,98|8.954,52|8.954,52|8.954,52||-439,54|
+|3322<br>025|12100|COMPLEMENT DE DESTINACIÓ ARXIU|21.684,86||21.684,86|21.363,99|21.363,99|21.363,99||320,87|
+|3322<br>025|12101|COMPLEMENT ESPECÍFIC ARXIU|27.199,51|2.084,68|29.284,19|29.327,98|29.327,98|29.327,98||-43,79|
+|3322<br>025|12103|ALTRES RETRIBUCIONS<br>COMPLEMENTARIES ARXIU|5.427,84||5.427,84|4.525,42|4.525,42|4.525,42||902,42|
+|3322<br>025|16000|SEGURETAT SOCIAL FUNCIONARIS<br>ARXIU|29.406,36|147,03|29.553,39|29.235,89|29.235,89|29.235,89||317,50|
+|3322<br>025|20200|LLOGUER LOCAL MAGATZEM ARXIU|2.500,00||2.500,00|||||2.500,00|
+|3322<br>025|20600|LLICÈNCIES PROGRAMARI|25.000,00||25.000,00|||||25.000,00|
+|3322<br>025|21200|MANTENIMENT EDIFICI ARXIU I ESCOLA<br>D'ADULTS|500,00||500,00|170,61|170,61|170,61||329,39|
+|3322<br>025|22699|DESPESES DIVERSES D'ARXIU|25.822,77|2.108,40|27.931,17|640,20|640,20|600,60|39,60|27.290,97|
+|||**Suma**|7.136.249,20|964.091,90|8.100.341,10|6.356.083,55|6.356.083,55|6.156.684,33|199.399,22|1.744.257,55|
+
+<!-- pàgina 21 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_12_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3322<br>025|22700|NETEJA EDIFICI ARXIU I ESCOLA<br>D'ADULTS|25.465,44||25.465,44|21.221,20|21.221,20|21.221,20||4.244,24|
+|3322<br>025|48900|SUBVENCIÓ INSTITUT D'ESTUDIS<br>PENEDESENCS|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|3360<br>025|22699|DESPESES DIVERSES MEMÒRIA<br>HISTÒRICA|6.961,00|6.269,65|13.230,65|6.382,47|6.382,47|5.498,47|884,00|6.848,18|
+|4910<br>025|22706|DESPESES DESTINADES A PROJECTES<br>D'ADMINISTRACIÓ ELECTRÒNICA|84.397,50|-2.171,95|82.225,55|||||82.225,55|
+|4910<br>025|64100|LLICÈNCIA GESTOS EXPEDIENTS|||||||||
+|3110<br>030|22699|PROTECCIÓ DE LA SALUT|2.400,00||2.400,00|2.425,79|2.425,79|2.425,79||-25,79|
+|3111<br>030|13000|RETRIBUCIONS BÀSIQUES PROMOCIÓ<br>DE LA SALUT|35.814,97|179,07|35.994,04|35.283,39|35.283,39|35.283,39||710,65|
+|3111<br>030|13002|ALTRES REMUNERACIONS PROMOCIÓ<br>DE LA SALUT|||||||||
+|3111<br>030|16001|SEGURETAT SOCIAL PROMOCIÓ DE LA<br>SALUT|11.818,94|59,09|11.878,03|11.512,86|11.512,86|11.512,86||365,17|
+|3111<br>030|21200|MANTENIMENT EDIFICI CDIAP|431,00|7,19|438,19|||||438,19|
+|3111<br>030|22100|ENERGIA ELÈCTRICA EDIFICI CDIAP|1.600,00||1.600,00|990,42|990,42|990,42||609,58|
+|3111<br>030|22609|DESPESES PLA DE SALUT|1.100,00||1.100,00|1.755,60|1.755,60|1.755,60||-655,60|
+|3111<br>030|22699|PROMOCIO DE LA SALUT|6.600,00||6.600,00|2.873,75|2.873,75|2.798,73|75,02|3.726,25|
+|3111<br>030|22700|NETEJA EDIFICI CDIAP|2.700,48||2.700,48|2.250,40|2.250,40|2.025,36|225,04|450,08|
+|3111<br>030|22799|CONTROL PLAGUES DDD|27.721,80|2.800,00|30.521,80|30.970,84|30.970,84|23.505,87|7.464,97|-449,04|
+|3111<br>030|48900|CONVENI AFANOC|300,00||300,00|||||300,00|
+|3111<br>030|48901|CONVENI GINESTA|480,00|480,00|960,00|960,00|960,00|960,00|||
+|3111<br>030|48903|CONVENI TRANSPLATATS HEPÀTICS|320,00||320,00|||||320,00|
+|3111<br>030|48904|CONVENI GATSA|500,00|125,00|625,00|625,00|625,00|625,00|||
+|3111<br>030|48905|CONVENI AMPER|1.500,00|1.500,00|3.000,00|3.000,00|3.000,00|3.000,00|||
+|3111<br>030|48906|CONVENI TURO|1.800,00|1.800,00|3.600,00|3.600,00|3.600,00|3.600,00|||
+|3111<br>030|48907|CONVENI PRO PENEDÈS|2.897,06||2.897,06|2.897,06|2.897,06|2.897,06|||
+|3112<br>030|22699|ANIMALS DOMESTICS|23.500,00|7.935,85|31.435,85|21.932,47|21.932,47|18.404,11|3.528,36|9.503,38|
+|3120<br>030|20200|LLOGUER LOCAL REHABILITACIO|14.689,55|-8.135,85|6.553,70|6.553,70|6.553,70|6.553,70|||
+|3120<br>030|21200|MANTENIMENT LOCAL REHABILITACIÓ|400,00|3,07|403,07|||||403,07|
+|3120<br>030|22100|ENERGIA ELECTRICA LOCAL<br>REHABILITACIO|1.600,00||1.600,00|2.381,66|2.381,66|2.381,66||-781,66|
+|3120<br>030|22101|AIGUA LOCAL REHABILITACIO|200,00||200,00|105,57|105,57|105,57||94,43|
+|3120<br>030|22700|NETEJA LOCAL REHABILITACIÓ|7.630,32||7.630,32|3.179,30|3.179,30|3.179,30||4.451,02|
+|2310<br>031|12001|RETRIBUCIONS BÀSIQUES AD.GENERAL<br>BENESTAR SOCIAL A2|47.483,41|-4.503,00|42.980,41|31.616,67|31.616,67|31.616,67||11.363,74|
+|2310<br>031|12003|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>BENESTAR SOCIAL C1|24.244,61||24.244,61|38.006,90|38.006,90|38.006,90||-13.762,29|
+|2310<br>031|12006|TRIENNIS BENESTAR SOCIAL|5.821,62||5.821,62|5.919,07|5.919,07|5.919,07||-97,45|
+|||**Suma**|7.452.161,46|970.440,02|8.422.601,48|6.572.306,47|6.572.306,47|6.360.729,86|211.576,61|1.850.295,01|
+
+<!-- pàgina 22 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_13_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|2310<br>031|12100|COMPLEMENT DE DESTÍ AD. GENERAL<br>BENESTAR SOCIAL|32.351,07||32.351,07|30.840,09|30.840,09|30.840,09||1.510,98|
+|2310<br>031|12101|COMPLEMENT ESPECÍFIC AD. GENERAL<br>BENESTAR SOCIAL|39.458,11||39.458,11|53.550,57|53.550,57|53.550,57||-14.092,46|
+|2310<br>031|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>BENESTAR SOCIAL|157.344,85||157.344,85|116.216,41|116.216,41|116.216,41||41.128,44|
+|2310<br>031|13002|ALTRES REMUNERACIONS BENESTAR<br>SOCIAL|6.332,48||6.332,48|4.525,42|4.525,42|4.525,42||1.807,06|
+|2310<br>031|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL AD. BENESTAR SOCIAL|25.676,82||25.676,82|25.296,06|25.296,06|25.296,06||380,76|
+|2310<br>031|16000|SEG SOCIAL SOCIAL FUNCIONARIS|40.326,88||40.326,88|23.290,49|23.290,49|23.290,49||17.036,39|
+|2310<br>031|16001|SEGURETAT SOCIAL AD. GENERAL<br>BENESTAR SOCIAL|62.539,11||62.539,11|54.624,59|54.624,59|54.624,59||7.914,52|
+|2310<br>031|22699|ACTIVITATS ACCIO SOCIAL|200,00||200,00|189,52|189,52|167,72|21,80|10,48|
+|2310<br>031|46500|APORTACIO CONSELL COMARCAL|133.831,46||133.831,46|131.915,80|131.915,80|131.915,80||1.915,66|
+|2310<br>031|46501|APORTACIÓ CONSELL COMARCAL SAD<br>DEPENDÈNCIA|30.000,00||30.000,00|30.000,00|30.000,00|30.000,00|||
+|2310<br>031|48902|CONVENI QUI TE A QUI|1.500,00|375,00|1.875,00|1.875,00|1.875,00|1.875,00|||
+|2310<br>031|48903|CONVENI CARITAS|25.000,00|-13.250,00|11.750,00|11.750,00|11.750,00|11.750,00|||
+|2310<br>031|48905|CONVENI ASSOCIACIO DE DONES SANT<br>SADURNI|3.200,00|715,00|3.915,00|3.915,00|3.915,00|3.915,00|||
+|2310<br>031|48950|SUBVENCIONS PROMOCIO SOCIAL<br>AMPLIABLE|52.739,24|19.500,00|72.239,24|68.962,85|68.962,85|56.754,11|12.208,74|3.276,39|
+|2311<br>031|21200|MANTENIMENT EDIFICI ACCIÓ SOCIAL|800,00|66,55|866,55|661,70|661,70|661,70||204,85|
+|2311<br>031|22100|ENERGIA ELÈCTRICA EDIFICI ACCIÓ<br>SOCIAL|7.600,00||7.600,00|5.469,03|5.469,03|5.469,03||2.130,97|
+|2311<br>031|22101|AIGUA EDIFICI ACCIÓ SOCIAL|250,00||250,00|165,26|165,26|165,26||84,74|
+|2311<br>031|22199|AIGUA ENVASADA ACCIÓ SOCIAL|650,00||650,00|551,01|551,01|551,01||98,99|
+|2311<br>031|22690|COMUNITAT DE PROPIETARIS ACCIÓ<br>SOCIAL - CR.SANT PERE|1.400,00||1.400,00|1.320,31|1.320,31|1.320,31||79,69|
+|2311<br>031|22699|PROMOCIO I REINSERCIO SOCIAL|2.000,00||2.000,00|||||2.000,00|
+|2311<br>031|22700|NETEJA EDIFICI ACCIÓ SOCIAL|25.402,80||25.402,80|23.285,90|23.285,90|19.052,10|4.233,80|2.116,90|
+|2312<br>031|22697|PROJECTE PACTE D'ESTAT VIOLÈNCIA<br>DE GÈNERE 2022 (EXERC.2024)||100,03|100,03|100,03|100,03|100,03|||
+|2316<br>031|62200|<br>INVERSIO EDIFCI RESIDÈNCIA CASA<br>DELS AVIS|4.500,00|244.305,55|248.805,55|247.483,63|247.483,63|247.483,63||1.321,92|
+|2330<br>031|22100|ENERGIA ELÈCTRICA PIS TUTELAT|400,00||400,00|||||400,00|
+|2330<br>031|22102|GAS PIS TUTELAT|301,26||301,26|||||301,26|
+|3375<br>031|21200|MANTENIMENT EDIFICI CASAL GENT<br>GRAN (PRESSUPOST 2024)||5,13|5,13|||||5,13|
+|3375<br>031|22706|SERVEI NETEJA A DOMICILI|18.044,00|1.810,16|19.854,16|13.566,28|13.566,28|11.071,50|2.494,78|6.287,88|
+|3375<br>031|22799|SERVEIS DE TELEASSISTENCIA<br>DOMICILIARIA|30.000,00|20.000,00|50.000,00|46.976,02|46.976,02|38.351,33|8.624,69|3.023,98|
+|||**Suma**|8.154.009,54|1.244.067,44|9.398.076,98|7.468.837,44|7.468.837,44|7.229.677,02|239.160,42|1.929.239,54|
+
+<!-- pàgina 23 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_14_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3376<br>031|13000|RETRIBUCIONS BÀSIQUES CENTRE<br>VILARNAU|67.477,81|-10.161,30|57.316,51|35.446,05|35.446,05|35.446,05||21.870,46|
+|3376<br>031|16001|SEGURETAT SOCIAL CENTRE VILARNAU|22.267,68||22.267,68|11.449,31|11.449,31|11.449,31||10.818,37|
+|3376<br>031|20300|RENTING DEA CENTRE VILARNAU|566,28||566,28|566,28|566,28|471,90|94,38||
+|3376<br>031|21200|MANTENIMENT I REPARACIO CENTRE<br>VILARNAU|1.000,00|77,55|1.077,55|510,32|510,32||510,32|567,23|
+|3376<br>031|22100|ENERGIA ELÈCTRICA CENTRE VILARNAU|2.600,00||2.600,00|2.338,93|2.338,93|2.338,93||261,07|
+|3376<br>031|22101|AIGUA CENTRE VILARNAU|300,00||300,00|133,46|133,46|133,46||166,54|
+|3376<br>031|22102|GAS CENTRE VILARNAU|1.433,12||1.433,12|1.307,27|1.307,27|1.307,27||125,85|
+|3376<br>031|22400|PRIMES ASSEGURANCES CENTRE<br>VILARNAU|525,00||525,00|||||525,00|
+|3376<br>031|22699|ACTIVITATS CENTRE VILARNAU|2.000,00|3.500,00|5.500,00|5.387,78|5.387,78|4.760,46|627,32|112,22|
+|3376<br>031|22700|NETEJA CENTRE VILARNAU|10.341,12||10.341,12|8.985,18|8.985,18|8.123,42|861,76|1.355,94|
+|3376<br>031|26000|GESTIO CENTRE VILARNAU|88.935,00|-15.435,50|73.499,50|73.499,40|73.499,40|67.374,45|6.124,95|0,10|
+|3375<br>032|20200|LLOGUER EDIFICI CASAL GENT GRAN|18.633,26||18.633,26|17.880,62|17.880,62|16.390,57|1.490,05|752,64|
+|3375<br>032|20300|RENTING DEA CASAL DE LA GENT GRAN|566,28||566,28|566,28|566,28|471,90|94,38||
+|3375<br>032|21200|MANTENIMENT EDIFICIS CASAL GENT<br>GRAN|1.100,00||1.100,00|47,19|47,19|47,19||1.052,81|
+|3375<br>032|22100|ENERGIA ELÈCTRICA CASAL GENT<br>GRAN|9.400,00||9.400,00|8.302,30|8.302,30|8.302,30||1.097,70|
+|3375<br>032|22101|AIGUA CASAL GENT GRAN|450,00||450,00|366,51|366,51|366,51||83,49|
+|3375<br>032|22199|AIGUA ENVASADA CASAL GENT GRAN|500,00||500,00|318,90|318,90|318,90||181,10|
+|3375<br>032|22400|PRIMA ASSEGURANÇA CASAL GENT<br>GRAN|1.275,60||1.275,60|||||1.275,60|
+|3375<br>032|22609|PROMOCIO VELLESA|2.500,00||2.500,00|2.122,00|2.122,00|1.606,58|515,42|378,00|
+|3375<br>032|22690|DESPESES COMUNITAT DE VEINS CASAL<br>MUNICIPAL DE LA GENT GRAN|4.100,00||4.100,00|4.099,92|4.099,92|4.099,92||0,08|
+|3375<br>032|22699|ACTIVITATS CASAL D'AVIS|2.000,00||2.000,00|133,90|133,90|133,90||1.866,10|
+|3375<br>032|22700|NETEJA LOCAL CASAL GENT GRAN|10.205,04||10.205,04|8.504,20|8.504,20|8.504,20||1.700,84|
+|3375<br>032|22799|TREBALLS REALITZATS PER EMPRESES<br>PROGRAMA EDADISME||5.273,42|5.273,42|||||5.273,42|
+|3375<br>032|26000|SERVEIS DINAMITZACIO CASAL GENT<br>GRAN|60.844,13|8.000,00|68.844,13|64.488,80|64.488,80|39.893,68|24.595,12|4.355,33|
+|2313<br>033|49000|AJUT AL TERCER MON|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|2316<br>034|22699|ALTRES DESPESES CASA DELS AVIS|10.000,00|28.302,80|38.302,80|76.845,54|76.845,54|29.715,63|47.129,91|-38.542,74|
+|2316<br>034|22709|SERVEI USUARIS CASA DELS AVIS|1.000.000,00|271.918,75|1.271.918,75|967.792,68|967.792,68|868.675,82|99.116,86|304.126,07|
+|2316<br>034|22799|APORTACIÓ CASA DELS AVIS|380.000,00|-7.562,59|372.437,41|242.767,76|242.767,76|226.923,69|15.844,07|129.669,65|
+|2316<br>034|64000|ADQUISICIÓ ACCIONS|||||||||
+|2316<br>034|74000|INVERSIÓ REPOSICIÓ CASA DELS AVIS|25.000,00|22.096,03|47.096,03|19.294,91|19.294,91|1.180,00|18.114,91|27.801,12|
+|2316<br>034|75300|CASA DELS AVIS||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||**Suma**|9.880.029,86|1.572.885,10|11.452.914,96|9.046.801,43|9.046.801,43|8.592.521,56|454.279,87|2.406.113,53|
+
+<!-- pàgina 24 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_15_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|2316<br>034|85090|ADQUISICIÓ ACCIONS SUMAR||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+|2312<br>035|22697|PROJECTE PACTE D'ESTAT VIOLÈNCIA<br>DE GÈNERE|10.472,04|12.520,41|22.992,45|21.203,18|21.203,18|12.599,16|8.604,02|1.789,27|
+|2312<br>035|22699|ACTIVITATS IGUALITÀRIES, ACOLLIDA I<br>MEDIACIÓ|8.750,00|4.258,67|13.008,67|8.492,95|8.492,95|4.402,25|4.090,70|4.515,72|
+|2312<br>035|22709|SERVEIS PREVENCIÓ I ATENCIÓ<br>VIOLÈNCIES MASCLISTES|11.000,00|810,70|11.810,70|7.610,90|7.610,90|3.496,90|4.114,00|4.199,80|
+|2312<br>035|22799|PRESTACIÓ SERVEI CURA PER NENS|1,00||1,00|||||1,00|
+|2312<br>035|26000|SERVEI MEDIACIÓ, ACOLLIDA I<br>DINAMITZACIÓ|7.681,12|4.503,00|12.184,12|12.184,12|12.184,12|12.184,12|||
+|4310<br>041|12001|RETRIBUCIONS BÀSIQUES FUNCIONARI<br>COMERÇ A2|15.827,80||15.827,80|15.585,77|15.585,77|15.585,77||242,03|
+|4310<br>041|12003|RETRIBUCIONS BÀSIQUES FUNCIONARI<br>COMERÇ C1|12.122,31|231,76|12.354,07|11.937,53|11.937,53|11.937,53||416,54|
+|4310<br>041|12006|TRIENNIS COMERÇ|3.538,51||3.538,51|3.199,78|3.199,78|3.199,78||338,73|
+|4310<br>041|12100|COMPLEMENT DESTÍ FUNCIONARI<br>COMERÇ|13.557,02||13.557,02|13.350,30|13.350,30|13.350,30||206,72|
+|4310<br>041|12101|COMPLEMENT ESPECÍFIC FUNCIONARIS<br>COMERÇ|20.672,57||20.672,57|20.359,54|20.359,54|20.359,54||313,03|
+|4310<br>041|12103|COMPLEMENTS CAP DE SETMANA<br>COMERÇ|650,00|500,00|1.150,00|530,33|530,33|530,33||619,67|
+|4310<br>041|16000|SEGURETAT SOCIAL FUNCIONARIS<br>COMERÇ|17.923,80||17.923,80|17.393,03|17.393,03|17.393,03||530,77|
+|4310<br>041|20300|ARBRE I DECORACIÓ NADALENCA|12.100,00||12.100,00|11.918,50|11.918,50||11.918,50|181,50|
+|4310<br>041|22690|DESPESES DINAMITZACIÓ COMERCIAL|15.320,00|16.000,00|31.320,00|19.806,00|19.806,00|19.806,00||11.514,00|
+|4310<br>041|22692|DESPESES DE SUPORT AL FOMENT DEL<br>TEIXIT COMERCIAL|6.500,00|733,33|7.233,33|7.346,67|7.346,67|4.864,56|2.482,11|-113,34|
+|4310<br>041|22699|PROGRAMA SUPORT COMERÇ|9.680,00||9.680,00|2.268,75|2.268,75|2.268,75||7.411,25|
+|4310<br>041|48900|SOM SANT SADURNI|22.000,00||22.000,00|22.000,00|22.000,00|22.000,00|||
+|4313<br>041|22690|PLA SOSTENIBILITAT MERCATS|6.850,00|12.101,58|18.951,58|17.494,63|17.494,63|17.494,63||1.456,95|
+|4313<br>041|22692|DESPESES SUPORT AL FOMENT TEIXIT<br>COMERCIAL (PRESSUPOST 2024)||403,54|403,54|403,54|403,54|403,54|||
+|4313<br>041|22699|DESPESES DIVERSES MERCAT<br>MUNICIPAL|11.391,44||11.391,44|22.695,39|22.695,39|1.670,59|21.024,80|-11.303,95|
+|4313<br>041|62300|ADQUISICIÓ UTILLATGE I<br>INSTAL.LACIONS TÈCNIQUES COMERÇ||1.000,00|1.000,00|974,96|974,96|974,96||25,04|
+|4320<br>041|48900|SOM SANT SADURNII (PRESSUPOST<br>2024)||5.500,00|5.500,00|5.500,00|5.500,00|5.500,00|||
+|2210<br>042|16200|FORMACIÓ FUNCIONARIS|6.000,00|-1.992,50|4.007,50|276,40|276,40|156,40|120,00|3.731,10|
+|2211<br>042|16200|FORMACIÓ LABORALS|6.000,00|-1.992,50|4.007,50|100,00|100,00|100,00||3.907,50|
+|2212<br>042|16204|FONS SOCIAL FUNCIONARIS|6.119,02|1.992,50|8.111,52|||||8.111,52|
+|2213<br>042|16204|FONS SOCIAL LABORALS|14.155,93|1.992,50|16.148,43|||||16.148,43|
+|||**Suma**|10.136.341,87|1.635.636,09|11.771.977,96|9.297.183,33|9.297.183,33|8.790.549,33|506.634,00|2.474.794,63|
+
+<!-- pàgina 25 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_16_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|9205<br>042|12000|RETRIBUCIONS BÀSIQUES RECURSOS<br>HUMANS A1|17.999,45|-3.250,00|14.749,45|311,67|311,67|311,67||14.437,78|
+|9205<br>042|12001|RETRIBUCIONS BÀSIQUES RECURSOS<br>HUMANS A2|31.655,61|-3.669,55|27.986,06|18.983,79|18.983,79|18.983,79||9.002,27|
+|9205<br>042|12003|RETRIBUCIONS BÀSIQUES RECURSOS<br>HUMANS C1|12.122,31||12.122,31|31.182,03|31.182,03|31.182,03||-19.059,72|
+|9205<br>042|12006|TRIENNIS RECURSOS HUMANS|2.863,15||2.863,15|3.565,57|3.565,57|3.565,57||-702,42|
+|9205<br>042|12100|COMPLEMENT DE DESTINACIÓ<br>RECURSOS HUMANS|30.971,61||30.971,61|23.955,68|23.955,68|23.955,68||7.015,93|
+|9205<br>042|12101|COMPLEMENT ESPECÍFIC RECURSOS<br>HUMANS|58.287,48||58.287,48|45.907,92|45.907,92|45.907,92||12.379,56|
+|9205<br>042|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>RECURSOS HUMANS|37.643,02||37.643,02|37.938,26|37.938,26|37.938,26||-295,24|
+|9205<br>042|13002|ALTRES REMUNERACIONS RECURSOS<br>HUMANS|||||||||
+|9205<br>042|13004|COMPLEMENTS CAPS DE SETMANA||||1,00|1,00|1,00||-1,00|
+|9205<br>042|13100|RETRIBUCIONS AD. GENERAL<br>RECURSOS HUMANS LABORAL||||0,54|0,54|0,54||-0,54|
+|9205<br>042|14301|ALTRE PERSONAL PROMOCIÓ INTERNA|7.808,51||7.808,51|||||7.808,51|
+|9205<br>042|14302|ALTRE PERSONAL SUBSTITUCIONS|10.000,00|19.816,84|29.816,84|37.628,51|37.628,51|37.628,51||-7.811,67|
+|9205<br>042|14305|PROGRAMA COMPLEMENTARI FOMENT<br>OCUPACIÓ|48.370,00||48.370,00|51.932,76|51.932,76|51.932,76||-3.562,76|
+|9205<br>042|14306|IMPREVISTOS EXTRAORDINARIS||||4.189,27|4.189,27|4.189,27||-4.189,27|
+|9205<br>042|14307|ALTRE PERSONAL|27.564,18|13.083,12|40.647,30|27.004,41|27.004,41|27.004,41||13.642,89|
+|9205<br>042|14314|PERSONAL EN PRACTIQUES|22.801,54|-2.561,52|20.240,02|12.758,74|12.758,74|12.758,74||7.481,28|
+|9205<br>042|14315|ALTRE PERSONAL INTERINS PER<br>PROGRAMES||||7.706,80|7.706,80|7.706,80||-7.706,80|
+|9205<br>042|14316|PLA GARANTIA JUVENIL|||||||||
+|9205<br>042|15001|INCENTIVACIÓ|68.880,00|67.199,45|136.079,45|136.078,49|136.078,49|136.078,49||0,96|
+|9205<br>042|15002|INDEMNITZACIÓ AL PERSONAL|10.000,00||10.000,00|6.554,22|6.554,22|6.554,22||3.445,78|
+|9205<br>042|15100|GRATIFICACIONS AD. GENERAL<br>RECURSOS HUMANS|2.849,59||2.849,59|6.777,03|6.777,03|6.777,03||-3.927,44|
+|9205<br>042|16000|SEGURETAT SOCIAL FUNCIONARIS<br>RECURSOS HUMANS|41.552,89||41.552,89|42.362,65|42.362,65|42.362,65||-809,76|
+|9205<br>042|16001|SEGURETAT SOCIAL AD. GENERAL<br>RECURSOS HUMANS|12.422,20|62,11|12.484,31|6.355,38|6.355,38|6.355,38||6.128,93|
+|9205<br>042|16003|SEGURETAT SOCIAL PROMOCIÓ<br>INTERNA|2.654,89||2.654,89|||||2.654,89|
+|9205<br>042|16004|SEGURETAT SOCIAL LABORAL<br>TEMPORAL RRHH|||||||||
+|9205<br>042|16005|SEGURETAT SOCIAL INDEMNITZACIONS<br>AL PERSONAL|3.400,00||3.400,00|||||3.400,00|
+|9205<br>042|16009|SEGURETAT SOCIAL IMPREVISTOS<br>EXTRAORDINARIS|||||||||
+|||**Suma**|10.568.188,85|1.729.566,54|12.297.755,39|9.798.066,38|9.798.066,38|9.291.432,38|506.634,00|2.499.689,01|
+
+<!-- pàgina 26 -->
+
+_17/06/2026_ 
+
+_9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_17_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|9205<br>042|16010|SEGURETAT SOCIAL SUBSTITUCIONS|3.400,00||3.400,00|||||3.400,00|
+|9205<br>042|16011|SEGURETAT SOCIAL INCENTIVACIÓ|23.419,20|22.848,15|46.267,35|||||46.267,35|
+|9205<br>042|16015|SEGURETAT SOCIAL PROGRAMA<br>COMPLEMENTARI FOMENT OCUPACIO|16.445,80||16.445,80|19.102,88|19.102,88|19.102,88||-2.657,08|
+|9205<br>042|16020|QUOTES SEGURETAT SOCIAL<br>PRACTIQUES|300,00||300,00|218,91|218,91|218,91||81,09|
+|9205<br>042|16021|QUOTES SEGURETAT SOCIAL ALTRE<br>PERSONAL|9.165,09|6.443,92|15.609,01|6.925,12|6.925,12|6.925,12||8.683,89|
+|9205<br>042|16204|ACCIÓ SOCIAL NAIXAMENTS I<br>CASAMENTS I ALTRES|1.600,00||1.600,00|1.297,30|1.297,30|1.297,30||302,70|
+|9205<br>042|22001|ALTRES SUBSCRIPCIONS RRHH|||||||||
+|9205<br>042|22699|DESPESES DIVERSES PREVENCIÓ<br>RISCOS LABORALS|800,00||800,00|||||800,00|
+|9205<br>042|22706|ESTUDIS I TREBALLS TECNICS<br>RECURSOS HUMANS|98.662,00|28.800,00|127.462,00|51.636,75|51.636,75|47.044,80|4.591,95|75.825,25|
+|9205<br>042|22790|RISCOS LABORALS|11.295,65|2.715,20|14.010,85|10.686,88|10.686,88|8.145,88|2.541,00|3.323,97|
+|9205<br>042|22799|SISTEMA DE CONTROL|14.973,75||14.973,75|14.520,34|14.520,34|11.880,34|2.640,00|453,41|
+|9205<br>042|23020|DIETES RECURSOS HUMANS|500,00||500,00|586,44|586,44|586,44||-86,44|
+|9205<br>042|23120|LOCOMOCIO RECURSOS HUMANS|9.000,00||9.000,00|3.150,12|3.150,12|3.150,12||5.849,88|
+|9205<br>042|23300|ASSITENCIES A TRIBUNALS|2.000,00||2.000,00|750,96|750,96|750,96||1.249,04|
+|9205<br>042|83000|BESTRETES AL PERSONAL|2,50|5.500,00|5.502,50|5.500,00|5.500,00|5.500,00||2,50|
+|9205<br>042|83100|BESTRETES AL PERSONAL A LLARG<br>TERMINI|2,50|12.852,03|12.854,53|12.852,03|12.852,03|12.852,03||2,50|
+|9206<br>042|16005|SEGURETAT SOCIAL PROGRAMA<br>COMPLEMENTARI FOMENT OCUPACIÓ|||||||||
+|9206<br>042|22699|REUNIONS COMITE EMPRESA<br>FUNCIONARIS|500,00||500,00|||||500,00|
+|9207<br>042|22699|REUNIONS COMITE EMPRESA LABORALS|500,00||500,00|||||500,00|
+|9208<br>042|22699|COMITE DE SEGURETAT|1.000,00||1.000,00|||||1.000,00|
+|4320<br>043|12003|RETRIBUCIONS BÀSIQUES PROMOCIÓ<br>TURÍSTICA C1|24.244,61|875,72|25.120,33|24.698,62|24.698,62|24.698,62||421,71|
+|4320<br>043|12004|RETRIBUCIONS BÀSIQUES TURISME C2|10.275,26||10.275,26|10.077,63|10.077,63|10.077,63||197,63|
+|4320<br>043|12006|TRIENNS SERVEI DE TURISME|2.288,60||2.288,60|2.017,53|2.017,53|2.017,53||271,07|
+|4320<br>043|12100|COMPLEMENT DE DESTÍ PROMOCIÓ<br>TURÍSTICA|14.168,47||14.168,47|14.239,64|14.239,64|14.239,64||-71,17|
+|4320<br>043|12101|COMPLEMENT ESPECÍFIC PROMOCIÓ<br>TURÍSTICA|23.603,42||23.603,42|23.474,87|23.474,87|23.474,87||128,55|
+|4320<br>043|12103|COMPLEMENTS CAP DE SETMANA<br>FUNCIONARI TURISME|2.546,00|2.000,00|4.546,00|4.553,94|4.553,94|4.553,94||-7,94|
+|4320<br>043|13000|RETRIBUCIONS BÀSIQUES PROMOCIÓ<br>TURÍSTICA|78.920,48|1.021,48|79.941,96|91.183,73|91.183,73|91.183,73||-11.241,77|
+|4320<br>043|13002|ALTRES REMUNERACIONS PROMOCIÓ<br>TURÍSTICA|9.074,46||9.074,46|||||9.074,46|
+|||**Suma**|10.926.876,64|1.812.623,04|12.739.499,68|10.095.540,07|10.095.540,07|9.579.133,12|516.406,95|2.643.959,61|
+
+<!-- pàgina 27 -->
+
+_17/06/2026_ 
+
+_9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_18_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|4320<br>043|13003|COMPLEMENT CAP DE SETMANA<br>LABORAL TURISME|1.608,00|175,00|1.783,00|||||1.783,00|
+|4320<br>043|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL PROMOCIÓ TURÍSTICA|3.208,95|1.878,09|5.087,04|2.575,29|2.575,29|2.575,29||2.511,75|
+|4320<br>043|15100|GRATIFICACIONS TURISME|9.770,11|7.000,00|16.770,11|10.324,34|10.324,34|10.324,34||6.445,77|
+|4320<br>043|16000|SEGURETAT SOCIAL TURISME<br>FUNCIONARIS|20.136,70|2.142,66|22.279,36|24.029,14|24.029,14|24.029,14||-1.749,78|
+|4320<br>043|16001|SEGURETAT SOCIAL PROMOCIÓ<br>TURÍSTICA|30.172,15|2.852,10|33.024,25|34.285,42|34.285,42|34.285,42||-1.261,17|
+|4320<br>043|20300|RENTING DEA CAVA CENTRE|566,28||566,28|566,28|566,28|471,90|94,38||
+|4320<br>043|21200|MANTENIMENT CAVA CENTRE|2.500,00|1.189,14|3.689,14|3.672,78|3.672,78|2.718,94|953,84|16,36|
+|4320<br>043|21300|REPARACIÓ MAQUINÀRIA, INSTAL.<br>TÈCNIQUES, UTILLATGE CAVA CENT|1.500,00|8.625,00|10.125,00|8.269,84|8.269,84|7.569,55|700,29|1.855,16|
+|4320<br>043|22002|MATERIAL BOTIGA CAVA CENTRE|3.400,00||3.400,00|1.368,90|1.368,90|1.368,90||2.031,10|
+|4320<br>043|22100|ENERGIA ELECTRICA CAVA CENTRE|20.000,00||20.000,00|11.205,39|11.205,39|11.205,39||8.794,61|
+|4320<br>043|22101|AIGUA CAVA CENTRE|550,00||550,00|251,73|251,73|251,73||298,27|
+|4320<br>043|22199|AIGUA ENVASADA CAVA CENTRE|300,00||300,00|273,34|273,34|273,34||26,66|
+|4320<br>043|22602|PUBLICITAT I PROPAGANDA TURISME|3.500,00||3.500,00|3.532,06|3.532,06|3.532,06||-32,06|
+|4320<br>043|22606|CONGRÉS MUSEOS DEL VINO DE<br>ESPAÑA|15.000,00|-13.425,89|1.574,11|640,81|640,81|640,81||933,30|
+|4320<br>043|22693|DESPESES DIVERSES DINAMITZACIÓ<br>TURÍSTICA|9.500,00||9.500,00|7.934,01|7.934,01|4.087,59|3.846,42|1.565,99|
+|4320<br>043|22699|ALTRES DESPESES DIVERSES CAVA<br>CENTRE|150,00||150,00|||||150,00|
+|4320<br>043|22700|NETEJA CAVA CENTRE|21.760,26||21.760,26|18.738,06|18.738,06|18.133,60|604,46|3.022,20|
+|4320<br>043|46700|CONSORCI DE PROMOCIÓ TURISTICA<br>ALT PENEDÈS|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|4320<br>043|48901|SUBVENCIÓ CONFRARIA DEL CAVA|5.000,00|1.750,00|6.750,00|5.000,00|5.000,00|5.000,00||1.750,00|
+|4320<br>043|48902|MOST FESTIVAL|7.000,00|1.875,00|8.875,00|8.875,00|8.875,00|8.875,00|||
+|4320<br>043|62300|MAQUINARIA, INSTAL.LACIONS<br>TÈCNIQUES I UTILLATGE TURISME|||||||||
+|4320<br>043|62301|INVERSIÓ NOVA MAQUINARIA I<br>UTILLATGE TURISME|38.500,00|8.700,89|47.200,89|41.125,42|41.125,42|39.959,10|1.166,32|6.075,47|
+|4320<br>043|62500|MOBILIARI TURISME|5.000,00|-5.000,00|||||||
+|4320<br>043|62501|MOBILIARI GRADA RETRÀCTIL CAVA<br>CENTRE "LA FASSINA"||225.000,00|225.000,00|||||225.000,00|
+|4321<br>043|22602|PUBLICITAT I PROPAGANDA CAVATAST|30.200,00||30.200,00|29.147,84|29.147,84|29.147,84||1.052,16|
+|4321<br>043|22690|RECLAMACIONS CAVATAST||||1.697,63|1.697,63|1.697,63||-1.697,63|
+|4321<br>043|22699|ALTRES DESPESES DIVERSES<br>CAVATAST|35.000,00|2.171,95|37.171,95|21.844,38|21.844,38|21.644,38|200,00|15.327,57|
+|4321<br>043|22700|NETEJA CAVATAST|2.982,69||2.982,69|2.465,30|2.465,30|2.465,30||517,39|
+|4321<br>043|22791|TIQUETS CAVATAST|125.000,00|4.202,11|129.202,11|100.475,76|100.475,76|85.965,36|14.510,40|28.726,35|
+|||**Suma**|11.322.181,78|2.061.759,09|13.383.940,87|10.436.838,79|10.436.838,79|9.898.355,73|538.483,06|2.947.102,08|
+
+<!-- pàgina 28 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_19_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|4321<br>043|22792|TREBALLS REALITZATS PER ALTRES<br>EMPRESES CAVATAST|62.600,00||62.600,00|45.571,80|45.571,80|42.661,54|2.910,26|17.028,20|
+|4321<br>043|22794|SERVEI DE GESTIO DE COPES|37.250,00|924,50|38.174,50|29.527,09|29.527,09|764,05|28.763,04|8.647,41|
+|4321<br>043|22799|STANDS CAVATAST|55.000,00||55.000,00|42.136,52|42.136,52|42.136,52||12.863,48|
+|1531<br>050|12003|RETRIBUCIONS BÀSIQUES VIA PÚBLICA<br>C1|12.122,31||12.122,31|11.942,92|11.942,92|11.942,92||179,39|
+|1531<br>050|12006|TRIENNIS VIA PÚBLICA|2.081,90||2.081,90|2.050,09|2.050,09|2.050,09||31,81|
+|1531<br>050|12100|COMPLEMENT DE DESTÍ VIA PÚBLICA|4.465,58||4.465,58|4.399,44|4.399,44|4.399,44||66,14|
+|1531<br>050|12101|COMPLEMENT ESPECÍFIC VIA PÚBLICA|7.741,35||7.741,35|7.626,89|7.626,89|7.626,89||114,46|
+|1531<br>050|16000|SEGURETAT SOCIAL VIA PÚBLICA|7.131,00||7.131,00|7.414,85|7.414,85|7.414,85||-283,85|
+|1532<br>050|61900|OBRES REPOSICIÓ VIA PÚBLICA|||||||||
+|1532<br>050|61901|MILLORA DE VORERES||250.000,00|250.000,00|240.994,49|240.994,49|145.381,50|95.612,99|9.005,51|
+|1532<br>050|61905|REPOSICIÓ VORERES||51.506,48|51.506,48|42.745,00|42.745,00|42.745,00||8.761,48|
+|1532<br>050|61906|INVERSIONS EN CAMINS NO URBA<br>2024-2027|22.440,00||22.440,00|||||22.440,00|
+|1533<br>050|21000|MANTENIMENT VIA PUBLICA|73.700,39||73.700,39|53.299,34|53.299,34|47.308,73|5.990,61|20.401,05|
+|1533<br>050|21001|MANTENIMENT PINTAT DE CARRERS|20.501,03||20.501,03|14.819,05|14.819,05|14.338,24|480,81|5.681,98|
+|1533<br>050|21500|MANTENIMENT MOBILIARI URBA|3.000,00||3.000,00|2.505,67|2.505,67|2.505,67||494,33|
+|1533<br>050|22101|AIGUA FONTS PUBLIQUES I ZONA<br>AUTOCARAVANES|900,00||900,00|1.087,74|1.087,74|1.087,74||-187,74|
+|1533<br>050|22190|SENYALITZACIO VIARIA|3.500,00|900,00|4.400,00|3.276,87|3.276,87|3.276,87||1.123,13|
+|1533<br>050|61900|INVERSIONS REPOSICIÓ ARBRAT VIA<br>PÚBLICA|10.000,00||10.000,00|8.052,83|8.052,83|8.052,83||1.947,17|
+|1533<br>050|62300|INVERSIÓ MAQUINARIA I LLUMENERES|22.465,00||22.465,00|5.088,27|5.088,27|5.088,27||17.376,73|
+|1533<br>050|62402|INVERSIONS ELEMENTS DE TRANSPORT<br>BRIGADA|||||||||
+|1533<br>050|62500|MOBILIARI VIA PÚBLICA|12.500,00||12.500,00|9.106,46|9.106,46|9.106,46||3.393,54|
+|1534<br>050|13000|RETRIBUCIONS BÀSIQUES BRIGADA<br>MUNICIPAL|332.281,10|26.190,09|358.471,19|379.828,20|379.828,20|379.828,20||-21.357,01|
+|1534<br>050|13001|HORES EXTRAORDINARIES BRIGADA<br>MUNICIPAL|113.900,00|-11.495,94|102.404,06|61.001,89|61.001,89|61.001,89||41.402,17|
+|1534<br>050|13002|ALTRES REMUNERACIONS BRIGADA<br>MUNICIPAL|34.861,58||34.861,58|||||34.861,58|
+|1534<br>050|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL BRIGADA MUNICIPAL|51.661,12||51.661,12|95.363,11|95.363,11|95.363,11||-43.701,99|
+|1534<br>050|16001|SEGURETAT SOCIAL BRIGADA<br>MUNICIPAL|138.492,86||138.492,86|137.198,11|137.198,11|137.198,11||1.294,75|
+|1534<br>050|16004|SEGURETAT SOCIAL LABORAL<br>TEMPORAL BRIGADA MUNICIPAL|||||||||
+|1534<br>050|20300|ARRENDAMENT DE MAQUINÀRIA,<br>INSTAL·LACIONS I UTILLATGE|9.500,00||9.500,00|6.463,86|6.463,86|6.463,86||3.036,14|
+|1534<br>050|21200|MANTENIMENT MAGATZEM MUNICIPAL|1.750,00|68,69|1.818,69|310,66|310,66|310,66||1.508,03|
+|||**Suma**|12.362.027,00|2.379.852,91|14.741.879,91|11.648.649,94|11.648.649,94|10.976.409,17|672.240,77|3.093.229,97|
+
+<!-- pàgina 29 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_20_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|050|1534|21300|MANTENIMENT MAQUINARIA I UTILLATGE<br>BRIGADA|5.000,00||5.000,00|1.775,56|1.775,56|1.187,86|587,70|3.224,44|
+|050|1534|21400|MANTENIMENT VEHICLES BRIGADA|30.000,00|-600,00|29.400,00|20.078,83|20.078,83|20.078,83||9.321,17|
+|050|1534|22100|ENERGIA ELÈCTRICA SERVEIS<br>COMUNITARIS|11.800,00||11.800,00|7.282,53|7.282,53|7.282,53||4.517,47|
+|050|1534|22101|AIGUA MAGATZEM MUNICIPAL|3.300,00||3.300,00|339,63|339,63|339,63||2.960,37|
+|050|1534|22103|COMBUSTIBLES I CARBURANTS<br>BRIGADA D'OBRES|30.700,00|4.519,65|35.219,65|20.071,35|20.071,35|19.932,50|138,85|15.148,30|
+|050|1534|22104|VESTUARI BRIGADA|5.000,00||5.000,00|2.608,37|2.608,37|2.608,37||2.391,63|
+|050|1534|22190|MATERIAL DE SEGURETAT|3.000,00||3.000,00|443,20|443,20|443,20||2.556,80|
+|050|1534|22199|AIGUA ENVASADA MAGATZEM<br>MUNICIPAL|500,00||500,00|397,21|397,21|397,21||102,79|
+|050|1534|22699|RENOVACIONS CARNETS DE CONDUIR<br>BRIGADA|200,00||200,00|||||200,00|
+|050|1534|22700|NETEJA SERVEIS COMUNITARIS|12.717,00||12.717,00|10.597,50|10.597,50|10.597,50||2.119,50|
+|050|1640|21200|MANTENIMENT CEMENTIRI|800,00|1,01|801,01|112,07|112,07|112,07||688,94|
+|050|1640|22100|ENERGIA ELÈCTRICA CEMENTIRI|1.600,00||1.600,00|463,74|463,74|463,74||1.136,26|
+|050|1640|22101|AIGUA SERVEIS CEMENTIRI|300,00||300,00|205,58|205,58|205,58||94,42|
+|050|1640|22791|GESTIO DE CEMENTIRI MANTENIMENT<br>CEMENTIRI I ENTORNS|33.250,80||33.250,80|30.479,90|30.479,90|30.479,90||2.770,90|
+|050|1640|22799|CEMENTIRI|20.000,00||20.000,00|10.172,93|10.172,93|10.172,93||9.827,07|
+|050|1650|21000|MANTENIMENT ENLLUMENAT PUBLIC|24.648,91||24.648,91|18.594,04|18.594,04|16.342,20|2.251,84|6.054,87|
+|050|9209|62500|TENDALS VIA PÚBLICA||48.500,00|48.500,00|48.387,90|48.387,90|48.387,90||112,10|
+|051|1630|13000|RETRIBUCIONS BÀSIQUES NETEJA<br>VIARIA|292.165,15|1.572,14|293.737,29|298.438,36|298.438,36|298.438,36||-4.701,07|
+|051|1630|13001|HORES EXTRAORDINARIES NETEJA<br>VIÀRIA|8.550,00|24.058,73|32.608,73|30.148,55|30.148,55|30.148,55||2.460,18|
+|051|1630|13002|ALTRES REMUNERACIONS NETEJA<br>VIÀRIA|13.110,70||13.110,70|||||13.110,70|
+|051|1630|13003|COMPLEMENTS CAP DE SETMANA<br>NETEJA VIÀRIA|10.720,00||10.720,00|5.744,86|5.744,86|5.744,86||4.975,14|
+|051|1630|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL NETEJA VIARIA|22.262,91||22.262,91|17.684,96|17.684,96|17.684,96||4.577,95|
+|051|1630|16001|SEGURETAT SOCIAL NETEJA VIARIA|108.195,95|6.512,50|114.708,45|117.230,33|117.230,33|117.230,33||-2.521,88|
+|051|1630|16004|SEGURETAT SOCIAL LABORAL<br>TEMPORAL NETEJA VIARIA|||||||||
+|051|1630|16006|SEGURETAT SOCIAL HORES<br>EXTRAORDINÀRIES NETEJA VIARIA|2.907,00||2.907,00|||||2.907,00|
+|051|1630|20300|RENTING MAQUINÀRIA NETEJA VIÀRIA|74.359,42|3.000,00|77.359,42|69.663,77|69.663,77|60.055,65|9.608,12|7.695,65|
+|051|1630|21300|MANTENIMENT MAQUINARIA I UTILLATGE<br>NETEJA VIARIA|30.000,00||30.000,00|23.133,35|23.133,35|22.937,84|195,51|6.866,65|
+|051|1630|21400|MANTENIMENT VEHICLES DE NETEJA|7.500,00||7.500,00|5.455,40|5.455,40|5.455,40||2.044,60|
+||||**Suma**|13.114.614,84|2.467.416,94|15.582.031,78|12.388.159,86|12.388.159,86|11.703.137,07|685.022,79|3.193.871,92|
+
+<!-- pàgina 30 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_21_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|051|1630|22103|COMBUSTIBLES I CARBURANTS NETEJA<br>VIARIA|36.200,00||36.200,00|23.864,48|23.864,48|23.764,11|100,37|12.335,52|
+|051|1630|22110|PRODUCTES DE NETEJA I LAVABO<br>NETEJA VIARIA|10.000,00|-3.000,00|7.000,00|5.076,13|5.076,13|4.890,17|185,96|1.923,87|
+|051|1630|22111|SUBMINISTRAMENT DE RECANVIS<br>ELEMENTS DE TRANSPORT NETEJA|3.000,00||3.000,00|2.976,61|2.976,61|2.976,61||23,39|
+|051|1630|22699|RENOVACIONS CARNETS DE CONDUIR<br>NETEJA VIARIA|200,00||200,00|||||200,00|
+|051|1630|22799|SERVEIS DE RECOLLIDA|15.000,00|-900,00|14.100,00|3.189,32|3.189,32|3.189,32||10.910,68|
+|051|1710|21300|MANTENIMENT MAQUINARIA JARDINERIA|2.000,00||2.000,00|183,20|183,20|183,20||1.816,80|
+|051|1710|22699|DESPESES ADQUISICIÓ PLANTES<br>ORNAMENTALS|4.500,00||4.500,00|172,21|172,21|172,21||4.327,79|
+|051|1710|22799|CONSERVACIO ZONES VERDES I<br>CAMINS|225.243,01||225.243,01|205.804,72|205.804,72|187.034,47|18.770,25|19.438,29|
+|060|3400|12003|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>ESPORTS C1|12.122,31||12.122,31|11.290,55|11.290,55|11.290,55||831,76|
+|060|3400|12006|TRIENNIS ESPORTS|2.288,60||2.288,60|2.132,41|2.132,41|2.132,41||156,19|
+|060|3400|12100|COMPLEMENT DE DESTÍ ESPORTS|5.237,32||5.237,32|4.883,44|4.883,44|4.883,44||353,88|
+|060|3400|12101|COMPLEMENT ESPECÍFIC ESPORTS|8.886,53||8.886,53|10.157,67|10.157,67|10.157,67||-1.271,14|
+|060|3400|12103|ALTRES COMPLEMENTS ESPORTS|834,54||834,54|487,01|487,01|487,01||347,53|
+|060|3400|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>ESPORTS|586.059,92|14.505,15|600.565,07|632.875,96|632.875,96|632.875,96||-32.310,89|
+|060|3400|13001|HORES EXTRAORDINARIES AD.<br>GENERAL ESPORTS|10.933,06|11.900,00|22.833,06|20.811,34|20.811,34|20.811,34||2.021,72|
+|060|3400|13002|ALTRES REMUNERACIONS ESPORTS|15.057,43||15.057,43|||||15.057,43|
+|060|3400|13003|COMPLEMENT CAP DE SETMANA<br>ESPORTS AD. GENERAL ESPORTS|12.000,00||12.000,00|11.053,63|11.053,63|11.053,63||946,37|
+|060|3400|13004|NOCTURNITAT ESPORTS AD. GENERAL<br>ESPORTS|3.500,00||3.500,00|1.651,21|1.651,21|1.651,21||1.848,79|
+|060|3400|16000|SEGURETAT SOCIAL FUNCIONARIS<br>ESPORTS|7.935,34||7.935,34|5.641,13|5.641,13|5.641,13||2.294,21|
+|060|3400|16001|SEGURETAT SOCIAL AD. GENERAL<br>ESPORTS|198.492,95|4.594,33|203.087,28|178.321,23|178.321,23|178.321,23||24.766,05|
+|060|3400|16004|SEGURETAT SOCIAL LABORAL<br>TEMPORAL AD. GENERAL ESPORTS|||||||||
+|060|3400|16006|SEGURETAT SOCIAL HORES<br>EXTRAORDINARIES AD. ESPORTS|3.578,73||3.578,73|||||3.578,73|
+|060|3400|16015|SEGURETAT SOCIAL NOCTURNITAT AD.<br>ESPORTS|1.190,00||1.190,00|||||1.190,00|
+|060|3400|16016|SEGURETAT SOCIAL COMPLEMENT CAP<br>DE SETMANA AD. ESPORTS|4.080,00||4.080,00|||||4.080,00|
+|060|3400|22103|COMBUSTIBLES I CARBURANTS<br>ESPORTS|600,00||600,00|287,13|287,13|287,13||312,87|
+|060|3400|22104|VESTUARI ESPORTS|1.000,00||1.000,00|1.064,30|1.064,30|1.064,30||-64,30|
+||||**Suma**|14.284.554,58|2.494.516,42|16.779.071,00|13.510.083,54|13.510.083,54|12.806.004,17|704.079,37|3.268.987,46|
+
+<!-- pàgina 31 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_22_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3400<br>060|22609|DESPESES ESPORTIVES|12.341,56||12.341,56|8.327,76|8.327,76|3.101,63|5.226,13|4.013,80|
+|3400<br>060|22610|FESTA DE L'ESPORT|4.000,00||4.000,00|4.592,04|4.592,04|4.592,04||-592,04|
+|3400<br>060|22799|ACTIVITATS ESPORTIVES|7.524,79|407,72|7.932,51|7.615,40|7.615,40|7.252,98|362,42|317,11|
+|3410<br>060|22601|DESPESES D'ESDEVENIMENTS<br>ESPORTIUS|10.000,00|1.777,15|11.777,15|5.508,73|5.508,73|5.508,73||6.268,42|
+|3410<br>060|22700|NETEJA VESTUARIS CAMP DE FUTBOL||26.525,16|26.525,16|20.841,20|20.841,20|13.262,58|7.578,62|5.683,96|
+|3410<br>060|22799|ACTIVITATS SOCORRISTES EXTERNS|35.000,00|5.979,02|40.979,02|35.108,46|35.108,46|35.108,46||5.870,56|
+|3410<br>060|48900|SUBVENCIONS ESPORTS|20.000,00||20.000,00|19.182,21|19.182,21|19.182,21||817,79|
+|3410<br>060|48901|CONVENI CLUB ESPORTIU ANOIA|34.000,00|8.500,00|42.500,00|42.500,00|42.500,00|42.500,00|||
+|3410<br>060|48902|CONVENI CONSELL ESPORTIU DE L'ALT<br>PENEDÈS|1.575,00||1.575,00|||||1.575,00|
+|3410<br>060|48904|CONVENI AJUNTAMENT EL PLA|3.000,00||3.000,00|||||3.000,00|
+|3410<br>060|48905|SUBVENCIÓ EUROPEU SUB23|10.000,00|10.000,00|20.000,00|20.000,00|20.000,00|20.000,00|||
+|3410<br>060|48911|SUBVENCIÓ EXTRAORDINÀRIA CLUB<br>ESPORTIU ANOIA|10.000,00||10.000,00|10.000,00|10.000,00|10.000,00|||
+|3410<br>060|48912|SUBVENCIÓ NOIA FREIXENET FINAL<br>FOUR||8.500,00|8.500,00|8.500,00|8.500,00|8.500,00|||
+|3420<br>060|20400|LLOGUER VEHICLE ZONA ESPORTIVA|6.676,44|1.112,74|7.789,18|6.676,44|6.676,44|5.563,70|1.112,74|1.112,74|
+|3420<br>060|20601|RENTING MAQUINARIA ZONA ESPORTIVA|929,28||929,28|929,28|929,28|774,40|154,88||
+|3420<br>060|21200|MANTENIMENT I REPARACIO EDIFICI<br>ZONA ESPORTIVA|49.000,00|10.242,69|59.242,69|52.766,22|52.766,22|49.749,85|3.016,37|6.476,47|
+|3420<br>060|21400|REPARACIONS VEHICLES ESPORTS|700,00||700,00|||||700,00|
+|3420<br>060|22100|ENERGIA ELÈCTRICA ESPORTS|93.400,00||93.400,00|93.351,55|93.351,55|84.842,64|8.508,91|48,45|
+|3420<br>060|22101|AIGUA ESPORTS|15.000,00||15.000,00|9.947,25|9.947,25|9.947,25||5.052,75|
+|3420<br>060|22110|PRODUCTES QUÍMICS I DE NETEJA<br>ESPORTS|19.817,07||19.817,07|15.341,43|15.341,43|13.845,59|1.495,84|4.475,64|
+|3420<br>060|22199|AIGUA ENVASADA ESPORTS|1.000,00||1.000,00|896,04|896,04|896,04||103,96|
+|3420<br>060|22602|COMUNICACIÓ I PUBLICITAT ESPORTS|200,00||200,00|||||200,00|
+|3420<br>060|22700|NETEJA ESPORTS|56.834,16||56.834,16|47.361,80|47.361,80|42.625,62|4.736,18|9.472,36|
+|3420<br>060|22706|MANTENIMENT PROGRAMARI<br>INFORMATIC|5.000,00||5.000,00|3.904,94|3.904,94|3.904,94||1.095,06|
+|3420<br>060|22795|CALDERA DE BIOMASSA ZONA<br>ESPORTIVA|90.000,00|6.000,62|96.000,62|70.622,70|70.622,70|63.023,07|7.599,63|25.377,92|
+|3420<br>060|22799|TREBALLS EMPRESES I<br>PROFESSIONALS ZONA ESPORTIVA|10.958,48|9.553,79|20.512,27|10.983,83|10.983,83|5.541,54|5.442,29|9.528,44|
+|3420<br>060|61900|ALTRES INVERSIONS DE REPOSICIÓ<br>ESPORTS||55.763,47|55.763,47|53.416,06|53.416,06|53.416,06||2.347,41|
+|3420<br>060|62300|MAQUINARIA, INSTAL.LACIONS I<br>UTILLATGE ZONA ESPORTIVA|3.000,00|6.000,00|9.000,00|5.961,84|5.961,84|5.961,84||3.038,16|
+|3420<br>060|63200|CONSTRUCCIÓ EDIFICI SOCIAL I GESPA<br>CAMP DE FUTBOL||718.000,00|718.000,00|||||718.000,00|
+|3420<br>060|63201|INVERSIONS PAVELLÓ MUNICIPAL|||||||||
+|||**Suma**|14.784.511,36|3.362.878,78|18.147.390,14|14.064.418,72|14.064.418,72|13.315.105,34|749.313,38|4.082.971,42|
+
+<!-- pàgina 32 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_23_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|060|3421|22100|ENERGIA ELECTRICA PISTES DE TENIS|3.000,00||3.000,00|1.100,04|1.100,04|1.100,04||1.899,96|
+|060|3421|22101|AIGUA PISTES TENIS|200,00||200,00|112,64|112,64|112,64||87,36|
+|060|3421|63200|VESTUARIS CAMP DE FUTBOL||647.334,09|647.334,09|576.442,22|576.442,22|576.442,22||70.891,87|
+|060|3421|63201|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS||35.781,00|35.781,00|||||35.781,00|
+|060|3422|21200|MANTENIMENT PAVELLO ATENEU|12.000,00|1.435,55|13.435,55|10.157,29|10.157,29|9.866,89|290,40|3.278,26|
+|060|3422|22100|ENERGIA ELÈCTRICA PAVELLÓ ATENEU|13.600,00||13.600,00|15.820,22|15.820,22|15.820,22||-2.220,22|
+|060|3422|22101|AIGUA PAVELLÓ ATENEU|1.250,00|4.049,00|5.299,00|1.115,38|1.115,38|1.115,38||4.183,62|
+|060|3422|22700|NETEJA PAVELLÓ ATENEU|14.224,20||14.224,20|13.038,85|13.038,85|10.668,15|2.370,70|1.185,35|
+|060|3422|62300|MAQUINARIA, INSTAL.LACIONS<br>TÈCNIQUES I UTILLATGE|||||||||
+|060|3423|21200|MANTENIMENT PISCINA D'ESTIU|7.900,00||7.900,00|3.841,67|3.841,67|3.366,81|474,86|4.058,33|
+|060|3423|61900|ALTRES INVERSIONS EQUIPAMENTS<br>ESPORTIUS||22.914,42|22.914,42|||||22.914,42|
+|070|1320|12003|RETRIBUCIONS BÀSIQUES POLICIA<br>LOCAL C1|278.813,04||278.813,04|262.738,65|262.738,65|261.398,72|1.339,93|16.074,39|
+|070|1320|12004|RETRIBUCIONS BÀSIQUES POLICIA<br>LOCAL C2|10.275,26||10.275,26|10.048,19|10.048,19|10.048,19||227,07|
+|070|1320|12006|TRIENNIS POLICIA LOCAL|35.654,01||35.654,01|30.701,33|30.701,33|30.701,33||4.952,68|
+|070|1320|12100|COMPLEMENT DE DESTINACIÓ POLICIA<br>LOCAL|148.328,34||148.328,34|135.082,02|135.082,02|134.415,96|666,06|13.246,32|
+|070|1320|12101|COMPLEMENT ESPECÍFIC POLICIA<br>LOCAL|317.875,82||317.875,82|297.879,26|297.879,26|296.512,15|1.367,11|19.996,56|
+|070|1320|12103|ALTRES COMPLEMENTS POLICIA LOCAL|83.253,82|24.100,00|107.353,82|148.523,67|148.523,67|148.051,32|472,35|-41.169,85|
+|070|1320|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL AD.POLICIA LOCAL|42.112,33|15.559,02|57.671,35|56.566,61|56.566,61|56.566,61||1.104,74|
+|070|1320|14300|ALTRE PERSONAL POLICIA LOCAL<br>SUBSTIUCIONS ESCOLA POLICIA|26.941,63|-12.701,66|14.239,97|||||14.239,97|
+|070|1320|15100|GRATIFICACIONS AD. GENERAL POLICIA<br>LOCAL|12.000,00|8.200,00|20.200,00|14.583,02|14.583,02|14.583,02||5.616,98|
+|070|1320|15101|NOCTURNITAT AD. GENERAL POLICIA<br>LOCAL|24.120,00||24.120,00|25.875,00|25.875,00|25.875,00||-1.755,00|
+|070|1320|15102|CANVIS DE TORN AD GENERAL POLICIA<br>LOCAL|2.137,19||2.137,19|272,44|272,44|272,44||1.864,75|
+|070|1320|15103|FESTIUS AD. GENERAL POLICIA LOCAL|9.000,00||9.000,00|7.740,00|7.740,00|7.740,00||1.260,00|
+|070|1320|15106|COMPLEMENT CAPS DE SETMANA AD.<br>GENERAL POLICIA LOCAL|22.646,00||22.646,00|21.808,84|21.808,84|21.808,84||837,16|
+|070|1320|16000|SEGURETAT SOCIAL FUNCIONARIS<br>POLICIA LOCAL|236.596,04|45.054,93|281.650,97|304.051,69|304.051,69|304.051,69||-22.400,72|
+|070|1320|16001|SEGURETAT SOCIAL AD. GENERAL<br>POLICIA LOCAL|13.897,07|1.348,49|15.245,56|20.657,84|20.657,84|20.590,39|67,45|-5.412,28|
+|070|1320|16007|SEGURETAT SOCIAL GRATIFICACIONS<br>AD. GENERAL POLICIA LOCAL|4.080,00||4.080,00|||||4.080,00|
+||||**Suma**|16.104.416,11|4.155.953,62|20.260.369,73|16.022.575,59|16.022.575,59|15.266.213,35|756.362,24|4.237.794,14|
+
+<!-- pàgina 33 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_24_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|070|1320|16015|SEGURETAT SOCIAL NOCTURNITAT AD.<br>GENERAL POLICIA LOCAL|||||||||
+|070|1320|16016|SEGURETAT SOCIAL COMPLEMENT CAP<br>DE SETMANA|||||||||
+|070|1320|16017|SEGURETAT SOCIAL FESTIUS AD.<br>GENERAL POLICIA LOCAL|3.060,00||3.060,00|||||3.060,00|
+|070|1320|16018|SEGURETAT SOCIAL CANVI DE TORN AD.<br>POLICIA LOCAL|||||||||
+|070|1320|16019|SEGURETAT SOCIAL SUBSTITUCIONS<br>AD. GENERAL POLICIA LOCAL|6.120,00||6.120,00|||||6.120,00|
+|070|1320|20200|LLOGUER LOCAL VESTUARIS POLICIA<br>LOCAL|10.000,00||10.000,00|9.847,92|9.847,92|9.847,92||152,08|
+|070|1320|20300|RENTING DESFIBRIL·LADORS POLICIA<br>LOCAL|797,14||797,14|760,98|760,98|664,30|96,68|36,16|
+|070|1320|20400|LLOGUER COTXE SEGURETAT|41.117,10||41.117,10|36.949,39|36.949,39|29.289,18|7.660,21|4.167,71|
+|070|1320|21200|MANTENIMENT EDIFICIS SEGURETAT|500,00|41,02|541,02|414,12|414,12|414,12||126,90|
+|070|1320|21300|MANTENIMENT MAQUINARIA I<br>INSTAL·LACIONS|100,00||100,00|68,85|68,85|68,85||31,15|
+|070|1320|21400|REPARACIO I MANTENIMENT VEHICLES<br>SEGURETAT|3.500,00||3.500,00|1.576,56|1.576,56|1.177,26|399,30|1.923,44|
+|070|1320|22100|ENERGIA ELÈCTRICA VESTUARIS<br>POLICIA LOCAL|2.600,00||2.600,00|1.460,85|1.460,85|1.460,85||1.139,15|
+|070|1320|22101|AIGUA VESTUARIS POLICIA LOCAL|200,00||200,00|136,82|136,82|136,82||63,18|
+|070|1320|22103|COMBUSTIBLES I CARBURANTS POLICIA<br>LOCAL|10.900,00|574,31|11.474,31|5.795,00|5.795,00|5.789,00|6,00|5.679,31|
+|070|1320|22104|VESTUARI POLICIA LOCAL|30.784,77||30.784,77|29.948,06|29.948,06|27.866,44|2.081,62|836,71|
+|070|1320|22199|AIGUA ENVASADA POLICIA LOCAL|1.000,00||1.000,00|930,56|930,56|930,56||69,44|
+|070|1320|22501|TAXA PSICOTECNICS|2.000,00||2.000,00|1.089,00|1.089,00|1.089,00||911,00|
+|070|1320|22690|DESPESES DIVERSES SEGURETAT|2.000,00||2.000,00|1.697,83|1.697,83|1.697,83||302,17|
+|070|1320|22691|EDUCACIÓ VIARIA|1.250,00||1.250,00|115,75|115,75|115,75||1.134,25|
+|070|1320|22692|RENOVACIONSCARNETS DE CONDUIR<br>POLICIA LOCAL|500,00||500,00|||||500,00|
+|070|1320|22693|QUOTA VETERINARIS|483,00||483,00|487,52|487,52|487,52||-4,52|
+|070|1320|22699|ADQUISIÓ MUNICIÓ|750,00||750,00|749,73|749,73|749,73||0,27|
+|070|1320|22700|NETEJA VESTUARIS POLICIA LOCAL|2.574,84||2.574,84|2.360,27|2.360,27|2.145,70|214,57|214,57|
+|070|1320|22706|MANTENIMENT PROGRAMARI<br>INFORMATIC|2.538,18||2.538,18|2.538,18|2.538,18||2.538,18||
+|070|1320|22799|REDACCIÓ DEL PLA LOCAL DE<br>SEGURETAT|10.000,00|-8.700,00|1.300,00|||||1.300,00|
+|070|1330|22799|SERVEI DE GRUA|12.000,00||12.000,00|6.237,55|6.237,55|6.237,55||5.762,45|
+|070|1330|62200|INVERSIÓ EDIFCIS DIPOSIT MUNICIPAL|50.000,00|175.000,00|225.000,00|||||225.000,00|
+|070|1330|62300|MAQUINÀRIA I UTILLATGE POLICIA<br>LOCAL|3.000,00|5.100,00|8.100,00|2.655,88|2.655,88|2.655,88||5.444,12|
+||||**Suma**|16.302.191,14|4.327.968,95|20.630.160,09|16.128.396,41|16.128.396,41|15.359.037,61|769.358,80|4.501.763,68|
+
+<!-- pàgina 34 -->
+
+_17/06/2026_ 
+
+_9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_25_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|1330<br>070|62600|EQUIPS PER A PROCESSOS<br>D'INFORMACIÓ SEGURETAT|6.500,00|3.600,00|10.100,00|||||10.100,00|
+|9200<br>070|22792|SERVEI DE SEGURETAT EDIFICI<br>CONSISTORIAL|16.670,00||16.670,00|4.513,27|4.513,27|4.513,27||12.156,73|
+|3300<br>080|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>CULTURA|79.450,54|-1.192,42|78.258,12|74.557,99|74.557,99|74.557,99||3.700,13|
+|3300<br>080|13001|HORES EXTRAORDINARIES CULTURA|7.500,00||7.500,00|8.133,17|8.133,17|8.133,17||-633,17|
+|3300<br>080|13002|ALTRES REMUNERACIONS CULTURA|939,68||939,68|||||939,68|
+|3300<br>080|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL AD. GENERAL CULTURA|37.042,07||37.042,07|28.726,37|28.726,37|28.726,37||8.315,70|
+|3300<br>080|16000|Seguretat Social|||||||||
+|3300<br>080|16001|SEGURETAT SOCIAL AD. GENERAL<br>CULTURA|38.760,41||38.760,41|38.976,84|38.976,84|38.976,84||-216,43|
+|3300<br>080|16004|SEGURETAT SOCIAL LABORAL<br>TEMPORAL AD. GENERAL CULTURA|||||||||
+|3300<br>080|16006|SEGURETAT SOCIAL HORES<br>EXTRAORDINÀRIES CULTURA|2.550,00||2.550,00|||||2.550,00|
+|3300<br>080|20300|RENTING DEA CULTURA|566,28||566,28|566,28|566,28|471,90|94,38||
+|3300<br>080|21200|MANTENIMENT CASAL ENTITATS|1.115,80|7,19|1.122,99|609,85|609,85|609,85||513,14|
+|3300<br>080|22100|ENERGIA ELÈCTRICA CASAL ENTITATS|6.800,00||6.800,00|5.812,31|5.812,31|5.812,31||987,69|
+|3300<br>080|22101|AIGUA CASAL ENTITATS|250,00||250,00|162,24|162,24|162,24||87,76|
+|3300<br>080|22199|AIGUA ENVASADA CASAL ENTITATS|400,00||400,00|271,79|271,79|271,79||128,21|
+|3300<br>080|22400|PRIMES ASSEGURANCES CULTURA|3.500,00||3.500,00|2.713,74|2.713,74|2.713,74||786,26|
+|3300<br>080|22609|ALTRES DESPESES ESDEVENIMENTS<br>CULTURALS|15.000,00||15.000,00|5.542,39|5.542,39|5.058,39|484,00|9.457,61|
+|3300<br>080|22699|CAMPANYA ANEM AL TEATRE|5.700,00|5.212,27|10.912,27|5.103,59|5.103,59||5.103,59|5.808,68|
+|3300<br>080|22700|NETEJA CASAL ENTITATS|15.417,48||15.417,48|12.847,90|12.847,90|12.847,90||2.569,58|
+|3300<br>080|22799|TREBALLS REALITZATS ALTRES<br>EMPRESES ESDEVENIMENTS|122.500,00|13.915,00|136.415,00|62.245,92|62.245,92|58.050,29|4.195,63|74.169,08|
+|3300<br>080|41000|PATRONAT CULTURAL PARERA|500,00||500,00|500,00|500,00|500,00|||
+|3340<br>080|22609|PROGRAMACIÓ CICLE CULTURAL ANUAL|23.100,00||23.100,00|11.600,00|11.600,00|11.600,00||11.500,00|
+|3340<br>080|22690|DESPESES DIVERSES<br>COL·LABORADORS AGREGATS RURALS I|3.100,00||3.100,00|||||3.100,00|
+|3340<br>080|22790|PUBLICACIONS CULTURA|7.000,00||7.000,00|6.994,00|6.994,00|6.994,00||6,00|
+|3340<br>080|48900|SUBVENCIONS CULTURA|19.000,00|18.400,00|37.400,00|15.259,01|15.259,01|15.259,01||22.140,99|
+|3340<br>080|48901|ASSOCIACIÓ FESTA DE LA FIL·LOXERA|25.000,00|6.250,00|31.250,00|31.250,00|31.250,00|31.250,00|||
+|3340<br>080|48903|DIABLES SE M'N REFUM|6.400,00|1.600,00|8.000,00|8.000,00|8.000,00|8.000,00|||
+|3340<br>080|48904|ATENEU|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|3340<br>080|48905|ASOCIACIO DE VEINS CAN BENET|2.000,00|250,00|2.250,00|2.250,00|2.250,00|2.250,00|||
+|3340<br>080|48906|ASSOCIACIÓ VEÏNS ESPIELLS|1.100,00|534,25|1.634,25|1.634,25|1.634,25|1.634,25|||
+|3340<br>080|48907|ASSOCIACIÓ VEÏNS MONISTROL|1.100,00|475,00|1.575,00|1.575,00|1.575,00|1.575,00|||
+|||**Suma**|16.754.153,40|4.377.020,24|21.131.173,64|16.461.242,32|16.461.242,32|15.682.005,92|779.236,40|4.669.931,32|
+
+<!-- pàgina 35 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_26_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3340<br>080|48908|ASSOCIACIO DE VEÏNS CAN CATASSUS|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+|3340<br>080|48909|ASSOCIACIÓ DE VEÏNS VIVENDES<br>HABITATGE VILARNAU|1.100,00|275,00|1.375,00|1.375,00|1.375,00|1.375,00|||
+|3340<br>080|48910|ASSOCIACIÓ GRUP D'ENTITATS<br>CULTURALS SANT SADURNÍ D'ANOIA|12.000,00|12.000,00|24.000,00|24.000,00|24.000,00|24.000,00|||
+|3340<br>080|48911|PREMI CELLER DE LLETRES|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|3340<br>080|48912|FOMENT SARDANISTA|3.000,00|450,00|3.450,00|3.450,00|3.450,00|3.450,00|||
+|3340<br>080|48913|ASSOCIACIÓ BALLS POPULARS|9.450,00|2.362,50|11.812,50|4.725,00|4.725,00|4.725,00||7.087,50|
+|3340<br>080|48914|LA CORAL|2.800,00|225,00|3.025,00|3.025,00|3.025,00|3.025,00|||
+|3340<br>080|48915|50È ANIVERSARI CONCERT DE NADAL<br>DE LA CORAL (PRES.2024)||925,00|925,00|925,00|925,00|925,00|||
+|3340<br>080|48919|ASSOCIACÓ DE VEINS BARRI SANT<br>LLORENÇ-TRIOLA|1.100,00|300,00|1.400,00|1.125,00|1.125,00|1.125,00||275,00|
+|3340<br>080|48920|SUBVENCIÓ PUNTAIRES|500,00||500,00|500,00|500,00|500,00|||
+|3360<br>080|60900|INVERSIÓ ELEMENTS CULTURALS|||||||||
+|3380<br>080|22706|ESTUDIS I TREBALLS TECNICS PAU<br>FESTES|3.000,00||3.000,00|2.359,50|2.359,50|1.694,00|665,50|640,50|
+|3380<br>080|22709|SERVEIS DE VIGILÀNCIA PRIVADA|61.345,47|5.141,00|66.486,47|39.520,62|39.520,62|35.255,59|4.265,03|26.965,85|
+|3380<br>080|48900|PREMIS CARNESTOLTES||600,00|600,00|600,00|600,00|500,00|100,00||
+|3381<br>080|22609|FESTES DELS BARRIS|17.100,00||17.100,00|24.248,59|24.248,59|23.782,74|465,85|-7.148,59|
+|3382<br>080|22609|FIRES I FESTES|40.000,00||40.000,00|63.756,10|63.756,10|62.546,10|1.210,00|-23.756,10|
+|3382<br>080|22799|EDICIO PROGRAMA DE FIRES|13.100,00|-4.400,00|8.700,00|8.651,50|8.651,50|8.651,50||48,50|
+|3383<br>080|22609|FESTA MAJOR|20.000,00|4.400,00|24.400,00|28.258,55|28.258,55||28.258,55|-3.858,55|
+|3321<br>081|13000|RETRIBUCIONS BÀSIQUES BIBLIOTECA|176.343,33|1.669,40|178.012,73|220.363,58|220.363,58|220.363,58||-42.350,85|
+|3321<br>081|13002|ALTRES REMUNERACIONS BIBLIOTECA||650,00|650,00|2.950,41|2.950,41|2.950,41||-2.300,41|
+|3321<br>081|13100|RETRIBUCIONS BÀSIQUES LABORAL<br>TEMPORAL BIBLIOTECA|51.216,51||51.216,51|||||51.216,51|
+|3321<br>081|16001|SEGURETAT SOCIAL LABORAL FIX<br>BIBLIOTECA|75.094,75|548,60|75.643,35|72.164,09|72.164,09|72.164,09||3.479,26|
+|3321<br>081|21200|MANTENIMENT CENTRE CULTURAL<br>PLAÇA NOVA|2.400,00||2.400,00|1.610,73|1.610,73|1.610,73||789,27|
+|3321<br>081|22001|ADQUISICIONS PREMSA, REVISTES I<br>ALTRES CENTRE CULTURAL|11.610,00|1.700,00|13.310,00|9.383,25|9.383,25|8.202,35|1.180,90|3.926,75|
+|3321<br>081|22100|ENERGIA ELECTRICA CENTRE<br>CULTURAL PLAÇA NOVA|36.400,00||36.400,00|34.071,90|34.071,90|34.071,90||2.328,10|
+|3321<br>081|22101|AIGUA CENTRE CULTURAL PLAÇA NOVA|500,00||500,00|329,86|329,86|329,86||170,14|
+|3321<br>081|22199|AIGUA ENVASADA CENTRE CULTURAL<br>PLAÇA NOVA|450,00||450,00|386,84|386,84|386,84||63,16|
+|3321<br>081|22609|<br>DESPESES DEL PREMI CELLER DE<br>LLETRES|2.800,00||2.800,00|2.799,59|2.799,59|679,59|2.120,00|0,41|
+|3321<br>081|22610|PLA DE LECTURA MUNICIPAL|3.000,00||3.000,00|3.500,00|3.500,00|1.750,00|1.750,00|-500,00|
+|||**Suma**|17.305.163,46|4.403.866,74|21.709.030,20|17.021.328,37|17.021.328,37|16.201.569,27|819.759,10|4.687.701,83|
+
+<!-- pàgina 36 -->
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_27_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+|APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|3321<br>081|22699|ALTRES DESPESES DIVERSES CENTRE<br>CULTURAL PLAÇA NOVA|4.600,00||4.600,00|3.905,94|3.905,94|3.399,07|506,87|694,06|
+|3321<br>081|22700|NETEJA CENTRE CULTURAL PLAÇA<br>NOVA|42.892,56||42.892,56|35.743,80|35.743,80|35.743,80||7.148,76|
+|3321<br>081|22799|ACTIVITATS CENTRE CULTURAL PLAÇA<br>NOVA|20.500,00|3.935,50|24.435,50|16.789,56|16.789,56|9.915,32|6.874,24|7.645,94|
+|3322<br>081|21200|MANTENIMENT CENTRE CULTURAL<br>PLAÇA NOVA (PRESSUPOST 2024)||326,82|326,82|||||326,82|
+|3380<br>082|20400|LLOGUER CARROCES DE REIS|19.000,00||19.000,00|18.137,90|18.137,90|18.137,90||862,10|
+|3380<br>082|22609|ACTIVITATS FESTES NO TRADICIONALS|32.000,00|6.497,86|38.497,86|33.718,59|33.718,59|33.447,95|270,64|4.779,27|
+|1350<br>090|22701|PREVENCIÓ INCENDIS FORESTALS|1,00||1,00|||||1,00|
+|1610<br>090|22799|DESPESES DIVERSES ADQUISICIÓ<br>ACCIONS||500,00|500,00|388,74|388,74|388,74||111,26|
+|1610<br>090|86010|ACCIONS COMUNITAT MINA I AIGÚES DE<br>LA SALUT,SA||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+|1621<br>090|22791|DEIXALLERIA|377.366,44|-115.993,32|261.373,12|268.747,41|268.747,41|204.567,23|64.180,18|-7.374,29|
+|1621<br>090|22799|TREBALLS DIVERSOS RESIDUS|8.000,00||8.000,00|3.799,99|3.799,99||3.799,99|4.200,01|
+|1621<br>090|46300|APORTACIO MANCOMUNITAT MEDI<br>AMBIENT|1.623.045,78|145.727,76|1.768.773,54|1.631.600,14|1.631.600,14|1.631.600,14||137.173,40|
+|1621<br>090|61900|ALTRES INVERSIONS DEIXALLERIA||17.888,04|17.888,04|17.888,04|17.888,04|17.888,04|||
+|1700<br>090|13000|RETRIBUCIONS BÀSIQUES AD. GENERAL<br>MEDI AMBIENT|35.235,35|176,18|35.411,53|45.833,31|45.833,31|45.833,31||-10.421,78|
+|1700<br>090|13001|HORES EXTRAORDINARIES AD.<br>GENERAL MEDI AMBIENT|201,00||201,00|||||201,00|
+|1700<br>090|13002|ALTRES REMUNERACIONS MEDI<br>AMBIENT|18.205,67||18.205,67|3.435,16|3.435,16|3.435,16||14.770,51|
+|1700<br>090|16001|SEGURETAT SOCIAL AD. GENERAL MEDI<br>AMBIENT|17.785,74||17.785,74|15.335,22|15.335,22|15.335,22||2.450,52|
+|1700<br>090|22103|COMBUSTIBLES I CARBURANTS MEDI<br>AMBIENT|900,00||900,00|249,43|249,43|224,88|24,55|650,57|
+|1700<br>090|22690|DESPESES CAMÍ DEL RIU|3.501,15||3.501,15|785,59|785,59|785,59||2.715,56|
+|1700<br>090|22699|DESPESES DIVERSES MEDI AMBIENT|2.000,00||2.000,00|1.094,35|1.094,35|1.094,35||905,65|
+|1700<br>090|46300|CONVENI RIU INCLUSIU|17.000,00|17.000,00|34.000,00|34.000,00|34.000,00|34.000,00|||
+|1700<br>090|48950|ASSOCIACIÓ MUNICIPIS PORTA A PORTA|1.400,00||1.400,00|1.330,55|1.330,55|1.330,55||69,45|
+|1700<br>090|61900|ACTUACIONS DE REPOSICIÓ MEDI<br>AMBIENT|||||||||
+|1722<br>090|46600|AGRUPACIO DE DEFENSA FORESTAL|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|1790<br>090|22699|EFICIÈNCIA ENERGÈTICA|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|9240<br>091|22699|DESPESES DIVERSES PARTICIPACIÓ<br>CIUTADANA|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|1501<br>092|16002|SEGURETAT SOCIAL LABORAL<br>TEMPORAL P.CIUTADANA/HABITATGE|||||||||
+|1521<br>092|12003|RETRIBUCIONS BÀSIQUES HABITAGE C1|12.122,31|601,37|12.723,68|10.136,32|10.136,32|10.136,32||2.587,36|
+|||**Suma**|19.567.340,46|4.487.826,95|24.055.167,41|19.196.312,47|19.196.312,47|18.301.403,77|894.908,70|4.858.854,94|
+
+<!-- pàgina 37 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_28_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|092|1521|12006|TRIENNIS HABITATGE|443,60||443,60|370,87|370,87|370,87||72,73|
+|092|1521|12100|COMPLEMENT DE DESTI HABITATGE|5.237,32||5.237,32|4.394,42|4.394,42|4.394,42||842,90|
+|092|1521|12101|COMPLEMENT ESPECÍFIC HABITATGE|7.522,78||7.522,78|9.598,20|9.598,20|9.598,20||-2.075,42|
+|092|1521|13000|RETRIBUCIONS BASIQUESPARTICIPACIO<br>CIUTADANA/HABITATGE|63.398,38||63.398,38|64.722,10|64.722,10|64.722,10||-1.323,72|
+|092|1521|13002|ALTRES REMUNERACIONS HABITATGE|9.036,12||9.036,12|||||9.036,12|
+|092|1521|13100|RETRIBUCIONS LABORAL TEMPORAL<br>PARTICIPACIO CIUTA./HABITATGE|22.514,90||22.514,90|27.780,70|27.780,70|27.780,70||-5.265,80|
+|092|1521|16000|SEGURETAT SOCIAL FUNCIONARIS<br>HABITATGE|6.838,02|191,23|7.029,25|8.823,21|8.823,21|8.823,21||-1.793,96|
+|092|1521|16001|SEGURETAT SOCIAL LABORAL FIX<br>PART.CIUTADANA/HABITATGE|31.407,85||31.407,85|21.477,70|21.477,70|21.477,70||9.930,15|
+|092|1521|21200|MANTENIMENT HABITATGES CESSIÓ<br>D'US - CONVENI SAREB|750,00||750,00|||||750,00|
+|092|1521|22198|DESPESES SUBMINISTRAMENTS I<br>ALTRES (HABITATGES AMB CESSIÓ)|1.215,00||1.215,00|1.857,75|1.857,75|1.857,75||-642,75|
+|092|1521|22199|AIGUA ENVASADA HABITATGE|250,00||250,00|252,22|252,22|252,22||-2,22|
+|092|1521|22690|ALTRES DESPESES DIVERSES<br>HABITATGE|4.000,00||4.000,00|2.976,60|2.976,60|2.976,60||1.023,40|
+|092|1521|22698|DESPESES COST DE CESSIÓ<br>D'HABITATGES|4.200,00|1.035,00|5.235,00|5.499,92|5.499,92|1.035,00|4.464,92|-264,92|
+|092|1521|22699|DESPESES SUPORT SERVEI LOCAL<br>D'HABITATGE|13.900,00||13.900,00|4.982,12|4.982,12|4.982,12||8.917,88|
+|092|1521|22706|TREBALLS TÈCNICS SIDH:SERVEI<br>INTERMEDIACIÓ DEUTES D'HABITAGE|13.000,00|-5.000,00|8.000,00|||||8.000,00|
+|092|1521|48900|CONVENI AGÈNCIA HABITATGE|2.093,58|176,92|2.270,50|2.135,94|2.135,94|1.605,81|530,13|134,56|
+|092|1521|60900|ADQUISICIÓ PISOS||8.385,40|8.385,40|1.469,43|1.469,43|1.469,43||6.915,97|
+|092|1521|63200|INVERSIÓ REFORMA PISOS||1.423,00|1.423,00|||||1.423,00|
+|093|4411|22799|SERVEI DE MOBILITAT|192.214,50|15.806,49|208.020,99|208.020,87|208.020,87|159.334,23|48.686,64|0,12|
+|093|4413|48900|AMTU|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+|100|9120|10000|RETRIBUCIONS BÀSIQUES ORGANS DE<br>GOVERN|197.210,74|986,05|198.196,79|191.201,19|191.201,19|191.201,19||6.995,60|
+|100|9120|16000|SEGURETAT SOCIAL ORGANS DE<br>GOVERN|63.107,44|315,56|63.423,00|61.696,11|61.696,11|61.696,11||1.726,89|
+|100|9120|16200|FORMACIÓ ORGANS DE GOVERN|1.020,00||1.020,00|||||1.020,00|
+|100|9120|23000|DIETES DELS MEMBRES DELS ÒRGANS<br>DE GOVERN.|||||||||
+|100|9120|23001|ASSITENCIES REGIDORS|99.000,00||99.000,00|97.280,00|97.280,00|97.280,00||1.720,00|
+|100|9120|23100|LOCOMOCIO DELS MEMBRES DELS<br>ÒRGANS DE GOVERN.|||||||||
+|100|9120|48950|APORTACIÓ GRUPS MUNICIPALS|74.662,40|-350,31|74.312,09|60.264,00|60.264,00|60.264,00||14.048,09|
+|101|2313|49000|COOPERACIÓ INTERNACIONAL||60.000,00|60.000,00|58.300,00|58.300,00||58.300,00|1.700,00|
+||||**Suma**|20.382.563,09|4.570.796,29|24.953.359,38|20.031.586,47|20.031.586,47|19.024.696,08|1.006.890,39|4.921.772,91|
+
+<!-- pàgina 38 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:35:34AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_29_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+## I. LIQUIDACIÓ DEL PRESSUPOST DE DESPESES 
+
+||APLICA<br>|CIÓ<br>|DESCRIPCIÓ|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||PRESS|P.||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|101|4320|46500|RESSONS PENEDÈS CONSELL<br>COMARCAL||31.000,00|31.000,00|31.000,00|31.000,00|31.000,00|||
+|101|9121|22601|ATENCIONS PROTOCOL·LÀRIES I<br>REPRESENTATIVES.|5.000,00||5.000,00|5.538,71|5.538,71|4.887,51|651,20|-538,71|
+|101|9121|22699|DESPESES DIVERSES ALCALDIA|13.000,00|22.000,00|35.000,00|26.135,27|26.135,27|26.106,23|29,04|8.864,73|
+|101|9122|13000|RETRIBUCIONS BÀSIQUES ALCALDIA|38.571,88|192,82|38.764,70|37.012,89|37.012,89|37.012,89||1.751,81|
+|101|9122|13002|ALTRES REMUNERACIONS ALCALDIA|||||||||
+|101|9122|16001|SEGURETAT SOCIAL ALCALDIA|12.728,72|63,66|12.792,38|12.346,06|12.346,06|12.346,06||446,32|
+|101|9123|22601|ATENCIONS PROTOCOL·LÀRIES I<br>REPRESENTATIVES AGERMANAMENTS|4.000,00||4.000,00|3.297,92|3.297,92|2.454,65|843,27|702,08|
+|101|9123|22693|ACTES INSTITUCIONALS|3.500,00||3.500,00|100,00|100,00|100,00||3.400,00|
+|101|9124|48900|ASOCIACIÓN MUSEOS DEL VINO|300,00||300,00|300,00|300,00|300,00|||
+|101|9124|48903|ASSOCIACIÓ DE MUNICIPIS PER LA<br>INDEPENDÈNCIA|1.200,00||1.200,00|1.115,50|1.115,50|1.115,50||84,50|
+|101|9124|48950|FEDERACIÓ DE MUNICIPIS|2.130,00|350,31|2.480,31|2.480,31|2.480,31|2.480,31|||
+|101|9124|48951|ASSOCIACIÓ CATALANA DE MUNICIPIS I<br>COMARQUES|2.300,00||2.300,00|2.234,00|2.234,00|2.234,00||66,00|
+|101|9124|48952|XATIC - XARXA DE TURISME INDUSTRIAL<br>DE CATALUNYA|1.250,00||1.250,00|1.250,00|1.250,00|1.250,00|||
+|101|9124|48953|FEDERACIÓN ESPAÑOLA DE MUNICIPIOS<br>Y PROVINCIAS|500,00||500,00|500,00|500,00|500,00|||
+|101|9124|48954|ASSOCIACIÓ EAI INNOVI|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+|101|9124|48955|ACEVIN|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|101|9124|48956|FEDERACIÓ DE RADIOS LOCALS DE<br>CATALUNYA|220,00||220,00|217,80|217,80|217,80||2,20|
+|101|9124|48957|SUMAR EMPRESA D'ACCIÓ SOCIAL|650,00||650,00|647,05|647,05|647,05||2,95|
+|101|9410|45391|ALTRES SUBVENCIONS A ORGANISMES<br>PÚBLICS DEPENENTS DE CCAA<br>**Suma**|20.471.013,69|1.350,00<br>4.625.753,08|1.350,00<br>25.096.766,77|574,86<br>20.159.436,84|574,86<br>20.159.436,84|19.150.448,08|574,86<br>1.008.988,76|775,14<br>4.937.329,93|
+
+<!-- pàgina 39 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_1_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|10|Òrgan|s de govern i personal directiu||||||||||
+||100|Retribucions bàsiques i altres remu<br>dels membres|neracions|||||||||
+||10000|Retribucions bàsiques||197.210,74|986,05|198.196,79|198.196,79|191.201,19|191.201,19||6.995,60|
+||||Total Concepte|197.210,74|986,05|198.196,79|198.196,79|191.201,19|191.201,19||6.995,60|
+||||Total Article|197.210,74|986,05|198.196,79|198.196,79|191.201,19|191.201,19||6.995,60|
+|12|Person|al Funcionari||||||||||
+||120|Retribucions bàsiques||||||||||
+||12000|Sous del Grup A1||161.995,05|-22.394,30|139.600,75|120.577,56|112.137,86|112.137,86||27.462,89|
+||12001|Sous del Grup A2||300.728,26|-17.961,09|282.767,17|261.082,83|255.509,53|255.509,53||27.257,64|
+||12003|Sous del Grup C1||545.503,81|2.381,79|547.885,60|566.331,86|560.581,33|559.241,40|1.339,93|-12.695,73|
+||12004|Sous del Grup C2||51.376,29||51.376,29|51.863,34|48.955,78|48.955,78||2.420,51|
+||12006|Triennis||137.721,17||137.721,17|137.999,55|127.431,05|127.431,05||10.290,12|
+||||Total Concepte|1.197.324,58|-37.973,60|1.159.350,98|1.137.855,14|1.104.615,55|1.103.275,62|1.339,93|54.735,43|
+||121|Retribucions complementàries||||||||||
+||12100|Complement de destinació||558.262,79|-12.344,72|545.918,07|524.478,22|507.300,13|506.634,07|666,06|38.617,94|
+||12101|Complement específic||1.006.636,49|-18.132,97|988.503,52|968.257,10|958.292,75|956.925,64|1.367,11|30.210,77|
+||12103|Altres complements||106.336,45|26.600,00|132.936,45|175.503,96|173.621,38|173.149,03|472,35|-40.684,93|
+||||Total Concepte|1.671.235,73|-3.877,69|1.667.358,04|1.668.239,28|1.639.214,26|1.636.708,74|2.505,52|28.143,78|
+||||Total Article|2.868.560,31|-41.851,29|2.826.709,02|2.806.094,42|2.743.829,81|2.739.984,36|3.845,45|82.879,21|
+|13|Person|al Laboral||||||||||
+||130|Laboral Fix||||||||||
+||13000|Retribucions bàsiques||3.258.965,75|53.668,22|3.312.633,97|3.419.431,87|3.346.563,91|3.346.563,91||-33.929,94|
+||13001|Hores extraordinàries||153.167,72|25.247,57|178.415,29|128.945,66|128.595,33|128.595,33||49.819,96|
+||13002|Altres remuneracions||130.304,90|650,00|130.954,90|56.617,31|20.545,80|20.545,80||110.409,10|
+
+<!-- pàgina 40 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||13003|Altres remuneracions||24.328,00|175,00|24.503,00|17.125,52|16.798,49|16.798,49||7.704,51|
+||13004|Altres remuneracions||3.500,00||3.500,00|1.696,71|1.652,21|1.652,21||1.847,79|
+||||Total Concepte|3.570.266,37|79.740,79|3.650.007,16|3.623.817,07|3.514.155,74|3.514.155,74||135.851,42|
+||131|Laboral temporal||||||||||
+||13100|Laboral temporal||280.580,22|5.437,11|286.017,33|290.646,75|266.059,07|266.059,07||19.958,26|
+||||Total Concepte|280.580,22|5.437,11|286.017,33|290.646,75|266.059,07|266.059,07||19.958,26|
+||||Total Article|3.850.846,59|85.177,90|3.936.024,49|3.914.463,82|3.780.214,81|3.780.214,81||155.809,68|
+|14|Altre p|ersonal||||||||||
+||143|Altre personal||||||||||
+||14300|Altre personal||26.941,63|-12.701,66|14.239,97|1,00||||14.239,97|
+||14301|Altre personal||7.808,51||7.808,51|5.856,35||||7.808,51|
+||14302|Altre personal||10.000,00|19.816,84|29.816,84|39.511,12|37.628,51|37.628,51||-7.811,67|
+||14305|Altre personal||48.370,00||48.370,00|59.507,18|51.932,76|51.932,76||-3.562,76|
+||14306|Altre personal|||||4.190,29|4.189,27|4.189,27||-4.189,27|
+||14307|Altre personal||27.564,18|13.083,12|40.647,30|29.825,73|27.004,41|27.004,41||13.642,89|
+||14314|ALTRE PERSONAL||22.801,54|-2.561,52|20.240,02|16.074,01|12.758,74|12.758,74||7.481,28|
+||14315|Altre personal Garantia Juvenil|||||7.707,80|7.706,80|7.706,80||-7.706,80|
+||14316|PLA GARANTIA JUVENIL|||||1,00|||||
+||||Total Concepte|143.485,86|17.636,78|161.122,64|162.674,48|141.220,49|141.220,49||19.902,15|
+||||Total Article|143.485,86|17.636,78|161.122,64|162.674,48|141.220,49|141.220,49||19.902,15|
+|15|Incenti|us al rendiment||||||||||
+||150|Productivitat||||||||||
+||15001|INCENTIVACIÓ 2017||68.880,00|67.199,45|136.079,45|136.079,45|136.078,49|136.078,49||0,96|
+||15002|INDEMNITZACIÓ AL PERSONAL||10.000,00||10.000,00|6.555,22|6.554,22|6.554,22||3.445,78|
+||||Total Concepte|78.880,00|67.199,45|146.079,45|142.634,67|142.632,71|142.632,71||3.446,74|
+
+<!-- pàgina 41 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||151|Gratificacions||||||||||
+||15100|Gratificacions||45.519,70|16.100,00|61.619,70|47.945,16|46.658,78|46.658,78||14.960,92|
+||15101|Gratificacions||24.120,00||24.120,00|26.996,60|25.875,00|25.875,00||-1.755,00|
+||15102|Gratificacions||2.137,19||2.137,19|282,06|272,44|272,44||1.864,75|
+||15103|Gratificacions||9.000,00||9.000,00|7.981,00|7.740,00|7.740,00||1.260,00|
+||15106|Gratificacions||22.646,00||22.646,00|22.408,84|21.808,84|21.808,84||837,16|
+|||T|otal Concepte|103.422,89|16.100,00|119.522,89|105.613,66|102.355,06|102.355,06||17.167,83|
+||||Total Article|182.302,89|83.299,45|265.602,34|248.248,33|244.987,77|244.987,77||20.614,57|
+|16|Quotes<br>l'ocupa|, prestacions i despeses socials a càrrec d<br>do|e|||||||||
+||160|Quotes socials||||||||||
+||16000|Seguretat Social||837.631,87|33.388,29|871.020,16|887.942,22|887.345,67|887.345,67||-16.325,51|
+||16001|Seguretat Social||1.224.269,67|11.571,00|1.235.840,67|1.134.787,97|1.117.934,40|1.117.866,95|67,45|117.906,27|
+||16002|Seguretat Social||||||||||
+||16003|Seguretat Social||2.654,89||2.654,89|||||2.654,89|
+||16004|Seguretat Social||||||||||
+||16005|Seguretat Social||3.400,00||3.400,00|||||3.400,00|
+||16006|Seguretat Social||9.035,73||9.035,73|||||9.035,73|
+||16007|Seguretat Social||4.080,00||4.080,00|||||4.080,00|
+||16009|Altres quotes||||||||||
+||16010|SEGURETAT SOCIAL||3.400,00||3.400,00|933,95||||3.400,00|
+||16011|Seguretat Social||23.419,20|22.848,15|46.267,35|22.848,15||||46.267,35|
+||16015|SEGURETAT SOCIAL NOCTURNITAT||17.635,80||17.635,80|19.102,88|19.102,88|19.102,88||-1.467,08|
+||16016|SEGURETAT SOCIAL PLA GARANTIA<br>JUVENIL||4.080,00||4.080,00|||||4.080,00|
+||16017<br>16018|SEGURETAT SOCIAL FESTIUS<br>SEGURETAT SOCIAL CANVI DE TORN||3.060,00||3.060,00|||||3.060,00|
+
+<!-- pàgina 42 -->
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Data obtenció 17/06/2026_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+_4_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 1 DESPESES DE PERSONAL** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||16019|SEGURETAT SOCIAL SUBSTITUCIONS|6.120,00||6.120,00|||||6.120,00|
+||16020|SEGURETAT SOCIAL ALTRES PERSONAL|300,00||300,00|218,91|218,91|218,91||81,09|
+||16021|Quotes seguretat socials Garantia Juvenil|9.165,09|6.443,92|15.609,01|6.925,12|6.925,12|6.925,12||8.683,89|
+|||Total Concepte|2.148.252,25|74.251,36|2.222.503,61|2.072.759,20|2.031.526,98|2.031.459,53|67,45|190.976,63|
+||162|Despeses socials del personal|||||||||
+||16200|Formació i perfeccionament del personal|13.020,00|-3.985,00|9.035,00|376,40|376,40|256,40|120,00|8.658,60|
+||16204|Acció social|21.874,95|3.985,00|25.859,95|25.557,25|1.297,30|1.297,30||24.562,65|
+|||Total Concepte|34.894,95||34.894,95|25.933,65|1.673,70|1.553,70|120,00|33.221,25|
+|||Total Article|2.183.147,20|74.251,36|2.257.398,56|2.098.692,85|2.033.200,68|2.033.013,23|187,45|224.197,88|
+|||Total Capítol|9.425.553,59|219.500,25|9.645.053,84|9.428.370,69|9.134.654,75|9.130.621,85|4.032,90|510.399,09|
+
+<!-- pàgina 43 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|20|Arrend|aments i cànons|||||||||
+||202|Arrendaments d'edificis i altres construccions|||||||||
+||20200|Arrendament d'edificis i altres construccions|68.822,81|-8.135,85|60.686,96|52.229,24|51.706,24|32.792,19|18.914,05|8.980,72|
+|||Total Concepte|68.822,81|-8.135,85|60.686,96|52.229,24|51.706,24|32.792,19|18.914,05|8.980,72|
+||203|Arrendaments de maquinària, instal·lacions i<br>utillatge|||||||||
+||20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|145.723,04|3.424,71|149.147,75|145.524,28|133.936,26|104.151,88|29.784,38|15.211,49|
+|||Total Concepte|145.723,04|3.424,71|149.147,75|145.524,28|133.936,26|104.151,88|29.784,38|15.211,49|
+||204|Arrendaments de material de transport|||||||||
+||20400|Arrendament de material de transport|66.793,54|1.112,74|67.906,28|65.539,20|61.763,73|52.990,78|8.772,95|6.142,55|
+|||Total Concepte|66.793,54|1.112,74|67.906,28|65.539,20|61.763,73|52.990,78|8.772,95|6.142,55|
+||206|Arrendaments d'equips per a processos<br>d'informació|||||||||
+||20600|Arrendament d'equips per a processos<br>d'informació|57.007,16||57.007,16|32.007,16|32.007,12|26.672,60|5.334,52|25.000,04|
+||20601|ARRENDAMENTS D'EQUIPS PER A<br>PROCESSOS D'INFORMACIÓ.|18.637,44|8.325,55|26.962,99|26.663,12|24.940,01|21.336,85|3.603,16|2.022,98|
+||20602|RENTING DESFIBRILADOR|3.500,00||3.500,00|2.934,25|2.934,25|2.934,25||565,75|
+|||Total Concepte|79.144,60|8.325,55|87.470,15|61.604,53|59.881,38|50.943,70|8.937,68|27.588,77|
+|||Total Article|360.483,99|4.727,15|365.211,14|324.897,25|307.287,61|240.878,55|66.409,06|57.923,53|
+|21|Repara|cions, manteniment i conservació|||||||||
+||210|Infraestructures i béns naturals|||||||||
+||21000|Infraestructures|98.349,30||98.349,30|95.384,81|71.893,38|63.650,93|8.242,45|26.455,92|
+||21001|Infraestructures|20.501,03||20.501,03|15.274,44|14.819,05|14.338,24|480,81|5.681,98|
+|||Total Concepte|118.850,33||118.850,33|110.659,25|86.712,43|77.989,17|8.723,26|32.137,90|
+||212|Edificis i altres construccions|||||||||
+||21200|Manteniment edificis|131.900,40|14.319,90|146.220,30|117.792,17|106.735,55|93.889,52|12.846,03|39.484,75|
+
+<!-- pàgina 44 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_6_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|131.900,40|14.319,90|146.220,30|117.792,17|106.735,55|93.889,52|12.846,03|39.484,75|
+||213|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|41.600,00|8.625,00|50.225,00|36.920,93|36.430,39|34.946,89|1.483,50|13.794,61|
+|||Total Concepte|41.600,00|8.625,00|50.225,00|36.920,93|36.430,39|34.946,89|1.483,50|13.794,61|
+||214|Elements de transport|||||||||
+||21400|Elements de transport|42.300,00|-600,00|41.700,00|27.159,53|27.159,53|26.760,23|399,30|14.540,47|
+|||Total Concepte|42.300,00|-600,00|41.700,00|27.159,53|27.159,53|26.760,23|399,30|14.540,47|
+||215|Mobiliari|||||||||
+||21500|Mobiliari urbà|3.000,00||3.000,00|2.505,67|2.505,67|2.505,67||494,33|
+|||Total Concepte|3.000,00||3.000,00|2.505,67|2.505,67|2.505,67||494,33|
+||216|Equips per a processos d'informació|||||||||
+||21600|Equips per a processos d'informació|11.200,00||11.200,00|9.676,60|4.766,48|3.611,71|1.154,77|6.433,52|
+|||Total Concepte|11.200,00||11.200,00|9.676,60|4.766,48|3.611,71|1.154,77|6.433,52|
+||219|Altre immobilitzat material|||||||||
+||21900|Altres immobilitzat material|1.100,00||1.100,00|884,36|884,36|119,35|765,01|215,64|
+|||Total Concepte|1.100,00||1.100,00|884,36|884,36|119,35|765,01|215,64|
+|||Total Article|349.950,73|22.344,90|372.295,63|305.598,51|265.194,41|239.822,54|25.371,87|107.101,22|
+|22|Materia|l, subministraments i altres|||||||||
+||220|Material d'oficina|||||||||
+||22000|Ordinari no inventariable|7.950,00||7.950,00|4.382,48|3.885,87|3.242,17|643,70|4.064,13|
+||22001|Premsa, revistes, llibres i altres publicacions|15.426,95|5.301,47|20.728,42|20.107,40|16.522,25|15.341,35|1.180,90|4.206,17|
+||22002|Material informàtic no inventariable|9.900,00||9.900,00|9.060,25|9.060,25|9.060,25||839,75|
+||221|Total Concepte<br>Subministraments|33.276,95|5.301,47|38.578,42|33.550,13|29.468,37|27.643,77|1.824,60|9.110,05|
+
+<!-- pàgina 45 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||22100|Energia elèctrica||493.600,00||493.600,00|519.214,00|421.554,82|413.045,91|8.508,91|72.045,18|
+||22101|Aigua||33.650,00|8.049,00|41.699,00|24.481,40|24.481,40|24.481,40||17.217,60|
+||22102|Gas||72.034,84|-2.800,00|69.234,84|59.208,26|42.628,34|42.628,34||26.606,50|
+||22103|Combustibles i carburants||79.425,00|5.093,96|84.518,96|52.754,73|50.284,73|50.014,96|269,77|34.234,23|
+||22104|Vestuari||37.384,77||37.384,77|37.934,93|33.620,73|31.539,11|2.081,62|3.764,04|
+||22110|Productes de neteja i sanejament||30.717,07|-3.000,00|27.717,07|27.765,67|21.333,22|19.431,51|1.901,71|6.383,85|
+||22111|Subministraments de recanvis de maq<br>utillatge i elem|uinària,|3.800,00||3.800,00|3.819,24|3.819,24|3.785,79|33,45|-19,24|
+||22190|ALTRES SUMINISTRAMENTS||6.500,00|900,00|7.400,00|3.720,07|3.720,07|3.720,07||3.679,93|
+||22198|COMPRA MATERIAL STOCK||1.215,00||1.215,00|1.857,75|1.857,75|1.857,75||-642,75|
+||22199|Altres subministraments||7.950,00||7.950,00|6.414,51|6.414,51|6.414,51||1.535,49|
+||||Total Concepte|766.276,68|8.242,96|774.519,64|737.170,56|609.714,81|596.919,35|12.795,46|164.804,83|
+||222|Comunicacions||||||||||
+||22200|Serveis de telecomunicacions||65.812,00||65.812,00|66.935,25|57.685,10|42.807,02|14.878,08|8.126,90|
+||22201|Postals||15.413,30||15.413,30|13.689,12|7.601,76|5.849,63|1.752,13|7.811,54|
+||||Total Concepte|81.225,30||81.225,30|80.624,37|65.286,86|48.656,65|16.630,21|15.938,44|
+||223|Transports||||||||||
+||22300|Missatgeria||13.810,00|-13.250,26|559,74|17,85|17,85|17,85||541,89|
+||||Total Concepte|13.810,00|-13.250,26|559,74|17,85|17,85|17,85||541,89|
+||224|Primes d'assegurances||||||||||
+||22400|Primes assegurances||71.272,85||71.272,85|67.313,23|66.593,55|66.593,55||4.679,30|
+||||Total Concepte|71.272,85||71.272,85|67.313,23|66.593,55|66.593,55||4.679,30|
+||225|Tributs||||||||||
+||22501|Tributs de les comunitats autònomes||2.000,00||2.000,00|1.089,00|1.089,00|1.089,00||911,00|
+||22502|Tributs de les entitats locals||1.750,00||1.750,00|527,91|527,91|527,91||1.222,09|
+
+<!-- pàgina 46 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_8_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|3.750,00||3.750,00|1.616,91|1.616,91|1.616,91||2.133,09|
+||226|Despeses diverses|||||||||
+||22601|Atencions protocol·làries i representatives|19.000,00|1.777,15|20.777,15|14.345,36|14.345,36|12.850,89|1.494,47|6.431,79|
+||22602|COMUNICACIÓ SOCIAL I CASA DE LA VILA|40.440,05|424,70|40.864,75|38.002,20|35.448,56|35.448,56||5.416,19|
+||22603|Publicació en Diaris Oficials|10.000,00||10.000,00|9.080,37|9.080,37|8.853,12|227,25|919,63|
+||22604|Jurídics, contenciosos|1.000,00||1.000,00|1.868,62|1.868,62|1.868,62||-868,62|
+||22606|Reunions, conferències i cursos|15.000,00|-13.425,89|1.574,11|640,82|640,81|640,81||933,30|
+||22609|Activitats culturals i esportives|204.706,56|11.171,86|215.878,42|234.986,95|218.501,76|177.896,17|40.605,59|-2.623,34|
+||22610|PROMOCIO DE LA VELLESA|7.000,00||7.000,00|8.092,04|8.092,04|6.342,04|1.750,00|-1.092,04|
+||22690|ALTRES DESPESES DIVERSES|42.321,15|35.601,58|77.922,73|54.700,16|53.151,65|53.151,65||24.771,08|
+||22691|ALTRES DESPESES DIVERSES|1.250,00||1.250,00|115,75|115,75|115,75||1.134,25|
+||22692|DESPESES DIVERSES.|7.000,00|1.136,87|8.136,87|7.750,21|7.750,21|5.268,10|2.482,11|386,66|
+||22693|25 ANYS AGERMANAMENT|13.483,00||13.483,00|8.996,80|8.521,53|4.675,11|3.846,42|4.961,47|
+||22694|EL FIL|22.094,60|3.102,03|25.196,63|24.775,10|15.760,41|15.760,41||9.436,22|
+||22697|PROJECTE PACTE D'ESTAT VIOLÈNCIA DE<br>GÈNERE 2022|10.472,04|12.620,44|23.092,48|22.088,21|21.303,21|12.699,19|8.604,02|1.789,27|
+||22698|PROJECTE ORQUESTRA INTEGRADA|5.000,00|1.035,00|6.035,00|5.899,92|5.499,92|1.035,00|4.464,92|535,08|
+||22699|Altres despeses diverses|301.994,63|102.285,76|404.280,39|355.824,01|295.054,58|207.765,39|87.289,19|109.225,81|
+|||Total Concepte|700.762,03|155.729,50|856.491,53|787.166,52|695.134,78|544.370,81|150.763,97|161.356,75|
+||227|Treballs realitzats per altres empreses i<br>professionals|||||||||
+||22700|Neteja i lavabo|587.689,84|27.184,58|614.874,42|567.058,26|513.365,38|444.820,05|68.545,33|101.509,04|
+||22701|Seguretat|1,00||1,00|||||1,00|
+||22706|Estudis i treballs tècnics|362.926,81|48.135,37|411.062,18|248.759,45|175.001,83|133.304,92|41.696,91|236.060,35|
+||22708|Serveis de recaptació a favor de l'entitat|160.000,00|47.620,00|207.620,00|180.768,80|180.768,80|180.768,80||26.851,20|
+||22709|Altres treballs realitzats per altres empreses i<br>professiona|1.105.655,47|277.870,45|1.383.525,92|1.112.309,17|1.048.223,40|927.417,51|120.805,89|335.302,52|
+
+<!-- pàgina 47 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||22790|Altres treballs realitzats per altres empreses|18.295,65|2.715,20|21.010,85|22.287,99|17.680,88|15.139,88|2.541,00|3.329,97|
+||22791|TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESSIONALS.|535.617,24|-111.791,21|423.826,03|406.839,15|399.703,07|321.012,49|78.690,58|24.122,96|
+||22792|PUBLICITAT MITJANS COMARCALS|82.470,00||82.470,00|85.293,13|56.944,11|54.033,85|2.910,26|25.525,89|
+||22793|COMBINATS ENTRADES CIC FASSINA|6.000,00||6.000,00|4.416,50|4.416,50|4.416,50||1.583,50|
+||22794|SERVEI DE GESTIO DE COPES|37.250,00|924,50|38.174,50|38.174,50|29.527,09|764,05|28.763,04|8.647,41|
+||22795|CALDERA DE BIOMASSA|118.000,00|10.885,86|128.885,86|128.885,86|88.256,66|79.999,54|8.257,12|40.629,20|
+||22799|Altres treballs realitzats per altres empreses i<br>professiona|1.631.020,44|125.620,15|1.756.640,59|1.399.787,92|1.218.220,72|1.073.687,77|144.532,95|538.419,87|
+|||Total Concepte|4.644.926,45|429.164,90|5.074.091,35|4.194.580,73|3.732.108,44|3.235.365,36|496.743,08|1.341.982,91|
+|||Total Article|6.315.300,26|585.188,57|6.900.488,83|5.902.040,30|5.199.941,57|4.521.184,25|678.757,32|1.700.547,26|
+|23|Indem|nitzacions per raó del servei|||||||||
+||230|Dietes|||||||||
+||23000|Dels membres dels òrgans de govern|||||||||
+||23001|Dietes membres òrgans de govern|99.000,00||99.000,00|97.280,00|97.280,00|97.280,00||1.720,00|
+||23020|Del personal no directiu|500,00||500,00|586,44|586,44|586,44||-86,44|
+|||Total Concepte|99.500,00||99.500,00|97.866,44|97.866,44|97.866,44||1.633,56|
+||231|Locomoció|||||||||
+||23100|Dels membres dels òrgans de govern|||||||||
+||23120|Del personal no directiu|10.000,00||10.000,00|3.150,12|3.150,12|3.150,12||6.849,88|
+|||Total Concepte|10.000,00||10.000,00|3.150,12|3.150,12|3.150,12||6.849,88|
+||233||||||||||
+||23300|Assistències a Tribunals|2.000,00||2.000,00|750,96|750,96|750,96||1.249,04|
+|||Total Concepte|2.000,00||2.000,00|750,96|750,96|750,96||1.249,04|
+|||Total Article|111.500,00||111.500,00|101.767,52|101.767,52|101.767,52||9.732,48|
+|26|Treball|s realitzats per institucions sense ànim de lucre|||||||||
+
+<!-- pàgina 48 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_Data obtenció_ 
+
+_17/06/2026 9:36:01AM Pàg. 10_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 2 DESPESES CORRENTS EN BÉNS I SERVEIS** 
+
+|ARTICLE|||CONCEPTE||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+||||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||260|Treballs re<br>de lucre|alitzats per institucions s|ense ànim|||||||||
+||26000|Treballs re<br>lucre|alitzats per institucions s|ense finalitat|157.460,25|-2.932,50|154.527,75|150.451,03|150.172,32|119.452,25|30.720,07|4.355,43|
+|||||Total Concepte|157.460,25|-2.932,50|154.527,75|150.451,03|150.172,32|119.452,25|30.720,07|4.355,43|
+|||||Total Article|157.460,25|-2.932,50|154.527,75|150.451,03|150.172,32|119.452,25|30.720,07|4.355,43|
+|||||Total Capítol|7.294.695,23|609.328,12|7.904.023,35|6.784.754,61|6.024.363,43|5.223.105,11|801.258,32|1.879.659,92|
+
+<!-- pàgina 49 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+_11_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 3 DESPESES FINANCERES** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|31|De pré|stecs i altres operacions financeres en euros|||||||||
+||310|Interessos|||||||||
+||31041|INTERESSOS PRÉSTEC PCL/ 2016  *<br>650.000,00 EUROS|5.452,74||5.452,74|3.234,01|3.234,01|3.234,01||2.218,73|
+||31042|INTERESSOS PRESTECS INVERSIONS B<br>SABADELL 1.165.000,00 EUROS|24.920,35|-5.500,00|19.420,35|14.287,27|14.287,27|14.287,27||5.133,08|
+||31043|INTERESSOS PCL -BBVA 250.000,00<br>INVERSIONS 2020|7.690,28||7.690,28|4.878,29|4.878,29|4.878,29||2.811,99|
+||31044|INTERESSOS PRESTEC PCL 2022 - BBVA<br>2.334.884,15|92.044,37||92.044,37|59.625,93|59.625,93|59.625,93||32.418,44|
+|||Total Concepte|130.107,74|-5.500,00|124.607,74|82.025,50|82.025,50|82.025,50||42.582,24|
+||311|Despeses de formalització, modificació i<br>cancel·lació|||||||||
+||31100|DESPESES FORMALITACIO|10,00||10,00|||||10,00|
+|||Total Concepte|10,00||10,00|||||10,00|
+|||Total Article|130.117,74|-5.500,00|124.617,74|82.025,50|82.025,50|82.025,50||42.592,24|
+|35|Interes|sos de demora i altres despeses financeres|||||||||
+||352|Interessos de demora|||||||||
+||35200|INTERESSOS DE DEMORA|5.000,00||5.000,00|625,38|625,38|624,21|1,17|4.374,62|
+|||Total Concepte|5.000,00||5.000,00|625,38|625,38|624,21|1,17|4.374,62|
+||357|Execució d'avals|||||||||
+||35700|Execució d'avals|750,00||750,00|727,26|727,26|727,26||22,74|
+|||Total Concepte|750,00||750,00|727,26|727,26|727,26||22,74|
+||359|Altres despeses financeres|||||||||
+||35900|ALTRES DESPESES FINANCERES|15.000,00||15.000,00|2.975,12|2.975,12|2.975,12||12.024,88|
+|||Total Concepte|15.000,00||15.000,00|2.975,12|2.975,12|2.975,12||12.024,88|
+|||Total Article|20.750,00||20.750,00|4.327,76|4.327,76|4.326,59|1,17|16.422,24|
+|||Total Capítol|150.867,74|-5.500,00|145.367,74|86.353,26|86.353,26|86.352,09|1,17|59.014,48|
+
+<!-- pàgina 50 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_12_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|41|A orga|nismes autònoms de l'entitat local|||||||||
+||410|A organismes autònoms de l'entitat local|||||||||
+||41000|A Organismes Autònoms de l'Entitat Local|500,00||500,00|500,00|500,00|500,00|||
+|||Total Concepte|500,00||500,00|500,00|500,00|500,00|||
+|||Total Article|500,00||500,00|500,00|500,00|500,00|||
+|45|A Com|unitats Autònomes|||||||||
+||453|A societats mercantils, entitats públiques<br>empresarials i|||||||||
+||45391|ALTRES SUBVENCIONS A ORGANISMES<br>PÚBLICS DEPENENTS DE CCAA||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||Total Concepte||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||Total Article||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|46|A Entit|ats Locals|||||||||
+||463|A Mancomunitats|||||||||
+||46300|A Mancomunitat|1.722.760,15|168.095,50|1.890.855,65|1.890.855,65|1.746.789,34|1.746.789,34||144.066,31|
+|||Total Concepte|1.722.760,15|168.095,50|1.890.855,65|1.890.855,65|1.746.789,34|1.746.789,34||144.066,31|
+||465|A Comarques|||||||||
+||46500|A Consell Comarcal Alt Penedes|136.723,46|31.000,00|167.723,46|165.807,80|165.807,80|165.807,80||1.915,66|
+||46501|APORTACIÓ CONSELL COMARCAL SAD<br>DEPENDÈNCIA|38.248,00||38.248,00|38.056,00|37.220,92|37.220,92||1.027,08|
+|||Total Concepte|174.971,46|31.000,00|205.971,46|203.863,80|203.028,72|203.028,72||2.942,74|
+||466|A altres entitats que agrupin municipis|||||||||
+||46600|A ALTRES ENTITATS QUE AGRUPIN<br>MUNICIPIS.|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|||Total Concepte|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+||467|A Consorcis|||||||||
+||46700|A Consorcis|4.600,00||4.600,00|4.514,57|4.514,57|4.514,57||85,43|
+
+<!-- pàgina 51 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_13_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|4.600,00||4.600,00|4.514,57|4.514,57|4.514,57||85,43|
+|||Total Article|1.922.851,61|199.095,50|2.121.947,11|2.119.754,02|1.974.852,63|1.974.852,63||147.094,48|
+|47|A Emp|reses privades|||||||||
+||479|Altres subvencions a empreses privades|||||||||
+||47900|APORTACIÓ XARXA AUDIOVISUAL LOCAL|850,00||850,00|726,00|726,00|726,00||124,00|
+|||Total Concepte|850,00||850,00|726,00|726,00|726,00||124,00|
+|||Total Article|850,00||850,00|726,00|726,00|726,00||124,00|
+|48|A famíl|ies i institucions sense ànim de lucre|||||||||
+||480|A famílies i institucions sense ànim de lucre|||||||||
+||48002|QUOTA ACEM|455,00||455,00|455,00|455,00|455,00|||
+|||Total Concepte|455,00||455,00|455,00|455,00|455,00|||
+||489|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|||||||||
+||48900|A families i institucions sense ànim de lucre|66.893,58|29.676,92|96.570,50|89.663,31|68.147,81|67.517,68|630,13|28.422,69|
+||48901|A families i institucions sense ànim de lucre|64.480,00|16.980,00|81.460,00|79.710,00|79.710,00|79.710,00||1.750,00|
+||48902|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|10.075,00|2.250,00|12.325,00|10.750,00|10.750,00|10.750,00||1.575,00|
+||48903|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|32.920,00|-11.650,00|21.270,00|20.865,50|20.865,50|20.865,50||404,50|
+||48904|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|7.000,00|125,00|7.125,00|4.125,00|4.125,00|4.125,00||3.000,00|
+||48905|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|17.200,00|12.465,00|29.665,00|29.665,00|29.665,00|29.665,00|||
+||48906|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|3.400,00|2.334,25|5.734,25|5.734,25|5.734,25|5.734,25|||
+||48907|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|4.997,06|1.675,00|6.672,06|6.672,06|6.672,06|6.672,06|||
+||48908|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|2.100,00||2.100,00|2.100,00|2.100,00|2.100,00|||
+||48909|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|2.100,00|275,00|2.375,00|2.375,00|2.375,00|1.375,00|1.000,00||
+
+<!-- pàgina 52 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_14_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||48910|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|13.000,00|12.000,00|25.000,00|25.000,00|25.000,00|25.000,00|||
+||48911|A FAMILIES I INSTITUCIONS SENSE ÀNIM DE<br>LUCRE|18.000,00||18.000,00|18.000,00|18.000,00|18.000,00|||
+||48912|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|3.000,00|8.950,00|11.950,00|11.950,00|11.950,00|11.950,00|||
+||48913|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|9.450,00|2.362,50|11.812,50|11.812,50|4.725,00|4.725,00||7.087,50|
+||48914|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|2.800,00|225,00|3.025,00|3.025,00|3.025,00|3.025,00|||
+||48915|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE||925,00|925,00|925,00|925,00|925,00|||
+||48919|A families i institucions sense ànim de lucre|1.100,00|300,00|1.400,00|1.400,00|1.125,00|1.125,00||275,00|
+||48920|SUBVENCIÓ FESTA TRADICIONAL<br>ASSOCIACIÓ FESTA DE LA FILOXERA|500,00||500,00|500,00|500,00|500,00|||
+||48950|A FAMILIES I INSTITUCIONS SENSE ANIM DE<br>LUCRE|154.361,64|40.039,00|194.400,64|169.048,30|154.075,80|140.906,06|13.169,74|40.324,84|
+||48951|ALTRES A FAMILIIES I INSTITUCIONS SENSE<br>ÀNIM DE LUCRE|2.300,00||2.300,00|2.234,00|2.234,00|2.234,00||66,00|
+||48952|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|1.250,00||1.250,00|1.250,00|1.250,00|1.250,00|||
+||48953|ALTRES A FAMILIIES I INSTITUCIONS SENSE<br>ÀNIM DE LUCRE|500,00||500,00|500,00|500,00|500,00|||
+||48954|ALTRES A FAMILIIES I INSTITUCIONS SENSE<br>ÀNIM DE LUCRE|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+||48955|ALTRES A FAMILIIES I INSTITUCIONS SENSE<br>ÀNIM DE LUCRE|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+||48956|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|220,00||220,00|217,80|217,80|217,80||2,20|
+||48957|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|650,00||650,00|647,05|647,05|647,05||2,95|
+|||Total Concepte|421.397,28|118.932,67|540.329,95|501.269,77|457.419,27|442.619,40|14.799,87|82.910,68|
+|||Total Article|421.852,28|118.932,67|540.784,95|501.724,77|457.874,27|443.074,40|14.799,87|82.910,68|
+|49|A l'exte|rior|||||||||
+||490|A l'exterior|||||||||
+||49000|Ajut al tercer món|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+
+<!-- pàgina 53 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg. 15_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 4 TRANSFERÈNCIES CORRENTS** 
+
+|ARTICLE|CONCEPTE||CRÈDI|TS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Concepte|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+|||Total Article|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+|||Total Capítol|2.348.053,89|379.378,17|2.727.432,06|2.683.579,65|2.494.827,76|2.421.153,03|73.674,73|232.604,30|
+
+<!-- pàgina 54 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_16_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|60|Inversi|ó nova en infraestructures i béns destinats a l'ús|||||||||
+||609|Altres inversions noves en infraestructures i<br>béns destin|||||||||
+||60900|ALTRA INVERSIO NOVA EN<br>INFRAESTRUCTURA I BENS NATURALS|178.817,20|8.385,40|187.202,60|164.187,25|1.469,43|1.469,43||185.733,17|
+|||Total Concepte|178.817,20|8.385,40|187.202,60|164.187,25|1.469,43|1.469,43||185.733,17|
+|||Total Article|178.817,20|8.385,40|187.202,60|164.187,25|1.469,43|1.469,43||185.733,17|
+|61|Inversi<br>destina|ons de reposició en infraestructures i béns<br>ts|||||||||
+||610|Inversions en terrenys|||||||||
+||61000|INVERSIO REPOSICIO TERRENYS||70.000,00|70.000,00|||||70.000,00|
+|||Total Concepte||70.000,00|70.000,00|||||70.000,00|
+||619|Altres inversions de reposició en infraestructures<br>i béns|||||||||
+||61900|Altres inversions de reposició en infraestructures<br>i béns|10.000,00|336.565,93|346.565,93|81.692,39|79.356,93|79.356,93||267.209,00|
+||61901|ALTRES INVERSIONS VIA PUBLICA||250.000,00|250.000,00|249.999,26|240.994,49|145.381,50|95.612,99|9.005,51|
+||61905|ALTRES INVERSIONS EN<br>INFRAESTRUCTURES||51.506,48|51.506,48|50.058,79|42.745,00|42.745,00||8.761,48|
+||61906|Altres inversions de reposició en infraestructures<br>i béns|22.440,00||22.440,00|20.198,53||||22.440,00|
+|||Total Concepte|32.440,00|638.072,41|670.512,41|401.948,97|363.096,42|267.483,43|95.612,99|307.415,99|
+|||Total Article|32.440,00|708.072,41|740.512,41|401.948,97|363.096,42|267.483,43|95.612,99|377.415,99|
+|62|Inversi|ó nova associada al funcionament operatiu dels|||||||||
+||622|Edificis i altres construccions|||||||||
+||62200|INVERSIO NOVA EDIFCIS I ALTRES<br>CONSTRUCCIONS|65.250,00|629.305,55|694.555,55|608.485,30|457.483,63|457.483,63||237.071,92|
+|||Total Concepte|65.250,00|629.305,55|694.555,55|608.485,30|457.483,63|457.483,63||237.071,92|
+||623|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||62300|INVERSIÓ NOVA MAQUINARIA|43.465,00|42.348,05|85.813,05|64.493,31|40.176,34|40.176,34||45.636,71|
+
+<!-- pàgina 55 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_17_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||62301|INVERSIÓ NOVA MAQUINARIA I UTILLATGE|54.500,00|8.700,89|63.200,89|59.581,98|56.895,02|55.728,70|1.166,32|6.305,87|
+|||Total Concepte|97.965,00|51.048,94|149.013,94|124.075,29|97.071,36|95.905,04|1.166,32|51.942,58|
+||624|Elements de transport|||||||||
+||62402|ELEMENTS DE TRANSPORT|||||||||
+|||Total Concepte|||||||||
+||625|Mobiliari|||||||||
+||62500|MOBILIARI|106.446,73|190.620,60|297.067,33|194.153,71|168.511,82|155.722,12|12.789,70|128.555,51|
+||62501|MOBILIARI||225.000,00|225.000,00|172.119,31||||225.000,00|
+|||Total Concepte|106.446,73|415.620,60|522.067,33|366.273,02|168.511,82|155.722,12|12.789,70|353.555,51|
+||626|Equips per a processos d'informació|||||||||
+||62600|EQUIPS PER A PROCESSOS D'INFORMACIÓ|6.500,00|3.600,00|10.100,00|7.750,05||||10.100,00|
+||62601|EQUIPS PER A PROCESSOS D'INFORMACIÓ|15.000,00||15.000,00|14.643,06||||15.000,00|
+|||Total Concepte|21.500,00|3.600,00|25.100,00|22.393,11||||25.100,00|
+|||Total Article|291.161,73|1.099.575,09|1.390.736,82|1.121.226,72|723.066,81|709.110,79|13.956,02|667.670,01|
+|63|Inversi|ó de reposició associada al funcionament operatiu|||||||||
+||632|Edificis i altres construccions|||||||||
+||63200|INVERSIO DE REPOSICIO EDIFICIS I ALTRES<br>CONSTRUCCIONS|14.500,00|1.461.090,43|1.475.590,43|725.766,17|629.980,59|629.980,59||845.609,84|
+||63201|INVERSIO DE REPOSICIO EDIFICIS I ALTRES<br>CONSTRUCCIONS||35.781,00|35.781,00|||||35.781,00|
+|||Total Concepte|14.500,00|1.496.871,43|1.511.371,43|725.766,17|629.980,59|629.980,59||881.390,84|
+||633|Maquinària, instal·lacions tècniques i utillatge|||||||||
+||63300|Maquinària, instal·lacions tècniques i utillatge|92.000,00||92.000,00|||||92.000,00|
+|||Total Concepte|92.000,00||92.000,00|||||92.000,00|
+||639|Altres inversions de reposició associades al<br>funcionament|||||||||
+
+<!-- pàgina 56 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_Pàg. 18_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 6 INVERSIONS REALS** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||63900|Altres inversions de reposició associades al<br>funcionament|65.130,00|-39.900,00|25.230,00|6.929,67|2.337,72||2.337,72|22.892,28|
+|||Total Concepte|65.130,00|-39.900,00|25.230,00|6.929,67|2.337,72||2.337,72|22.892,28|
+|||Total Article|171.630,00|1.456.971,43|1.628.601,43|732.695,84|632.318,31|629.980,59|2.337,72|996.283,12|
+|64|Despe|ses en inversions de caràcter immaterial|||||||||
+||640|Despeses en inversions de caràcter immaterial|||||||||
+||64000|DESPESES EN INVERSIONS DE CARACTER<br>INMATERIAL|||||||||
+|||Total Concepte|||||||||
+||641|Despeses en aplicacions informàtiques|||||||||
+||64100|APLICACIONS COMUNICACIÓ|||||||||
+|||Total Concepte|||||||||
+|||Total Article|||||||||
+|||Total Capítol|674.048,93|3.273.004,33|3.947.053,26|2.420.058,78|1.719.950,97|1.608.044,24|111.906,73|2.227.102,29|
+
+<!-- pàgina 57 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_19_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 7 TRANSFERÈNCIES DE CAPITAL** 
+
+|ARTICLE||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|74|A ens|públics i societats mercantils de l'entitat Boja|||||||||
+||740|A ens públics i societats mercantils de l'entitat<br>Boja|||||||||
+||74000|A ens públics i societats mercantils de l'entitat<br>Boja|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+|||Total Concepte|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+|||Total Article|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+|75|A Com|unitats Autònomes|||||||||
+||753|A societats mercantils, entitats públiques<br>empresarials i|||||||||
+||75300|CASA DELS AVIS||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||Total Concepte||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||Total Article||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||Total Capítol|25.000,00|44.904,53|69.904,53|69.898,69|42.103,41|23.988,50|18.114,91|27.801,12|
+
+<!-- pàgina 58 -->
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_20_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 8 ACTIUS FINANCERS** 
+
+||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>PENDENTS DE||
+|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|||||DESPESES<br>|RECONEGUDES|PAGAMENTS|<br>|ROMANENTS<br>|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|83|Concessió de préstecs fora del sector públic|||||||||
+||830<br>Préstecs a curt termini|||||||||
+||83000<br>BESTRETES AL PERSONAL|2,50|5.500,00|5.502,50|5.500,00|5.500,00|5.500,00||2,50|
+||Total Concepte|2,50|5.500,00|5.502,50|5.500,00|5.500,00|5.500,00||2,50|
+||831<br>Préstecs a llarg termini|||||||||
+||83100<br>BESTRETES AL PERSONAL A LLARG<br>TERMINI|2,50|12.852,03|12.854,53|12.852,03|12.852,03|12.852,03||2,50|
+||Total Concepte|2,50|12.852,03|12.854,53|12.852,03|12.852,03|12.852,03||2,50|
+||Total Article|5,00|18.352,03|18.357,03|18.352,03|18.352,03|18.352,03||5,00|
+|85|Adquisició d'accions i participacions del sector públic|||||||||
+||850<br>Adquisició d'accions i participacions del sector<br>públic|||||||||
+||85090<br>Resta d'adquisicions d'accions||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+||Total Concepte||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+||Total Article||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+|86|Adquisició d'accions i participacions fora del sector p|||||||||
+||860<br>Adquisició d'accions i participacions fora del<br>sectorp|||||||||
+||86010<br>D'empresa nacionals||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+||Total Concepte||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+||Total Article||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+||Total Capítol|5,00|40.590,03|40.595,03|40.589,99|40.589,99|40.589,99||5,04|
+
+<!-- pàgina 59 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:01AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_21_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+### **Capítol: 9 PASSIUS FINANCERS** 
+
+|||CONCEPTE|CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS<br>||
+|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE||||||DESPESES<br>|RECONEGUDES|PAGAMENTS|PENDENTS DE<br>|ROMANENTS<br>|
+|||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|91|Amortit|zació de préstecs i de|||||||||
+||911|Amortització de préstecs a llarg termini d'ens del<br>sector|||||||||
+||91130|AMORTITZACIO CAIXA CRÈDIT 36/2019<br>175.000,00 EUROS|34.390,00||34.390,00|34.390,00|34.390,00|34.390,00|||
+||91132|AMORTITZACIO CAIXA CRÈDIT ANY 2021|19.663,15||19.663,15|19.663,15|19.663,15|19.663,15|||
+||91133|CAIXA CRÈDIT ANY 2022|20.000,00||20.000,00|20.000,00|20.000,00|20.000,00|||
+||91134|PRÉSTEC RENOVABLES|7.435,36||7.435,36|7.435,36|7.435,36|7.435,36|||
+|||Total Concepte|81.488,51||81.488,51|81.488,51|81.488,51|81.488,51|||
+||913|Amortització de préstecs a llarg termini d'ens de<br>fora de|||||||||
+||91341|AMORTITZACIÓ DE PRÉSTEC LLARG<br>TERMINI PCL-16 *650.000,00 EUR|71.202,90|1.000,00|72.202,90|71.810,60|71.810,60|71.810,60||392,30|
+||91342|AMORTITZACIÓ DE PRÉSTEC LLARG<br>TERMINI PCL-1.165.000,00 EUR|120.082,10|28.587,63|148.669,73|148.318,36|148.318,36|148.318,36||351,37|
+||91343|AMORITIZACUI PCL - BBVA 250.000,00<br>INVERSIONS 2020|26.859,76||26.859,76|26.859,74|26.859,74|26.859,74||0,02|
+||91344|Amortització de préstecs a llarg termini d'ens de<br>fora de|253.156,04||253.156,04|253.156,04|253.156,04|253.156,04|||
+||91345|AMORTITZACIÓ PRÉSTEC PCL ANY 2025 B<br>SANADELL EDIFICI SOCIAL||34.960,02|34.960,02|34.960,02|34.960,02|34.960,02|||
+|||Total Concepte|471.300,80|64.547,65|535.848,45|535.104,76|535.104,76|535.104,76||743,69|
+|||Total Article|552.789,31|64.547,65|617.336,96|616.593,27|616.593,27|616.593,27||743,69|
+|||Total Capítol|552.789,31|64.547,65|617.336,96|616.593,27|616.593,27|616.593,27||743,69|
+|||Total|20.471.013,69|4.625.753,08|25.096.766,77|22.130.198,94|20.159.436,84|19.150.448,08|1.008.988,76|4.937.329,93|
+
+<!-- pàgina 60 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_1_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|0110<br>Deute públic interessos i amortitzacions||||||
+||3||||86.353,26|
+|||31|||82.025,50|
+||||310||82.025,50|
+|||||31041|3.234,01|
+|||||31042|14.287,27|
+|||||31043|4.878,29|
+|||||31044|59.625,93|
+|||35|||4.327,76|
+||||352||625,38|
+|||||35200|625,38|
+||||357||727,26|
+|||||35700|727,26|
+||||359||2.975,12|
+|||||35900|2.975,12|
+||9||||616.593,27|
+|||91|||616.593,27|
+||||911||81.488,51|
+|||||91130|34.390,00|
+|||||91132|19.663,15|
+|||||91133|20.000,00|
+|||||91134|7.435,36|
+
+<!-- pàgina 61 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||913||535.104,76|
+|||||91341|71.810,60|
+|||||91342|148.318,36|
+|||||91343|26.859,74|
+|||||91344|253.156,04|
+|||||91345|34.960,02|
+|TOTAL PROGRAMA 0110|||||702.946,53|
+|1320<br>Administració General Policia Local|1||||1.336.528,56|
+|||12|||884.973,12|
+||||120||303.488,17|
+|||||12003|262.738,65|
+|||||12004|10.048,19|
+|||||12006|30.701,33|
+||||121||581.484,95|
+|||||12100|135.082,02|
+|||||12101|297.879,26|
+|||||12103|148.523,67|
+|||13|||56.566,61|
+||||131||56.566,61|
+|||||13100|56.566,61|
+|||15|||70.279,30|
+
+<!-- pàgina 62 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||151||70.279,30|
+|||||15100|14.583,02|
+|||||15101|25.875,00|
+|||||15102|272,44|
+|||||15103|7.740,00|
+|||||15106|21.808,84|
+|||16|||324.709,53|
+||||160||324.709,53|
+|||||16000|304.051,69|
+|||||16001|20.657,84|
+||2||||96.927,39|
+|||20|||47.558,29|
+||||202||9.847,92|
+|||||20200|9.847,92|
+||||203||760,98|
+|||||20300|760,98|
+||||204||36.949,39|
+|||||20400|36.949,39|
+|||21|||2.059,53|
+||||212||414,12|
+|||||21200|414,12|
+||||213||68,85|
+
+<!-- pàgina 63 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_4_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||21300|68,85|
+||||214||1.576,56|
+|||||21400|1.576,56|
+|||22|||47.309,57|
+||||221||38.271,29|
+|||||22100|1.460,85|
+|||||22101|136,82|
+|||||22103|5.795,00|
+|||||22104|29.948,06|
+|||||22199|930,56|
+||||225||1.089,00|
+|||||22501|1.089,00|
+||||226||3.050,83|
+|||||22690|1.697,83|
+|||||22691|115,75|
+|||||22693|487,52|
+|||||22699|749,73|
+||||227||4.898,45|
+|||||22700|2.360,27|
+|||||22706|2.538,18|
+|TOTAL PROGRAMA 1320|||||1.433.455,95|
+|1330<br>Ordenació dl trànsit i estacionament||||||
+
+<!-- pàgina 64 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||2||||6.237,55|
+|||22|||6.237,55|
+||||227||6.237,55|
+|||||22799|6.237,55|
+||6||||2.655,88|
+|||62|||2.655,88|
+||||623||2.655,88|
+|||||62300|2.655,88|
+|TOTAL PROGRAMA 1330|||||8.893,43|
+|1500<br>Administració General Serveis Tècnics||||||
+||1||||456.010,91|
+|||12|||329.417,43|
+||||120||145.880,46|
+|||||12000|19.475,51|
+|||||12001|77.962,11|
+|||||12003|23.702,03|
+|||||12006|24.740,81|
+||||121||183.536,97|
+|||||12100|69.766,60|
+|||||12101|112.625,45|
+|||||12103|1.144,92|
+|||13|||27.812,13|
+||||130||27.812,13|
+
+<!-- pàgina 65 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_6_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||13000|27.812,13|
+|||16|||98.781,35|
+||||160||98.781,35|
+|||||16000|92.118,01|
+|||||16001|6.663,34|
+||2||||229.009,21|
+|||20|||5.977,40|
+||||206||5.977,40|
+|||||20601|5.977,40|
+|||21|||48,74|
+||||214||48,74|
+|||||21400|48,74|
+|||22|||222.983,07|
+||||221||153.735,11|
+|||||22100|153.735,11|
+||||225||343,84|
+|||||22502|343,84|
+||||226||844,68|
+|||||22699|844,68|
+||||227||68.059,44|
+|||||22706|38.898,55|
+|||||22709|19.989,20|
+
+<!-- pàgina 66 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22799|9.171,69|
+|TOTAL PROGRAMA 1500|||||685.020,12|
+|1501<br>ADMINISTRACIÓ GENERAL D'HABITATGE|2||||13.972,67|
+|||22|||13.972,67|
+||||221||13.972,67|
+|||||22100|13.972,67|
+|TOTAL PROGRAMA 1501|||||13.972,67|
+|1521<br>PROMOCIÓ I GESTIÓ D'HABITATGE DE PROTECCIÓ PÚBLICA|1||||147.303,52|
+|||12|||24.499,81|
+||||120||10.507,19|
+|||||12003|10.136,32|
+|||||12006|370,87|
+||||121||13.992,62|
+|||||12100|4.394,42|
+|||||12101|9.598,20|
+|||13|||92.502,80|
+||||130||64.722,10|
+|||||13000|64.722,10|
+||||131||27.780,70|
+|||||13100|27.780,70|
+|||16|||30.300,91|
+
+<!-- pàgina 67 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_8_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||160||30.300,91|
+|||||16000|8.823,21|
+|||||16001|21.477,70|
+||2||||15.568,61|
+|||22|||15.568,61|
+||||221||2.109,97|
+|||||22198|1.857,75|
+|||||22199|252,22|
+||||226||13.458,64|
+|||||22690|2.976,60|
+|||||22698|5.499,92|
+|||||22699|4.982,12|
+||4||||2.135,94|
+|||48|||2.135,94|
+||||489||2.135,94|
+|||||48900|2.135,94|
+||6||||1.469,43|
+|||60|||1.469,43|
+||||609||1.469,43|
+|||||60900|1.469,43|
+|TOTAL PROGRAMA 1521|||||166.477,50|
+|1531<br>ACCÉS ALS NUCLIS DE POBLACIÓ||||||
+||1||||33.434,19|
+
+<!-- pàgina 68 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||12|||26.019,34|
+||||120||13.993,01|
+|||||12003|11.942,92|
+|||||12006|2.050,09|
+||||121||12.026,33|
+|||||12100|4.399,44|
+|||||12101|7.626,89|
+|||16|||7.414,85|
+||||160||7.414,85|
+|||||16000|7.414,85|
+|TOTAL PROGRAMA 1531|||||33.434,19|
+|1532<br>PAVIMENTACIÓ DE VIES PÚBLIQUES||||||
+||2||||27.876,03|
+|||22|||27.876,03|
+||||226||27.876,03|
+|||||22699|27.876,03|
+||6||||283.739,49|
+|||61|||283.739,49|
+||||619||283.739,49|
+|||||61901|240.994,49|
+|||||61905|42.745,00|
+|TOTAL PROGRAMA 1532|||||311.615,52|
+|1533<br>Vies urbanes i camins||||||
+
+<!-- pàgina 69 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_10_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||2||||74.988,67|
+|||21|||70.624,06|
+||||210||68.118,39|
+|||||21000|53.299,34|
+|||||21001|14.819,05|
+||||215||2.505,67|
+|||||21500|2.505,67|
+|||22|||4.364,61|
+||||221||4.364,61|
+|||||22101|1.087,74|
+|||||22190|3.276,87|
+||6||||22.247,56|
+|||61|||8.052,83|
+||||619||8.052,83|
+|||||61900|8.052,83|
+|||62|||14.194,73|
+||||623||5.088,27|
+|||||62300|5.088,27|
+||||625||9.106,46|
+|||||62500|9.106,46|
+|TOTAL PROGRAMA 1533|||||97.236,23|
+|1534<br>Brigada Municipal||||||
+||1||||673.391,31|
+
+<!-- pàgina 70 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_11_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||13|||536.193,20|
+||||130||440.830,09|
+|||||13000|379.828,20|
+|||||13001|61.001,89|
+||||131||95.363,11|
+|||||13100|95.363,11|
+|||16|||137.198,11|
+||||160||137.198,11|
+|||||16001|137.198,11|
+||2||||70.368,70|
+|||20|||6.463,86|
+||||203||6.463,86|
+|||||20300|6.463,86|
+|||21|||22.165,05|
+||||212||310,66|
+|||||21200|310,66|
+||||213||1.775,56|
+|||||21300|1.775,56|
+||||214||20.078,83|
+|||||21400|20.078,83|
+|||22|||41.739,79|
+||||221||31.142,29|
+
+<!-- pàgina 71 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_12_ 
+
+**(2025)** 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22100|7.282,53|
+|||||22101|339,63|
+|||||22103|20.071,35|
+|||||22104|2.608,37|
+|||||22190|443,20|
+|||||22199|397,21|
+||||227||10.597,50|
+|||||22700|10.597,50|
+|TOTAL PROGRAMA 1534|||||743.760,01|
+|1610<br>Aigües||||||
+||2||||388,74|
+|||22|||388,74|
+||||227||388,74|
+|||||22799|388,74|
+||8||||14.800,00|
+|||86|||14.800,00|
+||||860||14.800,00|
+|||||86010|14.800,00|
+|TOTAL PROGRAMA 1610|||||15.188,74|
+|1621<br>RECOLLIDA DE RESIDUS.||||||
+||2||||272.547,40|
+|||22|||272.547,40|
+||||227||272.547,40|
+
+<!-- pàgina 72 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_13_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22791|268.747,41|
+|||||22799|3.799,99|
+||4||||1.631.600,14|
+|||46|||1.631.600,14|
+||||463||1.631.600,14|
+|||||46300|1.631.600,14|
+||6||||17.888,04|
+|||61|||17.888,04|
+||||619||17.888,04|
+|||||61900|17.888,04|
+|TOTAL PROGRAMA 1621|||||1.922.035,58|
+|1630<br>Neteja viària|1||||469.247,06|
+|||13|||352.016,73|
+||||130||334.331,77|
+|||||13000|298.438,36|
+|||||13001|30.148,55|
+|||||13003|5.744,86|
+||||131||17.684,96|
+|||||13100|17.684,96|
+|||16|||117.230,33|
+||||160||117.230,33|
+|||||16001|117.230,33|
+
+<!-- pàgina 73 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_14_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||2||||133.359,06|
+|||20|||69.663,77|
+||||203||69.663,77|
+|||||20300|69.663,77|
+|||21|||28.588,75|
+||||213||23.133,35|
+|||||21300|23.133,35|
+||||214||5.455,40|
+|||||21400|5.455,40|
+|||22|||35.106,54|
+||||221||31.917,22|
+|||||22103|23.864,48|
+|||||22110|5.076,13|
+|||||22111|2.976,61|
+||||227||3.189,32|
+|||||22799|3.189,32|
+|TOTAL PROGRAMA 1630|||||602.606,12|
+|1640<br>Cementiri i serveis funeraris|2||||41.434,22|
+|||21|||112,07|
+||||212||112,07|
+|||||21200|112,07|
+
+<!-- pàgina 74 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_15_ 
+
+# **(2025)** 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||22|||41.322,15|
+||||221||669,32|
+|||||22100|463,74|
+|||||22101|205,58|
+||||227||40.652,83|
+|||||22791|30.479,90|
+|||||22799|10.172,93|
+|TOTAL PROGRAMA 1640|||||41.434,22|
+|1650<br>Enllumenat públic|2||||18.594,04|
+|||21|||18.594,04|
+||||210||18.594,04|
+|||||21000|18.594,04|
+||6||||5.396,64|
+|||62|||5.396,64|
+||||623||5.396,64|
+|||||62300|5.396,64|
+|TOTAL PROGRAMA 1650|||||23.990,68|
+|1700<br>Administració General Medi Ambient|1||||64.603,69|
+|||13|||49.268,47|
+||||130||49.268,47|
+|||||13000|45.833,31|
+
+<!-- pàgina 75 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_16_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||13002|3.435,16|
+|||16|||15.335,22|
+||||160||15.335,22|
+|||||16001|15.335,22|
+||2||||2.129,37|
+|||22|||2.129,37|
+||||221||249,43|
+|||||22103|249,43|
+||||226||1.879,94|
+|||||22690|785,59|
+|||||22699|1.094,35|
+||4||||35.330,55|
+|||46|||34.000,00|
+||||463||34.000,00|
+|||||46300|34.000,00|
+|||48|||1.330,55|
+||||489||1.330,55|
+|||||48950|1.330,55|
+|TOTAL PROGRAMA 1700|||||102.063,61|
+|1710<br>Parcs i jardins||||||
+||2||||206.160,13|
+|||21|||183,20|
+||||213||183,20|
+
+<!-- pàgina 76 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_17_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+||||||21300|183,20|
+||||22|||205.976,93|
+|||||226||172,21|
+||||||22699|172,21|
+|||||227||205.804,72|
+||||||22799|205.804,72|
+||TOTAL PROGRAMA 1710|||||206.160,13|
+|1722|Protecció i millora medi ambient|4||||20.520,00|
+||||46|||20.520,00|
+|||||466||20.520,00|
+||||||46600|20.520,00|
+||TOTAL PROGRAMA 1722|||||20.520,00|
+|1790|ALTRES ACTUACIONS RELACIONADES AMB EL MEDI AMBIENT.|2||||650,00|
+||||22|||650,00|
+|||||226||650,00|
+||||||22699|650,00|
+||TOTAL PROGRAMA 1790|||||650,00|
+|2210|Formació funcionaris||||||
+|||1||||276,40|
+||||16|||276,40|
+|||||162||276,40|
+
+<!-- pàgina 77 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_18_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||16200|276,40|
+|TOTAL PROGRAMA 2210|||||276,40|
+|2211<br>Formació laborals|1||||100,00|
+|||16|||100,00|
+||||162||100,00|
+|||||16200|100,00|
+|TOTAL PROGRAMA 2211|||||100,00|
+|2310<br>Mainada||||||
+||1||||383.886,27|
+|||12|||159.933,30|
+||||120||75.542,64|
+|||||12001|31.616,67|
+|||||12003|38.006,90|
+|||||12006|5.919,07|
+||||121||84.390,66|
+|||||12100|30.840,09|
+|||||12101|53.550,57|
+|||13|||146.037,89|
+||||130||120.741,83|
+|||||13000|116.216,41|
+|||||13002|4.525,42|
+||||131||25.296,06|
+
+<!-- pàgina 78 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_19_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||||||**OBLIGACIONS**|
+|---|---|---|---|---|---|
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**RECONEGUDES**<br>**NETES**|
+|||||13100|25.296,06|
+|||16|||77.915,08|
+||||160||77.915,08|
+|||||16000|23.290,49|
+|||||16001|54.624,59|
+||2||||189,52|
+|||22|||189,52|
+||||226||189,52|
+|||||22699|189,52|
+||4||||248.418,65|
+|||46|||161.915,80|
+||||465||161.915,80|
+|||||46500|131.915,80|
+|||||46501|30.000,00|
+|||48|||86.502,85|
+||||489||86.502,85|
+|||||48902|1.875,00|
+|||||48903|11.750,00|
+|||||48905|3.915,00|
+|||||48950|68.962,85|
+|TOTAL PROGRAMA 2310|||||632.494,44|
+|2311<br>Administració General Benestar Social||||||
+
+<!-- pàgina 79 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_20_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||2||||31.453,21|
+|||21|||661,70|
+||||212||661,70|
+|||||21200|661,70|
+|||22|||30.791,51|
+||||221||6.185,30|
+|||||22100|5.469,03|
+|||||22101|165,26|
+|||||22199|551,01|
+||||226||1.320,31|
+|||||22690|1.320,31|
+||||227||23.285,90|
+|||||22700|23.285,90|
+|TOTAL PROGRAMA 2311|||||31.453,21|
+|2312<br>Promoció igualtat: immigració i dona|2||||49.591,18|
+|||22|||37.407,06|
+||||226||29.796,16|
+|||||22697|21.303,21|
+|||||22699|8.492,95|
+||||227||7.610,90|
+|||||22709|7.610,90|
+
+<!-- pàgina 80 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_21_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||26|||12.184,12|
+||||260||12.184,12|
+|||||26000|12.184,12|
+|TOTAL PROGRAMA 2312|||||49.591,18|
+|2313<br>Cooperació i solidaritat|4||||60.300,00|
+|||49|||60.300,00|
+||||490||60.300,00|
+|||||49000|60.300,00|
+|TOTAL PROGRAMA 2313|||||60.300,00|
+|2316<br>Patronat Assistència Social|2||||1.287.405,98|
+|||22|||1.287.405,98|
+||||226||76.845,54|
+|||||22699|76.845,54|
+||||227||1.210.560,44|
+|||||22709|967.792,68|
+|||||22799|242.767,76|
+||6||||247.483,63|
+|||62|||247.483,63|
+||||622||247.483,63|
+||7|||62200|247.483,63<br>42.103,41|
+
+<!-- pàgina 81 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_22_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||74|||19.294,91|
+||||740||19.294,91|
+|||||74000|19.294,91|
+|||75|||22.808,50|
+||||753||22.808,50|
+|||||75300|22.808,50|
+||8||||7.437,96|
+|||85|||7.437,96|
+||||850||7.437,96|
+|||||85090|7.437,96|
+|TOTAL PROGRAMA 2316|||||1.584.430,98|
+|2410<br>Servei Local d'Ocupació|1||||173.725,71|
+|||12|||25.989,83|
+||||120||14.197,76|
+|||||12003|11.942,93|
+|||||12006|2.254,83|
+||||121||11.792,07|
+|||||12100|5.159,83|
+|||||12101|6.100,34|
+|||||12103|531,90|
+|||13|||106.588,20|
+
+<!-- pàgina 82 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_23_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||130||106.588,20|
+|||||13000|106.588,20|
+|||16|||41.147,68|
+||||160||41.147,68|
+|||||16000|5.821,05|
+|||||16001|35.326,63|
+||2||||2.660,00|
+|||22|||2.660,00|
+||||227||2.660,00|
+|||||22706|2.660,00|
+||4||||15.346,19|
+|||46|||15.346,19|
+||||463||15.346,19|
+|||||46300|15.346,19|
+|TOTAL PROGRAMA 2410|||||191.731,90|
+|2411<br>VIVER D'EMPRESES|2||||59.965,08|
+|||20|||17.424,00|
+||||202||17.424,00|
+|||||20200|17.424,00|
+|||22|||42.541,08|
+||||221||6.035,52|
+|||||22100|5.502,85|
+
+<!-- pàgina 83 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_24_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22101|123,20|
+|||||22199|409,47|
+||||226||761,27|
+|||||22699|761,27|
+||||227||35.744,29|
+|||||22700|7.109,52|
+|||||22706|28.634,77|
+||4||||7.220,92|
+|||46|||7.220,92|
+||||465||7.220,92|
+|||||46501|7.220,92|
+|TOTAL PROGRAMA 2411|||||67.186,00|
+|3110<br>Animals domèstics|2||||2.425,79|
+|||22|||2.425,79|
+||||226||2.425,79|
+|||||22699|2.425,79|
+|TOTAL PROGRAMA 3110|||||2.425,79|
+|3111<br>Promoció de la salut||||||
+||1||||46.796,25|
+|||13|||35.283,39|
+||||130||35.283,39|
+|||||13000|35.283,39|
+
+<!-- pàgina 84 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_25_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||16|||11.512,86|
+||||160||11.512,86|
+|||||16001|11.512,86|
+||2||||38.841,01|
+|||22|||38.841,01|
+||||221||990,42|
+|||||22100|990,42|
+||||226||4.629,35|
+|||||22609|1.755,60|
+|||||22699|2.873,75|
+||||227||33.221,24|
+|||||22700|2.250,40|
+|||||22799|30.970,84|
+||4||||11.082,06|
+|||48|||11.082,06|
+||||489||11.082,06|
+|||||48901|960,00|
+|||||48904|625,00|
+|||||48905|3.000,00|
+|||||48906|3.600,00|
+|||||48907|2.897,06|
+|TOTAL PROGRAMA 3111|||||96.719,32|
+
+<!-- pàgina 85 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_26_ 
+
+# **(2025)** 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+|3112|Protecció de la salut|2||||21.932,47|
+||||22|||21.932,47|
+|||||226||21.932,47|
+||||||22699|21.932,47|
+||TOTAL PROGRAMA 3112|||||21.932,47|
+|3120|CENTRE DE REHABILITACIO|2||||12.220,23|
+||||20|||6.553,70|
+|||||202||6.553,70|
+||||||20200|6.553,70|
+||||22|||5.666,53|
+|||||221||2.487,23|
+||||||22100|2.381,66|
+||||||22101|105,57|
+|||||227||3.179,30|
+||||||22700|3.179,30|
+||TOTAL PROGRAMA 3120|||||12.220,23|
+|3200|Administració General Educació|1||||191.795,42|
+||||13|||149.859,20|
+|||||130||149.859,20|
+||||||13000|149.859,20|
+
+<!-- pàgina 86 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_27_ 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||16|||41.936,22|
+||||160||41.936,22|
+|||||16001|41.936,22|
+||2||||1.982,46|
+|||22|||1.982,46|
+||||227||1.982,46|
+|||||22706|1.982,46|
+||6||||24.040,16|
+|||62|||24.040,16|
+||||623||24.040,16|
+|||||62300|18.140,97|
+|||||62301|5.899,19|
+|TOTAL PROGRAMA 3200|||||217.818,04|
+|3210<br>ESCOLES BRESSOL MUNICIPALS|2||||915,66|
+|||22|||915,66|
+||||221||915,66|
+|||||22110|915,66|
+|TOTAL PROGRAMA 3210|||||915,66|
+|3231<br>Escola Bressol Fil·loxereta||||||
+||1||||344.872,83|
+|||13|||260.324,71|
+||||130||260.324,71|
+
+<!-- pàgina 87 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_28_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||13000|258.855,12|
+|||||13002|1.469,59|
+|||16|||84.548,12|
+||||160||84.548,12|
+|||||16001|84.548,12|
+||2||||54.797,78|
+|||21|||1.189,75|
+||||212||1.189,75|
+|||||21200|1.189,75|
+|||22|||53.608,03|
+||||221||2.349,41|
+|||||22100|1.813,83|
+|||||22101|238,98|
+|||||22199|296,60|
+||||226||4.689,24|
+|||||22699|4.689,24|
+||||227||46.569,38|
+|||||22700|24.848,31|
+|||||22795|4.517,25|
+|||||22799|17.203,82|
+|TOTAL PROGRAMA 3231|||||399.670,61|
+|3232<br>Escola Bressol Espurna||||||
+
+<!-- pàgina 88 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_29_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||1||||349.017,45|
+|||13|||267.437,99|
+||||130||267.437,99|
+|||||13000|259.983,50|
+|||||13002|7.454,49|
+|||16|||81.579,46|
+||||160||81.579,46|
+|||||16001|81.579,46|
+||2||||55.167,35|
+|||21|||1.554,05|
+||||212||1.554,05|
+|||||21200|1.554,05|
+|||22|||53.613,30|
+||||221||6.612,80|
+|||||22100|3.582,19|
+|||||22101|325,06|
+|||||22102|2.572,23|
+|||||22199|133,32|
+||||226||4.119,83|
+|||||22699|4.119,83|
+||||227||42.880,67|
+|||||22700|17.686,95|
+
+<!-- pàgina 89 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_30_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22799|25.193,72|
+|TOTAL PROGRAMA 3232|||||404.184,80|
+|3233<br>CEIP Jacint Verdaguer|2||||127.688,98|
+|||21|||3.176,07|
+||||212||3.176,07|
+|||||21200|3.176,07|
+|||22|||124.512,91|
+||||221||15.591,91|
+|||||22100|13.537,63|
+|||||22101|2.054,28|
+||||227||108.921,00|
+|||||22700|95.804,29|
+|||||22795|13.116,71|
+|TOTAL PROGRAMA 3233|||||127.688,98|
+|3234<br>CEIP La Pau|2||||125.051,79|
+|||21|||11.541,29|
+||||212||11.541,29|
+|||||21200|11.541,29|
+|||22|||113.510,50|
+||||221||46.172,12|
+|||||22100|13.557,42|
+
+<!-- pàgina 90 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_31_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22101|5.671,59|
+|||||22102|26.943,11|
+||||227||67.338,38|
+|||||22700|67.338,38|
+||6||||28.333,34|
+|||63|||28.333,34|
+||||632||28.333,34|
+|||||63200|28.333,34|
+|TOTAL PROGRAMA 3234|||||153.385,13|
+|3260<br>SERVEIS COMPLEMENTARIS ESCOLES|2||||5.445,00|
+|||22|||5.445,00|
+||||227||5.445,00|
+|||||22706|5.445,00|
+|TOTAL PROGRAMA 3260|||||5.445,00|
+|3261<br>ESOCLA DE PARES I  MARES|2||||14.180,84|
+|||22|||14.180,84|
+||||226||14.180,84|
+|||||22699|14.180,84|
+||4||||7.000,00|
+|||48|||7.000,00|
+||||489||7.000,00|
+
+<!-- pàgina 91 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_32_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**||**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|---|
+|||||||48911|7.000,00|
+|||TOTAL PROGRAMA 3261|||||21.180,84|
+|3262|NORMALITZACIÓ LINGÜÍSTICA|||||||
+||||2||||916,52|
+|||||22|||916,52|
+||||||226||916,52|
+|||||||22699|916,52|
+|||TOTAL PROGRAMA 3262|||||916,52|
+|3265|Beques i ajuts||4||||27.738,09|
+|||||48|||27.738,09|
+||||||489||27.738,09|
+|||||||48904|500,00|
+|||||||48905|500,00|
+|||||||48906|500,00|
+|||||||48907|2.200,00|
+|||||||48908|1.000,00|
+|||||||48909|1.000,00|
+|||||||48910|1.000,00|
+|||||||48950|21.038,09|
+|||TOTAL PROGRAMA 3265|||||27.738,09|
+|3266|ESCOLA DE MÚSICA|||||||
+||||1||||413.638,96|
+
+<!-- pàgina 92 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_33_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||12|||27.791,00|
+||||120||13.272,82|
+|||||12003|11.939,01|
+|||||12006|1.333,81|
+||||121||14.518,18|
+|||||12100|4.778,01|
+|||||12101|9.740,17|
+|||13|||301.241,58|
+||||130||301.241,58|
+|||||13000|294.043,62|
+|||||13001|7.197,96|
+|||16|||84.606,38|
+||||160||84.606,38|
+|||||16000|13.458,94|
+|||||16001|71.147,44|
+||2||||37.219,99|
+|||21|||1.780,49|
+||||212||896,13|
+|||||21200|896,13|
+||||219||884,36|
+|||||21900|884,36|
+|||22|||35.439,50|
+
+<!-- pàgina 93 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_34_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||220||282,38|
+|||||22000|282,38|
+||||221||8.776,59|
+|||||22100|3.290,95|
+|||||22102|4.345,95|
+|||||22111|842,63|
+|||||22199|297,06|
+||||226||12.490,06|
+|||||22609|6.370,50|
+|||||22699|6.119,56|
+||||227||13.890,47|
+|||||22700|12.927,31|
+|||||22706|963,16|
+||4||||455,00|
+|||48|||455,00|
+||||480||455,00|
+|||||48002|455,00|
+||6||||9.851,63|
+|||63|||9.851,63|
+||||632||9.851,63|
+|||||63200|9.851,63|
+|TOTAL PROGRAMA 3266|||||461.165,58|
+
+<!-- pàgina 94 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_35_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|3300<br>Administració General Cultura|1||||150.394,37|
+|||13|||111.417,53|
+||||130||82.691,16|
+|||||13000|74.557,99|
+|||||13001|8.133,17|
+||||131||28.726,37|
+|||||13100|28.726,37|
+|||16|||38.976,84|
+||||160||38.976,84|
+|||||16001|38.976,84|
+||2||||95.876,01|
+|||20|||566,28|
+||||203||566,28|
+|||||20300|566,28|
+|||21|||609,85|
+||||212||609,85|
+|||||21200|609,85|
+|||22|||94.699,88|
+||||221||6.246,34|
+|||||22100|5.812,31|
+|||||22101|162,24|
+
+<!-- pàgina 95 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_36_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22199|271,79|
+||||224||2.713,74|
+|||||22400|2.713,74|
+||||226||10.645,98|
+|||||22609|5.542,39|
+|||||22699|5.103,59|
+||||227||75.093,82|
+|||||22700|12.847,90|
+|||||22799|62.245,92|
+||4||||500,00|
+|||41|||500,00|
+||||410||500,00|
+|||||41000|500,00|
+|TOTAL PROGRAMA 3300|||||246.770,38|
+|3321<br>BIBLIOTEQUES PÚBLIQUES||||||
+||1||||295.478,08|
+|||13|||223.313,99|
+||||130||223.313,99|
+|||||13000|220.363,58|
+|||||13002|2.950,41|
+|||16|||72.164,09|
+||||160||72.164,09|
+
+<!-- pàgina 96 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_37_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||16001|72.164,09|
+||2||||108.521,47|
+|||21|||1.610,73|
+||||212||1.610,73|
+|||||21200|1.610,73|
+|||22|||106.910,74|
+||||220||9.383,25|
+|||||22001|9.383,25|
+||||221||34.788,60|
+|||||22100|34.071,90|
+|||||22101|329,86|
+|||||22199|386,84|
+||||226||10.205,53|
+|||||22609|2.799,59|
+|||||22610|3.500,00|
+|||||22699|3.905,94|
+||||227||52.533,36|
+|||||22700|35.743,80|
+|||||22799|16.789,56|
+|TOTAL PROGRAMA 3321|||||403.999,55|
+|3322<br>ARXIUS||||||
+||1||||138.677,22|
+
+<!-- pàgina 97 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_38_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||12|||109.441,33|
+||||120||54.223,94|
+|||||12000|11.098,50|
+|||||12001|15.593,51|
+|||||12003|18.577,41|
+|||||12006|8.954,52|
+||||121||55.217,39|
+|||||12100|21.363,99|
+|||||12101|29.327,98|
+|||||12103|4.525,42|
+|||16|||29.235,89|
+||||160||29.235,89|
+|||||16000|29.235,89|
+||2||||22.032,01|
+|||21|||170,61|
+||||212||170,61|
+|||||21200|170,61|
+|||22|||21.861,40|
+||||226||640,20|
+|||||22699|640,20|
+||||227||21.221,20|
+|||||22700|21.221,20|
+
+<!-- pàgina 98 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_39_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||4||||1.000,00|
+|||48|||1.000,00|
+||||489||1.000,00|
+|||||48900|1.000,00|
+|TOTAL PROGRAMA 3322|||||161.709,23|
+|3340<br>Promoció cultura|2||||18.594,00|
+|||22|||18.594,00|
+||||226||11.600,00|
+|||||22609|11.600,00|
+||||227||6.994,00|
+|||||22790|6.994,00|
+||4||||104.193,26|
+|||48|||104.193,26|
+||||489||104.193,26|
+|||||48900|15.259,01|
+|||||48901|31.250,00|
+|||||48903|8.000,00|
+|||||48904|3.000,00|
+|||||48905|2.250,00|
+|||||48906|1.634,25|
+|||||48907|1.575,00|
+
+<!-- pàgina 99 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_40_ 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||48908|1.100,00|
+|||||48909|1.375,00|
+|||||48910|24.000,00|
+|||||48911|1.000,00|
+|||||48912|3.450,00|
+|||||48913|4.725,00|
+|||||48914|3.025,00|
+|||||48915|925,00|
+|||||48919|1.125,00|
+|||||48920|500,00|
+|TOTAL PROGRAMA 3340|||||122.787,26|
+|3360<br>GESTIÓ DEL PATRIMONI HISTÒRIC-ARTÍSTIC.|2||||6.382,47|
+|||22|||6.382,47|
+||||226||6.382,47|
+|||||22699|6.382,47|
+|TOTAL PROGRAMA 3360|||||6.382,47|
+|3371<br>OCI I TEMPS LLIURE INFANCIA I JOVENTUT||||||
+||1||||47.147,94|
+|||13|||35.612,12|
+||||130||35.612,12|
+|||||13000|34.901,39|
+
+<!-- pàgina 100 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_41_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||13002|710,73|
+|||16|||11.535,82|
+||||160||11.535,82|
+|||||16001|11.535,82|
+||4||||2.892,00|
+|||46|||2.892,00|
+||||465||2.892,00|
+|||||46500|2.892,00|
+|TOTAL PROGRAMA 3371|||||50.039,94|
+|3372<br>Colònies i campaments|2||||171.082,17|
+|||22|||171.082,17|
+||||227||171.082,17|
+|||||22700|4.040,69|
+|||||22799|167.041,48|
+|TOTAL PROGRAMA 3372|||||171.082,17|
+|3373<br>INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS LLIURE|1||||32.980,37|
+|||13|||24.802,12|
+||||130||12.736,69|
+|||||13000|12.736,69|
+||||131||12.065,43|
+|||||13100|12.065,43|
+
+<!-- pàgina 101 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_42_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||16|||8.178,25|
+||||160||8.178,25|
+|||||16001|8.178,25|
+||2||||46.138,57|
+|||21|||2.212,35|
+||||212||2.212,35|
+|||||21200|2.212,35|
+|||22|||43.926,22|
+||||221||6.670,73|
+|||||22100|3.058,63|
+|||||22101|125,88|
+|||||22102|3.472,89|
+|||||22199|13,33|
+||||226||30.002,09|
+|||||22609|30.002,09|
+||||227||7.253,40|
+|||||22700|7.253,40|
+|TOTAL PROGRAMA 3373|||||79.118,94|
+|3374<br>Can Mas de la Riera|2||||3.473,22|
+|||21|||1.467,96|
+||||212||1.467,96|
+
+<!-- pàgina 102 -->
+
+_Data obtenció 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_43_ 
+
+**(2025)** 
+
+_9:41:13AM_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+||||||21200|1.467,96|
+||||22|||2.005,26|
+|||||221||1.429,56|
+||||||22100|1.312,42|
+||||||22101|117,14|
+|||||227||575,70|
+||||||22700|575,70|
+|||6||||15.353,40|
+||||63|||15.353,40|
+|||||632||15.353,40|
+||||||63200|15.353,40|
+||TOTAL PROGRAMA 3374|||||18.826,62|
+|3375<br>Gent gran||2||||167.372,92|
+||||20|||18.446,90|
+|||||202||17.880,62|
+||||||20200|17.880,62|
+|||||203||566,28|
+||||||20300|566,28|
+||||21|||47,19|
+|||||212||47,19|
+||||||21200|47,19|
+
+<!-- pàgina 103 -->
+
+_Data obtenció 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_44_ 
+
+**(2025)** 
+
+_9:41:13AM_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||22|||84.390,03|
+||||221||8.987,71|
+|||||22100|8.302,30|
+|||||22101|366,51|
+|||||22199|318,90|
+||||226||6.355,82|
+|||||22609|2.122,00|
+|||||22690|4.099,92|
+|||||22699|133,90|
+||||227||69.046,50|
+|||||22700|8.504,20|
+|||||22706|13.566,28|
+|||||22799|46.976,02|
+|||26|||64.488,80|
+||||260||64.488,80|
+|||||26000|64.488,80|
+|TOTAL PROGRAMA 3375|||||167.372,92|
+|3376<br>INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS LLIURE|1||||46.895,36|
+|||13|||35.446,05|
+||||130||35.446,05|
+|||||13000|35.446,05|
+
+<!-- pàgina 104 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_45_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||16|||11.449,31|
+||||160||11.449,31|
+|||||16001|11.449,31|
+||2||||92.728,62|
+|||20|||566,28|
+||||203||566,28|
+|||||20300|566,28|
+|||21|||510,32|
+||||212||510,32|
+|||||21200|510,32|
+|||22|||18.152,62|
+||||221||3.779,66|
+|||||22100|2.338,93|
+|||||22101|133,46|
+|||||22102|1.307,27|
+||||226||5.387,78|
+|||||22699|5.387,78|
+||||227||8.985,18|
+|||||22700|8.985,18|
+|||26|||73.499,40|
+||||260||73.499,40|
+|||||26000|73.499,40|
+
+<!-- pàgina 105 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_46_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|TOTAL PROGRAMA 3376|||||139.623,98|
+|3380<br>Festes culturals|2||||93.736,61|
+|||20|||18.137,90|
+||||204||18.137,90|
+|||||20400|18.137,90|
+|||22|||75.598,71|
+||||226||33.718,59|
+|||||22609|33.718,59|
+||||227||41.880,12|
+|||||22706|2.359,50|
+|||||22709|39.520,62|
+||4||||600,00|
+|||48|||600,00|
+||||489||600,00|
+|||||48900|600,00|
+|TOTAL PROGRAMA 3380|||||94.336,61|
+|3381<br>FESTA DELS BARRIS|2||||24.248,59|
+|||22|||24.248,59|
+||||226||24.248,59|
+|||||22609|24.248,59|
+|TOTAL PROGRAMA 3381|||||24.248,59|
+
+<!-- pàgina 106 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_47_ 
+
+# **(2025)** 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+|3382|FIRES I FESTES|2||||72.407,60|
+||||22|||72.407,60|
+|||||226||63.756,10|
+||||||22609|63.756,10|
+|||||227||8.651,50|
+||||||22799|8.651,50|
+||TOTAL PROGRAMA 3382|||||72.407,60|
+|3383|FESTA MAJOR|2||||28.258,55|
+||||22|||28.258,55|
+|||||226||28.258,55|
+||||||22609|28.258,55|
+||TOTAL PROGRAMA 3383|||||28.258,55|
+|3400|Administració General Esports|1||||879.305,58|
+||||12|||28.951,08|
+|||||120||13.422,96|
+||||||12003|11.290,55|
+||||||12006|2.132,41|
+|||||121||15.528,12|
+||||||12100|4.883,44|
+||||||12101|10.157,67|
+
+<!-- pàgina 107 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_48_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||12103|487,01|
+|||13|||666.392,14|
+||||130||666.392,14|
+|||||13000|632.875,96|
+|||||13001|20.811,34|
+|||||13003|11.053,63|
+|||||13004|1.651,21|
+|||16|||183.962,36|
+||||160||183.962,36|
+|||||16000|5.641,13|
+|||||16001|178.321,23|
+||2||||21.886,63|
+|||22|||21.886,63|
+||||221||1.351,43|
+|||||22103|287,13|
+|||||22104|1.064,30|
+||||226||12.919,80|
+|||||22609|8.327,76|
+|||||22610|4.592,04|
+||||227||7.615,40|
+|||||22799|7.615,40|
+|TOTAL PROGRAMA 3400|||||901.192,21|
+
+<!-- pàgina 108 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_49_ 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|3410<br>Promoció Esports|2||||61.458,39|
+|||22|||61.458,39|
+||||226||5.508,73|
+|||||22601|5.508,73|
+||||227||55.949,66|
+|||||22700|20.841,20|
+|||||22799|35.108,46|
+||4||||100.182,21|
+|||48|||100.182,21|
+||||489||100.182,21|
+|||||48900|19.182,21|
+|||||48901|42.500,00|
+|||||48905|20.000,00|
+|||||48911|10.000,00|
+|||||48912|8.500,00|
+|TOTAL PROGRAMA 3410|||||161.640,60|
+|3420<br>Zona esportiva|2||||312.781,48|
+|||20|||7.605,72|
+||||204||6.676,44|
+|||||20400|6.676,44|
+||||206||929,28|
+
+<!-- pàgina 109 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_50_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||20601|929,28|
+|||21|||52.766,22|
+||||212||52.766,22|
+|||||21200|52.766,22|
+|||22|||252.409,54|
+||||221||119.536,27|
+|||||22100|93.351,55|
+|||||22101|9.947,25|
+|||||22110|15.341,43|
+|||||22199|896,04|
+||||227||132.873,27|
+|||||22700|47.361,80|
+|||||22706|3.904,94|
+|||||22795|70.622,70|
+|||||22799|10.983,83|
+||6||||59.377,90|
+|||61|||53.416,06|
+||||619||53.416,06|
+|||||61900|53.416,06|
+|||62|||5.961,84|
+||||623||5.961,84|
+|||||62300|5.961,84|
+
+<!-- pàgina 110 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_51_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|TOTAL PROGRAMA 3420|||||372.159,38|
+|3421<br>Pistes de tennis|2||||1.212,68|
+|||22|||1.212,68|
+||||221||1.212,68|
+|||||22100|1.100,04|
+|||||22101|112,64|
+||6||||576.442,22|
+|||63|||576.442,22|
+||||632||576.442,22|
+|||||63200|576.442,22|
+|TOTAL PROGRAMA 3421|||||577.654,90|
+|3422<br>PAVELLO ATENEU|2||||40.131,74|
+|||21|||10.157,29|
+||||212||10.157,29|
+|||||21200|10.157,29|
+|||22|||29.974,45|
+||||221||16.935,60|
+|||||22100|15.820,22|
+|||||22101|1.115,38|
+||||227||13.038,85|
+|||||22700|13.038,85|
+
+<!-- pàgina 111 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_52_ 
+
+**(2025)** 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|TOTAL PROGRAMA 3422|||||40.131,74|
+|3423<br>INSTAL·LACIONS ESPORTIVES. PISCINA D'ESTIU|2||||3.841,67|
+|||21|||3.841,67|
+||||212||3.841,67|
+|||||21200|3.841,67|
+|TOTAL PROGRAMA 3423|||||3.841,67|
+|4310<br>COMERÇ.|1||||82.356,28|
+|||12|||64.963,25|
+||||120||30.723,08|
+|||||12001|15.585,77|
+|||||12003|11.937,53|
+|||||12006|3.199,78|
+||||121||34.240,17|
+|||||12100|13.350,30|
+|||||12101|20.359,54|
+|||||12103|530,33|
+|||16|||17.393,03|
+||||160||17.393,03|
+|||||16000|17.393,03|
+||2||||41.339,92|
+|||20|||11.918,50|
+
+<!-- pàgina 112 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_53_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||203||11.918,50|
+|||||20300|11.918,50|
+|||22|||29.421,42|
+||||226||29.421,42|
+|||||22690|19.806,00|
+|||||22692|7.346,67|
+|||||22699|2.268,75|
+||4||||22.000,00|
+|||48|||22.000,00|
+||||489||22.000,00|
+|||||48900|22.000,00|
+|TOTAL PROGRAMA 4310|||||145.696,20|
+|4313<br>COMERÇ AMBULANT|2||||40.593,56|
+|||22|||40.593,56|
+||||226||40.593,56|
+|||||22690|17.494,63|
+|||||22692|403,54|
+|||||22699|22.695,39|
+||6||||974,96|
+|||62|||974,96|
+||||623||974,96|
+|||||62300|974,96|
+
+<!-- pàgina 113 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_54_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|TOTAL PROGRAMA 4313|||||41.568,52|
+|4320<br>Promoció Turística|1||||241.460,15|
+|||12|||79.062,23|
+||||120||36.793,78|
+|||||12003|24.698,62|
+|||||12004|10.077,63|
+|||||12006|2.017,53|
+||||121||42.268,45|
+|||||12100|14.239,64|
+|||||12101|23.474,87|
+|||||12103|4.553,94|
+|||13|||93.759,02|
+||||130||91.183,73|
+|||||13000|91.183,73|
+||||131||2.575,29|
+|||||13100|2.575,29|
+|||15|||10.324,34|
+||||151||10.324,34|
+|||||15100|10.324,34|
+|||16|||58.314,56|
+||||160||58.314,56|
+
+<!-- pàgina 114 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_55_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||16000|24.029,14|
+|||||16001|34.285,42|
+||2||||56.453,20|
+|||20|||566,28|
+||||203||566,28|
+|||||20300|566,28|
+|||21|||11.942,62|
+||||212||3.672,78|
+|||||21200|3.672,78|
+||||213||8.269,84|
+|||||21300|8.269,84|
+|||22|||43.944,30|
+||||220||1.368,90|
+|||||22002|1.368,90|
+||||221||11.730,46|
+|||||22100|11.205,39|
+|||||22101|251,73|
+|||||22199|273,34|
+||||226||12.106,88|
+|||||22602|3.532,06|
+|||||22606|640,81|
+|||||22693|7.934,01|
+
+<!-- pàgina 115 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_56_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||227||18.738,06|
+|||||22700|18.738,06|
+||4||||53.375,00|
+|||46|||34.000,00|
+||||465||31.000,00|
+|||||46500|31.000,00|
+||||467||3.000,00|
+|||||46700|3.000,00|
+|||48|||19.375,00|
+||||489||19.375,00|
+|||||48900|5.500,00|
+|||||48901|5.000,00|
+|||||48902|8.875,00|
+||6||||41.125,42|
+|||62|||41.125,42|
+||||623||41.125,42|
+|||||62301|41.125,42|
+|TOTAL PROGRAMA 4320|||||392.413,77|
+|4321<br>INFORMACIÓ I PROMOCIÓ TURÍSTICA.||||||
+||2||||272.866,32|
+|||22|||272.866,32|
+||||226||52.689,85|
+|||||22602|29.147,84|
+
+<!-- pàgina 116 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_57_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+||||||22690|1.697,63|
+||||||22699|21.844,38|
+|||||227||220.176,47|
+||||||22700|2.465,30|
+||||||22791|100.475,76|
+||||||22792|45.571,80|
+||||||22794|29.527,09|
+||||||22799|42.136,52|
+||TOTAL PROGRAMA 4321|||||272.866,32|
+|4411|TRANSPORT COL·LECTIU URBÀ DE VIATGERS|2||||208.020,87|
+||||22|||208.020,87|
+|||||227||208.020,87|
+||||||22799|208.020,87|
+||TOTAL PROGRAMA 4411|||||208.020,87|
+|4413|PROMOCIÓ TRANSPORT PÚBLIC|4||||2.170,65|
+||||48|||2.170,65|
+|||||489||2.170,65|
+||||||48900|2.170,65|
+||TOTAL PROGRAMA 4413|||||2.170,65|
+|4910|Premsa|1||||153.803,85|
+
+<!-- pàgina 117 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_58_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||12|||111.200,03|
+||||120||56.583,94|
+|||||12001|50.216,34|
+|||||12006|6.367,60|
+||||121||54.616,09|
+|||||12100|26.303,15|
+|||||12101|28.312,94|
+|||15|||10.850,78|
+||||151||10.850,78|
+|||||15100|10.850,78|
+|||16|||31.753,04|
+||||160||31.753,04|
+|||||16000|31.753,04|
+||2||||41.944,21|
+|||22|||41.944,21|
+||||226||30.668,67|
+|||||22602|2.768,66|
+|||||22694|15.760,41|
+|||||22699|12.139,60|
+||||227||11.275,54|
+|||||22792|6.859,04|
+|||||22793|4.416,50|
+
+<!-- pàgina 118 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_59_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||4||||1.514,57|
+|||46|||1.514,57|
+||||467||1.514,57|
+|||||46700|1.514,57|
+|TOTAL PROGRAMA 4910|||||197.262,63|
+|4911<br>Ràdio Sant Sadurní|2||||8.779,24|
+|||21|||2.999,59|
+||||213||2.999,59|
+|||||21300|2.999,59|
+|||22|||5.779,65|
+||||221||244,03|
+|||||22199|244,03|
+||||226||1.099,46|
+|||||22699|1.099,46|
+||||227||4.436,16|
+|||||22706|4.235,00|
+|||||22799|201,16|
+||4||||726,00|
+|||47|||726,00|
+||||479||726,00|
+|||||47900|726,00|
+|TOTAL PROGRAMA 4911|||||9.505,24|
+
+<!-- pàgina 119 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_60_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+|9120|Òrgans de govern|1||||252.897,30|
+||||10|||191.201,19|
+|||||100||191.201,19|
+||||||10000|191.201,19|
+||||16|||61.696,11|
+|||||160||61.696,11|
+||||||16000|61.696,11|
+|||2||||97.280,00|
+||||23|||97.280,00|
+|||||230||97.280,00|
+||||||23001|97.280,00|
+|||4||||60.264,00|
+||||48|||60.264,00|
+|||||489||60.264,00|
+||||||48950|60.264,00|
+||TOTAL PROGRAMA 9120|||||410.441,30|
+|9121|Alcaldia|2||||31.673,98|
+||||22|||31.673,98|
+|||||226||31.673,98|
+||||||22601|5.538,71|
+||||||22699|26.135,27|
+
+<!-- pàgina 120 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_61_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**||**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|---|
+|||TOTAL PROGRAMA 9121|||||31.673,98|
+|9122|Secretaria Alcaldia||1||||49.358,95|
+|||||13|||37.012,89|
+||||||130||37.012,89|
+|||||||13000|37.012,89|
+|||||16|||12.346,06|
+||||||160||12.346,06|
+|||||||16001|12.346,06|
+|||TOTAL PROGRAMA 9122|||||49.358,95|
+|9123|Agermanaments||2||||3.397,92|
+|||||22|||3.397,92|
+||||||226||3.397,92|
+|||||||22601|3.297,92|
+|||||||22693|100,00|
+|||TOTAL PROGRAMA 9123|||||3.397,92|
+|9124|Representació Ajuntament||4||||11.844,66|
+|||||48|||11.844,66|
+||||||489||11.844,66|
+|||||||48900|300,00|
+|||||||48903|1.115,50|
+
+<!-- pàgina 121 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_62_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||48950|2.480,31|
+|||||48951|2.234,00|
+|||||48952|1.250,00|
+|||||48953|500,00|
+|||||48954|1.100,00|
+|||||48955|2.000,00|
+|||||48956|217,80|
+|||||48957|647,05|
+|TOTAL PROGRAMA 9124|||||11.844,66|
+|9200<br>Serveis Generals|2||||267.395,93|
+|||20|||42.864,03|
+||||203||42.864,03|
+|||||20300|42.864,03|
+|||21|||6.300,29|
+||||212||1.533,81|
+|||||21200|1.533,81|
+||||216||4.766,48|
+|||||21600|4.766,48|
+|||22|||218.231,61|
+||||220||10.742,49|
+|||||22000|3.603,49|
+
+<!-- pàgina 122 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_63_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||22001|7.139,00|
+||||221||17.235,91|
+|||||22100|11.736,77|
+|||||22101|752,12|
+|||||22102|3.986,89|
+|||||22103|17,34|
+|||||22199|742,79|
+||||222||65.286,86|
+|||||22200|57.685,10|
+|||||22201|7.601,76|
+||||223||17,85|
+|||||22300|17,85|
+||||224||63.879,81|
+|||||22400|63.879,81|
+||||226||9.649,70|
+|||||22690|3.037,89|
+|||||22699|6.611,81|
+||||227||51.418,99|
+|||||22700|27.213,40|
+|||||22709|13.310,00|
+|||||22792|4.513,27|
+|||||22799|6.382,32|
+
+<!-- pàgina 123 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_64_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||6||||95.967,18|
+|||62|||95.967,18|
+||||623||11.828,19|
+|||||62300|1.957,78|
+|||||62301|9.870,41|
+||||625||84.138,99|
+|||||62500|84.138,99|
+|TOTAL PROGRAMA 9200|||||363.363,11|
+|9201<br>Secretaria i serveis jurídics||||||
+||1||||382.535,03|
+|||12|||303.868,88|
+||||120||105.246,20|
+|||||12000|35.485,74|
+|||||12001|30.995,41|
+|||||12003|8.173,39|
+|||||12004|20.374,07|
+|||||12006|10.217,59|
+||||121||198.622,68|
+|||||12100|63.083,81|
+|||||12101|131.867,68|
+|||||12103|3.671,19|
+|||15|||1.596,96|
+
+<!-- pàgina 124 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_65_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||151||1.596,96|
+|||||15100|1.596,96|
+|||16|||77.069,19|
+||||160||77.069,19|
+|||||16000|77.069,19|
+||2||||10.948,99|
+|||22|||10.948,99|
+||||226||10.948,99|
+|||||22603|9.080,37|
+|||||22604|1.868,62|
+|TOTAL PROGRAMA 9201|||||393.484,02|
+|9203<br>Annexos municipals|2||||37.124,49|
+|||21|||8.278,93|
+||||212||8.278,93|
+|||||21200|8.278,93|
+|||22|||28.845,56|
+||||221||430,16|
+|||||22100|97,74|
+|||||22101|332,42|
+||||227||28.415,40|
+||6|||22799|28.415,40<br>2.337,72|
+
+<!-- pàgina 125 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_66_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+||||63|||2.337,72|
+|||||639||2.337,72|
+||||||63900|2.337,72|
+||TOTAL PROGRAMA 9203|||||39.462,21|
+|9204<br>Informàtica||1||||94.446,96|
+||||13|||70.935,78|
+|||||130||70.935,78|
+||||||13000|69.633,36|
+||||||13001|1.302,42|
+||||16|||23.511,18|
+|||||160||23.511,18|
+||||||16001|23.511,18|
+|||2||||87.863,79|
+||||20|||52.974,70|
+|||||206||52.974,70|
+||||||20600|32.007,12|
+||||||20601|18.033,33|
+||||||20602|2.934,25|
+||||22|||34.889,09|
+|||||220||7.691,35|
+||||||22002|7.691,35|
+
+<!-- pàgina 126 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_67_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||||226||789,64|
+|||||22699|789,64|
+||||227||26.408,10|
+|||||22706|18.177,24|
+|||||22799|8.230,86|
+|TOTAL PROGRAMA 9204|||||182.310,75|
+|9205<br>Administració General de Recursos Humans||||||
+||1||||528.738,93|
+|||12|||123.906,66|
+||||120||54.043,06|
+|||||12000|311,67|
+|||||12001|18.983,79|
+|||||12003|31.182,03|
+|||||12006|3.565,57|
+||||121||69.863,60|
+|||||12100|23.955,68|
+|||||12101|45.907,92|
+|||13|||37.939,80|
+||||130||37.939,26|
+|||||13000|37.938,26|
+|||||13004|1,00|
+||||131||0,54|
+
+<!-- pàgina 127 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_68_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||||13100|0,54|
+|||14|||141.220,49|
+||||143||141.220,49|
+|||||14302|37.628,51|
+|||||14305|51.932,76|
+|||||14306|4.189,27|
+|||||14307|27.004,41|
+|||||14314|12.758,74|
+|||||14315|7.706,80|
+|||15|||149.409,74|
+||||150||142.632,71|
+|||||15001|136.078,49|
+|||||15002|6.554,22|
+||||151||6.777,03|
+|||||15100|6.777,03|
+|||16|||76.262,24|
+||||160||74.964,94|
+|||||16000|42.362,65|
+|||||16001|6.355,38|
+|||||16015|19.102,88|
+|||||16020|218,91|
+|||||16021|6.925,12|
+
+<!-- pàgina 128 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_69_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||||||**OBLIGACIONS**|
+|---|---|---|---|---|---|
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**RECONEGUDES**<br>**NETES**|
+||||162||1.297,30|
+|||||16204|1.297,30|
+||2||||81.331,49|
+|||22|||76.843,97|
+||||227||76.843,97|
+|||||22706|51.636,75|
+|||||22790|10.686,88|
+|||||22799|14.520,34|
+|||23|||4.487,52|
+||||230||586,44|
+|||||23020|586,44|
+||||231||3.150,12|
+|||||23120|3.150,12|
+||||233||750,96|
+|||||23300|750,96|
+||8||||18.352,03|
+|||83|||18.352,03|
+||||830||5.500,00|
+|||||83000|5.500,00|
+||||831||12.852,03|
+|||||83100|12.852,03|
+|TOTAL PROGRAMA 9205|||||628.422,45|
+|9209<br>ADMINISTRACIÓ GENERAL.||||||
+
+<!-- pàgina 129 -->
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_70_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+||2||||3.537,35|
+|||22|||3.537,35|
+||||221||1.813,85|
+|||||22100|1.705,42|
+|||||22101|108,43|
+||||227||1.723,50|
+|||||22700|1.723,50|
+||6||||75.266,37|
+|||62|||75.266,37|
+||||625||75.266,37|
+|||||62500|75.266,37|
+|TOTAL PROGRAMA 9209|||||78.803,72|
+|9210<br>SERVEIS DE CARÀCTER GENERAL.|6||||210.000,00|
+|||62|||210.000,00|
+||||622||210.000,00|
+|||||62200|210.000,00|
+|TOTAL PROGRAMA 9210|||||210.000,00|
+|9211<br>ADQUISICIO EDIFICIS||||||
+||2||||66,21|
+|||22|||66,21|
+||||221||66,21|
+|||||22101|66,21|
+
+<!-- pàgina 130 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_71_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|TOTAL PROGRAMA 9211|||||66,21|
+|9250<br>OAC|1||||118.512,06|
+|||12|||28.071,69|
+||||120||13.033,76|
+|||||12003|11.315,70|
+|||||12006|1.718,06|
+||||121||15.037,93|
+|||||12100|4.888,84|
+|||||12101|10.149,09|
+|||13|||62.450,47|
+||||130||62.450,47|
+|||||13000|62.450,47|
+|||16|||27.989,90|
+||||160||27.989,90|
+|||||16000|6.416,94|
+|||||16001|21.572,96|
+|TOTAL PROGRAMA 9250|||||118.512,06|
+|9290<br>IMPREVISTS I FUNCIONS NO CLASSIFICADES.|2||||9.064,47|
+|||22|||9.064,47|
+||||227||9.064,47|
+|||||22700|9.064,47|
+
+<!-- pàgina 131 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_72_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|TOTAL PROGRAMA 9290|||||9.064,47|
+|9310<br>Intervenció i serveis econòmics|1||||555.037,79|
+|||12|||415.740,83|
+||||120||163.662,78|
+|||||12000|45.766,44|
+|||||12001|14.555,93|
+|||||12003|72.997,34|
+|||||12004|8.455,89|
+|||||12006|21.887,18|
+||||121||252.078,05|
+|||||12100|80.810,87|
+|||||12101|161.614,18|
+|||||12103|9.653,00|
+|||15|||2.526,65|
+||||151||2.526,65|
+|||||15100|2.526,65|
+|||16|||136.770,31|
+||||160||136.770,31|
+|||||16000|136.770,31|
+||2||||184,07|
+|||22|||184,07|
+
+<!-- pàgina 132 -->
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_73_ 
+
+# **(2025)** 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+||**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|---|
+|||||225||184,07|
+||||||22502|184,07|
+||TOTAL PROGRAMA 9310|||||555.221,86|
+|9320|Sistema tributari|2||||192.069,39|
+||||22|||192.069,39|
+|||||221||4.706,74|
+||||||22100|4.600,32|
+||||||22101|106,42|
+|||||226||235,25|
+||||||22690|235,25|
+|||||227||187.127,40|
+||||||22700|6.358,60|
+||||||22708|180.768,80|
+||TOTAL PROGRAMA 9320|||||192.069,39|
+|9410|TRANSFERÈNCIES A COMUNITATS AUTÒNOMES.|4||||574,86|
+||||45|||574,86|
+|||||453||574,86|
+||||||45391|574,86|
+||TOTAL PROGRAMA 9410|||||574,86|
+|9430|Mancomunitat de Municipis|4||||65.843,01|
+
+<!-- pàgina 133 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Data obtenció 17/06/2026 9:41:13AM_ 
+
+# **(2025)** 
+
+_Pàg. 74_ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ ECONÒMICA I PROGRAMA** 
+
+|**PROGRAMA**|**CAPÍTOL**|**ARTICLE**|**CONCEPTE**|**SUBCONCEPTE**|**OBLIGACIONS**<br>**RECONEGUDES**<br>**NETES**|
+|---|---|---|---|---|---|
+|||46|||65.843,01|
+||||463||65.843,01|
+|||||46300|65.843,01|
+|TOTAL PROGRAMA 9430|||||65.843,01|
+|TOTAL GENERAL|||||20.159.436,84|
+
+<!-- pàgina 134 -->
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+## _Data obtenció_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+_1_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 0 DEUTE PÚBLIC.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|01|DEUT|E PÚBLIC.||||||||||
+||011|DEUTE PÚBLIC.||||||||||
+||0110|Deute públic interessos i amor|titzacions|703.647,05|59.047,65|762.694,70|702.946,53|702.946,53|702.945,36|1,17|59.748,17|
+||||Total Gr. Progra. . .|703.647,05|59.047,65|762.694,70|702.946,53|702.946,53|702.945,36|1,17|59.748,17|
+||||Total Política|703.647,05|59.047,65|762.694,70|702.946,53|702.946,53|702.945,36|1,17|59.748,17|
+||||Total Àrea de Despesa|703.647,05|59.047,65|762.694,70|702.946,53|702.946,53|702.945,36|1,17|59.748,17|
+
+<!-- pàgina 135 -->
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|13|SEGU|RETAT I MOBILITAT CIUTADANA.|||||||||
+||132|SEGURETAT I ORDRE PÚBLIC.|||||||||
+||1320|Administració General Policia Local|1.405.505,58|72.600,08|1.478.105,66|1.453.027,09|1.433.455,95|1.416.546,49|16.909,46|44.649,71|
+|||Total Gr. Progra. . .|1.405.505,58|72.600,08|1.478.105,66|1.453.027,09|1.433.455,95|1.416.546,49|16.909,46|44.649,71|
+||133|ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.|||||||||
+||1330|Ordenació dl trànsit i estacionament|71.500,00|183.700,00|255.200,00|172.726,77|8.893,43|8.893,43||246.306,57|
+|||Total Gr. Progra. . .|71.500,00|183.700,00|255.200,00|172.726,77|8.893,43|8.893,43||246.306,57|
+||135|PROTECCIÓ CIVIL|||||||||
+||1350|Serveis d'extinció d'incendis|1,00||1,00|||||1,00|
+|||Total Gr. Progra. . .|1,00||1,00|||||1,00|
+|||Total Política|1.477.006,58|256.300,08|1.733.306,66|1.625.753,86|1.442.349,38|1.425.439,92|16.909,46|290.957,28|
+|15|HABIT|ATGE I URBANISME.|||||||||
+||150|ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|||||||||
+||1500|Administració General Serveis Tècnics|793.126,35|-7.416,14|785.710,21|758.835,32|685.020,12|659.441,34|25.578,78|100.690,09|
+||1501|ADMINISTRACIÓ GENERAL D'HABITATGE|9.000,00||9.000,00|17.139,09|13.972,67|13.972,67||-4.972,67|
+|||Total Gr. Progra. . .|802.126,35|-7.416,14|794.710,21|775.974,41|698.992,79|673.414,01|25.578,78|95.717,42|
+||152|HABITATGE.|||||||||
+||1521|PROMOCIÓ I GESTIÓ D'HABITATGE DE<br>PROTECCIÓ PÚBLICA|197.929,86|6.812,92|204.742,78|171.893,29|166.477,50|161.482,45|4.995,05|38.265,28|
+|||Total Gr. Progra. . .|197.929,86|6.812,92|204.742,78|171.893,29|166.477,50|161.482,45|4.995,05|38.265,28|
+||153|VIES PÚBLIQUES|||||||||
+||1531|ACCÉS ALS NUCLIS DE POBLACIÓ|33.542,14||33.542,14|33.958,05|33.434,19|33.434,19||107,95|
+||1532|PAVIMENTACIÓ DE VIES PÚBLIQUES|22.440,00|519.382,51|541.822,51|348.132,61|311.615,52|216.002,53|95.612,99|230.206,99|
+||1533|Vies urbanes i camins|146.566,42|900,00|147.466,42|111.627,70|97.236,23|90.764,81|6.471,42|50.230,19|
+||1534|Brigada Municipal|784.663,66|18.682,49|803.346,15|759.114,34|743.760,01|743.033,46|726,55|59.586,14|
+
+<!-- pàgina 136 -->
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Gr. Progra. . .|987.212,22|538.965,00|1.526.177,22|1.252.832,70|1.186.045,95|1.083.234,99|102.810,96|340.131,27|
+|||Total Política|1.987.268,43|538.361,78|2.525.630,21|2.200.700,40|2.051.516,24|1.918.131,45|133.384,79|474.113,97|
+|16|BENES|TAR COMUNITARI.|||||||||
+||161|PROVEÏMENT DOMICILIARI D'AIGUA|||||||||
+||1610|Aigües|92.000,00|15.300,00|107.300,00|15.188,74|15.188,74|15.188,74||92.111,26|
+|||Total Gr. Progra. . .|92.000,00|15.300,00|107.300,00|15.188,74|15.188,74|15.188,74||92.111,26|
+||162|RECOLLIDA, GESTIÓ I TRACTAMENT DE<br>RESIDUS.|||||||||
+||1621|RECOLLIDA DE RESIDUS.|2.008.412,22|47.622,48|2.056.034,70|2.059.208,99|1.922.035,58|1.854.055,41|67.980,17|133.999,12|
+|||Total Gr. Progra. . .|2.008.412,22|47.622,48|2.056.034,70|2.059.208,99|1.922.035,58|1.854.055,41|67.980,17|133.999,12|
+||163|NETEJA VIÀRIA.|||||||||
+||1630|Neteja viària|634.171,13|31.243,37|665.414,50|631.151,35|602.606,12|592.516,16|10.089,96|62.808,38|
+|||Total Gr. Progra. . .|634.171,13|31.243,37|665.414,50|631.151,35|602.606,12|592.516,16|10.089,96|62.808,38|
+||164|CEMENTIRI I SERVEIS FUNERARIS.|||||||||
+||1640|Cementiri i serveis funeraris|55.950,80|1,01|55.951,81|47.035,27|41.434,22|41.434,22||14.517,59|
+|||Total Gr. Progra. . .|55.950,80|1,01|55.951,81|47.035,27|41.434,22|41.434,22||14.517,59|
+||165|ENLLUMENAT PÚBLIC.|||||||||
+||1650|Enllumenat públic|39.648,91|9.575,90|49.224,81|52.725,29|23.990,68|21.738,84|2.251,84|25.234,13|
+|||Total Gr. Progra. . .|39.648,91|9.575,90|49.224,81|52.725,29|23.990,68|21.738,84|2.251,84|25.234,13|
+|||Total Política|2.830.183,06|103.742,76|2.933.925,82|2.805.309,64|2.605.255,34|2.524.933,37|80.321,97|328.670,48|
+|17|MEDI|AMBIENT.|||||||||
+||170|ADMINISTRACIÓ GENERAL DEL MEDI<br>AMBIENT.|||||||||
+||1700|Administració General Medi Ambient|96.228,91|17.176,18|113.405,09|108.141,66|102.063,61|102.039,06|24,55|11.341,48|
+||171|Total Gr. Progra. . .<br>PARCS I JARDINS.|96.228,91|17.176,18|113.405,09|108.141,66|102.063,61|102.039,06|24,55|11.341,48|
+
+<!-- pàgina 137 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_4_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||1710|Parcs i jardins|231.743,01||231.743,01|225.469,93|206.160,13|187.389,88|18.770,25|25.582,88|
+|||Total Gr. Progra. . .|231.743,01||231.743,01|225.469,93|206.160,13|187.389,88|18.770,25|25.582,88|
+||172|PROTECCIÓ I MILLORA DEL MEDI AMBIENT.|||||||||
+||1722|Protecció i millora medi ambient|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|||Total Gr. Progra. . .|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+||179|ALTRES ACTUACIONS RELACIONADES AMB<br>EL MEDI AMBIENT.|||||||||
+||1790|ALTRES ACTUACIONS RELACIONADES AMB<br>EL MEDI AMBIENT.|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|||Total Gr. Progra. . .|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|||Total Política|350.491,92|17.176,18|367.668,10|354.781,59|329.393,74|310.598,94|18.794,80|38.274,36|
+|||Total Àrea de Despesa|6.644.949,99|915.580,80|7.560.530,79|6.986.545,49|6.428.514,70|6.179.103,68|249.411,02|1.132.016,09|
+
+<!-- pàgina 138 -->
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|22|ALTRE<br>D'EMPL|S PRESTACIONS ECONÒMIQUES A favor<br>EATS.|||||||||
+||221|ALTRES PRESTACIONS ECONÒMIQUES A<br>favor D'EMPLEATS.|||||||||
+||2210|Formació funcionaris|6.000,00|-1.992,50|4.007,50|276,40|276,40|156,40|120,00|3.731,10|
+||2211|Formació laborals|6.000,00|-1.992,50|4.007,50|100,00|100,00|100,00||3.907,50|
+||2212|Fons social funcionaris|6.119,02|1.992,50|8.111,52|9.093,41||||8.111,52|
+||2213|Fons social laborals|14.155,93|1.992,50|16.148,43|15.166,54||||16.148,43|
+|||Total Gr. Progra. . .|32.274,95||32.274,95|24.636,35|376,40|256,40|120,00|31.898,55|
+|||Total Política|32.274,95||32.274,95|24.636,35|376,40|256,40|120,00|31.898,55|
+|23|SERVEI|S SOCIALS I PROMOCIÓ SOCIAL.|||||||||
+||231|ASSISTÈNCIA SOCIAL PRIMÀRIA|||||||||
+||2310|Mainada|688.049,66|2.837,00|690.886,66|664.161,98|632.494,44|620.263,90|12.230,54|58.392,22|
+||2311|Administració General Benestar Social|38.102,80|66,55|38.169,35|36.080,51|31.453,21|27.219,41|4.233,80|6.716,14|
+||2312|Promoció igualtat: immigració i dona|37.904,16|22.192,81|60.096,97|58.492,18|49.591,18|32.782,46|16.808,72|10.505,79|
+||2313|Cooperació i solidaritat|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+||2316|Patronat Assistència Social|1.419.500,00|589.307,04|2.008.807,04|1.676.963,83|1.584.430,98|1.404.225,23|180.205,75|424.376,06|
+|||Total Gr. Progra. . .|2.185.556,62|674.403,40|2.859.960,02|2.495.998,50|2.358.269,81|2.086.491,00|271.778,81|501.690,21|
+||233|Assistència a persones depenents|||||||||
+||2330|PIS TUTELAT|701,26||701,26|||||701,26|
+|||Total Gr. Progra. . .|701,26||701,26|||||701,26|
+|||Total Política|2.186.257,88|674.403,40|2.860.661,28|2.495.998,50|2.358.269,81|2.086.491,00|271.778,81|502.391,47|
+|24|FOMEN|T DE L'OCUPACIÓ.|||||||||
+||241|FOMENT DE L'OCUPACIÓ.|||||||||
+||2410|Servei Local d'Ocupació|196.838,70|2.849,55|199.688,25|195.881,49|191.731,90|191.731,90||7.956,35|
+||2411|VIVER D'EMPRESES|68.395,76|11.828,76|80.224,52|71.179,48|67.186,00|44.478,55|22.707,45|13.038,52|
+|||Total Gr. Progra. . .|265.234,46|14.678,31|279.912,77|267.060,97|258.917,90|236.210,45|22.707,45|20.994,87|
+
+<!-- pàgina 139 -->
+
+_17/06/2026 9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 6_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+|POLÍTICA|GRUP PROG.<br>SUBPROGRAMA|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTAR|DEFINITIVES<br>IS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|
+||Total Política|265.234,46|14.678,31|279.912,77|267.060,97|258.917,90|236.210,45|22.707,45|20.994,87|
+||Total Àrea de Despesa|2.483.767,29|689.081,71|3.172.849,00|2.787.695,82|2.617.564,11|2.322.957,85|294.606,26|555.284,89|
+
+<!-- pàgina 140 -->
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|31|SANITA|T.|||||||||
+||311|PROTECCIÓ DE LA SALUBRITAT PÚBLICA|||||||||
+||3110|Animals domèstics|2.400,00||2.400,00|2.425,79|2.425,79|2.425,79||-25,79|
+||3111|Promoció de la salut|95.584,25|6.950,35|102.534,60|101.132,05|96.719,32|88.954,29|7.765,03|5.815,28|
+||3112|Protecció de la salut|23.500,00|7.935,85|31.435,85|21.935,67|21.932,47|18.404,11|3.528,36|9.503,38|
+|||Total Gr. Progra. . .|121.484,25|14.886,20|136.370,45|125.493,51|121.077,58|109.784,19|11.293,39|15.292,87|
+||312|HOSPITALS, SERVEIS ASSISTENCIALS I<br>CENTRES DE SALUT.|||||||||
+||3120|CENTRE DE REHABILITACIO|24.519,87|-8.132,78|16.387,09|17.063,12|12.220,23|12.220,23||4.166,86|
+|||Total Gr. Progra. . .|24.519,87|-8.132,78|16.387,09|17.063,12|12.220,23|12.220,23||4.166,86|
+|||Total Política|146.004,12|6.753,42|152.757,54|142.556,63|133.297,81|122.004,42|11.293,39|19.459,73|
+|32|EDUCA|CIÓ.|||||||||
+||320|ADMINISTRACIÓ GENERAL D'EDUCACIÓ.|||||||||
+||3200|Administració General Educació|239.317,16|43.196,66|282.513,82|222.836,80|217.818,04|217.818,04||64.695,78|
+|||Total Gr. Progra. . .|239.317,16|43.196,66|282.513,82|222.836,80|217.818,04|217.818,04||64.695,78|
+||321|CREACIÓ DE CENTRES EDUCACIÓ<br>PREESCOLAR I PRIMÀRIA.|||||||||
+||3210|ESCOLES BRESSOL MUNICIPALS|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+|||Total Gr. Progra. . .|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+||323|FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA|||||||||
+||3231|Escola Bressol Fil·loxereta|430.343,26|2.703,81|433.047,07|414.337,59|399.670,61|385.165,62|14.504,99|33.376,46|
+||3232|Escola Bressol Espurna|434.556,21|14.256,39|448.812,60|418.359,30|404.184,80|397.711,05|6.473,75|44.627,80|
+||3233|CEIP Jacint Verdaguer|150.756,68|-1.569,16|149.187,52|144.644,99|127.688,98|94.928,07|32.760,91|21.498,54|
+||3234|CEIP La Pau|181.370,86|26.633,51|208.004,37|170.012,65|153.385,13|149.784,39|3.600,74|54.619,24|
+||326|Total Gr. Progra. . .<br>SERVEIS COMPLEMENTARIS D'EDUCACIÓ|1.197.027,01|42.024,55|1.239.051,56|1.147.354,53|1.084.929,52|1.027.589,13|57.340,39|154.122,04|
+
+<!-- pàgina 141 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_8_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||3260|SERVEIS COMPLEMENTARIS ESCOLES|12.645,00||12.645,00|5.445,00|5.445,00|5.445,00||7.200,00|
+||3261|ESOCLA DE PARES I  MARES|20.027,00|6.257,31|26.284,31|28.937,84|21.180,84|21.180,84||5.103,47|
+||3262|NORMALITZACIÓ LINGÜÍSTICA|1.500,00||1.500,00|916,52|916,52|916,52||583,48|
+||3265|Beques i ajuts|28.930,00|21.739,00|50.669,00|42.710,59|27.738,09|25.777,09|1.961,00|22.930,91|
+||3266|ESCOLA DE MÚSICA|480.780,91|3.583,86|484.364,77|467.973,25|461.165,58|454.586,42|6.579,16|23.199,19|
+|||Total Gr. Progra. . .|543.882,91|31.580,17|575.463,08|545.983,20|516.446,03|507.905,87|8.540,16|59.017,05|
+||327|FOMENT DE LA CONVIVÈNCIA CIUTADANA|||||||||
+||3270|INFÀNCIA|22.000,00||22.000,00|8.655,30||||22.000,00|
+|||Total Gr. Progra. . .|22.000,00||22.000,00|8.655,30||||22.000,00|
+|||Total Política|2.003.127,08|116.801,38|2.119.928,46|1.925.876,13|1.820.109,25|1.754.008,79|66.100,46|299.819,21|
+|33|CULTU|RA.|||||||||
+||330|ADMINISTRACIÓ GENERAL DE CULTURA.|||||||||
+||3300|Administració General Cultura|337.992,26|17.942,04|355.934,30|308.620,97|246.770,38|236.892,78|9.877,60|109.163,92|
+|||Total Gr. Progra. . .|337.992,26|17.942,04|355.934,30|308.620,97|246.770,38|236.892,78|9.877,60|109.163,92|
+||332|BIBLIOTEQUES I ARXIUS.|||||||||
+||3321|BIBLIOTEQUES PÚBLIQUES|427.807,15|8.503,50|436.310,65|425.551,45|403.999,55|391.567,54|12.432,01|32.311,10|
+||3322|ARXIUS|218.471,32|5.210,81|223.682,13|172.265,00|161.709,23|161.669,63|39,60|61.972,90|
+|||Total Gr. Progra. . .|646.278,47|13.714,31|659.992,78|597.816,45|565.708,78|553.237,17|12.471,61|94.284,00|
+||334|PROMOCIÓ CULTURAL.|||||||||
+||3340|Promoció cultura|122.850,00|44.046,75|166.896,75|147.358,56|122.787,26|122.787,26||44.109,49|
+|||Total Gr. Progra. . .|122.850,00|44.046,75|166.896,75|147.358,56|122.787,26|122.787,26||44.109,49|
+||336|PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.|||||||||
+||3360|GESTIÓ DEL PATRIMONI HISTÒRIC-ARTÍSTIC.|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+|||Total Gr. Progra. . .|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+
+<!-- pàgina 142 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||337|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|||||||||
+||3371|OCI I TEMPS LLIURE INFANCIA I JOVENTUT|51.571,08||51.571,08|50.906,59|50.039,94|50.039,94||1.531,14|
+||3372|Colònies i campaments|202.369,79||202.369,79|174.056,69|171.082,17|171.082,17||31.287,62|
+||3373|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|126.308,05|-29.289,32|97.018,73|83.926,40|79.118,94|78.745,55|373,39|17.899,79|
+||3374|Can Mas de la Riera|4.140,84|70.039,97|74.180,81|48.313,78|18.826,62|18.167,55|659,07|55.354,19|
+||3375|Gent gran|159.618,31|35.088,71|194.707,02|177.807,57|167.372,92|129.558,48|37.814,44|27.334,10|
+||3376|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|197.446,01|-22.019,25|175.426,76|165.087,45|139.623,98|131.405,25|8.218,73|35.802,78|
+|||Total Gr. Progra. . .|741.454,08|53.820,11|795.274,19|700.098,48|626.064,57|578.998,94|47.065,63|169.209,62|
+||338|FESTES POPULARS|||||||||
+||3380|Festes culturals|115.345,47|12.238,86|127.584,33|124.242,26|94.336,61|89.035,44|5.301,17|33.247,72|
+||3381|FESTA DELS BARRIS|17.100,00||17.100,00|24.248,61|24.248,59|23.782,74|465,85|-7.148,59|
+||3382|FIRES I FESTES|53.100,00|-4.400,00|48.700,00|76.145,60|72.407,60|71.197,60|1.210,00|-23.707,60|
+||3383|FESTA MAJOR|20.000,00|4.400,00|24.400,00|33.038,06|28.258,55||28.258,55|-3.858,55|
+|||Total Gr. Progra. . .|205.545,47|12.238,86|217.784,33|257.674,53|219.251,35|184.015,78|35.235,57|-1.467,02|
+|||Total Política|2.061.081,28|148.031,72|2.209.113,00|2.020.594,04|1.786.964,81|1.681.430,40|105.534,41|422.148,19|
+|34|ESPOR|T.|||||||||
+||340|ADMINISTRACIÓ GENERAL D'ESPORTS.|||||||||
+||3400|Administració General Esports|897.663,08|31.407,20|929.070,28|922.537,43|901.192,21|895.603,66|5.588,55|27.878,07|
+|||Total Gr. Progra. . .|897.663,08|31.407,20|929.070,28|922.537,43|901.192,21|895.603,66|5.588,55|27.878,07|
+||341|PROMOCIÓ I FOMENT DE L'ESPORT.|||||||||
+||3410|Promoció Esports|123.575,00|61.281,33|184.856,33|166.333,65|161.640,60|154.061,98|7.578,62|23.215,73|
+|||Total Gr. Progra. . .|123.575,00|61.281,33|184.856,33|166.333,65|161.640,60|154.061,98|7.578,62|23.215,73|
+||342|INSTAL·LACIONS ESPORTIVES.|||||||||
+||3420|Zona esportiva|352.515,43|806.673,31|1.159.188,74|441.467,35|372.159,38|340.092,54|32.066,84|787.029,36|
+
+<!-- pàgina 143 -->
+
+_17/06/2026 9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 10_ 
+
+_Data obtenció_ 
+
+# **(2025)** 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+|POLÍTICA||GRUP PROG.||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||3421|Pistes de tennis||3.200,00|683.115,09|686.315,09|644.348,30|577.654,90|577.654,90||108.660,19|
+||3422|PAVELLO ATENEU||41.074,20|5.484,55|46.558,75|41.381,19|40.131,74|37.470,64|2.661,10|6.427,01|
+||3423|INSTAL·LACIONS ESPORTIV<br>D'ESTIU|ES. PISCINA|7.900,00|22.914,42|30.814,42|3.841,67|3.841,67|3.366,81|474,86|26.972,75|
+||||Total Gr. Progra. . .|404.689,63|1.518.187,37|1.922.877,00|1.131.038,51|993.787,69|958.584,89|35.202,80|929.089,31|
+||||Total Política|1.425.927,71|1.610.875,90|3.036.803,61|2.219.909,59|2.056.620,50|2.008.250,53|48.369,97|980.183,11|
+||||Total Àrea de Despesa|5.636.140,19|1.882.462,42|7.518.602,61|6.308.936,39|5.796.992,37|5.565.694,14|231.298,23|1.721.610,24|
+
+<!-- pàgina 144 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_11_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|42|INDÚST|RIA I ENERGIA.|||||||||
+||425|ENERGIA.|||||||||
+||4250|ENERGIA.|||||||||
+|||Total Gr. Progra. . .|||||||||
+|||Total Política|||||||||
+|43|COMER<br>EMPRE|Ç, TURISME I PETITES I MITJANES<br>SES.|||||||||
+||431|COMERÇ.|||||||||
+||4310|COMERÇ.|149.892,01|17.465,09|167.357,10|147.310,08|145.696,20|131.295,59|14.400,61|21.660,90|
+||4313|COMERÇ AMBULANT|18.241,44|13.505,12|31.746,56|42.147,38|41.568,52|20.543,72|21.024,80|-9.821,96|
+|||Total Gr. Progra. . .|168.133,45|30.970,21|199.103,66|189.457,46|187.264,72|151.839,31|35.425,41|11.838,94|
+||432|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|||||||||
+||4320|Promoció Turística|367.243,75|283.159,19|650.402,94|582.286,41|392.413,77|385.048,06|7.365,71|257.989,17|
+||4321|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|348.032,69|7.298,56|355.331,25|326.203,25|272.866,32|226.482,62|46.383,70|82.464,93|
+|||Total Gr. Progra. . .|715.276,44|290.457,75|1.005.734,19|908.489,66|665.280,09|611.530,68|53.749,41|340.454,10|
+|||Total Política|883.409,89|321.427,96|1.204.837,85|1.097.947,12|852.544,81|763.369,99|89.174,82|352.293,04|
+|44|TRANSP|ORT PÚBLIC.|||||||||
+||441|TRANSPORT DE VIATGERS|||||||||
+||4411|TRANSPORT COL·LECTIU URBÀ DE<br>VIATGERS|192.214,50|23.806,49|216.020,99|208.020,99|208.020,87|159.334,23|48.686,64|8.000,12|
+||4413|PROMOCIÓ TRANSPORT PÚBLIC|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+|||Total Gr. Progra. . .|194.414,50|23.806,49|218.220,99|210.191,64|210.191,52|161.504,88|48.686,64|8.029,47|
+|||Total Política|194.414,50|23.806,49|218.220,99|210.191,64|210.191,52|161.504,88|48.686,64|8.029,47|
+|45|INFRAE|STRUCTURES.|||||||||
+||450|ADMINISTRACIÓ GENERAL<br>D'INFRAESTRUCTURES.|||||||||
+||4500|ADMINISTRACIÓ GENERAL<br>D'INFRAESTRUCTURES.|178.817,20||178.817,20|162.717,82||||178.817,20|
+
+<!-- pàgina 145 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_12_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||Total Gr. Progra. . .|178.817,20||178.817,20|162.717,82||||178.817,20|
+||454|CAMINS VEÏNALS.|||||||||
+||4540|CAMINS VEÏNALS|||||||||
+|||Total Gr. Progra. . .|||||||||
+|||Total Política|178.817,20||178.817,20|162.717,82||||178.817,20|
+|49|ALTRE|S ACTUACIONS DE CARÀCTER ECONÒMIC.|||||||||
+||491|SOCIETAT DE LA INFORMACIÓ.|||||||||
+||4910|Premsa|282.356,68|13.104,58|295.461,26|258.296,83|197.262,63|197.262,63||98.198,63|
+||4911|Ràdio Sant Sadurní|16.900,00||16.900,00|12.022,04|9.505,24|9.505,24||7.394,76|
+|||Total Gr. Progra. . .|299.256,68|13.104,58|312.361,26|270.318,87|206.767,87|206.767,87||105.593,39|
+|||Total Política|299.256,68|13.104,58|312.361,26|270.318,87|206.767,87|206.767,87||105.593,39|
+|||Total Àrea de Despesa|1.555.898,27|358.339,03|1.914.237,30|1.741.175,45|1.269.504,20|1.131.642,74|137.861,46|644.733,10|
+
+<!-- pàgina 146 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_13_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|91|ÒRGA|NS DE GOVERN.|||||||||
+||912|ÒRGANS DE GOVERN.|||||||||
+||9120|Òrgans de govern|435.000,58|951,30|435.951,88|417.436,90|410.441,30|410.441,30||25.510,58|
+||9121|Alcaldia|18.000,00|22.000,00|40.000,00|31.673,98|31.673,98|30.993,74|680,24|8.326,02|
+||9122|Secretaria Alcaldia|51.300,60|256,48|51.557,08|51.110,76|49.358,95|49.358,95||2.198,13|
+||9123|Agermanaments|7.500,00||7.500,00|3.397,92|3.397,92|2.554,65|843,27|4.102,08|
+||9124|Representació Ajuntament|11.650,00|350,31|12.000,31|11.844,66|11.844,66|11.844,66||155,65|
+|||Total Gr. Progra. . .|523.451,18|23.558,09|547.009,27|515.464,22|506.716,81|505.193,30|1.523,51|40.292,46|
+|||Total Política|523.451,18|23.558,09|547.009,27|515.464,22|506.716,81|505.193,30|1.523,51|40.292,46|
+|92|SERVE|IS DE CARÀCTER GENERAL.|||||||||
+||920|ADMINISTRACIÓ GENERAL.|||||||||
+||9200|Serveis Generals|375.776,30|170.455,04|546.231,34|419.389,22|363.363,11|321.253,84|42.109,27|182.868,23|
+||9201|Secretaria i serveis jurídics|406.931,84|-3.910,22|403.021,62|398.441,78|393.484,02|393.256,77|227,25|9.537,60|
+||9203|Annexos municipals|188.750,00|39.358,72|228.108,72|106.363,40|39.462,21|27.193,16|12.269,05|188.646,51|
+||9204|Informàtica|204.209,38|10.209,77|214.419,15|204.720,52|182.310,75|169.187,39|13.123,36|32.108,40|
+||9205|Administració General de Recursos Humans|641.412,92|169.839,75|811.252,67|681.067,91|628.422,45|618.649,50|9.772,95|182.830,22|
+||9206|REPRESENTACIO FUNCIONARIS|500,00||500,00|||||500,00|
+||9207|COMITÉ EMPRESA LABORALS|500,00||500,00|||||500,00|
+||9208|COMITÉ SEGURETAT|1.000,00||1.000,00|||||1.000,00|
+||9209|ADMINISTRACIÓ GENERAL.|43.846,73|68.500,00|112.346,73|90.593,11|78.803,72|65.841,67|12.962,05|33.543,01|
+|||Total Gr. Progra. . .|1.862.927,17|454.453,06|2.317.380,23|1.900.575,94|1.685.846,26|1.595.382,33|90.463,93|631.533,97|
+||921|SERVEIS DE CARÀCTER GENERAL.|||||||||
+||9210|SERVEIS DE CARÀCTER GENERAL.|10.760,00|280.000,00|290.760,00|210.000,00|210.000,00|210.000,00||80.760,00|
+||9211|ADQUISICIO EDIFICIS|1.160,00||1.160,00|66,21|66,21|66,21||1.093,79|
+|||Total Gr. Progra. . .|11.920,00|280.000,00|291.920,00|210.066,21|210.066,21|210.066,21||81.853,79|
+
+<!-- pàgina 147 -->
+
+_17/06/2026_ 
+
+_9:36:49AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_14_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||924|PARTICIPACIÓ CIUTADANA|||||||||
+||9240|PARTICIPACIÓ CIUTADANA|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|||Total Gr. Progra. . .|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+||925|ATENCIÓ ALS CIUTADANS|||||||||
+||9250|OAC|163.181,06|-39.847,21|123.333,85|121.174,18|118.512,06|118.512,06||4.821,79|
+|||Total Gr. Progra. . .|163.181,06|-39.847,21|123.333,85|121.174,18|118.512,06|118.512,06||4.821,79|
+||929|IMPREVISTOS I FUNCIONS NO<br>CLASSIFICADES.|||||||||
+||9290|IMPREVISTS I FUNCIONS NO<br>CLASSIFICADES.|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+|||Total Gr. Progra. . .|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+|||Total Política|2.051.238,80|687.105,85|2.738.344,65|2.240.881,00|2.023.489,00|1.930.412,61|93.076,39|714.855,65|
+|93|ADMINI|STRACIÓ FINANCERA I TRIBUTÀRIA.|||||||||
+||931|POLÍTICA ECONÒMICA I FISCAL.|||||||||
+||9310|Intervenció i serveis econòmics|634.020,18|-42.688,18|591.332,00|580.648,26|555.221,86|555.221,86||36.110,14|
+|||Total Gr. Progra. . .|634.020,18|-42.688,18|591.332,00|580.648,26|555.221,86|555.221,86||36.110,14|
+||932|GESTIÓ DEL SISTEMA TRIBUTARI.|||||||||
+||9320|Sistema tributari|170.730,32|47.636,40|218.366,72|193.891,19|192.069,39|191.433,53|635,86|26.297,33|
+|||Total Gr. Progra. . .|170.730,32|47.636,40|218.366,72|193.891,19|192.069,39|191.433,53|635,86|26.297,33|
+||934|GESTIÓ DEL DEUTE I DE LA TRESORERIA.|||||||||
+||9340|GESTIÓ DEL DEUTE I DE LA TRESORERIA.|10,00||10,00|||||10,00|
+|||Total Gr. Progra. . .|10,00||10,00|||||10,00|
+|||Total Política|804.760,50|4.948,22|809.708,72|774.539,45|747.291,25|746.655,39|635,86|62.417,47|
+|94|TRANS<br>PÚBLIQ|FERÈNCIES A ALTRES ADMINISTRACIONS<br>UES.|||||||||
+||941|TRANSFERÈNCIES A COMUNITATS<br>AUTÒNOMES.|||||||||
+
+<!-- pàgina 148 -->
+
+_17/06/2026_ 
+
+_9:36:49AM Pàg. 15_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST DE DESPESES: RESUM PER CLASSIFICACIÓ PROGRAMA** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+|POLÍTICA||GRUP PROG.|CRÈD|ITS PRESSUPOSTAR|IS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|||SUBPROGRAMA|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+||9410|TRANSFERÈNCIES A COMUNITATS<br>AUTÒNOMES.||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||Total Gr. Progra. . .||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+||943|TRANSFERÈNCIES A ALTRES ENTITATS<br>LOCALS.|||||||||
+||9430|Mancomunitat de Municipis|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|||Total Gr. Progra. . .|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|||Total Política|67.160,42|5.629,31|72.789,73|72.014,59|66.417,87|65.843,01|574,86|6.371,86|
+|||Total Àrea de Despesa|3.446.610,90|721.241,47|4.167.852,37|3.602.899,26|3.343.914,93|3.248.104,31|95.810,62|823.937,44|
+|||Total|20.471.013,69|4.625.753,08|25.096.766,77|22.130.198,94|20.159.436,84|19.150.448,08|1.008.988,76|4.937.329,93|
+
+<!-- pàgina 149 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:40:42AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_1_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|0<br>**DEUTE PÚBLIC.**<br>01<br>DEUTE PÚBLIC.||||||||||
+|011<br>DEUTE PÚBLIC.|||86.353,26|||||616.593,27|702.946,53|
+|Total Política|||86.353,26|||||616.593,27|702.946,53|
+|Total Àrea de Despesa|||86.353,26|||||616.593,27|702.946,53|
+|1<br>**SERVEIS PÚBLICS BÀSICS.**<br>13<br>SEGURETAT I MOBILITAT CIUTADANA.||||||||||
+|132<br>SEGURETAT I ORDRE PÚBLIC.|1.336.528,56|96.927,39|||||||1.433.455,95|
+|133<br>ORDENACIÓ DEL TRÀNSIT I DE<br>L'ESTACIONAMENT.<br>135<br>PROTECCIÓ CIVIL||6.237,55|||2.655,88||||8.893,43|
+|Total Política|1.336.528,56|103.164,94|||2.655,88||||1.442.349,38|
+|15<br>HABITATGE I URBANISME.||||||||||
+|150<br>ADMINISTRACIÓ GENERAL D'HABITATGE I<br>URBANISME.|456.010,91|242.981,88|||||||698.992,79|
+|152<br>HABITATGE.|147.303,52|15.568,61||2.135,94|1.469,43||||166.477,50|
+|153<br>VIES PÚBLIQUES|706.825,50|173.233,40|||305.987,05||||1.186.045,95|
+|Total Política|1.310.139,93|431.783,89||2.135,94|307.456,48||||2.051.516,24|
+|16<br>BENESTAR COMUNITARI.||||||||||
+|161<br>PROVEÏMENT DOMICILIARI D'AIGUA||388,74|||||14.800,00||15.188,74|
+|162<br>RECOLLIDA, GESTIÓ I TRACTAMENT DE<br>RESIDUS.||272.547,40||1.631.600,14|17.888,04||||1.922.035,58|
+|163<br>NETEJA VIÀRIA.|469.247,06|133.359,06|||||||602.606,12|
+|164<br>CEMENTIRI I SERVEIS FUNERARIS.||41.434,22|||||||41.434,22|
+|165<br>ENLLUMENAT PÚBLIC.||18.594,04|||5.396,64||||23.990,68|
+|Total Política|469.247,06|466.323,46||1.631.600,14|23.284,68||14.800,00||2.605.255,34|
+|17<br>MEDI AMBIENT.||||||||||
+|170<br>ADMINISTRACIÓ GENERAL DEL MEDI AMBIENT.|64.603,69|2.129,37||35.330,55|||||102.063,61|
+|171<br>PARCS I JARDINS.||206.160,13|||||||206.160,13|
+
+<!-- pàgina 150 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:40:42AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|172<br>PROTECCIÓ I MILLORA DEL MEDI AMBIENT.||||20.520,00|||||20.520,00|
+|179<br>ALTRES ACTUACIONS RELACIONADES AMB EL<br>MEDI AMBIENT.||650,00|||||||650,00|
+|Total Política|64.603,69|208.939,50||55.850,55|||||329.393,74|
+|Total Àrea de Despesa|3.180.519,24|1.210.211,79||1.689.586,63|333.397,04||14.800,00||6.428.514,70|
+|2<br>**ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.**<br>22<br>ALTRES PRESTACIONS ECONÒMIQUES A favor<br>D'EMPLEATS.<br>221<br>ALTRES PRESTACIONS ECONÒMIQUES A favor<br>D'EMPLEATS.|376,40||||||||376,40|
+|Total Política|376,40||||||||376,40|
+|23<br>SERVEIS SOCIALS I PROMOCIÓ SOCIAL.<br>231<br>ASSISTÈNCIA SOCIAL PRIMÀRIA|383.886,27|1.368.639,89||308.718,65|247.483,63|42.103,41|7.437,96||2.358.269,81|
+|233<br>Assistència a persones depenents||||||||||
+|Total Política|383.886,27|1.368.639,89||308.718,65|247.483,63|42.103,41|7.437,96||2.358.269,81|
+|24<br>FOMENT DE L'OCUPACIÓ.<br>241<br>FOMENT DE L'OCUPACIÓ.|173.725,71|62.625,08||22.567,11|||||258.917,90|
+|Total Política|173.725,71|62.625,08||22.567,11|||||258.917,90|
+|Total Àrea de Despesa|557.988,38|1.431.264,97||331.285,76|247.483,63|42.103,41|7.437,96||2.617.564,11|
+|3<br>**PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER**<br>**PREFERENT.**<br>31<br>SANITAT.||||||||||
+|311<br>PROTECCIÓ DE LA SALUBRITAT PÚBLICA|46.796,25|63.199,27||11.082,06|||||121.077,58|
+|312<br>HOSPITALS, SERVEIS ASSISTENCIALS I<br>CENTRES DE SALUT.||12.220,23|||||||12.220,23|
+|Total Política|46.796,25|75.419,50||11.082,06|||||133.297,81|
+|32<br>EDUCACIÓ.||||||||||
+|320<br>ADMINISTRACIÓ GENERAL D'EDUCACIÓ.|191.795,42|1.982,46|||24.040,16||||217.818,04|
+|321<br>CREACIÓ DE CENTRES EDUCACIÓ<br>PREESCOLAR I PRIMÀRIA.||915,66|||||||915,66|
+
+<!-- pàgina 151 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:40:42AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPE|SA||||CAPÍTOL||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP|PROG.|1|2|3|4|6|7|9<br>8||
+|323<br>326|FUNCIONAMENT DE CENTRES<br>D'ENSENYAMENT PREESCOLAR I PRIMÀRIA<br>SERVEIS COMPLEMENTARIS D'EDUCACIÓ|693.890,28<br>413.638,96|362.705,90<br>57.762,35||35.193,09|28.333,34<br>9.851,63|||1.084.929,52<br>516.446,03|
+|327|FOMENT DE LA CONVIVÈNCIA CIUTADANA|||||||||
+||Total Política|1.299.324,66|423.366,37||35.193,09|62.225,13|||1.820.109,25|
+|33<br>CULT|URA.|||||||||
+|330|ADMINISTRACIÓ GENERAL DE CULTURA.|150.394,37|95.876,01||500,00||||246.770,38|
+|332|BIBLIOTEQUES I ARXIUS.|434.155,30|130.553,48||1.000,00||||565.708,78|
+|334|PROMOCIÓ CULTURAL.||18.594,00||104.193,26||||122.787,26|
+|336|PROTECCIÓ I GESTIÓ DEL PATRIMONI<br>HISTÒRIC-ARTÍSTIC.||6.382,47||||||6.382,47|
+|337|INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS<br>LLIURE|127.023,67|480.795,50||2.892,00|15.353,40|||626.064,57|
+|338|FESTES POPULARS||218.651,35||600,00||||219.251,35|
+||Total Política|711.573,34|950.852,81||109.185,26|15.353,40|||1.786.964,81|
+|34<br>ESPO|RT.|||||||||
+|340|ADMINISTRACIÓ GENERAL D'ESPORTS.|879.305,58|21.886,63||||||901.192,21|
+|341|PROMOCIÓ I FOMENT DE L'ESPORT.||61.458,39||100.182,21||||161.640,60|
+|342|INSTAL·LACIONS ESPORTIVES.||357.967,57|||635.820,12|||993.787,69|
+||Total Política|879.305,58|441.312,59||100.182,21|635.820,12|||2.056.620,50|
+||Total Àrea de Despesa|2.936.999,83|1.890.951,27||255.642,62|713.398,65|||5.796.992,37|
+|4<br>**ACTUACIO**<br>42<br>INDÚS<br>425|**NS DE CARÀCTER ECONÒMIC.**<br>TRIA I ENERGIA.<br>ENERGIA.|||||||||
+||Total Política|||||||||
+|43<br>COME|RÇ, TURISME I PETITES I MITJANES EMPRESES.|||||||||
+|431|COMERÇ.|82.356,28|81.933,48||22.000,00|974,96|||187.264,72|
+|432|INFORMACIÓ I PROMOCIÓ TURÍSTICA.|241.460,15|329.319,52||53.375,00|41.125,42|||665.280,09|
+||Total Política|323.816,43|411.253,00||75.375,00|42.100,38|||852.544,81|
+
+<!-- pàgina 152 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:40:42AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_4_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.|1|2|3|4|6|7|8|9||
+|44<br>TRANSPORT PÚBLIC.<br>441<br>TRANSPORT DE VIATGERS||208.020,87||2.170,65|||||210.191,52|
+|Total Política||208.020,87||2.170,65|||||210.191,52|
+|45<br>INFRAESTRUCTURES.<br>450<br>ADMINISTRACIÓ GENERAL<br>D'INFRAESTRUCTURES.<br>454<br>CAMINS VEÏNALS.||||||||||
+|Total Política<br><br>||||||||||
+|49<br>ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.<br>491<br>SOCIETAT DE LA INFORMACIÓ.|153.803,85|50.723,45||2.240,57|||||206.767,87|
+|Total Política|153.803,85|50.723,45||2.240,57|||||206.767,87|
+|Total Àrea de Despesa|477.620,28|669.997,32||79.786,22|42.100,38||||1.269.504,20|
+|9<br>**ACTUACIONS DE CARÀCTER GENERAL.**<br>91<br>ÒRGANS DE GOVERN.||||||||||
+|912<br>ÒRGANS DE GOVERN.|302.256,25|132.351,90||72.108,66|||||506.716,81|
+|Total Política|302.256,25|132.351,90||72.108,66|||||506.716,81|
+|92<br>SERVEIS DE CARÀCTER GENERAL.||||||||||
+|920<br>ADMINISTRACIÓ GENERAL.|1.005.720,92|488.202,04|||173.571,27||18.352,03||1.685.846,26|
+|921<br>SERVEIS DE CARÀCTER GENERAL.<br>924<br>PARTICIPACIÓ CIUTADANA||66,21|||210.000,00||||210.066,21|
+|925<br>ATENCIÓ ALS CIUTADANS|118.512,06||||||||118.512,06|
+|929<br>IMPREVISTOS I FUNCIONS NO CLASSIFICADES.||9.064,47|||||||9.064,47|
+|Total Política|1.124.232,98|497.332,72|||383.571,27||18.352,03||2.023.489,00|
+|93<br>ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.||||||||||
+|931<br>POLÍTICA ECONÒMICA I FISCAL.|555.037,79|184,07|||||||555.221,86|
+|932<br>GESTIÓ DEL SISTEMA TRIBUTARI.<br>934<br>GESTIÓ DEL DEUTE I DE LA TRESORERIA.||192.069,39|||||||192.069,39|
+
+<!-- pàgina 153 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:40:42AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+# **(2025)** 
+
+_Pàg._ 
+
+## **RESUM D´OBLIGACIONS RECONEGUDES NETES PER CLASSIFICACIÓ PROGRAMA I CAPÍTOL** 
+
+|POLÍTICA<br>ÀREA DE DESPESA|||||CAPÍTOL|||||TOTAL|
+|---|---|---|---|---|---|---|---|---|---|---|
+|GRUP PROG.<br>||1|2|3|4|6|7|8|9||
+||Total Política|555.037,79|192.253,46|||||||747.291,25|
+|94<br>TRANSFERÈNCIES A ALTRES A<br>PÚBLIQUES.|DMINISTRACIONS||||||||||
+|941<br>TRANSFERÈNCIES A C<br>AUTÒNOMES.|OMUNITATS||||574,86|||||574,86|
+|943<br>TRANSFERÈNCIES A AL<br>LOCALS.|TRES ENTITATS||||65.843,01|||||65.843,01|
+||Total Política||||66.417,87|||||66.417,87|
+||Total Àrea de Despesa|1.981.527,02|821.938,08||138.526,53|383.571,27||18.352,03||3.343.914,93|
+||Total|9.134.654,75|6.024.363,43|86.353,26|2.494.827,76|1.719.950,97|42.103,41|40.589,99|616.593,27|20.159.436,84|
+
+<!-- pàgina 154 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_1_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 0 DEUTE PÚBLIC. Política 01 DEUTE PÚBLIC. Grup Prog. 011 DEUTE PÚBLIC.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|011|310<br>31041|INTERESSOS PRÉSTEC PCL/ 2016  *<br>650.000,00 EUROS|5.452,74||5.452,74|3.234,01|3.234,01|3.234,01||2.218,73|
+|011|310<br>31042|INTERESSOS PRESTECS INVERSIONS B<br>SABADELL 1.165.000,00 EUROS|24.920,35|-5.500,00|19.420,35|14.287,27|14.287,27|14.287,27||5.133,08|
+|011|310<br>31043|INTERESSOS PCL -BBVA 250.000,00<br>INVERSIONS 2020|7.690,28||7.690,28|4.878,29|4.878,29|4.878,29||2.811,99|
+|011|310<br>31044|INTERESSOS PRESTEC PCL 2022 - BBVA<br>2.334.884,15|92.044,37||92.044,37|59.625,93|59.625,93|59.625,93||32.418,44|
+|||**CTE**<br>**310**<br>**Interessos**|130.107,74|-5.500,00|124.607,74|82.025,50|82.025,50|82.025,50||42.582,24|
+|||**ART.**<br>**31**<br>**De préstecs i altres operacions**<br>**financeres en euros**|130.107,74|-5.500,00|124.607,74|82.025,50|82.025,50|82.025,50||42.582,24|
+|011|352<br>35200|INTERESSOS DE DEMORA|5.000,00||5.000,00|625,38|625,38|624,21|1,17|4.374,62|
+|||**CTE**<br>**352**<br>**Interessos de demora**|5.000,00||5.000,00|625,38|625,38|624,21|1,17|4.374,62|
+|011|357<br>35700|Execució d'avals|750,00||750,00|727,26|727,26|727,26||22,74|
+|||**CTE**<br>**357**<br>**Execució d'avals**|750,00||750,00|727,26|727,26|727,26||22,74|
+|011|359<br>35900|ALTRES DESPESES FINANCERES|15.000,00||15.000,00|2.975,12|2.975,12|2.975,12||12.024,88|
+|||**CTE**<br>**359**<br>**Altres despeses financeres**|15.000,00||15.000,00|2.975,12|2.975,12|2.975,12||12.024,88|
+|||**ART.**<br>**35**<br>**Interessos de demora i altres**<br>**despeses financeres**|20.750,00||20.750,00|4.327,76|4.327,76|4.326,59|1,17|16.422,24|
+|||**CAP.**<br>**3**<br>**DESPESES FINANCERES**|150.857,74|-5.500,00|145.357,74|86.353,26|86.353,26|86.352,09|1,17|59.004,48|
+|011|911<br>91130|AMORTITZACIO CAIXA CRÈDIT 36/2019<br>175.000,00 EUROS|34.390,00||34.390,00|34.390,00|34.390,00|34.390,00|||
+|011|911<br>91132|AMORTITZACIO CAIXA CRÈDIT ANY 2021|19.663,15||19.663,15|19.663,15|19.663,15|19.663,15|||
+|011|911<br>91133|CAIXA CRÈDIT ANY 2022|20.000,00||20.000,00|20.000,00|20.000,00|20.000,00|||
+|011|911<br>91134|PRÉSTEC RENOVABLES|7.435,36||7.435,36|7.435,36|7.435,36|7.435,36|||
+|||**CTE**<br>**911**<br>**Amortització de préstecs a llarg**<br>**termini d'ens del sector**|81.488,51||81.488,51|81.488,51|81.488,51|81.488,51|||
+|011|913<br>91341|AMORTITZACIÓ DE PRÉSTEC LLARG<br>TERMINI PCL-16 *650.000,00 EUR|71.202,90|1.000,00|72.202,90|71.810,60|71.810,60|71.810,60||392,30|
+
+<!-- pàgina 155 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_Pàg._ 
+
+_9:37:24AM_ 
+
+_2_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 0 DEUTE PÚBLIC. Política 01 DEUTE PÚBLIC. Grup Prog. 011 DEUTE PÚBLIC.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|011|913<br>91342|AMORTITZACIÓ DE PRÉSTEC LLARG<br>TERMINI PCL-1.165.000,00 EUR|120.082,10|28.587,63|148.669,73|148.318,36|148.318,36|148.318,36||351,37|
+|011|913<br>91343|AMORITIZACUI PCL - BBVA 250.000,00<br>INVERSIONS 2020|26.859,76||26.859,76|26.859,74|26.859,74|26.859,74||0,02|
+|011|913<br>91344|Amortització de préstecs a llarg termini d'ens<br>de fora de|253.156,04||253.156,04|253.156,04|253.156,04|253.156,04|||
+|011|913<br>91345|AMORTITZACIÓ PRÉSTEC PCL ANY 2025<br>B SANADELL EDIFICI SOCIAL||34.960,02|34.960,02|34.960,02|34.960,02|34.960,02|||
+|||**CTE**<br>**913**<br>**Amortització de préstecs a llarg**<br>**termini d'ens de fora de**|471.300,80|64.547,65|535.848,45|535.104,76|535.104,76|535.104,76||743,69|
+|||**ART.**<br>**91**<br>**Amortització de préstecs i de**|552.789,31|64.547,65|617.336,96|616.593,27|616.593,27|616.593,27||743,69|
+|||**CAP.**<br>**9**<br>**PASSIUS FINANCERS**|552.789,31|64.547,65|617.336,96|616.593,27|616.593,27|616.593,27||743,69|
+|||**TOTAL GR. PROGRA. 011**|703.647,05|59.047,65|762.694,70|702.946,53|702.946,53|702.945,36|1,17|59.748,17|
+
+<!-- pàgina 156 -->
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 13 SEGURETAT I MOBILITAT CIUTADANA.** 
+
+### **Grup Prog. 132 SEGURETAT I ORDRE PÚBLIC.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|132|120<br>12003|Sous del Grup C1|278.813,04||278.813,04|262.738,65|262.738,65|261.398,72|1.339,93|16.074,39|
+|132|120<br>12004|Sous del Grup C2|10.275,26||10.275,26|10.326,64|10.048,19|10.048,19||227,07|
+|132|120<br>12006|Triennis|35.654,01||35.654,01|35.853,85|30.701,33|30.701,33||4.952,68|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|324.742,31||324.742,31|308.919,14|303.488,17|302.148,24|1.339,93|21.254,14|
+|132|121<br>12100|Complement de destinació|148.328,34||148.328,34|138.958,48|135.082,02|134.415,96|666,06|13.246,32|
+|132|121<br>12101|Complement específic|317.875,82||317.875,82|298.378,84|297.879,26|296.512,15|1.367,11|19.996,56|
+|132|121<br>12103|Altres complements|83.253,82|24.100,00|107.353,82|148.523,67|148.523,67|148.051,32|472,35|-41.169,85|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|549.457,98|24.100,00|573.557,98|585.860,99|581.484,95|578.979,43|2.505,52|-7.926,97|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|874.200,29|24.100,00|898.300,29|894.780,13|884.973,12|881.127,67|3.845,45|13.327,17|
+|132|131<br>13100|Laboral temporal|42.112,33|15.559,02|57.671,35|56.588,11|56.566,61|56.566,61||1.104,74|
+|||**CTE**<br>**131**<br>**Laboral temporal**|42.112,33|15.559,02|57.671,35|56.588,11|56.566,61|56.566,61||1.104,74|
+|||**ART.**<br>**13**<br>**Personal Laboral**|42.112,33|15.559,02|57.671,35|56.588,11|56.566,61|56.566,61||1.104,74|
+|132|143<br>14300|Altre personal|26.941,63|-12.701,66|14.239,97|1,00||||14.239,97|
+|||**CTE**<br>**143**<br>**Altre personal**|26.941,63|-12.701,66|14.239,97|1,00||||14.239,97|
+|||**ART.**<br>**14**<br>**Altre personal**|26.941,63|-12.701,66|14.239,97|1,00||||14.239,97|
+|132|151<br>15100|Gratificacions|12.000,00|8.200,00|20.200,00|14.642,55|14.583,02|14.583,02||5.616,98|
+|132|151<br>15101|Gratificacions|24.120,00||24.120,00|26.996,60|25.875,00|25.875,00||-1.755,00|
+|132|151<br>15102|Gratificacions|2.137,19||2.137,19|282,06|272,44|272,44||1.864,75|
+|132|151<br>15103|Gratificacions|9.000,00||9.000,00|7.981,00|7.740,00|7.740,00||1.260,00|
+|132|151<br>15106|Gratificacions|22.646,00||22.646,00|22.408,84|21.808,84|21.808,84||837,16|
+|||**CTE**<br>**151**<br>**Gratificacions**|69.903,19|8.200,00|78.103,19|72.311,05|70.279,30|70.279,30||7.823,89|
+|||**ART.**<br>**15**<br>**Incentius al rendiment**|69.903,19|8.200,00|78.103,19|72.311,05|70.279,30|70.279,30||7.823,89|
+
+<!-- pàgina 157 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_4_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 13 SEGURETAT I MOBILITAT CIUTADANA.** 
+
+### **Grup Prog. 132 SEGURETAT I ORDRE PÚBLIC.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|132|160<br>16000|Seguretat Social|236.596,04|45.054,93|281.650,97|304.374,15|304.051,69|304.051,69||-22.400,72|
+|132|160<br>16001|Seguretat Social|13.897,07|1.348,49|15.245,56|20.657,84|20.657,84|20.590,39|67,45|-5.412,28|
+|132|160<br>16007|Seguretat Social|4.080,00||4.080,00|||||4.080,00|
+|132|160<br>16015|SEGURETAT SOCIAL NOCTURNITAT|||||||||
+|132|160<br>16016|SEGURETAT SOCIAL PLA GARANTIA<br>JUVENIL|||||||||
+|132|160<br>16017|SEGURETAT SOCIAL FESTIUS|3.060,00||3.060,00|||||3.060,00|
+|132|160<br>16018|SEGURETAT SOCIAL CANVI DE TORN|||||||||
+|132|160<br>16019|SEGURETAT SOCIAL SUBSTITUCIONS|6.120,00||6.120,00|||||6.120,00|
+|||**CTE**<br>**160**<br>**Quotes socials**|263.753,11|46.403,42|310.156,53|325.031,99|324.709,53|324.642,08|67,45|-14.553,00|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|263.753,11|46.403,42|310.156,53|325.031,99|324.709,53|324.642,08|67,45|-14.553,00|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|1.276.910,55|81.560,78|1.358.471,33|1.348.712,28|1.336.528,56|1.332.615,66|3.912,90|21.942,77|
+|132|202<br>20200|Arrendament d'edificis i altres construccions|10.000,00||10.000,00|9.847,92|9.847,92|9.847,92||152,08|
+|||**CTE**<br>**202**<br>**Arrendaments d'edificis i altres**<br>**construccions**|10.000,00||10.000,00|9.847,92|9.847,92|9.847,92||152,08|
+|132|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|797,14||797,14|797,14|760,98|664,30|96,68|36,16|
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|797,14||797,14|797,14|760,98|664,30|96,68|36,16|
+|132|204<br>20400|Arrendament de material de transport|41.117,10||41.117,10|39.612,12|36.949,39|29.289,18|7.660,21|4.167,71|
+|||**CTE**<br>**204**<br>**Arrendaments de material de**<br>**transport**|41.117,10||41.117,10|39.612,12|36.949,39|29.289,18|7.660,21|4.167,71|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|51.914,24||51.914,24|50.257,18|47.558,29|39.801,40|7.756,89|4.355,95|
+|132|212<br>21200|Manteniment edificis|500,00|41,02|541,02|455,14|414,12|414,12||126,90|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|500,00|41,02|541,02|455,14|414,12|414,12||126,90|
+|132|213<br>21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|100,00||100,00|68,85|68,85|68,85||31,15|
+
+<!-- pàgina 158 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 13 SEGURETAT I MOBILITAT CIUTADANA.** 
+
+### **Grup Prog. 132 SEGURETAT I ORDRE PÚBLIC.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br> <br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**213**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|100,00||100,00|68,85|68,85|68,85||31,15|
+|132|214<br>21400|Elements de transport|3.500,00||3.500,00|1.576,56|1.576,56|1.177,26|399,30|1.923,44|
+|||**CTE**<br>**214**<br>**Elements de transport**|3.500,00||3.500,00|1.576,56|1.576,56|1.177,26|399,30|1.923,44|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|4.100,00|41,02|4.141,02|2.100,55|2.059,53|1.660,23|399,30|2.081,49|
+|132|221<br>22100|Energia elèctrica|2.600,00||2.600,00|2.039,57|1.460,85|1.460,85||1.139,15|
+|132|221<br>22101|Aigua|200,00||200,00|136,82|136,82|136,82||63,18|
+|132|221<br>22103|Combustibles i carburants|10.900,00|574,31|11.474,31|6.101,33|5.795,00|5.789,00|6,00|5.679,31|
+|132|221<br>22104|Vestuari|30.784,77||30.784,77|33.495,95|29.948,06|27.866,44|2.081,62|836,71|
+|132|221<br>22199|Altres subministraments|1.000,00||1.000,00|930,56|930,56|930,56||69,44|
+|||**CTE**<br>**221**<br>**Subministraments**|45.484,77|574,31|46.059,08|42.704,23|38.271,29|36.183,67|2.087,62|7.787,79|
+|132|225<br>22501|Tributs de les comunitats autònomes|2.000,00||2.000,00|1.089,00|1.089,00|1.089,00||911,00|
+|||**CTE**<br>**225**<br>**Tributs**|2.000,00||2.000,00|1.089,00|1.089,00|1.089,00||911,00|
+|132|226<br>22690|ALTRES DESPESES DIVERSES|2.000,00||2.000,00|1.697,83|1.697,83|1.697,83||302,17|
+|132|226<br>22691|ALTRES DESPESES DIVERSES|1.250,00||1.250,00|115,75|115,75|115,75||1.134,25|
+|132|226<br>22692|DESPESES DIVERSES.|500,00||500,00|||||500,00|
+|132|226<br>22693|25 ANYS AGERMANAMENT|483,00||483,00|487,52|487,52|487,52||-4,52|
+|132|226<br>22699|Altres despeses diverses|750,00||750,00|749,73|749,73|749,73||0,27|
+|||**CTE**<br>**226**<br>**Despeses diverses**|4.983,00||4.983,00|3.050,83|3.050,83|3.050,83||1.932,17|
+|132|227<br>22700|Neteja i lavabo|2.574,84||2.574,84|2.574,84|2.360,27|2.145,70|214,57|214,57|
+|132|227<br>22706|Estudis i treballs tècnics|7.538,18|-876,03|6.662,15|2.538,18|2.538,18||2.538,18|4.123,97|
+|132|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|10.000,00|-8.700,00|1.300,00|||||1.300,00|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|20.113,02|-9.576,03|10.536,99|5.113,02|4.898,45|2.145,70|2.752,75|5.638,54|
+
+<!-- pàgina 159 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026_ 
+
+_9:37:24AM_ 
+
+_Pàg. 6_ 
+
+# **(2025)** 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 13 SEGURETAT I MOBILITAT CIUTADANA.** 
+
+### **Grup Prog. 132 SEGURETAT I ORDRE PÚBLIC.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||**ART.**|**22**<br>**Material, subministraments i**<br>**altres**|72.580,79|-9.001,72|63.579,07|51.957,08|47.309,57|42.469,20|4.840,37|16.269,50|
+||**CAP.**|**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|128.595,03|-8.960,70|119.634,33|104.314,81|96.927,39|83.930,83|12.996,56|22.706,94|
+|||**TOTAL GR. PROGRA. 132**|1.405.505,58|72.600,08|1.478.105,66|1.453.027,09|1.433.455,95|1.416.546,49|16.909,46|44.649,71|
+
+<!-- pàgina 160 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 13 SEGURETAT I MOBILITAT CIUTADANA.** 
+
+### **Grup Prog. 133 ORDENACIÓ DEL TRÀNSIT I DE L'ESTACIONAMENT.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|133|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|12.000,00||12.000,00|6.237,55|6.237,55|6.237,55||5.762,45|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|12.000,00||12.000,00|6.237,55|6.237,55|6.237,55||5.762,45|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|12.000,00||12.000,00|6.237,55|6.237,55|6.237,55||5.762,45|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|12.000,00||12.000,00|6.237,55|6.237,55|6.237,55||5.762,45|
+|133|622<br>62200|INVERSIO NOVA EDIFCIS I ALTRES<br>CONSTRUCCIONS|50.000,00|175.000,00|225.000,00|151.001,66||||225.000,00|
+|||**CTE**<br>**622**<br>**Edificis i altres construccions**|50.000,00|175.000,00|225.000,00|151.001,66||||225.000,00|
+|133|623<br>62300|INVERSIÓ NOVA MAQUINARIA|3.000,00|5.100,00|8.100,00|7.737,51|2.655,88|2.655,88||5.444,12|
+|||**CTE**<br>**623**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|3.000,00|5.100,00|8.100,00|7.737,51|2.655,88|2.655,88||5.444,12|
+|133|626<br>62600|EQUIPS PER A PROCESSOS<br>D'INFORMACIÓ|6.500,00|3.600,00|10.100,00|7.750,05||||10.100,00|
+|||**CTE**<br>**626**<br>**Equips per a processos**<br>**d'informació**|6.500,00|3.600,00|10.100,00|7.750,05||||10.100,00|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**<br>**CAP.**<br>**6**<br>**INVERSIONS REALS**|59.500,00<br>59.500,00|183.700,00<br>183.700,00|243.200,00<br>243.200,00|166.489,22<br>166.489,22|2.655,88<br>2.655,88|2.655,88<br>2.655,88||240.544,12<br>240.544,12|
+|||**TOTAL GR. PROGRA. 133**|71.500,00|183.700,00|255.200,00|172.726,77|8.893,43|8.893,43||246.306,57|
+
+<!-- pàgina 161 -->
+
+_Data obtenció 17/06/2026_ 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_9:37:24AM_ 
+
+_Pàg. 8_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 13 SEGURETAT I MOBILITAT CIUTADANA.** 
+
+### **Grup Prog. 135 PROTECCIÓ CIVIL** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS<br>CRÈDI|MODIFICACIONS<br>TS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|135|227<br>22701|Seguretat|1,00||1,00|||||1,00|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|1,00||1,00|||||1,00|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|1,00||1,00|||||1,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|1,00||1,00|||||1,00|
+|||**TOTAL GR. PROGRA. 135**|1,00||1,00|||||1,00|
+
+<!-- pàgina 162 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 150 ADMINISTRACIÓ GENERAL D'HABITATGE I URBANISME.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|150|120<br>12000|Sous del Grup A1|17.999,45||17.999,45|20.245,68|19.475,51|19.475,51||-1.476,06|
+|150|120<br>12001|Sous del Grup A2|79.139,02||79.139,02|79.534,72|77.962,11|77.962,11||1.176,91|
+|150|120<br>12003|Sous del Grup C1|24.244,61||24.244,61|24.365,83|23.702,03|23.702,03||542,58|
+|150|120<br>12006|Triennis|33.091,29||33.091,29|28.256,75|24.740,81|24.740,81||8.350,48|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|154.474,37||154.474,37|152.402,98|145.880,46|145.880,46||8.593,91|
+|150|121<br>12100|Complement de destinació|70.077,08||70.077,08|70.427,47|69.766,60|69.766,60||310,48|
+|150|121<br>12101|Complement específic|111.331,28||111.331,28|112.637,94|112.625,45|112.625,45||-1.294,17|
+|150|121<br>12103|Altres complements|1.120,42||1.120,42|1.426,02|1.144,92|1.144,92||-24,50|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|182.528,78||182.528,78|184.491,43|183.536,97|183.536,97||-1.008,19|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|337.003,15||337.003,15|336.894,41|329.417,43|329.417,43||7.585,72|
+|150|130<br>13000|Retribucions bàsiques|27.868,06||27.868,06|28.280,75|27.812,13|27.812,13||55,93|
+|||**CTE**<br>**130**<br>**Laboral Fix**|27.868,06||27.868,06|28.280,75|27.812,13|27.812,13||55,93|
+|||**ART.**<br>**13**<br>**Personal Laboral**|27.868,06||27.868,06|28.280,75|27.812,13|27.812,13||55,93|
+|150|160<br>16000|Seguretat Social|90.998,41||90.998,41|92.118,01|92.118,01|92.118,01||-1.119,60|
+|150|160<br>16001|Seguretat Social|9.196,46||9.196,46|6.663,34|6.663,34|6.663,34||2.533,12|
+|150|160<br>16002|Seguretat Social|||||||||
+|||**CTE**<br>**160**<br>**Quotes socials**|100.194,87||100.194,87|98.781,35|98.781,35|98.781,35||1.413,52|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|100.194,87||100.194,87|98.781,35|98.781,35|98.781,35||1.413,52|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|465.066,08||465.066,08|463.956,51|456.010,91|456.010,91||9.055,17|
+|150|206<br>20601|ARRENDAMENTS D'EQUIPS PER A<br>PROCESSOS D'INFORMACIÓ.|6.276,27||6.276,27|5.977,40|5.977,40|5.977,40||298,87|
+|||**CTE**<br>**206**<br>**Arrendaments d'equips per a**<br>**processos d'informació**|6.276,27||6.276,27|5.977,40|5.977,40|5.977,40||298,87|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|6.276,27||6.276,27|5.977,40|5.977,40|5.977,40||298,87|
+
+<!-- pàgina 163 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_10_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 150 ADMINISTRACIÓ GENERAL D'HABITATGE I URBANISME.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|150|214<br>21400|Elements de transport|600,00||600,00|48,74|48,74|48,74||551,26|
+|||**CTE**<br>**214**<br>**Elements de transport**|600,00||600,00|48,74|48,74|48,74||551,26|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|600,00||600,00|48,74|48,74|48,74||551,26|
+|150|220<br>22001|Premsa, revistes, llibres i altres publicacions|250,00||250,00|||||250,00|
+|||**CTE**<br>**220**<br>**Material d'oficina**|250,00||250,00|||||250,00|
+|150|221<br>22100|Energia elèctrica|203.800,00||203.800,00|211.454,32|167.707,78|167.707,78||36.092,22|
+|||**CTE**<br>**221**<br>**Subministraments**|203.800,00||203.800,00|211.454,32|167.707,78|167.707,78||36.092,22|
+|150|225<br>22502|Tributs de les entitats locals|1.500,00||1.500,00|343,84|343,84|343,84||1.156,16|
+|||**CTE**<br>**225**<br>**Tributs**|1.500,00||1.500,00|343,84|343,84|343,84||1.156,16|
+|150|226<br>22699|Altres despeses diverses|2.000,00||2.000,00|844,68|844,68|844,68||1.155,32|
+|||**CTE**<br>**226**<br>**Despeses diverses**|2.000,00||2.000,00|844,68|844,68|844,68||1.155,32|
+|150|227<br>22706|Estudis i treballs tècnics|63.793,21|12.583,86|76.377,07|56.863,50|38.898,55|16.338,72|22.559,83|37.478,52|
+|150|227<br>22709|Altres treballs realitzats per altres empreses i<br>professiona|20.000,00||20.000,00|19.989,20|19.989,20|19.989,20||10,80|
+|150|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|38.840,79|-20.000,00|18.840,79|16.496,22|9.171,69|6.152,74|3.018,95|9.669,10|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|122.634,00|-7.416,14|115.217,86|93.348,92|68.059,44|42.480,66|25.578,78|47.158,42|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|330.184,00|-7.416,14|322.767,86|305.991,76|236.955,74|211.376,96|25.578,78|85.812,12|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|337.060,27|-7.416,14|329.644,13|312.017,90|242.981,88|217.403,10|25.578,78|86.662,25|
+|||**TOTAL GR. PROGRA. 150**|802.126,35|-7.416,14|794.710,21|775.974,41|698.992,79|673.414,01|25.578,78|95.717,42|
+
+<!-- pàgina 164 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_11_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 152 HABITATGE.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|152|120<br>12003|Sous del Grup C1|12.122,31|601,37|12.723,68|10.451,16|10.136,32|10.136,32||2.587,36|
+|152|120<br>12006|Triennis|443,60||443,60|382,45|370,87|370,87||72,73|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|12.565,91|601,37|13.167,28|10.833,61|10.507,19|10.507,19||2.660,09|
+|152|121<br>12100|Complement de destinació|5.237,32||5.237,32|4.515,32|4.394,42|4.394,42||842,90|
+|152|121<br>12101|Complement específic|7.522,78||7.522,78|10.103,71|9.598,20|9.598,20||-2.075,42|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|12.760,10||12.760,10|14.619,03|13.992,62|13.992,62||-1.232,52|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|25.326,01|601,37|25.927,38|25.452,64|24.499,81|24.499,81||1.427,57|
+|152|130<br>13000|Retribucions bàsiques|63.398,38||63.398,38|64.722,49|64.722,10|64.722,10||-1.323,72|
+|152|130<br>13002|Altres remuneracions|9.036,12||9.036,12|81,30||||9.036,12|
+|||**CTE**<br>**130**<br>**Laboral Fix**|72.434,50||72.434,50|64.803,79|64.722,10|64.722,10||7.712,40|
+|152|131<br>13100|Laboral temporal|22.514,90||22.514,90|31.627,47|27.780,70|27.780,70||-5.265,80|
+|||**CTE**<br>**131**<br>**Laboral temporal**|22.514,90||22.514,90|31.627,47|27.780,70|27.780,70||-5.265,80|
+|||**ART.**<br>**13**<br>**Personal Laboral**|94.949,40||94.949,40|96.431,26|92.502,80|92.502,80||2.446,60|
+|152|160<br>16000|Seguretat Social|6.838,02|191,23|7.029,25|8.823,21|8.823,21|8.823,21||-1.793,96|
+|152|160<br>16001|Seguretat Social|31.407,85||31.407,85|21.477,70|21.477,70|21.477,70||9.930,15|
+|||**CTE**<br>**160**<br>**Quotes socials**|38.245,87|191,23|38.437,10|30.300,91|30.300,91|30.300,91||8.136,19|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|38.245,87<br>158.521,28|191,23<br>792,60|38.437,10<br>159.313,88|30.300,91<br>152.184,81|30.300,91<br>147.303,52|30.300,91<br>147.303,52||8.136,19<br>12.010,36|
+|152|212<br>21200|Manteniment edificis|750,00||750,00|||||750,00|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|750,00||750,00|||||750,00|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|750,00||750,00|||||750,00|
+|152|221<br>22198|COMPRA MATERIAL STOCK|1.215,00||1.215,00|1.857,75|1.857,75|1.857,75||-642,75|
+
+<!-- pàgina 165 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_12_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 152 HABITATGE.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|152|221<br>22199|Altres subministraments|250,00||250,00|252,22|252,22|252,22||-2,22|
+|||**CTE**<br>**221**<br>**Subministraments**|1.465,00||1.465,00|2.109,97|2.109,97|2.109,97||-644,97|
+|152|226<br>22690|ALTRES DESPESES DIVERSES|4.000,00||4.000,00|2.976,60|2.976,60|2.976,60||1.023,40|
+|152|226<br>22698|PROJECTE ORQUESTRA INTEGRADA|4.200,00|1.035,00|5.235,00|5.899,92|5.499,92|1.035,00|4.464,92|-264,92|
+|152|226<br>22699|Altres despeses diverses|13.900,00||13.900,00|4.982,12|4.982,12|4.982,12||8.917,88|
+|||**CTE**<br>**226**<br>**Despeses diverses**|22.100,00|1.035,00|23.135,00|13.858,64|13.458,64|8.993,72|4.464,92|9.676,36|
+|152|227<br>22706|Estudis i treballs tècnics|13.000,00|-5.000,00|8.000,00|||||8.000,00|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|13.000,00|-5.000,00|8.000,00|||||8.000,00|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|36.565,00|-3.965,00|32.600,00|15.968,61|15.568,61|11.103,69|4.464,92|17.031,39|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|37.315,00|-3.965,00|33.350,00|15.968,61|15.568,61|11.103,69|4.464,92|17.781,39|
+|152|489<br>48900|A families i institucions sense ànim de lucre|2.093,58|176,92|2.270,50|2.270,44|2.135,94|1.605,81|530,13|134,56|
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|2.093,58|176,92|2.270,50|2.270,44|2.135,94|1.605,81|530,13|134,56|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**|2.093,58|176,92|2.270,50|2.270,44|2.135,94|1.605,81|530,13|134,56|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|2.093,58|176,92|2.270,50|2.270,44|2.135,94|1.605,81|530,13|134,56|
+|152|609<br>60900|ALTRA INVERSIO NOVA EN<br>INFRAESTRUCTURA I BENS NATURALS||8.385,40|8.385,40|1.469,43|1.469,43|1.469,43||6.915,97|
+|||**CTE**<br>**609**<br>**Altres inversions noves en**<br>**infraestructures i béns destin**||8.385,40|8.385,40|1.469,43|1.469,43|1.469,43||6.915,97|
+|||**ART.**<br>**60**<br>**Inversió nova en**<br>**infraestructures i béns destinats**<br>**a l'ús**||8.385,40|8.385,40|1.469,43|1.469,43|1.469,43||6.915,97|
+|152|632<br>63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS<br>**CTE**<br>**632**<br>**Edificis i altres construccions**||1.423,00<br>1.423,00|1.423,00<br>1.423,00|||||1.423,00<br>1.423,00|
+
+<!-- pàgina 166 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 13_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 152 HABITATGE.** 
+
+|Cl. Programa|_APLIC._<br>Cl. Econòmica|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|G. Prog.|Ct.<br>Subconc.||||||||DE DESEMBRE||
+||**ART.**|**63**<br>**Inversió de reposició associada**<br>**al funcionament operatiu**||1.423,00|1.423,00|||||1.423,00|
+||**CAP.**|**6**<br>**INVERSIONS REALS**||9.808,40|9.808,40|1.469,43|1.469,43|1.469,43||8.338,97|
+|||**TOTAL GR. PROGRA. 152**|197.929,86|6.812,92|204.742,78|171.893,29|166.477,50|161.482,45|4.995,05|38.265,28|
+
+<!-- pàgina 167 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_14_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 153 VIES PÚBLIQUES** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|153|120<br>12003|Sous del Grup C1|12.122,31||12.122,31|12.182,92|11.942,92|11.942,92||179,39|
+|153|120<br>12006|Triennis|2.081,90||2.081,90|2.092,31|2.050,09|2.050,09||31,81|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|14.204,21||14.204,21|14.275,23|13.993,01|13.993,01||211,20|
+|153|121<br>12100|Complement de destinació|4.465,58||4.465,58|4.487,91|4.399,44|4.399,44||66,14|
+|153|121<br>12101|Complement específic|7.741,35||7.741,35|7.780,06|7.626,89|7.626,89||114,46|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|12.206,93||12.206,93|12.267,97|12.026,33|12.026,33||180,60|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|26.411,14||26.411,14|26.543,20|26.019,34|26.019,34||391,80|
+|153|130<br>13000|Retribucions bàsiques|332.281,10|26.190,09|358.471,19|380.151,41|379.828,20|379.828,20||-21.357,01|
+|153|130<br>13001|Hores extraordinàries|113.900,00|-11.495,94|102.404,06|61.002,89|61.001,89|61.001,89||41.402,17|
+|153|130<br>13002|Altres remuneracions|34.861,58||34.861,58|235,89||||34.861,58|
+|||**CTE**<br>**130**<br>**Laboral Fix**|481.042,68|14.694,15|495.736,83|441.390,19|440.830,09|440.830,09||54.906,74|
+|153|131<br>13100|Laboral temporal|51.661,12||51.661,12|101.681,37|95.363,11|95.363,11||-43.701,99|
+|||**CTE**<br>**131**<br>**Laboral temporal**|51.661,12||51.661,12|101.681,37|95.363,11|95.363,11||-43.701,99|
+|||**ART.**<br>**13**<br>**Personal Laboral**|532.703,80|14.694,15|547.397,95|543.071,56|536.193,20|536.193,20||11.204,75|
+|153|160<br>16000|Seguretat Social|7.131,00||7.131,00|7.414,85|7.414,85|7.414,85||-283,85|
+|153|160<br>16001|Seguretat Social|138.492,86||138.492,86|138.880,77|137.198,11|137.198,11||1.294,75|
+|153|160<br>16004|Seguretat Social|||||||||
+|||**CTE**<br>**160**<br>**Quotes socials**|145.623,86||145.623,86|146.295,62|144.612,96|144.612,96||1.010,90|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|145.623,86||145.623,86|146.295,62|144.612,96|144.612,96||1.010,90|
+|||<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|704.738,80|14.694,15|719.432,95|715.910,38|706.825,50|706.825,50||12.607,45|
+|153|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|9.500,00||9.500,00|6.463,86|6.463,86|6.463,86||3.036,14|
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|9.500,00||9.500,00|6.463,86|6.463,86|6.463,86||3.036,14|
+
+<!-- pàgina 168 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_15_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 153 VIES PÚBLIQUES** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RENEDE|PAGAMENTS|OBLIGACIONS<br>PENDENT DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|COGUS<br>NETES||S<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|9.500,00||9.500,00|6.463,86|6.463,86|6.463,86||3.036,14|
+|153|210<br>21000|Infraestructures|73.700,39||73.700,39|67.235,42|53.299,34|47.308,73|5.990,61|20.401,05|
+|153|210<br>21001|Infraestructures|20.501,03||20.501,03|15.274,44|14.819,05|14.338,24|480,81|5.681,98|
+|||**CTE**<br>**210**<br>**Infraestructures i béns naturals**|94.201,42||94.201,42|82.509,86|68.118,39|61.646,97|6.471,42|26.083,03|
+|153|212<br>21200|Manteniment edificis|1.750,00|68,69|1.818,69|379,35|310,66|310,66||1.508,03|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|1.750,00|68,69|1.818,69|379,35|310,66|310,66||1.508,03|
+|153|213<br>21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|5.000,00||5.000,00|1.775,56|1.775,56|1.187,86|587,70|3.224,44|
+|||**CTE**<br>**213**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|5.000,00||5.000,00|1.775,56|1.775,56|1.187,86|587,70|3.224,44|
+|153|214<br>21400|Elements de transport|30.000,00|-600,00|29.400,00|20.078,83|20.078,83|20.078,83||9.321,17|
+|||**CTE**<br>**214**<br>**Elements de transport**|30.000,00|-600,00|29.400,00|20.078,83|20.078,83|20.078,83||9.321,17|
+|153|215<br>21500|Mobiliari urbà|3.000,00||3.000,00|2.505,67|2.505,67|2.505,67||494,33|
+|||**CTE**<br>**215**<br>**Mobiliari**|3.000,00||3.000,00|2.505,67|2.505,67|2.505,67||494,33|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|133.951,42|-531,31|133.420,11|107.249,27|92.789,11|85.729,99|7.059,12|40.631,00|
+|153|221<br>22100|Energia elèctrica|11.800,00||11.800,00|10.330,56|7.282,53|7.282,53||4.517,47|
+|153|221<br>22101|Aigua|4.200,00||4.200,00|1.427,37|1.427,37|1.427,37||2.772,63|
+|153|221<br>22103|Combustibles i carburants|30.700,00|4.519,65|35.219,65|21.628,44|20.071,35|19.932,50|138,85|15.148,30|
+|153|221<br>22104|Vestuari|5.000,00||5.000,00|2.608,37|2.608,37|2.608,37||2.391,63|
+|153|221<br>22190|ALTRES SUMINISTRAMENTS|6.500,00|900,00|7.400,00|3.720,07|3.720,07|3.720,07||3.679,93|
+|153|221<br>22199|Altres subministraments|500,00||500,00|397,21|397,21|397,21||102,79|
+|||**CTE**<br>**221**<br>**Subministraments**|58.700,00|5.419,65|64.119,65|40.112,02|35.506,90|35.368,05|138,85|28.612,75|
+|153|226<br>22699|Altres despeses diverses|200,00|27.876,03|28.076,03|27.876,03|27.876,03|27.876,03||200,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|200,00|27.876,03|28.076,03|27.876,03|27.876,03|27.876,03||200,00|
+
+<!-- pàgina 169 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+_16_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 15 HABITATGE I URBANISME.** 
+
+### **Grup Prog. 153 VIES PÚBLIQUES** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DEN<br>.|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|153|227<br>22700|Neteja i lav|abo|12.717,00||12.717,00|12.717,00|10.597,50|10.597,50||2.119,50|
+|||**CTE**<br>**227**|**Treballs realitzats per altres**<br>**empreses i professionals**|12.717,00||12.717,00|12.717,00|10.597,50|10.597,50||2.119,50|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**|71.617,00|33.295,68|104.912,68|80.705,05|73.980,43|73.841,58|138,85|30.932,25|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|215.068,42|32.764,37|247.832,79|194.418,18|173.233,40|166.035,43|7.197,97|74.599,39|
+|153|619<br>61900|Altres inver<br>infraestruct|sions de reposició en<br>ures i béns|10.000,00|190.000,00|200.000,00|8.052,83|8.052,83|8.052,83||191.947,17|
+|153|619<br>61901|ALTRES IN|VERSIONS VIA PUBLICA||250.000,00|250.000,00|249.999,26|240.994,49|145.381,50|95.612,99|9.005,51|
+|153|619<br>61905|ALTRES IN<br>INFRAEST|VERSIONS EN<br>RUCTURES||51.506,48|51.506,48|50.058,79|42.745,00|42.745,00||8.761,48|
+|153|619<br>61906|Altres inver<br>infraestruct|sions de reposició en<br>ures i béns|22.440,00||22.440,00|20.198,53||||22.440,00|
+|||**CTE**<br>**619**|**Altres inversions de reposició**<br>**en infraestructures i béns**|32.440,00|491.506,48|523.946,48|328.309,41|291.792,32|196.179,33|95.612,99|232.154,16|
+|||**ART.**<br>**61**|**Inversions de reposició en**<br>**infraestructures i béns destinats**|32.440,00|491.506,48|523.946,48|328.309,41|291.792,32|196.179,33|95.612,99|232.154,16|
+|153|623<br>62300|INVERSIÓ|NOVA MAQUINARIA|22.465,00||22.465,00|5.088,27|5.088,27|5.088,27||17.376,73|
+|||**CTE**<br>**623**|**Maquinària, instal·lacions**<br>**tècniques i utillatge**|22.465,00||22.465,00|5.088,27|5.088,27|5.088,27||17.376,73|
+|153|624<br>62402|ELEMENTS<br>**CTE**<br>**624**|DE TRANSPORT<br>**Elements de transport**|||||||||
+|153|625<br>62500|MOBILIARI||12.500,00||12.500,00|9.106,46|9.106,46|9.106,46||3.393,54|
+|||**CTE**<br>**625**|**Mobiliari**|12.500,00||12.500,00|9.106,46|9.106,46|9.106,46||3.393,54|
+|||**ART.**<br>**62**<br>**CAP.**<br>**6**|**Inversió nova associada al**<br>**funcionament operatiu dels**<br>**INVERSIONS REALS**|34.965,00<br>67.405,00|491.506,48|34.965,00<br>558.911,48|14.194,73<br>342.504,14|14.194,73<br>305.987,05|14.194,73<br>210.374,06|95.612,99|20.770,27<br>252.924,43|
+||||**TOTAL GR. PROGRA. 153**|987.212,22|538.965,00|1.526.177,22|1.252.832,70|1.186.045,95|1.083.234,99|102.810,96|340.131,27|
+
+<!-- pàgina 170 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_17_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 16 BENESTAR COMUNITARI.** 
+
+### **Grup Prog. 161 PROVEÏMENT DOMICILIARI D'AIGUA** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||<br>||||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DEN<br>|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|161|227<br>22799|Altres treba<br>professiona|lls realitzats per altres empreses i<br>||500,00|500,00|388,74|388,74|388,74||111,26|
+|||**CTE**<br>**227**|**Treballs realitzats per altres**<br>**empreses i professionals**||500,00|500,00|388,74|388,74|388,74||111,26|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**||500,00|500,00|388,74|388,74|388,74||111,26|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**||500,00|500,00|388,74|388,74|388,74||111,26|
+|161|633<br>63300|Maquinària,|instal·lacions tècniques i utillatge|92.000,00||92.000,00|||||92.000,00|
+|||**CTE**<br>**633**|**Maquinària, instal·lacions**<br>**tècniques i utillatge**|92.000,00||92.000,00|||||92.000,00|
+|||**ART.**<br>**63**|**Inversió de reposició associada**<br>**al funcionament operatiu**|92.000,00||92.000,00|||||92.000,00|
+|||**CAP.**<br>**6**|**INVERSIONS REALS**|92.000,00||92.000,00|||||92.000,00|
+|161|860<br>86010|D'empresa|nacionals||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+|||**CTE**<br>**860**|**Adquisició d'accions i**<br>**participacions fora del sector p**||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+|||**ART.**<br>**86**|**Adquisició d'accions i**<br>**participacions fora del sector p**||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+|||**CAP.**<br>**8**|**ACTIUS FINANCERS**||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+||||**TOTAL GR. PROGRA. 161**|92.000,00|15.300,00|107.300,00|15.188,74|15.188,74|15.188,74||92.111,26|
+
+<!-- pàgina 171 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_18_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 16 BENESTAR COMUNITARI.** 
+
+### **Grup Prog. 162 RECOLLIDA, GESTIÓ I TRACTAMENT DE RESIDUS.** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||<br>||||||È|RECONEGUDES||PENDENTS DE|È|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DEN<br>.|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRDIT|
+|162|227<br>22791|TREBALLS<br>EMPRESE|REALITZATS PER ALTRES<br>S I PROFESSIONALS.|377.366,44|-115.993,32|261.373,12|268.747,42|268.747,41|204.567,23|64.180,18|-7.374,29|
+|162|227<br>22799|Altres treba<br>professiona|lls realitzats per altres empreses i<br>|8.000,00||8.000,00|3.799,99|3.799,99||3.799,99|4.200,01|
+|||**CTE**<br>**227**|**Treballs realitzats per altres**<br>**empreses i professionals**|385.366,44|-115.993,32|269.373,12|272.547,41|272.547,40|204.567,23|67.980,17|-3.174,28|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**|385.366,44|-115.993,32|269.373,12|272.547,41|272.547,40|204.567,23|67.980,17|-3.174,28|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|385.366,44|-115.993,32|269.373,12|272.547,41|272.547,40|204.567,23|67.980,17|-3.174,28|
+|162|463<br>46300|A Mancomu|nitat|1.623.045,78|145.727,76|1.768.773,54|1.768.773,54|1.631.600,14|1.631.600,14||137.173,40|
+|||**CTE**<br>**463**|**A Mancomunitats**|1.623.045,78|145.727,76|1.768.773,54|1.768.773,54|1.631.600,14|1.631.600,14||137.173,40|
+|||**ART.**<br>**46**|**A Entitats Locals**|1.623.045,78|145.727,76|1.768.773,54|1.768.773,54|1.631.600,14|1.631.600,14||137.173,40|
+|||**CAP.**<br>**4**|**TRANSFERÈNCIES CORRENTS**|1.623.045,78|145.727,76|1.768.773,54|1.768.773,54|1.631.600,14|1.631.600,14||137.173,40|
+|162|619<br>61900|Altres inver<br>infraestruct|sions de reposició en<br>ures i béns||17.888,04|17.888,04|17.888,04|17.888,04|17.888,04|||
+|||**CTE**<br>**619**|**Altres inversions de reposició**<br>**en infraestructures i béns**||17.888,04|17.888,04|17.888,04|17.888,04|17.888,04|||
+|||**ART.**<br>**61**<br>**CAP.**<br>**6**|**Inversions de reposició en**<br>**infraestructures i béns destinats**<br>**INVERSIONS REALS**||17.888,04<br>17.888,04|17.888,04<br>17.888,04|17.888,04<br>17.888,04|17.888,04<br>17.888,04|17.888,04<br>17.888,04|||
+||||**TOTAL GR. PROGRA. 162**|2.008.412,22|47.622,48|2.056.034,70|2.059.208,99|1.922.035,58|1.854.055,41|67.980,17|133.999,12|
+
+<!-- pàgina 172 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_19_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 16 BENESTAR COMUNITARI.** 
+
+### **Grup Prog. 163 NETEJA VIÀRIA.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RENEDE|PAGAMENTS|OBLIGACIONS<br>PENDENT DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|COGUS<br>NETES||S<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|163|130<br>13000|Retribucions bàsiques|292.165,15|1.572,14|293.737,29|298.438,36|298.438,36|298.438,36||-4.701,07|
+|163|130<br>13001|Hores extraordinàries|8.550,00|24.058,73|32.608,73|30.492,88|30.148,55|30.148,55||2.460,18|
+|163|130<br>13002|Altres remuneracions|13.110,70||13.110,70|13.176,25||||13.110,70|
+|163|130<br>13003|Altres remuneracions|10.720,00||10.720,00|5.779,60|5.744,86|5.744,86||4.975,14|
+|||**CTE**<br>**130**<br>**Laboral Fix**|324.545,85|25.630,87|350.176,72|347.887,09|334.331,77|334.331,77||15.844,95|
+|163|131<br>13100|Laboral temporal|22.262,91||22.262,91|22.374,22|17.684,96|17.684,96||4.577,95|
+|||**CTE**<br>**131**<br>**Laboral temporal**|22.262,91||22.262,91|22.374,22|17.684,96|17.684,96||4.577,95|
+|||**ART.**<br>**13**<br>**Personal Laboral**|346.808,76|25.630,87|372.439,63|370.261,31|352.016,73|352.016,73||20.422,90|
+|163|160<br>16001|Seguretat Social|108.195,95|6.512,50|114.708,45|118.990,93|117.230,33|117.230,33||-2.521,88|
+|163|160<br>16004|Seguretat Social|||||||||
+|163|160<br>16006|Seguretat Social|2.907,00||2.907,00|||||2.907,00|
+|||**CTE**<br>**160**<br>**Quotes socials**|111.102,95|6.512,50|117.615,45|118.990,93|117.230,33|117.230,33||385,12|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|111.102,95|6.512,50|117.615,45|118.990,93|117.230,33|117.230,33||385,12|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|457.911,71|32.143,37|490.055,08|489.252,24|469.247,06|469.247,06||20.808,02|
+|163|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|74.359,42|3.000,00|77.359,42|76.953,59|69.663,77|60.055,65|9.608,12|7.695,65|
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|74.359,42|3.000,00|77.359,42|76.953,59|69.663,77|60.055,65|9.608,12|7.695,65|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|74.359,42|3.000,00|77.359,42|76.953,59|69.663,77|60.055,65|9.608,12|7.695,65|
+|163|213<br>21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|30.000,00||30.000,00|23.133,35|23.133,35|22.937,84|195,51|6.866,65|
+|||**CTE**<br>**213**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|30.000,00||30.000,00|23.133,35|23.133,35|22.937,84|195,51|6.866,65|
+|163|214<br>21400|Elements de transport|7.500,00||7.500,00|5.455,40|5.455,40|5.455,40||2.044,60|
+|||**CTE**<br>**214**<br>**Elements de transport**|7.500,00||7.500,00|5.455,40|5.455,40|5.455,40||2.044,60|
+
+<!-- pàgina 173 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+_20_ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 16 BENESTAR COMUNITARI.** 
+
+### **Grup Prog. 163 NETEJA VIÀRIA.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||||||RECONEGUDES||PENDENTS DE||
+||<br>|||||È||||È|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRDIT|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|37.500,00||37.500,00|28.588,75|28.588,75|28.393,24|195,51|8.911,25|
+|163|221<br>22103|Combustibles i carburants|36.200,00||36.200,00|24.360,96|23.864,48|23.764,11|100,37|12.335,52|
+|163|221<br>22110|Productes de neteja i sanejament|10.000,00|-3.000,00|7.000,00|5.829,88|5.076,13|4.890,17|185,96|1.923,87|
+|163|221<br>22111|Subministraments de recanvis de maquinària,<br>utillatge i elem|3.000,00||3.000,00|2.976,61|2.976,61|2.976,61||23,39|
+|||**CTE**<br>**221**<br>**Subministraments**|49.200,00|-3.000,00|46.200,00|33.167,45|31.917,22|31.630,89|286,33|14.282,78|
+|163|226<br>22699|Altres despeses diverses|200,00||200,00|||||200,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|200,00||200,00|||||200,00|
+|163|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|15.000,00|-900,00|14.100,00|3.189,32|3.189,32|3.189,32||10.910,68|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|15.000,00|-900,00|14.100,00|3.189,32|3.189,32|3.189,32||10.910,68|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|64.400,00|-3.900,00|60.500,00|36.356,77|35.106,54|34.820,21|286,33|25.393,46|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|176.259,42|-900,00|175.359,42|141.899,11|133.359,06|123.269,10|10.089,96|42.000,36|
+|||**TOTAL GR. PROGRA. 163**|634.171,13|31.243,37|665.414,50|631.151,35|602.606,12|592.516,16|10.089,96|62.808,38|
+
+<!-- pàgina 174 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_21_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 16 BENESTAR COMUNITARI.** 
+
+### **Grup Prog. 164 CEMENTIRI I SERVEIS FUNERARIS.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||||||RECONEGUDES||PENDENTS DE||
+||<br>|||||È||||È|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRDIT|
+|164|212<br>21200|Manteniment edificis|800,00|1,01|801,01|113,08|112,07|112,07||688,94|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|800,00|1,01|801,01|113,08|112,07|112,07||688,94|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|800,00|1,01|801,01|113,08|112,07|112,07||688,94|
+|164|221<br>22100|Energia elèctrica|1.600,00||1.600,00|521,98|463,74|463,74||1.136,26|
+|164|221<br>22101|Aigua|300,00||300,00|205,58|205,58|205,58||94,42|
+|||**CTE**<br>**221**<br>**Subministraments**|1.900,00||1.900,00|727,56|669,32|669,32||1.230,68|
+|164|227<br>22791|TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESSIONALS.|33.250,80||33.250,80|36.021,70|30.479,90|30.479,90||2.770,90|
+|164|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|20.000,00||20.000,00|10.172,93|10.172,93|10.172,93||9.827,07|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|53.250,80||53.250,80|46.194,63|40.652,83|40.652,83||12.597,97|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|55.150,80||55.150,80|46.922,19|41.322,15|41.322,15||13.828,65|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|55.950,80|1,01|55.951,81|47.035,27|41.434,22|41.434,22||14.517,59|
+|||**TOTAL GR. PROGRA. 164**|55.950,80|1,01|55.951,81|47.035,27|41.434,22|41.434,22||14.517,59|
+
+<!-- pàgina 175 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_Pàg. 22_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 16 BENESTAR COMUNITARI.** 
+
+### **Grup Prog. 165 ENLLUMENAT PÚBLIC.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|165|210<br>21000|Infraestructures|24.648,91||24.648,91|28.149,39|18.594,04|16.342,20|2.251,84|6.054,87|
+|||**CTE**<br>**210**<br>**Infraestructures i béns naturals**|24.648,91||24.648,91|28.149,39|18.594,04|16.342,20|2.251,84|6.054,87|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|24.648,91||24.648,91|28.149,39|18.594,04|16.342,20|2.251,84|6.054,87|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|24.648,91||24.648,91|28.149,39|18.594,04|16.342,20|2.251,84|6.054,87|
+|165|623<br>62300|INVERSIÓ NOVA MAQUINARIA|15.000,00|9.575,90|24.575,90|24.575,90|5.396,64|5.396,64||19.179,26|
+|||**CTE**<br>**623**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|15.000,00|9.575,90|24.575,90|24.575,90|5.396,64|5.396,64||19.179,26|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**|15.000,00|9.575,90|24.575,90|24.575,90|5.396,64|5.396,64||19.179,26|
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**|15.000,00|9.575,90|24.575,90|24.575,90|5.396,64|5.396,64||19.179,26|
+|||**TOTAL GR. PROGRA. 165**|39.648,91|9.575,90|49.224,81|52.725,29|23.990,68|21.738,84|2.251,84|25.234,13|
+
+<!-- pàgina 176 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_23_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 17 MEDI AMBIENT.** 
+
+### **Grup Prog. 170 ADMINISTRACIÓ GENERAL DEL MEDI AMBIENT.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|170|130<br>13000|Retribucions bàsiques|35.235,35|176,18|35.411,53|49.411,53|45.833,31|45.833,31||-10.421,78|
+|170|130<br>13001|Hores extraordinàries|201,00||201,00|1,00||||201,00|
+|170|130<br>13002|Altres remuneracions|18.205,67||18.205,67|4.296,70|3.435,16|3.435,16||14.770,51|
+|||**CTE**<br>**130**<br>**Laboral Fix**|53.642,02|176,18|53.818,20|53.709,23|49.268,47|49.268,47||4.549,73|
+|||**ART.**<br>**13**<br>**Personal Laboral**|53.642,02|176,18|53.818,20|53.709,23|49.268,47|49.268,47||4.549,73|
+|170|160<br>16001|Seguretat Social|17.785,74||17.785,74|15.335,22|15.335,22|15.335,22||2.450,52|
+|||**CTE**<br>**160**<br>**Quotes socials**|17.785,74||17.785,74|15.335,22|15.335,22|15.335,22||2.450,52|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|17.785,74||17.785,74|15.335,22|15.335,22|15.335,22||2.450,52|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|71.427,76|176,18|71.603,94|69.044,45|64.603,69|64.603,69||7.000,25|
+|170|221<br>22103|Combustibles i carburants|900,00||900,00|338,21|249,43|224,88|24,55|650,57|
+|||**CTE**<br>**221**<br>**Subministraments**|900,00||900,00|338,21|249,43|224,88|24,55|650,57|
+|170|226<br>22690|ALTRES DESPESES DIVERSES|3.501,15||3.501,15|2.334,10|785,59|785,59||2.715,56|
+|170|226<br>22699|Altres despeses diverses|2.000,00||2.000,00|1.094,35|1.094,35|1.094,35||905,65|
+|||**CTE**<br>**226**<br>**Despeses diverses**|5.501,15||5.501,15|3.428,45|1.879,94|1.879,94||3.621,21|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|6.401,15||6.401,15|3.766,66|2.129,37|2.104,82|24,55|4.271,78|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|6.401,15||6.401,15|3.766,66|2.129,37|2.104,82|24,55|4.271,78|
+|170|463<br>46300|A Mancomunitat|17.000,00|17.000,00|34.000,00|34.000,00|34.000,00|34.000,00|||
+|||**CTE**<br>**463**<br>**A Mancomunitats**|17.000,00|17.000,00|34.000,00|34.000,00|34.000,00|34.000,00|||
+|||**ART.**<br>**46**<br>**A Entitats Locals**|17.000,00|17.000,00|34.000,00|34.000,00|34.000,00|34.000,00|||
+|170|489<br>48950|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.400,00||1.400,00|1.330,55|1.330,55|1.330,55||69,45|
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|1.400,00||1.400,00|1.330,55|1.330,55|1.330,55||69,45|
+
+<!-- pàgina 177 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg. 24_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 17 MEDI AMBIENT.** 
+
+### **Grup Prog. 170 ADMINISTRACIÓ GENERAL DEL MEDI AMBIENT.** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Programa<br>G. Prog.|<br>Cl. Econòmica<br>Ct.<br>Subconc.|D|ENOMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|||**ART.**<br>**48**|**A famílies i institucions sense**<br>**ànim de lucre**|1.400,00||1.400,00|1.330,55|1.330,55|1.330,55||69,45|
+|||**CAP.**<br>**4**|**TRANSFERÈNCIES CORRENTS**|18.400,00|17.000,00|35.400,00|35.330,55|35.330,55|35.330,55||69,45|
+|170|619<br>61900|Altres inv<br>infraestru|ersions de reposició en<br>ctures i béns|||||||||
+|||**CTE**<br>**61**|**9**<br>**Altres inversions de reposició**<br>**en infraestructures i béns**|||||||||
+|||**ART.**<br>**61**<br>**CAP.**<br>**6**|**Inversions de reposició en**<br>**infraestructures i béns destinats**<br>**INVERSIONS REALS**|||||||||
+||||**TOTAL GR. PROGRA. 170**|96.228,91|17.176,18|113.405,09|108.141,66|102.063,61|102.039,06|24,55|11.341,48|
+
+<!-- pàgina 178 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_25_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS. Política 17 MEDI AMBIENT.** 
+
+### **Grup Prog. 171 PARCS I JARDINS.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS||OBLIGACIONS||OBLIGACIONS||
+|---|---|---|---|---|---|---|---|---|---|---|
+|||||||DESPESES||PAGAMENTS||ROMANENTS|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|171|213<br>21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|2.000,00||2.000,00|183,20|183,20|183,20||1.816,80|
+|||**CTE**<br>**213**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|2.000,00||2.000,00|183,20|183,20|183,20||1.816,80|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|2.000,00||2.000,00|183,20|183,20|183,20||1.816,80|
+|171|226<br>22699|Altres despeses diverses|4.500,00||4.500,00|172,21|172,21|172,21||4.327,79|
+|||**CTE**<br>**226**<br>**Despeses diverses**|4.500,00||4.500,00|172,21|172,21|172,21||4.327,79|
+|171|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|225.243,01||225.243,01|225.114,52|205.804,72|187.034,47|18.770,25|19.438,29|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|225.243,01||225.243,01|225.114,52|205.804,72|187.034,47|18.770,25|19.438,29|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|229.743,01||229.743,01|225.286,73|205.976,93|187.206,68|18.770,25|23.766,08|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|231.743,01||231.743,01|225.469,93|206.160,13|187.389,88|18.770,25|25.582,88|
+|||**TOTAL GR. PROGRA. 171**|231.743,01||231.743,01|225.469,93|206.160,13|187.389,88|18.770,25|25.582,88|
+
+<!-- pàgina 179 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026_ 
+
+_9:37:24AM_ 
+
+**(2025)** 
+
+_Pàg. 26_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 17 MEDI AMBIENT.** 
+
+### **Grup Prog. 172 PROTECCIÓ I MILLORA DEL MEDI AMBIENT.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|172|466<br>46600|A ALTRES ENTITATS QUE AGRUPIN<br>MUNICIPIS.|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|||**CTE**<br>**466**<br>**A altres entitats que agrupin**<br>**municipis**|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|||**ART.**<br>**46**<br>**A Entitats Locals**|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|||**TOTAL GR. PROGRA. 172**|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+
+<!-- pàgina 180 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 27_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 1 SERVEIS PÚBLICS BÀSICS.** 
+
+### **Política 17 MEDI AMBIENT.** 
+
+### **Grup Prog. 179 ALTRES ACTUACIONS RELACIONADES AMB EL MEDI AMBIENT.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|179|226<br>22699|Altres despeses diverses|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+|||**TOTAL GR. PROGRA. 179**|2.000,00||2.000,00|650,00|650,00|650,00||1.350,00|
+
+<!-- pàgina 181 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_9:37:24AM_ 
+
+_Pàg. 28_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL. Política 22 ALTRES PRESTACIONS ECONÒMIQUES A favor D'EMPLEATS.** 
+
+### **Grup Prog. 221 ALTRES PRESTACIONS ECONÒMIQUES A favor D'EMPLEATS.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|221|162<br>16200|Formació i perfeccionament del personal|12.000,00|-3.985,00|8.015,00|376,40|376,40|256,40|120,00|7.638,60|
+|221|162<br>16204|Acció social|20.274,95|3.985,00|24.259,95|24.259,95||||24.259,95|
+|||**CTE**<br>**162**<br>**Despeses socials del personal**|32.274,95||32.274,95|24.636,35|376,40|256,40|120,00|31.898,55|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|32.274,95||32.274,95|24.636,35|376,40|256,40|120,00|31.898,55|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|32.274,95||32.274,95|24.636,35|376,40|256,40|120,00|31.898,55|
+|||**TOTAL GR. PROGRA. 221**|32.274,95||32.274,95|24.636,35|376,40|256,40|120,00|31.898,55|
+
+<!-- pàgina 182 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_29_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+- **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+### **Política 23 SERVEIS SOCIALS I PROMOCIÓ SOCIAL.** 
+
+### **Grup Prog. 231 ASSISTÈNCIA SOCIAL PRIMÀRIA** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|231|120<br>12001|Sous del Grup A2|47.483,41|-4.503,00|42.980,41|31.625,28|31.616,67|31.616,67||11.363,74|
+|231|120<br>12003|Sous del Grup C1|24.244,61||24.244,61|38.041,22|38.006,90|38.006,90||-13.762,29|
+|231|120<br>12006|Triennis|5.821,62||5.821,62|6.022,93|5.919,07|5.919,07||-97,45|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|77.549,64|-4.503,00|73.046,64|75.689,43|75.542,64|75.542,64||-2.496,00|
+|231|121<br>12100|Complement de destinació|32.351,07||32.351,07|33.301,27|30.840,09|30.840,09||1.510,98|
+|231|121<br>12101|Complement específic|39.458,11||39.458,11|53.567,76|53.550,57|53.550,57||-14.092,46|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|71.809,18||71.809,18|86.869,03|84.390,66|84.390,66||-12.581,48|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|149.358,82|-4.503,00|144.855,82|162.558,46|159.933,30|159.933,30||-15.077,48|
+|231|130<br>13000|Retribucions bàsiques|157.344,85||157.344,85|142.910,93|116.216,41|116.216,41||41.128,44|
+|231|130<br>13002|Altres remuneracions|6.332,48||6.332,48|6.364,14|4.525,42|4.525,42||1.807,06|
+|||**CTE**<br>**130**<br>**Laboral Fix**|163.677,33||163.677,33|149.275,07|120.741,83|120.741,83||42.935,50|
+|231|131<br>13100|Laboral temporal|25.676,82||25.676,82|25.805,20|25.296,06|25.296,06||380,76|
+|||**CTE**<br>**131**<br>**Laboral temporal**|25.676,82||25.676,82|25.805,20|25.296,06|25.296,06||380,76|
+|||**ART.**<br>**13**<br>**Personal Laboral**|189.354,15||189.354,15|175.080,27|146.037,89|146.037,89||43.316,26|
+|231|160<br>16000|Seguretat Social|40.326,88||40.326,88|23.290,49|23.290,49|23.290,49||17.036,39|
+|231|160<br>16001|Seguretat Social|62.539,11||62.539,11|54.624,59|54.624,59|54.624,59||7.914,52|
+|||**CTE**<br>**160**<br>**Quotes socials**|102.865,99||102.865,99|77.915,08|77.915,08|77.915,08||24.950,91|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|102.865,99||102.865,99|77.915,08|77.915,08|77.915,08||24.950,91|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|441.578,96|-4.503,00|437.075,96|415.553,81|383.886,27|383.886,27||53.189,69|
+|231|212<br>21200|Manteniment edificis|800,00|66,55|866,55|728,25|661,70|661,70||204,85|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|800,00|66,55|866,55|728,25|661,70|661,70||204,85|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|800,00|66,55|866,55|728,25|661,70|661,70||204,85|
+
+<!-- pàgina 183 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_30_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+- **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL. Política 23 SERVEIS SOCIALS I PROMOCIÓ SOCIAL.** 
+
+### **Grup Prog. 231 ASSISTÈNCIA SOCIAL PRIMÀRIA** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|U<br>NETES||<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|231|221<br>22100|Energia elèctrica|7.600,00||7.600,00|7.912,88|5.469,03|5.469,03||2.130,97|
+|231|221<br>22101|Aigua|250,00||250,00|165,26|165,26|165,26||84,74|
+|231|221<br>22199|Altres subministraments|650,00||650,00|551,01|551,01|551,01||98,99|
+|||**CTE**<br>**221**<br>**Subministraments**|8.500,00||8.500,00|8.629,15|6.185,30|6.185,30||2.314,70|
+|231|226<br>22690|ALTRES DESPESES DIVERSES|1.400,00||1.400,00|1.320,31|1.320,31|1.320,31||79,69|
+|231|226<br>22697|PROJECTE PACTE D'ESTAT VIOLÈNCIA<br>DE GÈNERE 2022|10.472,04|12.620,44|23.092,48|22.088,21|21.303,21|12.699,19|8.604,02|1.789,27|
+|231|226<br>22699|Altres despeses diverses|20.950,00|32.561,47|53.511,47|105.417,57|85.528,01|34.285,60|51.242,41|-32.016,54|
+|||**CTE**<br>**226**<br>**Despeses diverses**|32.822,04|45.181,91|78.003,95|128.826,09|108.151,53|48.305,10|59.846,43|-30.147,58|
+|231|227<br>22700|Neteja i lavabo|25.402,80||25.402,80|25.402,80|23.285,90|19.052,10|4.233,80|2.116,90|
+|231|227<br>22709|Altres treballs realitzats per altres empreses i<br>professiona|1.011.000,00|272.729,45|1.283.729,45|1.012.523,50|975.403,58|872.172,72|103.230,86|308.325,87|
+|231|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|380.001,00|-7.562,59|372.438,41|258.611,84|242.767,76|226.923,69|15.844,07|129.670,65|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|1.416.403,80|265.166,86|1.681.570,66|1.296.538,14|1.241.457,24|1.118.148,51|123.308,73|440.113,42|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|1.457.725,84|310.348,77|1.768.074,61|1.433.993,38|1.355.794,07|1.172.638,91|183.155,16|412.280,54|
+|231|260<br>26000|Treballs realitzats per institucions sense<br>finalitat lucre|7.681,12|4.503,00|12.184,12|12.184,12|12.184,12|12.184,12|||
+|||**CTE**<br>**260**<br>**Treballs realitzats per**<br>**institucions sense ànim de lucre**|7.681,12|4.503,00|12.184,12|12.184,12|12.184,12|12.184,12|||
+|||**ART.**<br>**26**<br>**Treballs realitzats per**<br>**institucions sense ànim de lucre**<br>**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|7.681,12<br>1.466.206,96|4.503,00<br>314.918,32|12.184,12<br>1.781.125,28|12.184,12<br>1.446.905,75|12.184,12<br>1.368.639,89|12.184,12<br>1.185.484,73|183.155,16|412.485,39|
+|231|465<br>46500|A Consell Comarcal Alt Penedes|133.831,46||133.831,46|131.915,80|131.915,80|131.915,80||1.915,66|
+|231|465<br>46501|APORTACIÓ CONSELL COMARCAL SAD<br>DEPENDÈNCIA|30.000,00||30.000,00|30.000,00|30.000,00|30.000,00|||
+|||**CTE**<br>**465**<br>**A Comarques**|163.831,46||163.831,46|161.915,80|161.915,80|161.915,80||1.915,66|
+
+<!-- pàgina 184 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_31_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL. Política 23 SERVEIS SOCIALS I PROMOCIÓ SOCIAL.** 
+
+### **Grup Prog. 231 ASSISTÈNCIA SOCIAL PRIMÀRIA** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**ART.**<br>**46**<br>**A Entitats Locals**|163.831,46||163.831,46|161.915,80|161.915,80|161.915,80||1.915,66|
+|231|489<br>48902|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|1.500,00|375,00|1.875,00|1.875,00|1.875,00|1.875,00|||
+|231|489<br>48903|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|25.000,00|-13.250,00|11.750,00|11.750,00|11.750,00|11.750,00|||
+|231|489<br>48905|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|3.200,00|715,00|3.915,00|3.915,00|3.915,00|3.915,00|||
+|231|489<br>48950|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|52.739,24|19.500,00|72.239,24|68.962,85|68.962,85|56.754,11|12.208,74|3.276,39|
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|82.439,24|7.340,00|89.779,24|86.502,85|86.502,85|74.294,11|12.208,74|3.276,39|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**|82.439,24|7.340,00|89.779,24|86.502,85|86.502,85|74.294,11|12.208,74|3.276,39|
+|231|490<br>49000|Ajut al tercer món|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+|||**CTE**<br>**490**<br>**A l'exterior**|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+|||**ART.**<br>**49**<br>**A l'exterior**|2.000,00|60.000,00|62.000,00|60.300,00|60.300,00|2.000,00|58.300,00|1.700,00|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|248.270,70|67.340,00|315.610,70|308.718,65|308.718,65|238.209,91|70.508,74|6.892,05|
+|231|622<br>62200|INVERSIO NOVA EDIFCIS I ALTRES<br>CONSTRUCCIONS|4.500,00|244.305,55|248.805,55|247.483,64|247.483,63|247.483,63||1.321,92|
+|||**CTE**<br>**622**<br>**Edificis i altres construccions**|4.500,00|244.305,55|248.805,55|247.483,64|247.483,63|247.483,63||1.321,92|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**|4.500,00|244.305,55|248.805,55|247.483,64|247.483,63|247.483,63||1.321,92|
+|231|640<br>64000|DESPESES EN INVERSIONS DE<br>CARACTER INMATERIAL<br>**CTE**<br>**640**<br>**Despeses en inversions de**<br>**caràcter immaterial**|||||||||
+|||**ART.**<br>**64**<br>**Despeses en inversions de**<br>**caràcter immaterial**<br>**CAP.**<br>**6**<br>**INVERSIONS REALS**|4.500,00|244.305,55|248.805,55|247.483,64|247.483,63|247.483,63||1.321,92|
+|231|740<br>74000|A ens públics i societats mercantils de l'entitat<br>Boja|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+
+<!-- pàgina 185 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_32_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL. Política 23 SERVEIS SOCIALS I PROMOCIÓ SOCIAL.** 
+
+### **Grup Prog. 231 ASSISTÈNCIA SOCIAL PRIMÀRIA** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DEN<br>|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|||**CTE**<br>**740**|**A ens públics i societats**<br>**mercantils de l'entitat Boja**|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+|||**ART.**<br>**74**|**A ens públics i societats**<br>**mercantils de l'entitat Boja**|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+|231|753<br>75300|CASA DEL|S AVIS||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||**CTE**<br>**753**|**A societats mercantils, entitats**<br>**públiques empresarials i**||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||**ART.**<br>**75**|**A Comunitats Autònomes**||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|||**CAP.**<br>**7**|**TRANSFERÈNCIES DE CAPITAL**|25.000,00|44.904,53|69.904,53|69.898,69|42.103,41|23.988,50|18.114,91|27.801,12|
+|231|850<br>85090|Resta d'adq|uisicions d'accions||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+|||**CTE**<br>**850**|**Adquisició d'accions i**<br>**participacions del sector públic**||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+|||**ART.**<br>**85**|**Adquisició d'accions i**<br>**participacions del sector públic**||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+|||**CAP.**<br>**8**|**ACTIUS FINANCERS**||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+||||**TOTAL GR. PROGRA. 231**|2.185.556,62|674.403,40|2.859.960,02|2.495.998,50|2.358.269,81|2.086.491,00|271.778,81|501.690,21|
+
+<!-- pàgina 186 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_9:37:24AM Pàg. 33_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL. Política 23 SERVEIS SOCIALS I PROMOCIÓ SOCIAL.** 
+
+### **Grup Prog. 233 Assistència a persones depenents** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|233|221<br>22100|Energia elèctrica|400,00||400,00|||||400,00|
+|233|221<br>22102|Gas|301,26||301,26|||||301,26|
+|||**CTE**<br>**221**<br>**Subministraments**|701,26||701,26|||||701,26|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|701,26||701,26|||||701,26|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|701,26||701,26|||||701,26|
+|||**TOTAL GR. PROGRA. 233**|701,26||701,26|||||701,26|
+
+<!-- pàgina 187 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_34_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+- **Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+- **Política 24 FOMENT DE L'OCUPACIÓ.** 
+
+### **Grup Prog. 241 FOMENT DE L'OCUPACIÓ.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|241|120<br>12003|Sous del Grup C1|12.122,31|672,94|12.795,25|12.182,92|11.942,93|11.942,93||852,32|
+|241|120<br>12006|Triennis|2.288,60||2.288,60|2.300,04|2.254,83|2.254,83||33,77|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|14.410,91|672,94|15.083,85|14.482,96|14.197,76|14.197,76||886,09|
+|241|121<br>12100|Complement de destinació|5.237,32||5.237,32|5.263,51|5.159,83|5.159,83||77,49|
+|241|121<br>12101|Complement específic|5.910,77||5.910,77|6.110,32|6.100,34|6.100,34||-189,57|
+|241|121<br>12103|Altres complements|833,70||833,70|837,87|531,90|531,90||301,80|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|11.981,79||11.981,79|12.211,70|11.792,07|11.792,07||189,72|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|26.392,70|672,94|27.065,64|26.694,66|25.989,83|25.989,83||1.075,81|
+|241|130<br>13000|Retribucions bàsiques|108.195,79||108.195,79|108.735,77|106.588,20|106.588,20||1.607,59|
+|241|130<br>13002|Altres remuneracions||||1,00|||||
+|||**CTE**<br>**130**<br>**Laboral Fix**|108.195,79||108.195,79|108.736,77|106.588,20|106.588,20||1.607,59|
+|||**ART.**<br>**13**<br>**Personal Laboral**|108.195,79||108.195,79|108.736,77|106.588,20|106.588,20||1.607,59|
+|241|160<br>16000|Seguretat Social|7.131,65|214,18|7.345,83|5.821,05|5.821,05|5.821,05||1.524,78|
+|241|160<br>16001|Seguretat Social|35.704,61||35.704,61|35.326,63|35.326,63|35.326,63||377,98|
+|||**CTE**<br>**160**<br>**Quotes socials**|42.836,26|214,18|43.050,44|41.147,68|41.147,68|41.147,68||1.902,76|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|42.836,26|214,18|43.050,44|41.147,68|41.147,68|41.147,68||1.902,76|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|177.424,75|887,12|178.311,87|176.579,11|173.725,71|173.725,71||4.586,16|
+|241|202<br>20200|Arrendament d'edificis i altres construccions|23.000,00||23.000,00|17.424,00|17.424,00||17.424,00|5.576,00|
+|||**CTE**<br>**202**<br>**Arrendaments d'edificis i altres**<br>**construccions**|23.000,00||23.000,00|17.424,00|17.424,00||17.424,00|5.576,00|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|23.000,00||23.000,00|17.424,00|17.424,00||17.424,00|5.576,00|
+|241|212<br>21200|Manteniment edificis<br>**CTE**<br>**212**<br>**Edificis i altres construccions**|1.000,00<br>1.000,00|48,18<br>48,18|1.048,18<br>1.048,18|48,18<br>48,18||||1.048,18<br>1.048,18|
+
+<!-- pàgina 188 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_35_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 2 ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.** 
+
+- **Política 24 FOMENT DE L'OCUPACIÓ.** 
+
+### **Grup Prog. 241 FOMENT DE L'OCUPACIÓ.** 
+
+||_APLIC._<br> <br>|<br>|CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subcon|DENOMINACIÓ DELS CONCEPTES<br> <br>c.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|1.000,00|48,18|1.048,18|48,18||||1.048,18|
+|241|221<br>22100|Energia elèctrica|6.000,00||6.000,00|5.768,75|5.502,85|5.502,85||497,15|
+|241|221<br>22101|Aigua|200,00||200,00|123,20|123,20|123,20||76,80|
+|241|221<br>22199|Altres subministraments|500,00||500,00|409,47|409,47|409,47||90,53|
+|||**CTE**<br>**221**<br>**Subministraments**|6.700,00||6.700,00|6.301,42|6.035,52|6.035,52||664,48|
+|241|226<br>22699|Altres despeses diverses|2.000,00||2.000,00|761,27|761,27|761,27||1.238,73|
+|||**CTE**<br>**226**<br>**Despeses diverses**|2.000,00||2.000,00|761,27|761,27|761,27||1.238,73|
+|241|227<br>22700|Neteja i lavabo|7.755,84||7.755,84|7.755,84|7.109,52|6.463,20|646,32|646,32|
+|241|227<br>22706|Estudis i treballs tècnics|22.551,92|12.654,58|35.206,50|33.492,77|31.294,77|26.657,64|4.637,13|3.911,73|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**<br>**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|30.307,76<br>39.007,76|12.654,58<br>12.654,58|42.962,34<br>51.662,34|41.248,61<br>48.311,30|38.404,29<br>45.201,08|33.120,84<br>39.917,63|5.283,45<br>5.283,45|4.558,05<br>6.461,26|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|63.007,76|12.702,76|75.710,52|65.783,48|62.625,08|39.917,63|22.707,45|13.085,44|
+|241|463<br>46300|A Mancomunitat|15.553,95|1.088,43|16.642,38|16.642,38|15.346,19|15.346,19||1.296,19|
+|||**CTE**<br>**463**<br>**A Mancomunitats**|15.553,95|1.088,43|16.642,38|16.642,38|15.346,19|15.346,19||1.296,19|
+|241|465<br>46501|APORTACIÓ CONSELL COMARCAL SAD<br>DEPENDÈNCIA|8.248,00||8.248,00|8.056,00|7.220,92|7.220,92||1.027,08|
+|||**CTE**<br>**465**<br>**A Comarques**|8.248,00||8.248,00|8.056,00|7.220,92|7.220,92||1.027,08|
+|||**ART.**<br>**46**<br>**A Entitats Locals**|23.801,95|1.088,43|24.890,38|24.698,38|22.567,11|22.567,11||2.323,27|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|23.801,95|1.088,43|24.890,38|24.698,38|22.567,11|22.567,11||2.323,27|
+|241|639<br>63900|Altres inversions de reposició associades al<br>funcionament|1.000,00||1.000,00|||||1.000,00|
+|||**CTE**<br>**639**<br>**Altres inversions de reposició**<br>**associades al funcionament**|1.000,00||1.000,00|||||1.000,00|
+
+<!-- pàgina 189 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ **(2025)** _Pàg. 36_ 
+
+# **(2025)** 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+|**Àrea de Despesa :**|**2**|**ACTUACIONS DE PROTECCIÓ I PROMOCIÓ SOCIAL.**|
+|---|---|---|
+|**Política**|**24**|**FOMENT DE L'OCUPACIÓ.**|
+|**Grup Prog.**|**241**|**FOMENT DE L'OCUPACIÓ.**|
+
+
+|Cl. Programa|_APLIC._<br>Cl. Econòmica|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|G. Prog.|Ct.<br>Subconc.||||||||DE DESEMBRE||
+||**ART.**|**63**<br>**Inversió de reposició associada**|1.000,00||1.000,00|||||1.000,00|
+|||**al funcionament operatiu**|||||||||
+||**CAP.**|**6**<br>**INVERSIONS REALS**|1.000,00||1.000,00|||||1.000,00|
+|||**TOTAL GR. PROGRA. 241**|265.234,46|14.678,31|279.912,77|267.060,97|258.917,90|236.210,45|22.707,45|20.994,87|
+
+<!-- pàgina 190 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_37_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 31 SANITAT.** 
+
+### **Grup Prog. 311 PROTECCIÓ DE LA SALUBRITAT PÚBLICA** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|311|130<br>13000|Retribucions bàsiques|35.814,97|179,07|35.994,04|35.993,04|35.283,39|35.283,39||710,65|
+|311|130<br>13002|Altres remuneracions||||1,00|||||
+|||**CTE**<br>**130**<br>**Laboral Fix**|35.814,97|179,07|35.994,04|35.994,04|35.283,39|35.283,39||710,65|
+|||**ART.**<br>**13**<br>**Personal Laboral**|35.814,97|179,07|35.994,04|35.994,04|35.283,39|35.283,39||710,65|
+|311|160<br>16001|Seguretat Social|11.818,94|59,09|11.878,03|11.512,86|11.512,86|11.512,86||365,17|
+|||**CTE**<br>**160**<br>**Quotes socials**|11.818,94|59,09|11.878,03|11.512,86|11.512,86|11.512,86||365,17|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|11.818,94|59,09|11.878,03|11.512,86|11.512,86|11.512,86||365,17|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|47.633,91|238,16|47.872,07|47.506,90|46.796,25|46.796,25||1.075,82|
+|311|212<br>21200|Manteniment edificis|431,00|7,19|438,19|7,19||||438,19|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|431,00|7,19|438,19|7,19||||438,19|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|431,00|7,19|438,19|7,19||||438,19|
+|311|221<br>22100|Energia elèctrica|1.600,00||1.600,00|1.254,49|990,42|990,42||609,58|
+|||**CTE**<br>**221**<br>**Subministraments**|1.600,00||1.600,00|1.254,49|990,42|990,42||609,58|
+|311|226<br>22609|Activitats culturals i esportives|1.100,00||1.100,00|1.755,60|1.755,60|1.755,60||-655,60|
+|311|226<br>22699|Altres despeses diverses|32.500,00|7.935,85|40.435,85|29.490,61|27.232,01|23.628,63|3.603,38|13.203,84|
+|||**CTE**<br>**226**<br>**Despeses diverses**|33.600,00|7.935,85|41.535,85|31.246,21|28.987,61|25.384,23|3.603,38|12.548,24|
+|311|227<br>22700|Neteja i lavabo|2.700,48||2.700,48|2.700,48|2.250,40|2.025,36|225,04|450,08|
+|311|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|27.721,80|2.800,00|30.521,80|31.696,18|30.970,84|23.505,87|7.464,97|-449,04|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|30.422,28|2.800,00|33.222,28|34.396,66|33.221,24|25.531,23|7.690,01|1,04|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|65.622,28|10.735,85|76.358,13|66.897,36|63.199,27|51.905,88|11.293,39|13.158,86|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|66.053,28|10.743,04|76.796,32|66.904,55|63.199,27|51.905,88|11.293,39|13.597,05|
+
+<!-- pàgina 191 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+_Pàg._ 
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+## _Data obtenció_ 
+
+_38_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 31 SANITAT.** 
+
+### **Grup Prog. 311 PROTECCIÓ DE LA SALUBRITAT PÚBLICA** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>||||||RECONEGUDES||PENDENTS DE||
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|311|489<br>48900|A families i institucions sense ànim de lucre|300,00||300,00|||||300,00|
+|311|489<br>48901|A families i institucions sense ànim de lucre|480,00|480,00|960,00|960,00|960,00|960,00|||
+|311|489<br>48903|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|320,00||320,00|||||320,00|
+|311|489<br>48904|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|500,00|125,00|625,00|625,00|625,00|625,00|||
+|311|489<br>48905|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.500,00|1.500,00|3.000,00|3.000,00|3.000,00|3.000,00|||
+|311|489<br>48906|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.800,00|1.800,00|3.600,00|3.600,00|3.600,00|3.600,00|||
+|311|489<br>48907|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|2.897,06||2.897,06|2.897,06|2.897,06|2.897,06|||
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|7.797,06|3.905,00|11.702,06|11.082,06|11.082,06|11.082,06||620,00|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**|7.797,06|3.905,00|11.702,06|11.082,06|11.082,06|11.082,06||620,00|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|7.797,06|3.905,00|11.702,06|11.082,06|11.082,06|11.082,06||620,00|
+|||**TOTAL GR. PROGRA. 311**|121.484,25|14.886,20|136.370,45|125.493,51|121.077,58|109.784,19|11.293,39|15.292,87|
+
+<!-- pàgina 192 -->
+
+_9:37:24AM_ 
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg._ 
+
+_39_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 31 SANITAT.** 
+
+### **Grup Prog. 312 HOSPITALS, SERVEIS ASSISTENCIALS I CENTRES DE SALUT.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|312|202<br>20200|Arrendament d'edificis i altres construccions|14.689,55|-8.135,85|6.553,70|6.553,70|6.553,70|6.553,70|||
+|||**CTE**<br>**202**<br>**Arrendaments d'edificis i altres**<br>**construccions**|14.689,55|-8.135,85|6.553,70|6.553,70|6.553,70|6.553,70|||
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|14.689,55|-8.135,85|6.553,70|6.553,70|6.553,70|6.553,70|||
+|312|212<br>21200|Manteniment edificis|400,00|3,07|403,07|3,07||||403,07|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|400,00|3,07|403,07|3,07||||403,07|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|400,00|3,07|403,07|3,07||||403,07|
+|312|221<br>22100|Energia elèctrica|1.600,00||1.600,00|2.770,46|2.381,66|2.381,66||-781,66|
+|312|221<br>22101|Aigua|200,00||200,00|105,57|105,57|105,57||94,43|
+|||**CTE**<br>**221**<br>**Subministraments**|1.800,00||1.800,00|2.876,03|2.487,23|2.487,23||-687,23|
+|312|227<br>22700|Neteja i lavabo|7.630,32||7.630,32|7.630,32|3.179,30|3.179,30||4.451,02|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|7.630,32||7.630,32|7.630,32|3.179,30|3.179,30||4.451,02|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|9.430,32||9.430,32|10.506,35|5.666,53|5.666,53||3.763,79|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|24.519,87|-8.132,78|16.387,09|17.063,12|12.220,23|12.220,23||4.166,86|
+|||**TOTAL GR. PROGRA. 312**|24.519,87|-8.132,78|16.387,09|17.063,12|12.220,23|12.220,23||4.166,86|
+
+<!-- pàgina 193 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_40_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 320 ADMINISTRACIÓ GENERAL D'EDUCACIÓ.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|320|130<br>13000|Retribucions bàsiques|141.850,41|19.696,66|161.547,07|149.876,96|149.859,20|149.859,20||11.687,87|
+|320|130<br>13002|Altres remuneracions||||1,00|||||
+|||**CTE**<br>**130**<br>**Laboral Fix**|141.850,41|19.696,66|161.547,07|149.877,96|149.859,20|149.859,20||11.687,87|
+|||**ART.**<br>**13**<br>**Personal Laboral**|141.850,41|19.696,66|161.547,07|149.877,96|149.859,20|149.859,20||11.687,87|
+|320|160<br>16001|Seguretat Social|58.954,49||58.954,49|41.936,22|41.936,22|41.936,22||17.018,27|
+|||**CTE**<br>**160**<br>**Quotes socials**|58.954,49||58.954,49|41.936,22|41.936,22|41.936,22||17.018,27|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|58.954,49<br>200.804,90|19.696,66|58.954,49<br>220.501,56|41.936,22<br>191.814,18|41.936,22<br>191.795,42|41.936,22<br>191.795,42||17.018,27<br>28.706,14|
+|320|224<br>22400|Primes assegurances|512,26||512,26|||||512,26|
+|||**CTE**<br>**224**<br>**Primes d'assegurances**|512,26||512,26|||||512,26|
+|320|227<br>22706|Estudis i treballs tècnics|2.000,00||2.000,00|1.982,46|1.982,46|1.982,46||17,54|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|2.000,00||2.000,00|1.982,46|1.982,46|1.982,46||17,54|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|2.512,26||2.512,26|1.982,46|1.982,46|1.982,46||529,80|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|2.512,26||2.512,26|1.982,46|1.982,46|1.982,46||529,80|
+|320|489<br>48900|A families i institucions sense ànim de lucre||5.000,00|5.000,00|5.000,00||||5.000,00|
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**||5.000,00|5.000,00|5.000,00||||5.000,00|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**||5.000,00|5.000,00|5.000,00||||5.000,00|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**||5.000,00|5.000,00|5.000,00||||5.000,00|
+|320|623<br>62300|INVERSIÓ NOVA MAQUINARIA||18.500,00|18.500,00|18.140,97|18.140,97|18.140,97||359,03|
+|320|623<br>62301|INVERSIÓ NOVA MAQUINARIA I<br>UTILLATGE|6.000,00||6.000,00|5.899,19|5.899,19|5.899,19||100,81|
+|||**CTE**<br>**623**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|6.000,00|18.500,00|24.500,00|24.040,16|24.040,16|24.040,16||459,84|
+
+<!-- pàgina 194 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 41_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 320 ADMINISTRACIÓ GENERAL D'EDUCACIÓ.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|D<br>|ENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|320|625<br>62500|MOBILIA|RI|30.000,00||30.000,00|||||30.000,00|
+|||**CTE**<br>**62**|**5**<br>**Mobiliari**|30.000,00||30.000,00|||||30.000,00|
+|||**ART.**<br>**62**|**Inversió nova associada al**|36.000,00|18.500,00|54.500,00|24.040,16|24.040,16|24.040,16||30.459,84|
+||||**funcionament operatiu dels**|||||||||
+|||**CAP.**<br>**6**|**INVERSIONS REALS**|36.000,00|18.500,00|54.500,00|24.040,16|24.040,16|24.040,16||30.459,84|
+||||**TOTAL GR. PROGRA. 320**|239.317,16|43.196,66|282.513,82|222.836,80|217.818,04|217.818,04||64.695,78|
+
+<!-- pàgina 195 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 42_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 321 CREACIÓ DE CENTRES EDUCACIÓ PREESCOLAR I PRIMÀRIA.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|321|221<br>22110|Productes de neteja i sanejament|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+|||**CTE**<br>**221**<br>**Subministraments**|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+|||**TOTAL GR. PROGRA. 321**|900,00||900,00|1.046,30|915,66|695,75|219,91|-15,66|
+
+<!-- pàgina 196 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_43_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 323 FUNCIONAMENT DE CENTRES D'ENSENYAMENT PREESCOLAR I PRIMÀRIA** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl Prora|a<br>Cl Econòmica|||||COMPROMÈS|RECONEGUDES<br>||PENDENTS DE<br>|DE CRÈDIT|
+|. g<br>G. Prog.|<br>.<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|.|NETES||PAGAMENT A 31<br>DE DESEMBRE||
+|323|130<br>13000|Retribucions bàsiques|520.613,23|9.444,58|530.057,81|531.916,70|518.838,62|518.838,62||11.219,19|
+|323|130<br>13002|Altres remuneracions|11.301,54||11.301,54|9.794,95|8.924,08|8.924,08||2.377,46|
+|||**CTE**<br>**130**<br>**Laboral Fix**|531.914,77|9.444,58|541.359,35|541.711,65|527.762,70|527.762,70||13.596,65|
+|||**ART.**<br>**13**<br>**Personal Laboral**|531.914,77|9.444,58|541.359,35|541.711,65|527.762,70|527.762,70||13.596,65|
+|323|160<br>16001|Seguretat Social|175.625,11|3.139,80|178.764,91|166.127,58|166.127,58|166.127,58||12.637,33|
+|||**CTE**<br>**160**<br>**Quotes socials**|175.625,11|3.139,80|178.764,91|166.127,58|166.127,58|166.127,58||12.637,33|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|175.625,11<br>707.539,88|3.139,80<br>12.584,38|178.764,91<br>720.124,26|166.127,58<br>707.839,23|166.127,58<br>693.890,28|166.127,58<br>693.890,28||12.637,33<br>26.233,98|
+|323|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge<br>**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**<br>**ART.**<br>**20**<br>**Arrendaments i cànons**|||||||||
+|323|212<br>21200|Manteniment edificis|21.403,60|418,96|21.822,56|17.880,12|17.461,16|13.860,42|3.600,74|4.361,40|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|21.403,60|418,96|21.822,56|17.880,12|17.461,16|13.860,42|3.600,74|4.361,40|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|21.403,60|418,96|21.822,56|17.880,12|17.461,16|13.860,42|3.600,74|4.361,40|
+|323|221<br>22100|Energia elèctrica|40.400,00||40.400,00|42.440,12|32.491,07|32.491,07||7.908,93|
+|323|221<br>22101|Aigua|7.620,00|4.000,00|11.620,00|8.289,91|8.289,91|8.289,91||3.330,09|
+|323|221<br>22102|Gas|51.655,74|-5.824,27|45.831,47|41.228,58|29.515,34|29.515,34||16.316,13|
+|323|221<br>22104|Vestuari|600,00||600,00|766,31||||600,00|
+|323|221<br>22199|Altres subministraments|600,00||600,00|429,92|429,92|429,92||170,08|
+|||**CTE**<br>**221**<br>**Subministraments**|100.875,74|-1.824,27|99.051,47|93.154,84|70.726,24|70.726,24||28.325,23|
+|323|226<br>22699|Altres despeses diverses|11.000,00||11.000,00|9.109,07|8.809,07|6.363,91|2.445,16|2.190,93|
+
+<!-- pàgina 197 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_44_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 323 FUNCIONAMENT DE CENTRES D'ENSENYAMENT PREESCOLAR I PRIMÀRIA** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||||||RECONEGUDES||PENDENTS DE||
+||<br>|||||È||||È|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRDIT|
+|||**CTE**<br>**226**<br>**Despeses diverses**|11.000,00||11.000,00|9.109,07|8.809,07|6.363,91|2.445,16|2.190,93|
+|323|227<br>22700|Neteja i lavabo|254.207,79||254.207,79|205.677,95|205.677,93|165.807,99|39.869,94|48.529,86|
+|323|227<br>22795|CALDERA DE BIOMASSA|28.000,00|4.885,24|32.885,24|32.885,24|17.633,96|16.976,47|657,49|15.251,28|
+|323|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|70.000,00|1.626,90|71.626,90|52.474,74|42.397,54|31.630,48|10.767,06|29.229,36|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|352.207,79|6.512,14|358.719,93|291.037,93|265.709,43|214.414,94|51.294,49|93.010,50|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|464.083,53|4.687,87|468.771,40|393.301,84|345.244,74|291.505,09|53.739,65|123.526,66|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|485.487,13|5.106,83|490.593,96|411.181,96|362.705,90|305.365,51|57.340,39|127.888,06|
+|323|632<br>63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS|4.000,00|24.333,34|28.333,34|28.333,34|28.333,34|28.333,34|||
+|||**CTE**<br>**632**<br>**Edificis i altres construccions**|4.000,00|24.333,34|28.333,34|28.333,34|28.333,34|28.333,34|||
+|||**ART.**<br>**63**<br>**Inversió de reposició associada**<br>**al funcionament operatiu**|4.000,00|24.333,34|28.333,34|28.333,34|28.333,34|28.333,34|||
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**|4.000,00|24.333,34|28.333,34|28.333,34|28.333,34|28.333,34|||
+|||**TOTAL GR. PROGRA. 323**|1.197.027,01|42.024,55|1.239.051,56|1.147.354,53|1.084.929,52|1.027.589,13|57.340,39|154.122,04|
+
+<!-- pàgina 198 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_45_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 326 SERVEIS COMPLEMENTARIS D'EDUCACIÓ** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|326|120<br>12003|Sous del Grup C1|12.122,31||12.122,31|12.182,92|11.939,01|11.939,01||183,30|
+|326|120<br>12006|Triennis|1.230,00||1.230,00|1.354,11|1.333,81|1.333,81||-103,81|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|13.352,31||13.352,31|13.537,03|13.272,82|13.272,82||79,49|
+|326|121<br>12100|Complement de destinació|4.851,30||4.851,30|4.875,56|4.778,01|4.778,01||73,29|
+|326|121<br>12101|Complement específic|9.889,41||9.889,41|9.938,86|9.740,17|9.740,17||149,24|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|14.740,71||14.740,71|14.814,42|14.518,18|14.518,18||222,53|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|28.093,02||28.093,02|28.351,45|27.791,00|27.791,00||302,02|
+|326|130<br>13000|Retribucions bàsiques|276.729,33||276.729,33|294.064,71|294.043,62|294.043,62||-17.314,29|
+|326|130<br>13001|Hores extraordinàries|10.050,00||10.050,00|7.198,96|7.197,96|7.197,96||2.852,04|
+|326|130<br>13002|Altres remuneracions|12.385,24||12.385,24|2.873,88||||12.385,24|
+|||**CTE**<br>**130**<br>**Laboral Fix**|299.164,57||299.164,57|304.137,55|301.241,58|301.241,58||-2.077,01|
+|||**ART.**<br>**13**<br>**Personal Laboral**|299.164,57||299.164,57|304.137,55|301.241,58|301.241,58||-2.077,01|
+|326|160<br>16000|Seguretat Social|7.585,12||7.585,12|13.458,94|13.458,94|13.458,94||-5.873,82|
+|326|160<br>16001|Seguretat Social|95.509,99||95.509,99|71.147,44|71.147,44|71.147,44||24.362,55|
+|||**CTE**<br>**160**<br>**Quotes socials**|103.095,11||103.095,11|84.606,38|84.606,38|84.606,38||18.488,73|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|103.095,11<br>430.352,70||103.095,11<br>430.352,70|84.606,38<br>417.095,38|84.606,38<br>413.638,96|84.606,38<br>413.638,96||18.488,73<br>16.713,74|
+|326|212<br>21200|Manteniment edificis|1.850,00|13,34|1.863,34|909,47|896,13|896,13||967,21|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|1.850,00|13,34|1.863,34|909,47|896,13|896,13||967,21|
+|326|219<br>21900|Altres immobilitzat material|1.100,00||1.100,00|884,36|884,36|119,35|765,01|215,64|
+|||**CTE**<br>**219**<br>**Altre immobilitzat material**|1.100,00||1.100,00|884,36|884,36|119,35|765,01|215,64|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|2.950,00|13,34|2.963,34|1.793,83|1.780,49|1.015,48|765,01|1.182,85|
+
+<!-- pàgina 199 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_46_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 326 SERVEIS COMPLEMENTARIS D'EDUCACIÓ** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|326|220<br>22000|Ordinari no inventariable|350,00||350,00|282,38|282,38|282,38||67,62|
+|||**CTE**<br>**220**<br>**Material d'oficina**|350,00||350,00|282,38|282,38|282,38||67,62|
+|326|221<br>22100|Energia elèctrica|4.200,00||4.200,00|4.434,54|3.290,95|3.290,95||909,05|
+|326|221<br>22102|Gas|2.550,81|3.024,27|5.575,08|5.575,08|4.345,95|4.345,95||1.229,13|
+|326|221<br>22111|Subministraments de recanvis de maquinària,<br>utillatge i elem|800,00||800,00|842,63|842,63|809,18|33,45|-42,63|
+|326|221<br>22199|Altres subministraments|350,00||350,00|297,06|297,06|297,06||52,94|
+|||**CTE**<br>**221**<br>**Subministraments**|7.900,81|3.024,27|10.925,08|11.149,31|8.776,59|8.743,14|33,45|2.148,49|
+|326|226<br>22609|Activitats culturals i esportives|6.165,00|274,00|6.439,00|6.439,00|6.370,50|4.315,50|2.055,00|68,50|
+|326|226<br>22698|PROJECTE ORQUESTRA INTEGRADA|800,00||800,00|||||800,00|
+|326|226<br>22699|Altres despeses diverses|27.927,00|6.529,56|34.456,56|29.246,17|21.216,92|21.216,92||13.239,64|
+|||**CTE**<br>**226**<br>**Despeses diverses**|34.892,00|6.803,56|41.695,56|35.685,17|27.587,42|25.532,42|2.055,00|14.108,14|
+|326|227<br>22700|Neteja i lavabo|14.107,40||14.107,40|12.927,31|12.927,31|9.201,61|3.725,70|1.180,09|
+|326|227<br>22706|Estudis i treballs tècnics|6.445,00||6.445,00|6.408,16|6.408,16|6.408,16||36,84|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|20.552,40||20.552,40|19.335,47|19.335,47|15.609,77|3.725,70|1.216,93|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|63.695,21|9.827,83|73.523,04|66.452,33|55.981,86|50.167,71|5.814,15|17.541,18|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|66.645,21|9.841,17|76.486,38|68.246,16|57.762,35|51.183,19|6.579,16|18.724,03|
+|326|480<br>48002|QUOTA ACEM|455,00||455,00|455,00|455,00|455,00|||
+|||**CTE**<br>**480**<br>**A famílies i institucions sense**<br>**ànim de lucre**|455,00||455,00|455,00|455,00|455,00|||
+|326|489<br>48904|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|500,00||500,00|500,00|500,00|500,00|||
+|326|489<br>48905|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|500,00||500,00|500,00|500,00|500,00|||
+|326|489<br>48906|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|500,00||500,00|500,00|500,00|500,00|||
+
+<!-- pàgina 200 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_47_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 326 SERVEIS COMPLEMENTARIS D'EDUCACIÓ** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|326|489<br>48907|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.000,00|1.200,00|2.200,00|2.200,00|2.200,00|2.200,00|||
+|326|489<br>48908|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|326|489<br>48909|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.000,00||1.000,00|1.000,00|1.000,00||1.000,00||
+|326|489<br>48910|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|326|489<br>48911|A FAMILIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|7.000,00||7.000,00|7.000,00|7.000,00|7.000,00|||
+|326|489<br>48950|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|23.430,00|20.539,00|43.969,00|36.010,59|21.038,09|20.077,09|961,00|22.930,91|
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|35.930,00|21.739,00|57.669,00|49.710,59|34.738,09|32.777,09|1.961,00|22.930,91|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**|36.385,00|21.739,00|58.124,00|50.165,59|35.193,09|33.232,09|1.961,00|22.930,91|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|36.385,00|21.739,00|58.124,00|50.165,59|35.193,09|33.232,09|1.961,00|22.930,91|
+|326|632<br>63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS|10.500,00||10.500,00|10.476,07|9.851,63|9.851,63||648,37|
+|||**CTE**<br>**632**<br>**Edificis i altres construccions**|10.500,00||10.500,00|10.476,07|9.851,63|9.851,63||648,37|
+|||**ART.**<br>**63**<br>**Inversió de reposició associada**<br>**al funcionament operatiu**|10.500,00||10.500,00|10.476,07|9.851,63|9.851,63||648,37|
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**|10.500,00||10.500,00|10.476,07|9.851,63|9.851,63||648,37|
+|||**TOTAL GR. PROGRA. 326**|543.882,91|31.580,17|575.463,08|545.983,20|516.446,03|507.905,87|8.540,16|59.017,05|
+
+<!-- pàgina 201 -->
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+_Data obtenció 17/06/2026_ 
+
+_9:37:24AM_ 
+
+_Pàg. 48_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 32 EDUCACIÓ.** 
+
+### **Grup Prog. 327 FOMENT DE LA CONVIVÈNCIA CIUTADANA** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|327|226<br>22699|Altres despeses diverses|2.000,00||2.000,00|||||2.000,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|2.000,00||2.000,00|||||2.000,00|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|2.000,00||2.000,00|||||2.000,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|2.000,00||2.000,00|||||2.000,00|
+|327|625<br>62500|MOBILIARI|20.000,00||20.000,00|8.655,30||||20.000,00|
+|||**CTE**<br>**625**<br>**Mobiliari**|20.000,00||20.000,00|8.655,30||||20.000,00|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**|20.000,00||20.000,00|8.655,30||||20.000,00|
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**|20.000,00||20.000,00|8.655,30||||20.000,00|
+|||**TOTAL GR. PROGRA. 327**|22.000,00||22.000,00|8.655,30||||22.000,00|
+
+<!-- pàgina 202 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_49_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 330 ADMINISTRACIÓ GENERAL DE CULTURA.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|330|130<br>13000|Retribucions bàsiques|79.450,54|-1.192,42|78.258,12|74.650,68|74.557,99|74.557,99||3.700,13|
+|330|130<br>13001|Hores extraordinàries|7.500,00||7.500,00|8.134,17|8.133,17|8.133,17||-633,17|
+|330|130<br>13002|Altres remuneracions|939,68||939,68|944,38||||939,68|
+|||**CTE**<br>**130**<br>**Laboral Fix**|87.890,22|-1.192,42|86.697,80|83.729,23|82.691,16|82.691,16||4.006,64|
+|330|131<br>13100|Laboral temporal|37.042,07||37.042,07|37.227,28|28.726,37|28.726,37||8.315,70|
+|||**CTE**<br>**131**<br>**Laboral temporal**|37.042,07||37.042,07|37.227,28|28.726,37|28.726,37||8.315,70|
+|||**ART.**<br>**13**<br>**Personal Laboral**|124.932,29|-1.192,42|123.739,87|120.956,51|111.417,53|111.417,53||12.322,34|
+|330|160<br>16000|Seguretat Social|||||||||
+|330|160<br>16001|Seguretat Social|38.760,41||38.760,41|39.494,73|38.976,84|38.976,84||-216,43|
+|330|160<br>16004|Seguretat Social|||||||||
+|330|160<br>16006|Seguretat Social|2.550,00||2.550,00|||||2.550,00|
+|||**CTE**<br>**160**<br>**Quotes socials**|41.310,41||41.310,41|39.494,73|38.976,84|38.976,84||2.333,57|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|41.310,41||41.310,41|39.494,73|38.976,84|38.976,84||2.333,57|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|166.242,70|-1.192,42|165.050,28|160.451,24|150.394,37|150.394,37||14.655,91|
+|330|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|566,28||566,28|566,28|566,28|471,90|94,38||
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|566,28||566,28|566,28|566,28|471,90|94,38||
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|566,28||566,28|566,28|566,28|471,90|94,38||
+|330|212<br>21200|Manteniment edificis|1.115,80|7,19|1.122,99|617,04|609,85|609,85||513,14|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|1.115,80|7,19|1.122,99|617,04|609,85|609,85||513,14|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|1.115,80|7,19|1.122,99|617,04|609,85|609,85||513,14|
+|330|221<br>22100|Energia elèctrica|6.800,00||6.800,00|7.361,46|5.812,31|5.812,31||987,69|
+|330|221<br>22101|Aigua|250,00||250,00|162,24|162,24|162,24||87,76|
+
+<!-- pàgina 203 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_50_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 330 ADMINISTRACIÓ GENERAL DE CULTURA.** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS|PAGAMENTS|OBLIGACIONS|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|<br>|||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subcon|DEN<br> <br>c.|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|330|221<br>22199|Altres subm|inistraments|400,00||400,00|271,79|271,79|271,79||128,21|
+|||**CTE**<br>**221**|**Subministraments**|7.450,00||7.450,00|7.795,49|6.246,34|6.246,34||1.203,66|
+|330|224<br>22400|Primes ass|egurances|3.500,00||3.500,00|2.713,74|2.713,74|2.713,74||786,26|
+|||**CTE**<br>**224**|**Primes d'assegurances**|3.500,00||3.500,00|2.713,74|2.713,74|2.713,74||786,26|
+|330|226<br>22609|Activitats cu|lturals i esportives|15.000,00||15.000,00|6.292,39|5.542,39|5.058,39|484,00|9.457,61|
+|330|226<br>22699|Altres desp|eses diverses|5.700,00|5.212,27|10.912,27|10.912,27|5.103,59||5.103,59|5.808,68|
+|||**CTE**<br>**226**|**Despeses diverses**|20.700,00|5.212,27|25.912,27|17.204,66|10.645,98|5.058,39|5.587,59|15.266,29|
+|330|227<br>22700|Neteja i lav|abo|15.417,48||15.417,48|15.417,48|12.847,90|12.847,90||2.569,58|
+|330|227<br>22799|Altres treba<br>professiona|lls realitzats per altres empreses i<br>|122.500,00|13.915,00|136.415,00|103.355,04|62.245,92|58.050,29|4.195,63|74.169,08|
+|||**CTE**<br>**227**|**Treballs realitzats per altres**<br>**empreses i professionals**|137.917,48|13.915,00|151.832,48|118.772,52|75.093,82|70.898,19|4.195,63|76.738,66|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**|169.567,48|19.127,27|188.694,75|146.486,41|94.699,88|84.916,66|9.783,22|93.994,87|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|171.249,56|19.134,46|190.384,02|147.669,73|95.876,01|85.998,41|9.877,60|94.508,01|
+|330|410<br>41000|A Organism|es Autònoms de l'Entitat Local|500,00||500,00|500,00|500,00|500,00|||
+|||**CTE**<br>**410**|**A organismes autònoms de**<br>**l'entitat local**|500,00||500,00|500,00|500,00|500,00|||
+|||**ART.**<br>**41**|**A organismes autònoms de**<br>**l'entitat local**|500,00||500,00|500,00|500,00|500,00|||
+|||**CAP.**<br>**4**|**TRANSFERÈNCIES CORRENTS**|500,00||500,00|500,00|500,00|500,00|||
+||||**TOTAL GR. PROGRA. 330**|337.992,26|17.942,04|355.934,30|308.620,97|246.770,38|236.892,78|9.877,60|109.163,92|
+
+<!-- pàgina 204 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_51_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 332 BIBLIOTEQUES I ARXIUS.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|332|120<br>12000|Sous del Grup A1|17.999,45|543,88|18.543,33|11.524,07|11.098,50|11.098,50||7.444,83|
+|332|120<br>12001|Sous del Grup A2|15.827,80||15.827,80|15.827,47|15.593,51|15.593,51||234,29|
+|332|120<br>12003|Sous del Grup C1|12.122,31||12.122,31|18.611,30|18.577,41|18.577,41||-6.455,10|
+|332|120<br>12006|Triennis|8.514,98||8.514,98|8.954,52|8.954,52|8.954,52||-439,54|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|54.464,54|543,88|55.008,42|54.917,36|54.223,94|54.223,94||784,48|
+|332|121<br>12100|Complement de destinació|21.684,86||21.684,86|21.793,28|21.363,99|21.363,99||320,87|
+|332|121<br>12101|Complement específic|27.199,51|2.084,68|29.284,19|29.557,19|29.327,98|29.327,98||-43,79|
+|332|121<br>12103|Altres complements|5.427,84||5.427,84|5.454,98|4.525,42|4.525,42||902,42|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|54.312,21|2.084,68|56.396,89|56.805,45|55.217,39|55.217,39||1.179,50|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|108.776,75|2.628,56|111.405,31|111.722,81|109.441,33|109.441,33||1.963,98|
+|332|130<br>13000|Retribucions bàsiques|176.343,33|1.669,40|178.012,73|220.363,58|220.363,58|220.363,58||-42.350,85|
+|332|130<br>13002|Altres remuneracions||650,00|650,00|2.951,00|2.950,41|2.950,41||-2.300,41|
+|||**CTE**<br>**130**<br>**Laboral Fix**|176.343,33|2.319,40|178.662,73|223.314,58|223.313,99|223.313,99||-44.651,26|
+|332|131<br>13100|Laboral temporal|51.216,51||51.216,51|||||51.216,51|
+|||**CTE**<br>**131**<br>**Laboral temporal**|51.216,51||51.216,51|||||51.216,51|
+|||**ART.**<br>**13**<br>**Personal Laboral**|227.559,84|2.319,40|229.879,24|223.314,58|223.313,99|223.313,99||6.565,25|
+|332|160<br>16000|Seguretat Social|29.406,36|147,03|29.553,39|29.235,89|29.235,89|29.235,89||317,50|
+|332|160<br>16001|Seguretat Social|75.094,75|548,60|75.643,35|72.588,25|72.164,09|72.164,09||3.479,26|
+|||**CTE**<br>**160**<br>**Quotes socials**|104.501,11|695,63|105.196,74|101.824,14|101.399,98|101.399,98||3.796,76|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|104.501,11|695,63|105.196,74|101.824,14|101.399,98|101.399,98||3.796,76|
+|||<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|440.837,70|5.643,59|446.481,29|436.861,53|434.155,30|434.155,30||12.325,99|
+|332|202<br>20200|Arrendament d'edificis i altres construccions|2.500,00||2.500,00|||||2.500,00|
+
+<!-- pàgina 205 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_52_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 332 BIBLIOTEQUES I ARXIUS.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**202**<br>**Arrendaments d'edificis i altres**<br>**construccions**|2.500,00||2.500,00|||||2.500,00|
+|332|206<br>20600|Arrendament d'equips per a processos<br>d'informació|25.000,00||25.000,00|||||25.000,00|
+|||**CTE**<br>**206**<br>**Arrendaments d'equips per a**<br>**processos d'informació**|25.000,00||25.000,00|||||25.000,00|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|27.500,00||27.500,00|||||27.500,00|
+|332|212<br>21200|Manteniment edificis|2.900,00|326,82|3.226,82|2.162,61|1.781,34|1.781,34||1.445,48|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|2.900,00|326,82|3.226,82|2.162,61|1.781,34|1.781,34||1.445,48|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|2.900,00|326,82|3.226,82|2.162,61|1.781,34|1.781,34||1.445,48|
+|332|220<br>22001|Premsa, revistes, llibres i altres publicacions|11.610,00|1.700,00|13.310,00|12.939,00|9.383,25|8.202,35|1.180,90|3.926,75|
+|||**CTE**<br>**220**<br>**Material d'oficina**|11.610,00|1.700,00|13.310,00|12.939,00|9.383,25|8.202,35|1.180,90|3.926,75|
+|332|221<br>22100|Energia elèctrica|36.400,00||36.400,00|44.404,94|34.071,90|34.071,90||2.328,10|
+|332|221<br>22101|Aigua|500,00||500,00|329,86|329,86|329,86||170,14|
+|332|221<br>22199|Altres subministraments|450,00||450,00|386,84|386,84|386,84||63,16|
+|||**CTE**<br>**221**<br>**Subministraments**|37.350,00||37.350,00|45.121,64|34.788,60|34.788,60||2.561,40|
+|332|226<br>22609|Activitats culturals i esportives|2.800,00||2.800,00|2.799,59|2.799,59|679,59|2.120,00|0,41|
+|332|226<br>22610|PROMOCIO DE LA VELLESA|3.000,00||3.000,00|3.500,00|3.500,00|1.750,00|1.750,00|-500,00|
+|332|226<br>22699|Altres despeses diverses|30.422,77|2.108,40|32.531,17|8.253,06|4.546,14|3.999,67|546,47|27.985,03|
+|||**CTE**<br>**226**<br>**Despeses diverses**|36.222,77|2.108,40|38.331,17|14.552,65|10.845,73|6.429,26|4.416,47|27.485,44|
+|332|227<br>22700|Neteja i lavabo|68.358,00||68.358,00|68.358,00|56.965,00|56.965,00||11.393,00|
+|332|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|20.500,00|3.935,50|24.435,50|16.821,02|16.789,56|9.915,32|6.874,24|7.645,94|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|88.858,00|3.935,50|92.793,50|85.179,02|73.754,56|66.880,32|6.874,24|19.038,94|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|174.040,77|7.743,90|181.784,67|157.792,31|128.772,14|116.300,53|12.471,61|53.012,53|
+
+<!-- pàgina 206 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_Pàg. 53_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 332 BIBLIOTEQUES I ARXIUS.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|D|ENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|204.440,77|8.070,72|212.511,49|159.954,92|130.553,48|118.081,87|12.471,61|81.958,01|
+|332|489<br>48900|A familie|s i institucions sense ànim de lucre|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|||**CTE**<br>**48**|**9**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|||**ART.**<br>**48**|**A famílies i institucions sense**<br>**ànim de lucre**|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|||**CAP.**<br>**4**|**TRANSFERÈNCIES CORRENTS**|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+||||**TOTAL GR. PROGRA. 332**|646.278,47|13.714,31|659.992,78|597.816,45|565.708,78|553.237,17|12.471,61|94.284,00|
+
+<!-- pàgina 207 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_54_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 334 PROMOCIÓ CULTURAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|334|226<br>22609|Activitats culturals i esportives|23.100,00||23.100,00|12.427,80|11.600,00|11.600,00||11.500,00|
+|334|226<br>22690|ALTRES DESPESES DIVERSES|3.100,00||3.100,00|||||3.100,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|26.200,00||26.200,00|12.427,80|11.600,00|11.600,00||14.600,00|
+|334|227<br>22790|Altres treballs realitzats per altres empreses|7.000,00||7.000,00|6.994,00|6.994,00|6.994,00||6,00|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|7.000,00||7.000,00|6.994,00|6.994,00|6.994,00||6,00|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|33.200,00||33.200,00|19.421,80|18.594,00|18.594,00||14.606,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|33.200,00||33.200,00|19.421,80|18.594,00|18.594,00||14.606,00|
+|334|489<br>48900|A families i institucions sense ànim de lucre|19.000,00|18.400,00|37.400,00|31.640,01|15.259,01|15.259,01||22.140,99|
+|334|489<br>48901|A families i institucions sense ànim de lucre|25.000,00|6.250,00|31.250,00|31.250,00|31.250,00|31.250,00|||
+|334|489<br>48903|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|6.400,00|1.600,00|8.000,00|8.000,00|8.000,00|8.000,00|||
+|334|489<br>48904|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|334|489<br>48905|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|2.000,00|250,00|2.250,00|2.250,00|2.250,00|2.250,00|||
+|334|489<br>48906|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.100,00|534,25|1.634,25|1.634,25|1.634,25|1.634,25|||
+|334|489<br>48907|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.100,00|475,00|1.575,00|1.575,00|1.575,00|1.575,00|||
+|334|489<br>48908|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+|334|489<br>48909|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|1.100,00|275,00|1.375,00|1.375,00|1.375,00|1.375,00|||
+|334|489<br>48910|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|12.000,00|12.000,00|24.000,00|24.000,00|24.000,00|24.000,00|||
+|334|489<br>48911|A FAMILIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|334|489<br>48912|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|3.000,00|450,00|3.450,00|3.450,00|3.450,00|3.450,00|||
+
+<!-- pàgina 208 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_Pàg. 55_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 334 PROMOCIÓ CULTURAL.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|334|489<br>48913|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|9.450,00|2.362,50|11.812,50|11.812,50|4.725,00|4.725,00||7.087,50|
+|334|489<br>48914|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|2.800,00|225,00|3.025,00|3.025,00|3.025,00|3.025,00|||
+|334|489<br>48915|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE||925,00|925,00|925,00|925,00|925,00|||
+|334|489<br>48919|A families i institucions sense ànim de lucre|1.100,00|300,00|1.400,00|1.400,00|1.125,00|1.125,00||275,00|
+|334|489<br>48920|SUBVENCIÓ FESTA TRADICIONAL<br>ASSOCIACIÓ FESTA DE LA FILOXERA|500,00||500,00|500,00|500,00|500,00|||
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|89.650,00|44.046,75|133.696,75|127.936,76|104.193,26|104.193,26||29.503,49|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**|89.650,00|44.046,75|133.696,75|127.936,76|104.193,26|104.193,26||29.503,49|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|89.650,00|44.046,75|133.696,75|127.936,76|104.193,26|104.193,26||29.503,49|
+|||**TOTAL GR. PROGRA. 334**|122.850,00|44.046,75|166.896,75|147.358,56|122.787,26|122.787,26||44.109,49|
+
+<!-- pàgina 209 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg. 56_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 336 PROTECCIÓ I GESTIÓ DEL PATRIMONI HISTÒRIC-ARTÍSTIC.** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|D<br>|ENOMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|336|226<br>22699|Altres de|speses diverses|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+|||**CTE**<br>**22**|**6**<br>**Despeses diverses**|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+|336|609<br>60900|ALTRA I<br>INFRAES|NVERSIO NOVA EN<br>TRUCTURA I BENS NATURALS|||||||||
+|||**CTE**<br>**60**|**9**<br>**Altres inversions noves en**<br>**infraestructures i béns destin**|||||||||
+|||**ART.**<br>**60**<br>**CAP.**<br>**6**|**Inversió nova en**<br>**infraestructures i béns destinats**<br>**a l'ús**<br>**INVERSIONS REALS**|||||||||
+||||**TOTAL GR. PROGRA. 336**|6.961,00|6.269,65|13.230,65|9.025,05|6.382,47|5.498,47|884,00|6.848,18|
+
+<!-- pàgina 210 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_57_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 337 INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS LLIURE** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|337|130<br>13000|Retribucions bàsiques|131.834,08|-20.161,30|111.672,78|97.610,61|83.084,13|83.084,13||28.588,65|
+|337|130<br>13001|Hores extraordinàries|1.346,91||1.346,91|1,00||||1.346,91|
+|337|130<br>13002|Altres remuneracions||||712,73|710,73|710,73||-710,73|
+|||**CTE**<br>**130**<br>**Laboral Fix**|133.180,99|-20.161,30|113.019,69|98.324,34|83.794,86|83.794,86||29.224,83|
+|337|131<br>13100|Laboral temporal|24.884,61|-12.000,00|12.884,61|12.107,71|12.065,43|12.065,43||819,18|
+|||**CTE**<br>**131**<br>**Laboral temporal**|24.884,61|-12.000,00|12.884,61|12.107,71|12.065,43|12.065,43||819,18|
+|||**ART.**<br>**13**<br>**Personal Laboral**|158.065,60|-32.161,30|125.904,30|110.432,05|95.860,29|95.860,29||30.044,01|
+|337|160<br>16001|Seguretat Social|51.717,17|-8.000,00|43.717,17|42.093,09|31.163,38|31.163,38||12.553,79|
+|||**CTE**<br>**160**<br>**Quotes socials**|51.717,17|-8.000,00|43.717,17|42.093,09|31.163,38|31.163,38||12.553,79|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|51.717,17<br>209.782,77|-8.000,00<br>-40.161,30|43.717,17<br>169.621,47|42.093,09<br>152.525,14|31.163,38<br>127.023,67|31.163,38<br>127.023,67||12.553,79<br>42.597,80|
+|337|202<br>20200|Arrendament d'edificis i altres construccions|18.633,26||18.633,26|18.403,62|17.880,62|16.390,57|1.490,05|752,64|
+|||**CTE**<br>**202**<br>**Arrendaments d'edificis i altres**<br>**construccions**|18.633,26||18.633,26|18.403,62|17.880,62|16.390,57|1.490,05|752,64|
+|337|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|1.132,56||1.132,56|1.132,56|1.132,56|943,80|188,76||
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|1.132,56||1.132,56|1.132,56|1.132,56|943,80|188,76||
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|19.765,82||19.765,82|19.536,18|19.013,18|17.334,37|1.678,81|752,64|
+|337|212<br>21200|Manteniment edificis|6.400,00|173,91|6.573,91|4.411,73|4.237,82|2.752,61|1.485,21|2.336,09|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|6.400,00|173,91|6.573,91|4.411,73|4.237,82|2.752,61|1.485,21|2.336,09|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|6.400,00|173,91|6.573,91|4.411,73|4.237,82|2.752,61|1.485,21|2.336,09|
+|337|221<br>22100|Energia elèctrica|18.600,00||18.600,00|17.287,49|15.012,28|15.012,28||3.587,72|
+|337|221<br>22101|Aigua|1.260,00||1.260,00|742,99|742,99|742,99||517,01|
+
+<!-- pàgina 211 -->
+
+_9:37:24AM_ 
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg._ 
+
+_58_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 337 INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS LLIURE** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|337|221<br>22102|Gas|7.810,15||7.810,15|6.206,14|4.780,16|4.780,16||3.029,99|
+|337|221<br>22199|Altres subministraments|600,00||600,00|332,23|332,23|332,23||267,77|
+|||**CTE**<br>**221**<br>**Subministraments**|28.270,15||28.270,15|24.568,85|20.867,66|20.867,66||7.402,49|
+|337|224<br>22400|Primes assegurances|1.800,60||1.800,60|||||1.800,60|
+|||**CTE**<br>**224**<br>**Primes d'assegurances**|1.800,60||1.800,60|||||1.800,60|
+|337|226<br>22609|Activitats culturals i esportives|35.100,00||35.100,00|32.252,24|32.124,09|31.608,67|515,42|2.975,91|
+|337|226<br>22690|ALTRES DESPESES DIVERSES|4.100,00||4.100,00|4.099,92|4.099,92|4.099,92||0,08|
+|337|226<br>22699|Altres despeses diverses|4.000,00|3.500,00|7.500,00|5.521,68|5.521,68|4.894,36|627,32|1.978,32|
+|||**CTE**<br>**226**<br>**Despeses diverses**|43.200,00|3.500,00|46.700,00|41.873,84|41.745,69|40.602,95|1.142,74|4.954,31|
+|337|227<br>22700|Neteja i lavabo|33.519,61|659,42|34.179,03|34.217,47|29.359,17|28.439,84|919,33|4.819,86|
+|337|227<br>22706|Estudis i treballs tècnics|18.044,00|1.810,16|19.854,16|17.280,65|13.566,28|11.071,50|2.494,78|6.287,88|
+|337|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|228.000,00|25.273,42|253.273,42|220.016,00|214.017,50|205.392,81|8.624,69|39.255,92|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**<br>**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|279.563,61<br>352.834,36|27.743,00<br>31.243,00|307.306,61<br>384.077,36|271.514,12<br>337.956,81|256.942,95<br>319.556,30|244.904,15<br>306.374,76|12.038,80<br>13.181,54|50.363,66<br>64.521,06|
+|337|231<br>23120|Del personal no directiu<br>**CTE**<br>**231**<br>**Locomoció**|||||||||
+|||**ART.**<br>**23**<br>**Indemnitzacions per raó del**<br>**servei**|||||||||
+|337|260<br>26000|Treballs realitzats per institucions sense<br>finalitat lucre|149.779,13|-7.435,50|142.343,63|138.266,91|137.988,20|107.268,13|30.720,07|4.355,43|
+|||**CTE**<br>**260**<br>**Treballs realitzats per**<br>**institucions sense ànim de lucre**|149.779,13|-7.435,50|142.343,63|138.266,91|137.988,20|107.268,13|30.720,07|4.355,43|
+|||**ART.**<br>**26**<br>**Treballs realitzats per**<br>**institucions sense ànim de lucre**<br>**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|149.779,13<br>528.779,31|-7.435,50<br>23.981,41|142.343,63<br>552.760,72|138.266,91<br>500.171,63|137.988,20<br>480.795,50|107.268,13<br>433.729,87|30.720,07<br>47.065,63|4.355,43<br>71.965,22|
+
+<!-- pàgina 212 -->
+
+_9:37:24AM_ 
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+_Data obtenció 17/06/2026_ 
+
+_Pàg. 59_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 337 INSTAL·LACIONS D'OCUPACIÓ DEL TEMPS LLIURE** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|337|465<br>46500|A Consell Comarcal Alt Penedes|2.892,00||2.892,00|2.892,00|2.892,00|2.892,00|||
+|||**CTE**<br>**465**<br>**A Comarques**|2.892,00||2.892,00|2.892,00|2.892,00|2.892,00|||
+|||**ART.**<br>**46**<br>**A Entitats Locals**|2.892,00||2.892,00|2.892,00|2.892,00|2.892,00|||
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|2.892,00||2.892,00|2.892,00|2.892,00|2.892,00|||
+|337|632<br>63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS||70.000,00|70.000,00|44.509,71|15.353,40|15.353,40||54.646,60|
+|||**CTE**<br>**632**<br>**Edificis i altres construccions**||70.000,00|70.000,00|44.509,71|15.353,40|15.353,40||54.646,60|
+|||**ART.**<br>**63**<br>**Inversió de reposició associada**<br>**al funcionament operatiu**||70.000,00|70.000,00|44.509,71|15.353,40|15.353,40||54.646,60|
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**||70.000,00|70.000,00|44.509,71|15.353,40|15.353,40||54.646,60|
+|||**TOTAL GR. PROGRA. 337**|741.454,08|53.820,11|795.274,19|700.098,48|626.064,57|578.998,94|47.065,63|169.209,62|
+
+<!-- pàgina 213 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg._ 
+
+_60_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 33 CULTURA.** 
+
+### **Grup Prog. 338 FESTES POPULARS** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS|PAGAMENTS|OBLIGACIONS|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|338|204<br>20400|Arrendament de material de transport|19.000,00||19.000,00|18.137,90|18.137,90|18.137,90||862,10|
+|||**CTE**<br>**204**<br>**Arrendaments de material de**<br>**transport**|19.000,00||19.000,00|18.137,90|18.137,90|18.137,90||862,10|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|19.000,00||19.000,00|18.137,90|18.137,90|18.137,90||862,10|
+|338|226<br>22609|Activitats culturals i esportives|109.100,00|10.897,86|119.997,86|161.439,16|149.981,83|119.776,79|30.205,04|-29.983,97|
+|||**CTE**<br>**226**<br>**Despeses diverses**|109.100,00|10.897,86|119.997,86|161.439,16|149.981,83|119.776,79|30.205,04|-29.983,97|
+|338|227<br>22706|Estudis i treballs tècnics|3.000,00||3.000,00|2.359,50|2.359,50|1.694,00|665,50|640,50|
+|338|227<br>22709|Altres treballs realitzats per altres empreses i<br>professiona|61.345,47|5.141,00|66.486,47|66.486,47|39.520,62|35.255,59|4.265,03|26.965,85|
+|338|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|13.100,00|-4.400,00|8.700,00|8.651,50|8.651,50|8.651,50||48,50|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|77.445,47|741,00|78.186,47|77.497,47|50.531,62|45.601,09|4.930,53|27.654,85|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|186.545,47|11.638,86|198.184,33|238.936,63|200.513,45|165.377,88|35.135,57|-2.329,12|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|205.545,47|11.638,86|217.184,33|257.074,53|218.651,35|183.515,78|35.135,57|-1.467,02|
+|338|489<br>48900|A families i institucions sense ànim de lucre||600,00|600,00|600,00|600,00|500,00|100,00||
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**||600,00|600,00|600,00|600,00|500,00|100,00||
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**||600,00|600,00|600,00|600,00|500,00|100,00||
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**||600,00|600,00|600,00|600,00|500,00|100,00||
+|||**TOTAL GR. PROGRA. 338**|205.545,47|12.238,86|217.784,33|257.674,53|219.251,35|184.015,78|35.235,57|-1.467,02|
+
+<!-- pàgina 214 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_61_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 34 ESPORT.** 
+
+### **Grup Prog. 340 ADMINISTRACIÓ GENERAL D'ESPORTS.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|340|120<br>12003|Sous del Grup C1|12.122,31||12.122,31|12.182,92|11.290,55|11.290,55||831,76|
+|340|120<br>12006|Triennis|2.288,60||2.288,60|2.300,04|2.132,41|2.132,41||156,19|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|14.410,91||14.410,91|14.482,96|13.422,96|13.422,96||987,95|
+|340|121<br>12100|Complement de destinació|5.237,32||5.237,32|5.263,51|4.883,44|4.883,44||353,88|
+|340|121<br>12101|Complement específic|8.886,53||8.886,53|10.158,34|10.157,67|10.157,67||-1.271,14|
+|340|121<br>12103|Altres complements|834,54||834,54|838,71|487,01|487,01||347,53|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|14.958,39||14.958,39|16.260,56|15.528,12|15.528,12||-569,73|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|29.369,30||29.369,30|30.743,52|28.951,08|28.951,08||418,22|
+|340|130<br>13000|Retribucions bàsiques|586.059,92|14.505,15|600.565,07|632.972,90|632.875,96|632.875,96||-32.310,89|
+|340|130<br>13001|Hores extraordinàries|10.933,06|11.900,00|22.833,06|20.812,34|20.811,34|20.811,34||2.021,72|
+|340|130<br>13002|Altres remuneracions|15.057,43||15.057,43|15.132,72||||15.057,43|
+|340|130<br>13003|Altres remuneracions|12.000,00||12.000,00|11.336,00|11.053,63|11.053,63||946,37|
+|340|130<br>13004|Altres remuneracions|3.500,00||3.500,00|1.694,71|1.651,21|1.651,21||1.848,79|
+|||**CTE**<br>**130**<br>**Laboral Fix**|627.550,41|26.405,15|653.955,56|681.948,67|666.392,14|666.392,14||-12.436,58|
+|||**ART.**<br>**13**<br>**Personal Laboral**|627.550,41|26.405,15|653.955,56|681.948,67|666.392,14|666.392,14||-12.436,58|
+|340|160<br>16000|Seguretat Social|7.935,34||7.935,34|5.641,13|5.641,13|5.641,13||2.294,21|
+|340|160<br>16001|Seguretat Social|198.492,95|4.594,33|203.087,28|178.747,04|178.321,23|178.321,23||24.766,05|
+|340|160<br>16004|Seguretat Social|||||||||
+|340|160<br>16006|Seguretat Social|3.578,73||3.578,73|||||3.578,73|
+|340|160<br>16015|SEGURETAT SOCIAL NOCTURNITAT|1.190,00||1.190,00|||||1.190,00|
+|340|160<br>16016|SEGURETAT SOCIAL PLA GARANTIA<br>JUVENIL|4.080,00||4.080,00|||||4.080,00|
+|||**CTE**<br>**160**<br>**Quotes socials**|215.277,02|4.594,33|219.871,35|184.388,17|183.962,36|183.962,36||35.908,99|
+
+<!-- pàgina 215 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg._ 
+
+_62_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 34 ESPORT.** 
+
+### **Grup Prog. 340 ADMINISTRACIÓ GENERAL D'ESPORTS.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||||||RECONEGUDES||PENDENTS DE||
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|215.277,02<br>872.196,73|4.594,33<br>30.999,48|219.871,35<br>903.196,21|184.388,17<br>897.080,36|183.962,36<br>879.305,58|183.962,36<br>879.305,58||35.908,99<br>23.890,63|
+|340|221<br>22103|Combustibles i carburants|600,00||600,00|287,13|287,13|287,13||312,87|
+|340|221<br>22104|Vestuari|1.000,00||1.000,00|1.064,30|1.064,30|1.064,30||-64,30|
+|||**CTE**<br>**221**<br>**Subministraments**|1.600,00||1.600,00|1.351,43|1.351,43|1.351,43||248,57|
+|340|226<br>22609|Activitats culturals i esportives|12.341,56||12.341,56|11.581,17|8.327,76|3.101,63|5.226,13|4.013,80|
+|340|226<br>22610|PROMOCIO DE LA VELLESA|4.000,00||4.000,00|4.592,04|4.592,04|4.592,04||-592,04|
+|||**CTE**<br>**226**<br>**Despeses diverses**|16.341,56||16.341,56|16.173,21|12.919,80|7.693,67|5.226,13|3.421,76|
+|340|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|7.524,79|407,72|7.932,51|7.932,43|7.615,40|7.252,98|362,42|317,11|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|7.524,79|407,72|7.932,51|7.932,43|7.615,40|7.252,98|362,42|317,11|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|25.466,35|407,72|25.874,07|25.457,07|21.886,63|16.298,08|5.588,55|3.987,44|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|25.466,35|407,72|25.874,07|25.457,07|21.886,63|16.298,08|5.588,55|3.987,44|
+|||**TOTAL GR. PROGRA. 340**|897.663,08|31.407,20|929.070,28|922.537,43|901.192,21|895.603,66|5.588,55|27.878,07|
+
+<!-- pàgina 216 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció_ 
+
+_Pàg._ 
+
+_63_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT.** 
+
+- **Política 34 ESPORT.** 
+
+### **Grup Prog. 341 PROMOCIÓ I FOMENT DE L'ESPORT.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|341|226<br>22601|Atencions protocol·làries i representatives|10.000,00|1.777,15|11.777,15|5.508,73|5.508,73|5.508,73||6.268,42|
+|||**CTE**<br>**226**<br>**Despeses diverses**|10.000,00|1.777,15|11.777,15|5.508,73|5.508,73|5.508,73||6.268,42|
+|341|227<br>22700|Neteja i lavabo||26.525,16|26.525,16|24.630,52|20.841,20|13.262,58|7.578,62|5.683,96|
+|341|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|35.000,00|5.979,02|40.979,02|36.012,19|35.108,46|35.108,46||5.870,56|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|35.000,00|32.504,18|67.504,18|60.642,71|55.949,66|48.371,04|7.578,62|11.554,52|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|45.000,00|34.281,33|79.281,33|66.151,44|61.458,39|53.879,77|7.578,62|17.822,94|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|45.000,00|34.281,33|79.281,33|66.151,44|61.458,39|53.879,77|7.578,62|17.822,94|
+|341|489<br>48900|A families i institucions sense ànim de lucre|20.000,00||20.000,00|19.182,21|19.182,21|19.182,21||817,79|
+|341|489<br>48901|A families i institucions sense ànim de lucre|34.000,00|8.500,00|42.500,00|42.500,00|42.500,00|42.500,00|||
+|341|489<br>48902|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|1.575,00||1.575,00|||||1.575,00|
+|341|489<br>48904|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|3.000,00||3.000,00|||||3.000,00|
+|341|489<br>48905|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|10.000,00|10.000,00|20.000,00|20.000,00|20.000,00|20.000,00|||
+|341|489<br>48911|A FAMILIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|10.000,00||10.000,00|10.000,00|10.000,00|10.000,00|||
+|341|489<br>48912|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE||8.500,00|8.500,00|8.500,00|8.500,00|8.500,00|||
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|78.575,00|27.000,00|105.575,00|100.182,21|100.182,21|100.182,21||5.392,79|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**<br>**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|78.575,00<br>78.575,00|27.000,00<br>27.000,00|105.575,00<br>105.575,00|100.182,21<br>100.182,21|100.182,21<br>100.182,21|100.182,21<br>100.182,21||5.392,79<br>5.392,79|
+|||**TOTAL GR. PROGRA. 341**|123.575,00|61.281,33|184.856,33|166.333,65|161.640,60|154.061,98|7.578,62|23.215,73|
+
+<!-- pàgina 217 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_64_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 34 ESPORT.** 
+
+### **Grup Prog. 342 INSTAL·LACIONS ESPORTIVES.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|342|204<br>20400|Arrendament de material de transport|6.676,44|1.112,74|7.789,18|7.789,18|6.676,44|5.563,70|1.112,74|1.112,74|
+|||**CTE**<br>**204**<br>**Arrendaments de material de**<br>**transport**|6.676,44|1.112,74|7.789,18|7.789,18|6.676,44|5.563,70|1.112,74|1.112,74|
+|342|206<br>20601|ARRENDAMENTS D'EQUIPS PER A<br>PROCESSOS D'INFORMACIÓ.|929,28||929,28|929,28|929,28|774,40|154,88||
+|||**CTE**<br>**206**<br>**Arrendaments d'equips per a**<br>**processos d'informació**|929,28||929,28|929,28|929,28|774,40|154,88||
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|7.605,72|1.112,74|8.718,46|8.718,46|7.605,72|6.338,10|1.267,62|1.112,74|
+|342|212<br>21200|Manteniment edificis|68.900,00|11.678,24|80.578,24|73.190,22|66.765,18|62.983,55|3.781,63|13.813,06|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|68.900,00|11.678,24|80.578,24|73.190,22|66.765,18|62.983,55|3.781,63|13.813,06|
+|342|214<br>21400|Elements de transport|700,00||700,00|||||700,00|
+|||**CTE**<br>**214**<br>**Elements de transport**|700,00||700,00|||||700,00|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|69.600,00|11.678,24|81.278,24|73.190,22|66.765,18|62.983,55|3.781,63|14.513,06|
+|342|221<br>22100|Energia elèctrica|110.000,00||110.000,00|123.007,00|110.271,81|101.762,90|8.508,91|-271,81|
+|342|221<br>22101|Aigua|16.450,00|4.049,00|20.499,00|11.175,27|11.175,27|11.175,27||9.323,73|
+|342|221<br>22110|Productes de neteja i sanejament|19.817,07||19.817,07|20.889,49|15.341,43|13.845,59|1.495,84|4.475,64|
+|342|221<br>22199|Altres subministraments|1.000,00||1.000,00|896,04|896,04|896,04||103,96|
+|||**CTE**<br>**221**<br>**Subministraments**|147.267,07|4.049,00|151.316,07|155.967,80|137.684,55|127.679,80|10.004,75|13.631,52|
+|342|226<br>22602|COMUNICACIÓ SOCIAL I CASA DE LA VILA|200,00||200,00|||||200,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|200,00||200,00|||||200,00|
+|342|227<br>22700|Neteja i lavabo|71.058,36||71.058,36|71.058,36|60.400,65|53.293,77|7.106,88|10.657,71|
+|342|227<br>22706|Estudis i treballs tècnics|5.000,00||5.000,00|4.991,52|3.904,94|3.904,94||1.095,06|
+|342|227<br>22795|CALDERA DE BIOMASSA|90.000,00|6.000,62|96.000,62|96.000,62|70.622,70|63.023,07|7.599,63|25.377,92|
+|342|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|10.958,48|9.553,79|20.512,27|16.951,12|10.983,83|5.541,54|5.442,29|9.528,44|
+
+<!-- pàgina 218 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_65_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 3 PRODUCCIÓ DE BÉNS PÚBLICS DE CARÀCTER PREFERENT. Política 34 ESPORT.** 
+
+### **Grup Prog. 342 INSTAL·LACIONS ESPORTIVES.** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS|PAGAMENTS|OBLIGACIONS|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||<br>||||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DEN<br>.|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**227**|**Treballs realitzats per altres**<br>**empreses i professionals**|177.016,84|15.554,41|192.571,25|189.001,62|145.912,12|125.763,32|20.148,80|46.659,13|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**|324.483,91|19.603,41|344.087,32|344.969,42|283.596,67|253.443,12|30.153,55|60.490,65|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|401.689,63|32.394,39|434.084,02|426.878,10|357.967,57|322.764,77|35.202,80|76.116,45|
+|342|619<br>61900|Altres inver<br>infraestruct|sions de reposició en<br>ures i béns||78.677,89|78.677,89|55.751,52|53.416,06|53.416,06||25.261,83|
+|||**CTE**<br>**619**|**Altres inversions de reposició**<br>**en infraestructures i béns**||78.677,89|78.677,89|55.751,52|53.416,06|53.416,06||25.261,83|
+|||**ART.**<br>**61**|**Inversions de reposició en**<br>**infraestructures i béns destinats**||78.677,89|78.677,89|55.751,52|53.416,06|53.416,06||25.261,83|
+|342|623<br>62300|INVERSIÓ|NOVA MAQUINARIA|3.000,00|6.000,00|9.000,00|5.961,84|5.961,84|5.961,84||3.038,16|
+|||**CTE**<br>**623**|**Maquinària, instal·lacions**<br>**tècniques i utillatge**|3.000,00|6.000,00|9.000,00|5.961,84|5.961,84|5.961,84||3.038,16|
+|||**ART.**<br>**62**|**Inversió nova associada al**<br>**funcionament operatiu dels**|3.000,00|6.000,00|9.000,00|5.961,84|5.961,84|5.961,84||3.038,16|
+|342|632<br>63200|INVERSIO<br>ALTRES C|DE REPOSICIO EDIFICIS I<br>ONSTRUCCIONS||1.365.334,09|1.365.334,09|642.447,05|576.442,22|576.442,22||788.891,87|
+|342|632<br>63201|INVERSIO<br>ALTRES C|DE REPOSICIO EDIFICIS I<br>ONSTRUCCIONS||35.781,00|35.781,00|||||35.781,00|
+|||**CTE**<br>**632**|**Edificis i altres construccions**||1.401.115,09|1.401.115,09|642.447,05|576.442,22|576.442,22||824.672,87|
+|||**ART.**<br>**63**<br>**CAP.**<br>**6**|**Inversió de reposició associada**<br>**al funcionament operatiu**<br>**INVERSIONS REALS**|3.000,00|1.401.115,09<br>1.485.792,98|1.401.115,09<br>1.488.792,98|642.447,05<br>704.160,41|576.442,22<br>635.820,12|576.442,22<br>635.820,12||824.672,87<br>852.972,86|
+||||**TOTAL GR. PROGRA. 342**|404.689,63|1.518.187,37|1.922.877,00|1.131.038,51|993.787,69|958.584,89|35.202,80|929.089,31|
+
+<!-- pàgina 219 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 66_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 42 INDÚSTRIA I ENERGIA.** 
+
+### **Grup Prog. 425 ENERGIA.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS<br>MODIFICACIONS<br>CRÈDITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|
+|425|623<br>62301|INVERSIÓ NOVA MAQUINARIA I<br>UTILLATGE<br>**CTE**<br>**623**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**<br>**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**<br>**CAP.**<br>**6**<br>**INVERSIONS REALS**||||||||
+|||**TOTAL GR. PROGRA. 425**||||||||
+
+<!-- pàgina 220 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_67_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+### **Política 43 COMERÇ, TURISME I PETITES I MITJANES EMPRESES.** 
+
+### **Grup Prog. 431 COMERÇ.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|431|120<br>12001|Sous del Grup A2|15.827,80||15.827,80|15.906,94|15.585,77|15.585,77||242,03|
+|431|120<br>12003|Sous del Grup C1|12.122,31|231,76|12.354,07|12.182,92|11.937,53|11.937,53||416,54|
+|431|120<br>12006|Triennis|3.538,51||3.538,51|3.556,20|3.199,78|3.199,78||338,73|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|31.488,62|231,76|31.720,38|31.646,06|30.723,08|30.723,08||997,30|
+|431|121<br>12100|Complement de destinació|13.557,02||13.557,02|13.624,81|13.350,30|13.350,30||206,72|
+|431|121<br>12101|Complement específic|20.672,57||20.672,57|20.775,93|20.359,54|20.359,54||313,03|
+|431|121<br>12103|Altres complements|650,00|500,00|1.150,00|530,33|530,33|530,33||619,67|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|34.879,59|500,00|35.379,59|34.931,07|34.240,17|34.240,17||1.139,42|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|66.368,21|731,76|67.099,97|66.577,13|64.963,25|64.963,25||2.136,72|
+|431|160<br>16000|Seguretat Social|17.923,80||17.923,80|17.393,03|17.393,03|17.393,03||530,77|
+|||**CTE**<br>**160**<br>**Quotes socials**|17.923,80||17.923,80|17.393,03|17.393,03|17.393,03||530,77|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|17.923,80||17.923,80|17.393,03|17.393,03|17.393,03||530,77|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|84.292,01|731,76|85.023,77|83.970,16|82.356,28|82.356,28||2.667,49|
+|431|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|12.100,00||12.100,00|11.918,50|11.918,50||11.918,50|181,50|
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|12.100,00||12.100,00|11.918,50|11.918,50||11.918,50|181,50|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|12.100,00||12.100,00|11.918,50|11.918,50||11.918,50|181,50|
+|431|226<br>22690|ALTRES DESPESES DIVERSES|22.170,00|28.101,58|50.271,58|37.300,63|37.300,63|37.300,63||12.970,95|
+|431|226<br>22692|DESPESES DIVERSES.|6.500,00|1.136,87|7.636,87|7.750,21|7.750,21|5.268,10|2.482,11|-113,34|
+|431|226<br>22699|Altres despeses diverses|21.071,44||21.071,44|25.543,00|24.964,14|3.939,34|21.024,80|-3.892,70|
+|||**CTE**<br>**226**<br>**Despeses diverses**|49.741,44|29.238,45|78.979,89|70.593,84|70.014,98|46.508,07|23.506,91|8.964,91|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|49.741,44|29.238,45|78.979,89|70.593,84|70.014,98|46.508,07|23.506,91|8.964,91|
+
+<!-- pàgina 221 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026_ 
+
+_9:37:24AM Pàg. 68_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 43 COMERÇ, TURISME I PETITES I MITJANES EMPRESES.** 
+
+### **Grup Prog. 431 COMERÇ.** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|||||||||||||
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DEN<br>|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|61.841,44|29.238,45|91.079,89|82.512,34|81.933,48|46.508,07|35.425,41|9.146,41|
+|431|489<br>48900|A families i|institucions sense ànim de lucre|22.000,00||22.000,00|22.000,00|22.000,00|22.000,00|||
+|||**CTE**<br>**489**|**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|22.000,00||22.000,00|22.000,00|22.000,00|22.000,00|||
+|||**ART.**<br>**48**|**A famílies i institucions sense**<br>**ànim de lucre**|22.000,00||22.000,00|22.000,00|22.000,00|22.000,00|||
+|||**CAP.**<br>**4**|**TRANSFERÈNCIES CORRENTS**|22.000,00||22.000,00|22.000,00|22.000,00|22.000,00|||
+|431|623<br>62300|INVERSIÓ|NOVA MAQUINARIA||1.000,00|1.000,00|974,96|974,96|974,96||25,04|
+|||**CTE**<br>**623**|**Maquinària, instal·lacions**<br>**tècniques i utillatge**||1.000,00|1.000,00|974,96|974,96|974,96||25,04|
+|||**ART.**<br>**62**|**Inversió nova associada al**<br>**funcionament operatiu dels**||1.000,00|1.000,00|974,96|974,96|974,96||25,04|
+|||**CAP.**<br>**6**|**INVERSIONS REALS**||1.000,00|1.000,00|974,96|974,96|974,96||25,04|
+||||**TOTAL GR. PROGRA. 431**|168.133,45|30.970,21|199.103,66|189.457,46|187.264,72|151.839,31|35.425,41|11.838,94|
+
+<!-- pàgina 222 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_69_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+### **Política 43 COMERÇ, TURISME I PETITES I MITJANES EMPRESES.** 
+
+### **Grup Prog. 432 INFORMACIÓ I PROMOCIÓ TURÍSTICA.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|432|120<br>12003|Sous del Grup C1|24.244,61|875,72|25.120,33|24.712,05|24.698,62|24.698,62||421,71|
+|432|120<br>12004|Sous del Grup C2|10.275,26||10.275,26|10.326,64|10.077,63|10.077,63||197,63|
+|432|120<br>12006|Triennis|2.288,60||2.288,60|2.303,06|2.017,53|2.017,53||271,07|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|36.808,47|875,72|37.684,19|37.341,75|36.793,78|36.793,78||890,41|
+|432|121<br>12100|Complement de destinació|14.168,47||14.168,47|14.256,34|14.239,64|14.239,64||-71,17|
+|432|121<br>12101|Complement específic|23.603,42||23.603,42|23.751,43|23.474,87|23.474,87||128,55|
+|432|121<br>12103|Altres complements|2.546,00|2.000,00|4.546,00|4.553,94|4.553,94|4.553,94||-7,94|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|40.317,89|2.000,00|42.317,89|42.561,71|42.268,45|42.268,45||49,44|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|77.126,36|2.875,72|80.002,08|79.903,46|79.062,23|79.062,23||939,85|
+|432|130<br>13000|Retribucions bàsiques|78.920,48|1.021,48|79.941,96|93.287,40|91.183,73|91.183,73||-11.241,77|
+|432|130<br>13002|Altres remuneracions|9.074,46||9.074,46|45,37||||9.074,46|
+|432|130<br>13003|Altres remuneracions|1.608,00|175,00|1.783,00|9,92||||1.783,00|
+|||**CTE**<br>**130**<br>**Laboral Fix**|89.602,94|1.196,48|90.799,42|93.342,69|91.183,73|91.183,73||-384,31|
+|432|131<br>13100|Laboral temporal|3.208,95|1.878,09|5.087,04|3.234,39|2.575,29|2.575,29||2.511,75|
+|||**CTE**<br>**131**<br>**Laboral temporal**|3.208,95|1.878,09|5.087,04|3.234,39|2.575,29|2.575,29||2.511,75|
+|||**ART.**<br>**13**<br>**Personal Laboral**|92.811,89|3.074,57|95.886,46|96.577,08|93.759,02|93.759,02||2.127,44|
+|432|151<br>15100|Gratificacions|9.770,11|7.000,00|16.770,11|10.600,49|10.324,34|10.324,34||6.445,77|
+|||**CTE**<br>**151**<br>**Gratificacions**|9.770,11|7.000,00|16.770,11|10.600,49|10.324,34|10.324,34||6.445,77|
+|||**ART.**<br>**15**<br>**Incentius al rendiment**|9.770,11|7.000,00|16.770,11|10.600,49|10.324,34|10.324,34||6.445,77|
+|432|160<br>16000|Seguretat Social|20.136,70|2.142,66|22.279,36|24.029,14|24.029,14|24.029,14||-1.749,78|
+|432|160<br>16001|Seguretat Social|30.172,15|2.852,10|33.024,25|34.723,98|34.285,42|34.285,42||-1.261,17|
+|||**CTE**<br>**160**<br>**Quotes socials**|50.308,85|4.994,76|55.303,61|58.753,12|58.314,56|58.314,56||-3.010,95|
+
+<!-- pàgina 223 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_70_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 43 COMERÇ, TURISME I PETITES I MITJANES EMPRESES.** 
+
+### **Grup Prog. 432 INFORMACIÓ I PROMOCIÓ TURÍSTICA.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|50.308,85<br>230.017,21|4.994,76<br>17.945,05|55.303,61<br>247.962,26|58.753,12<br>245.834,15|58.314,56<br>241.460,15|58.314,56<br>241.460,15||-3.010,95<br>6.502,11|
+|432|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|566,28||566,28|566,28|566,28|471,90|94,38||
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|566,28||566,28|566,28|566,28|471,90|94,38||
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|566,28||566,28|566,28|566,28|471,90|94,38||
+|432|212<br>21200|Manteniment edificis|2.500,00|1.189,14|3.689,14|3.761,92|3.672,78|2.718,94|953,84|16,36|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|2.500,00|1.189,14|3.689,14|3.761,92|3.672,78|2.718,94|953,84|16,36|
+|432|213<br>21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|1.500,00|8.625,00|10.125,00|8.760,38|8.269,84|7.569,55|700,29|1.855,16|
+|||**CTE**<br>**213**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|1.500,00|8.625,00|10.125,00|8.760,38|8.269,84|7.569,55|700,29|1.855,16|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|4.000,00|9.814,14|13.814,14|12.522,30|11.942,62|10.288,49|1.654,13|1.871,52|
+|432|220<br>22002|Material informàtic no inventariable|3.400,00||3.400,00|1.368,90|1.368,90|1.368,90||2.031,10|
+|||**CTE**<br>**220**<br>**Material d'oficina**|3.400,00||3.400,00|1.368,90|1.368,90|1.368,90||2.031,10|
+|432|221<br>22100|Energia elèctrica|20.000,00||20.000,00|17.434,92|11.205,39|11.205,39||8.794,61|
+|432|221<br>22101|Aigua|550,00||550,00|251,73|251,73|251,73||298,27|
+|432|221<br>22199|Altres subministraments|300,00||300,00|273,34|273,34|273,34||26,66|
+|||**CTE**<br>**221**<br>**Subministraments**|20.850,00||20.850,00|17.959,99|11.730,46|11.730,46||9.119,54|
+|432|226<br>22602|COMUNICACIÓ SOCIAL I CASA DE LA VILA|33.700,00||33.700,00|33.265,58|32.679,90|32.679,90||1.020,10|
+|432|226<br>22606|Reunions, conferències i cursos|15.000,00|-13.425,89|1.574,11|640,82|640,81|640,81||933,30|
+|432|226<br>22690|ALTRES DESPESES DIVERSES||||1.697,63|1.697,63|1.697,63||-1.697,63|
+|432|226<br>22693|25 ANYS AGERMANAMENT|9.500,00||9.500,00|8.409,28|7.934,01|4.087,59|3.846,42|1.565,99|
+|432|226<br>22699|Altres despeses diverses|35.150,00|2.171,95|37.321,95|36.045,38|21.844,38|21.644,38|200,00|15.477,57|
+
+<!-- pàgina 224 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_71_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 43 COMERÇ, TURISME I PETITES I MITJANES EMPRESES.** 
+
+### **Grup Prog. 432 INFORMACIÓ I PROMOCIÓ TURÍSTICA.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**226**<br>**Despeses diverses**|93.350,00|-11.253,94|82.096,06|80.058,69|64.796,73|60.750,31|4.046,42|17.299,33|
+|432|227<br>22700|Neteja i lavabo|24.742,95||24.742,95|24.742,95|21.203,36|20.598,90|604,46|3.539,59|
+|432|227<br>22791|TREBALLS REALITZATS PER ALTRES<br>EMPRESES I PROFESSIONALS.|125.000,00|4.202,11|129.202,11|102.070,03|100.475,76|85.965,36|14.510,40|28.726,35|
+|432|227<br>22792|PUBLICITAT MITJANS COMARCALS|62.600,00||62.600,00|61.770,66|45.571,80|42.661,54|2.910,26|17.028,20|
+|432|227<br>22794|SERVEI DE GESTIO DE COPES|37.250,00|924,50|38.174,50|38.174,50|29.527,09|764,05|28.763,04|8.647,41|
+|432|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|55.000,00||55.000,00|54.114,52|42.136,52|42.136,52||12.863,48|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|304.592,95|5.126,61|309.719,56|280.872,66|238.914,53|192.126,37|46.788,16|70.805,03|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|422.192,95|-6.127,33|416.065,62|380.260,24|316.810,62|265.976,04|50.834,58|99.255,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|426.759,23|3.686,81|430.446,04|393.348,82|329.319,52|276.736,43|52.583,09|101.126,52|
+|432|465<br>46500|A Consell Comarcal Alt Penedes||31.000,00|31.000,00|31.000,00|31.000,00|31.000,00|||
+|||**CTE**<br>**465**<br>**A Comarques**||31.000,00|31.000,00|31.000,00|31.000,00|31.000,00|||
+|432|467<br>46700|A Consorcis|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|||**CTE**<br>**467**<br>**A Consorcis**|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|||**ART.**<br>**46**<br>**A Entitats Locals**|3.000,00|31.000,00|34.000,00|34.000,00|34.000,00|34.000,00|||
+|432|489<br>48900|A families i institucions sense ànim de lucre||5.500,00|5.500,00|5.500,00|5.500,00|5.500,00|||
+|432|489<br>48901|A families i institucions sense ànim de lucre|5.000,00|1.750,00|6.750,00|5.000,00|5.000,00|5.000,00||1.750,00|
+|432|489<br>48902|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|7.000,00|1.875,00|8.875,00|8.875,00|8.875,00|8.875,00|||
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|12.000,00|9.125,00|21.125,00|19.375,00|19.375,00|19.375,00||1.750,00|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**|12.000,00|9.125,00|21.125,00|19.375,00|19.375,00|19.375,00||1.750,00|
+|432|623<br>62300|**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**<br>INVERSIÓ NOVA MAQUINARIA|15.000,00|40.125,00|55.125,00|53.375,00|53.375,00|53.375,00||1.750,00|
+
+<!-- pàgina 225 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg. 72_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 43 COMERÇ, TURISME I PETITES I MITJANES EMPRESES.** 
+
+### **Grup Prog. 432 INFORMACIÓ I PROMOCIÓ TURÍSTICA.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS|MODIFICACIONS|DEFINITIVES|<br>COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|<br>DE CRÈDIT|
+|432|623<br>62301|INVERSIÓ NOVA MAQUINARIA I<br>UTILLATGE|38.500,00|8.700,89|47.200,89|43.812,38|41.125,42|39.959,10|1.166,32|6.075,47|
+|||**CTE**<br>**623**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|38.500,00|8.700,89|47.200,89|43.812,38|41.125,42|39.959,10|1.166,32|6.075,47|
+|432|625<br>62500|MOBILIARI|5.000,00|-5.000,00|||||||
+|432|625<br>62501|MOBILIARI||225.000,00|225.000,00|172.119,31||||225.000,00|
+|||**CTE**<br>**625**<br>**Mobiliari**|5.000,00|220.000,00|225.000,00|172.119,31||||225.000,00|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**|43.500,00|228.700,89|272.200,89|215.931,69|41.125,42|39.959,10|1.166,32|231.075,47|
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**|43.500,00|228.700,89|272.200,89|215.931,69|41.125,42|39.959,10|1.166,32|231.075,47|
+|||**TOTAL GR. PROGRA. 432**|715.276,44|290.457,75|1.005.734,19|908.489,66|665.280,09|611.530,68|53.749,41|340.454,10|
+
+<!-- pàgina 226 -->
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_17/06/2026_ 
+
+_Pàg. 73_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 44 TRANSPORT PÚBLIC.** 
+
+### **Grup Prog. 441 TRANSPORT DE VIATGERS** 
+
+||_APLIC._|||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc.|DEN<br>|OMINACIÓ DELS CONCEPTES|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|441|227<br>22799|Altres treba<br>professiona|lls realitzats per altres empreses i<br>|192.214,50|23.806,49|216.020,99|208.020,99|208.020,87|159.334,23|48.686,64|8.000,12|
+|||**CTE**<br>**227**|**Treballs realitzats per altres**<br>**empreses i professionals**|192.214,50|23.806,49|216.020,99|208.020,99|208.020,87|159.334,23|48.686,64|8.000,12|
+|||**ART.**<br>**22**|**Material, subministraments i**<br>**altres**|192.214,50|23.806,49|216.020,99|208.020,99|208.020,87|159.334,23|48.686,64|8.000,12|
+|||**CAP.**<br>**2**|**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|192.214,50|23.806,49|216.020,99|208.020,99|208.020,87|159.334,23|48.686,64|8.000,12|
+|441|489<br>48900|A families i|institucions sense ànim de lucre|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+|||**CTE**<br>**489**|**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+|||**ART.**<br>**48**|**A famílies i institucions sense**<br>**ànim de lucre**|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+|||**CAP.**<br>**4**|**TRANSFERÈNCIES CORRENTS**|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+||||**TOTAL GR. PROGRA. 441**|194.414,50|23.806,49|218.220,99|210.191,64|210.191,52|161.504,88|48.686,64|8.029,47|
+
+<!-- pàgina 227 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+## _Data obtenció_ 
+
+_Pàg. 74_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 45 INFRAESTRUCTURES.** 
+
+### **Grup Prog. 450 ADMINISTRACIÓ GENERAL D'INFRAESTRUCTURES.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS|PAGAMENTS|OBLIGACIONS|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|||||<br>È|RECONEGUDES||PENDENTS DE|<br>È|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRDIT|
+|450|609<br>60900|ALTRA INVERSIO NOVA EN<br>INFRAESTRUCTURA I BENS NATURALS|178.817,20||178.817,20|162.717,82||||178.817,20|
+|||**CTE**<br>**609**<br>**Altres inversions noves en**<br>**infraestructures i béns destin**|178.817,20||178.817,20|162.717,82||||178.817,20|
+|||**ART.**<br>**60**<br>**Inversió nova en**<br>**infraestructures i béns destinats**<br>**a l'ús**|178.817,20||178.817,20|162.717,82||||178.817,20|
+|450|625<br>62500|MOBILIARI|||||||||
+|||**CTE**<br>**625**<br>**Mobiliari**|||||||||
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**|||||||||
+|450|632<br>63200|INVERSIO DE REPOSICIO EDIFICIS I<br>ALTRES CONSTRUCCIONS|||||||||
+|||**CTE**<br>**632**<br>**Edificis i altres construccions**|||||||||
+|||**ART.**<br>**63**<br>**Inversió de reposició associada**<br>**al funcionament operatiu**<br>**CAP.**<br>**6**<br>**INVERSIONS REALS**|178.817,20||178.817,20|162.717,82||||178.817,20|
+|||**TOTAL GR. PROGRA. 450**|178.817,20||178.817,20|162.717,82||||178.817,20|
+
+<!-- pàgina 228 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 75_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 45 INFRAESTRUCTURES.** 
+
+### **Grup Prog. 454 CAMINS VEÏNALS.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS<br>MODIFICACIONS<br>CRÈDITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|
+|454|619<br>61901|ALTRES INVERSIONS VIA PUBLICA<br>**CTE**<br>**619**<br>**Altres inversions de reposició**<br>**en infraestructures i béns**<br>**ART.**<br>**61**<br>**Inversions de reposició en**<br>**infraestructures i béns destinats**<br>**CAP.**<br>**6**<br>**INVERSIONS REALS**||||||||
+|||**TOTAL GR. PROGRA. 454**||||||||
+
+<!-- pàgina 229 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_76_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC. Política 49 ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+### **Grup Prog. 491 SOCIETAT DE LA INFORMACIÓ.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|491|120<br>12001|Sous del Grup A2|47.483,41|3.458,91|50.942,32|51.179,74|50.216,34|50.216,34||725,98|
+|491|120<br>12006|Triennis|6.553,15||6.553,15|6.585,92|6.367,60|6.367,60||185,55|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|54.036,56|3.458,91|57.495,47|57.765,66|56.583,94|56.583,94||911,53|
+|491|121<br>12100|Complement de destinació|25.056,39|1.670,31|26.726,70|26.851,98|26.303,15|26.303,15||423,55|
+|491|121<br>12101|Complement específic|28.406,68||28.406,68|28.548,71|28.312,94|28.312,94||93,74|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|53.463,07|1.670,31|55.133,38|55.400,69|54.616,09|54.616,09||517,29|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|107.499,63|5.129,22|112.628,85|113.166,35|111.200,03|111.200,03||1.428,82|
+|491|151<br>15100|Gratificacions|9.000,00|4.900,00|13.900,00|11.183,06|10.850,78|10.850,78||3.049,22|
+|||**CTE**<br>**151**<br>**Gratificacions**|9.000,00|4.900,00|13.900,00|11.183,06|10.850,78|10.850,78||3.049,22|
+|||**ART.**<br>**15**<br>**Incentius al rendiment**|9.000,00|4.900,00|13.900,00|11.183,06|10.850,78|10.850,78||3.049,22|
+|491|160<br>16000|Seguretat Social|29.024,90|600,00|29.624,90|31.753,04|31.753,04|31.753,04||-2.128,14|
+|||**CTE**<br>**160**<br>**Quotes socials**|29.024,90|600,00|29.624,90|31.753,04|31.753,04|31.753,04||-2.128,14|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|29.024,90|600,00|29.624,90|31.753,04|31.753,04|31.753,04||-2.128,14|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|145.524,53|10.629,22|156.153,75|156.102,45|153.803,85|153.803,85||2.349,90|
+|491|213<br>21300|Manteniment maquinaria, instal·lacions<br>tècniques i utillatge|3.000,00||3.000,00|2.999,59|2.999,59|2.999,59||0,41|
+|||**CTE**<br>**213**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|3.000,00||3.000,00|2.999,59|2.999,59|2.999,59||0,41|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|3.000,00||3.000,00|2.999,59|2.999,59|2.999,59||0,41|
+|491|221<br>22199|Altres subministraments|350,00||350,00|244,03|244,03|244,03||105,97|
+|||**CTE**<br>**221**<br>**Subministraments**|350,00||350,00|244,03|244,03|244,03||105,97|
+|491|226<br>22602|COMUNICACIÓ SOCIAL I CASA DE LA VILA|6.540,05|424,70|6.964,75|4.736,62|2.768,66|2.768,66||4.196,09|
+|491|226<br>22694|EL FIL|22.094,60|3.102,03|25.196,63|24.775,10|15.760,41|15.760,41||9.436,22|
+
+<!-- pàgina 230 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_77_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 4 ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+### **Política 49 ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.** 
+
+### **Grup Prog. 491 SOCIETAT DE LA INFORMACIÓ.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|491|226<br>22699|Altres despeses diverses|14.000,00|1.120,58|15.120,58|15.049,82|13.239,06|13.239,06||1.881,52|
+|||**CTE**<br>**226**<br>**Despeses diverses**|42.634,65|4.647,31|47.281,96|44.561,54|31.768,13|31.768,13||15.513,83|
+|491|227<br>22706|Estudis i treballs tècnics|93.397,50|-2.171,95|91.225,55|52.693,99|4.235,00|4.235,00||86.990,55|
+|491|227<br>22792|PUBLICITAT MITJANS COMARCALS|3.200,00||3.200,00|6.859,04|6.859,04|6.859,04||-3.659,04|
+|491|227<br>22793|COMBINATS ENTRADES CIC FASSINA|6.000,00||6.000,00|4.416,50|4.416,50|4.416,50||1.583,50|
+|491|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|1.700,00||1.700,00|201,16|201,16|201,16||1.498,84|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|104.297,50|-2.171,95|102.125,55|64.170,69|15.711,70|15.711,70||86.413,85|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|147.282,15|2.475,36|149.757,51|108.976,26|47.723,86|47.723,86||102.033,65|
+|491|231<br>23120|Del personal no directiu|1.000,00||1.000,00|||||1.000,00|
+|||**CTE**<br>**231**<br>**Locomoció**|1.000,00||1.000,00|||||1.000,00|
+|||**ART.**<br>**23**<br>**Indemnitzacions per raó del**<br>**servei**|1.000,00||1.000,00|||||1.000,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|151.282,15|2.475,36|153.757,51|111.975,85|50.723,45|50.723,45||103.034,06|
+|491|467<br>46700|A Consorcis|1.600,00||1.600,00|1.514,57|1.514,57|1.514,57||85,43|
+|||**CTE**<br>**467**<br>**A Consorcis**|1.600,00||1.600,00|1.514,57|1.514,57|1.514,57||85,43|
+|||**ART.**<br>**46**<br>**A Entitats Locals**|1.600,00||1.600,00|1.514,57|1.514,57|1.514,57||85,43|
+|491|479<br>47900|APORTACIÓ XARXA AUDIOVISUAL LOCAL|850,00||850,00|726,00|726,00|726,00||124,00|
+|||**CTE**<br>**479**<br>**Altres subvencions a empreses**<br>**privades**|850,00||850,00|726,00|726,00|726,00||124,00|
+|||**ART.**<br>**47**<br>**A Empreses privades**|850,00||850,00|726,00|726,00|726,00||124,00|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|2.450,00||2.450,00|2.240,57|2.240,57|2.240,57||209,43|
+|491|641<br>64100|APLICACIONS COMUNICACIÓ|||||||||
+|||**CTE**<br>**641**<br>**Despeses en aplicacions**<br>**informàtiques**|||||||||
+
+<!-- pàgina 231 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ **(2025)** _Pàg. 78_ 
+
+# **(2025)** 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+|**Àrea de Despesa :**|**4**|**ACTUACIONS DE CARÀCTER ECONÒMIC.**|
+|---|---|---|
+|**Política**|**49**|**ALTRES ACTUACIONS DE CARÀCTER ECONÒMIC.**|
+
+
+### **Grup Prog. 491 SOCIETAT DE LA INFORMACIÓ.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||**ART.**|**64**<br>**Despeses en inversions de**<br>**caràcter immaterial**|||||||||
+||**CAP.**|**6**<br>**INVERSIONS REALS**|||||||||
+|||**TOTAL GR. PROGRA. 491**|299.256,68|13.104,58|312.361,26|270.318,87|206.767,87|206.767,87||105.593,39|
+
+<!-- pàgina 232 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_79_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 91 ÒRGANS DE GOVERN.** 
+
+### **Grup Prog. 912 ÒRGANS DE GOVERN.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|912|100<br>10000|Retribucions bàsiques|197.210,74|986,05|198.196,79|198.196,79|191.201,19|191.201,19||6.995,60|
+|||**CTE**<br>**100**<br>**Retribucions bàsiques i altres**<br>**remuneracions dels membres**|197.210,74|986,05|198.196,79|198.196,79|191.201,19|191.201,19||6.995,60|
+|||**ART.**<br>**10**<br>**Òrgans de govern i personal**<br>**directiu**|197.210,74|986,05|198.196,79|198.196,79|191.201,19|191.201,19||6.995,60|
+|912|130<br>13000|Retribucions bàsiques|38.571,88|192,82|38.764,70|38.763,70|37.012,89|37.012,89||1.751,81|
+|912|130<br>13002|Altres remuneracions||||1,00|||||
+|||**CTE**<br>**130**<br>**Laboral Fix**|38.571,88|192,82|38.764,70|38.764,70|37.012,89|37.012,89||1.751,81|
+|||**ART.**<br>**13**<br>**Personal Laboral**|38.571,88|192,82|38.764,70|38.764,70|37.012,89|37.012,89||1.751,81|
+|912|160<br>16000|Seguretat Social|63.107,44|315,56|63.423,00|61.696,11|61.696,11|61.696,11||1.726,89|
+|912|160<br>16001|Seguretat Social|12.728,72|63,66|12.792,38|12.346,06|12.346,06|12.346,06||446,32|
+|||**CTE**<br>**160**<br>**Quotes socials**|75.836,16|379,22|76.215,38|74.042,17|74.042,17|74.042,17||2.173,21|
+|912|162<br>16200|Formació i perfeccionament del personal|1.020,00||1.020,00|||||1.020,00|
+|||**CTE**<br>**162**<br>**Despeses socials del personal**|1.020,00||1.020,00|||||1.020,00|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|76.856,16|379,22|77.235,38|74.042,17|74.042,17|74.042,17||3.193,21|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|312.638,78|1.558,09|314.196,87|311.003,66|302.256,25|302.256,25||11.940,62|
+|912|226<br>22601|Atencions protocol·làries i representatives|9.000,00||9.000,00|8.836,63|8.836,63|7.342,16|1.494,47|163,37|
+|912|226<br>22693|25 ANYS AGERMANAMENT|3.500,00||3.500,00|100,00|100,00|100,00||3.400,00|
+|912|226<br>22699|Altres despeses diverses|13.000,00|22.000,00|35.000,00|26.135,27|26.135,27|26.106,23|29,04|8.864,73|
+|||**CTE**<br>**226**<br>**Despeses diverses**|25.500,00|22.000,00|47.500,00|35.071,90|35.071,90|33.548,39|1.523,51|12.428,10|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|25.500,00|22.000,00|47.500,00|35.071,90|35.071,90|33.548,39|1.523,51|12.428,10|
+|912|230<br>23000|Dels membres dels òrgans de govern|||||||||
+|912|230<br>23001|Dietes membres òrgans de govern|99.000,00||99.000,00|97.280,00|97.280,00|97.280,00||1.720,00|
+|||**CTE**<br>**230**<br>**Dietes**|99.000,00||99.000,00|97.280,00|97.280,00|97.280,00||1.720,00|
+
+<!-- pàgina 233 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_80_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 91 ÒRGANS DE GOVERN.** 
+
+### **Grup Prog. 912 ÒRGANS DE GOVERN.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|912|231<br>23100|Dels membres dels òrgans de govern<br>**CTE**<br>**231**<br>**Locomoció**|||||||||
+|||**ART.**<br>**23**<br>**Indemnitzacions per raó del**<br>**servei**<br>**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|99.000,00<br>124.500,00|22.000,00|99.000,00<br>146.500,00|97.280,00<br>132.351,90|97.280,00<br>132.351,90|97.280,00<br>130.828,39|1.523,51|1.720,00<br>14.148,10|
+|912|489<br>48900|A families i institucions sense ànim de lucre|300,00||300,00|300,00|300,00|300,00|||
+|912|489<br>48903|A FAMILIES I INSITITUCIONS SENSE ANIM<br>DE LUCRE|1.200,00||1.200,00|1.115,50|1.115,50|1.115,50||84,50|
+|912|489<br>48950|A FAMILIES I INSTITUCIONS SENSE ANIM<br>DE LUCRE|76.792,40||76.792,40|62.744,31|62.744,31|62.744,31||14.048,09|
+|912|489<br>48951|ALTRES A FAMILIIES I INSTITUCIONS<br>SENSE ÀNIM DE LUCRE|2.300,00||2.300,00|2.234,00|2.234,00|2.234,00||66,00|
+|912|489<br>48952|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|1.250,00||1.250,00|1.250,00|1.250,00|1.250,00|||
+|912|489<br>48953|ALTRES A FAMILIIES I INSTITUCIONS<br>SENSE ÀNIM DE LUCRE|500,00||500,00|500,00|500,00|500,00|||
+|912|489<br>48954|ALTRES A FAMILIIES I INSTITUCIONS<br>SENSE ÀNIM DE LUCRE|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+|912|489<br>48955|ALTRES A FAMILIIES I INSTITUCIONS<br>SENSE ÀNIM DE LUCRE|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|912|489<br>48956|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|220,00||220,00|217,80|217,80|217,80||2,20|
+|912|489<br>48957|A FAMILIIES I INSTITUCIONS SENSE ÀNIM<br>DE LUCRE|650,00||650,00|647,05|647,05|647,05||2,95|
+|||**CTE**<br>**489**<br>**A FAMILIIES I INSTITUCIONS**<br>**SENSE ÀNIM DE LUCRE**|86.312,40||86.312,40|72.108,66|72.108,66|72.108,66||14.203,74|
+|||**ART.**<br>**48**<br>**A famílies i institucions sense**<br>**ànim de lucre**<br>**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|86.312,40<br>86.312,40||86.312,40<br>86.312,40|72.108,66<br>72.108,66|72.108,66<br>72.108,66|72.108,66<br>72.108,66||14.203,74<br>14.203,74|
+|||**TOTAL GR. PROGRA. 912**|523.451,18|23.558,09|547.009,27|515.464,22|506.716,81|505.193,30|1.523,51|40.292,46|
+
+<!-- pàgina 234 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_81_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 920 ADMINISTRACIÓ GENERAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|920|120<br>12000|Sous del Grup A1|53.998,35|-3.250,00|50.748,35|36.498,19|35.797,41|35.797,41||14.950,94|
+|920|120<br>12001|Sous del Grup A2|63.311,22|-1.090,20|62.221,02|52.344,69|49.979,20|49.979,20||12.241,82|
+|920|120<br>12003|Sous del Grup C1|24.244,62||24.244,62|39.687,17|39.355,42|39.355,42||-15.110,80|
+|920|120<br>12004|Sous del Grup C2|20.550,51||20.550,51|21.485,13|20.374,07|20.374,07||176,44|
+|920|120<br>12006|Triennis|9.311,78||9.311,78|13.823,62|13.783,16|13.783,16||-4.471,38|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|171.416,48|-4.340,20|167.076,28|163.838,80|159.289,26|159.289,26||7.787,02|
+|920|121<br>12100|Complement de destinació|96.033,65|1.534,36|97.568,01|87.112,20|87.039,49|87.039,49||10.528,52|
+|920|121<br>12101|Complement específic|191.414,14|2.945,25|194.359,39|177.853,38|177.775,60|177.775,60||16.583,79|
+|920|121<br>12103|Altres complements|2.104,34||2.104,34|3.671,98|3.671,19|3.671,19||-1.566,85|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|289.552,13|4.479,61|294.031,74|268.637,56|268.486,28|268.486,28||25.545,46|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|460.968,61|139,41|461.108,02|432.476,36|427.775,54|427.775,54||33.332,48|
+|920|130<br>13000|Retribucions bàsiques|112.517,89|374,37|112.892,26|113.190,48|107.571,62|107.571,62||5.320,64|
+|920|130<br>13001|Hores extraordinàries|686,75|784,78|1.471,53|1.302,42|1.302,42|1.302,42||169,11|
+|920|130<br>13002|Altres remuneracions||||3,00|||||
+|920|130<br>13004|Altres remuneracions||||2,00|1,00|1,00||-1,00|
+|||**CTE**<br>**130**<br>**Laboral Fix**|113.204,64|1.159,15|114.363,79|114.497,90|108.875,04|108.875,04||5.488,75|
+|920|131<br>13100|Laboral temporal||||1,00|0,54|0,54||-0,54|
+|||**CTE**<br>**131**<br>**Laboral temporal**||||1,00|0,54|0,54||-0,54|
+|||**ART.**<br>**13**<br>**Personal Laboral**|113.204,64|1.159,15|114.363,79|114.498,90|108.875,58|108.875,58||5.488,21|
+|920|143<br>14301|Altre personal|7.808,51||7.808,51|5.856,35||||7.808,51|
+|920|143<br>14302|Altre personal|10.000,00|19.816,84|29.816,84|39.511,12|37.628,51|37.628,51||-7.811,67|
+|920|143<br>14305|Altre personal|48.370,00||48.370,00|59.507,18|51.932,76|51.932,76||-3.562,76|
+|920|143<br>14306|Altre personal||||4.190,29|4.189,27|4.189,27||-4.189,27|
+
+<!-- pàgina 235 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_82_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 920 ADMINISTRACIÓ GENERAL.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|RECONEGUDES<br>NETES||PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|920|143<br>14307|Altre personal|27.564,18|13.083,12|40.647,30|29.825,73|27.004,41|27.004,41||13.642,89|
+|920|143<br>14314|ALTRE PERSONAL|22.801,54|-2.561,52|20.240,02|16.074,01|12.758,74|12.758,74||7.481,28|
+|920|143<br>14315|Altre personal Garantia Juvenil||||7.707,80|7.706,80|7.706,80||-7.706,80|
+|920|143<br>14316|PLA GARANTIA JUVENIL||||1,00|||||
+|||**CTE**<br>**143**<br>**Altre personal**|116.544,23|30.338,44|146.882,67|162.673,48|141.220,49|141.220,49||5.662,18|
+|||**ART.**<br>**14**<br>**Altre personal**|116.544,23|30.338,44|146.882,67|162.673,48|141.220,49|141.220,49||5.662,18|
+|920|150<br>15001|INCENTIVACIÓ 2017|68.880,00|67.199,45|136.079,45|136.079,45|136.078,49|136.078,49||0,96|
+|920|150<br>15002|INDEMNITZACIÓ AL PERSONAL|10.000,00||10.000,00|6.555,22|6.554,22|6.554,22||3.445,78|
+|||**CTE**<br>**150**<br>**Productivitat**|78.880,00|67.199,45|146.079,45|142.634,67|142.632,71|142.632,71||3.446,74|
+|920|151<br>15100|Gratificacions|8.789,59|-4.000,00|4.789,59|8.961,61|8.373,99|8.373,99||-3.584,40|
+|||**CTE**<br>**151**<br>**Gratificacions**|8.789,59|-4.000,00|4.789,59|8.961,61|8.373,99|8.373,99||-3.584,40|
+|||**ART.**<br>**15**<br>**Incentius al rendiment**|87.669,59|63.199,45|150.869,04|151.596,28|151.006,70|151.006,70||-137,66|
+|920|160<br>16000|Seguretat Social|124.475,73|-6.969,18|117.506,55|119.705,93|119.431,84|119.431,84||-1.925,29|
+|920|160<br>16001|Seguretat Social|37.130,91|452,43|37.583,34|30.540,74|29.866,56|29.866,56||7.716,78|
+|920|160<br>16003|Seguretat Social|2.654,89||2.654,89|||||2.654,89|
+|920|160<br>16004|Seguretat Social|||||||||
+|920|160<br>16005|Seguretat Social|3.400,00||3.400,00|||||3.400,00|
+|920|160<br>16009|Altres quotes|||||||||
+|920|160<br>16010|SEGURETAT SOCIAL|3.400,00||3.400,00|933,95||||3.400,00|
+|920|160<br>16011|Seguretat Social|23.419,20|22.848,15|46.267,35|22.848,15||||46.267,35|
+|920|160<br>16015|SEGURETAT SOCIAL NOCTURNITAT|16.445,80||16.445,80|19.102,88|19.102,88|19.102,88||-2.657,08|
+|920|160<br>16020|SEGURETAT SOCIAL ALTRES PERSONAL|300,00||300,00|218,91|218,91|218,91||81,09|
+|920|160<br>16021|Quotes seguretat socials Garantia Juvenil|9.165,09|6.443,92|15.609,01|6.925,12|6.925,12|6.925,12||8.683,89|
+
+<!-- pàgina 236 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_83_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 920 ADMINISTRACIÓ GENERAL.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**160**<br>**Quotes socials**|220.391,62|22.775,32|243.166,94|200.275,68|175.545,31|175.545,31||67.621,63|
+|920|162<br>16204|Acció social|1.600,00||1.600,00|1.297,30|1.297,30|1.297,30||302,70|
+|||**CTE**<br>**162**<br>**Despeses socials del personal**|1.600,00||1.600,00|1.297,30|1.297,30|1.297,30||302,70|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|221.991,62|22.775,32|244.766,94|201.572,98|176.842,61|176.842,61||67.924,33|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|1.000.378,69|117.611,77|1.117.990,46|1.062.818,00|1.005.720,92|1.005.720,92||112.269,54|
+|920|203<br>20300|Arrendament de maquinaria, instal·lacions i<br>utillatge|46.701,36|424,71|47.126,07|47.126,07|42.864,03|35.080,47|7.783,56|4.262,04|
+|||**CTE**<br>**203**<br>**Arrendaments de maquinària,**<br>**instal·lacions i utillatge**|46.701,36|424,71|47.126,07|47.126,07|42.864,03|35.080,47|7.783,56|4.262,04|
+|920|206<br>20600|Arrendament d'equips per a processos<br>d'informació|32.007,16||32.007,16|32.007,16|32.007,12|26.672,60|5.334,52|0,04|
+|920|206<br>20601|ARRENDAMENTS D'EQUIPS PER A<br>PROCESSOS D'INFORMACIÓ.|11.431,89|8.325,55|19.757,44|19.756,44|18.033,33|14.585,05|3.448,28|1.724,11|
+|920|206<br>20602|RENTING DESFIBRILADOR|3.500,00||3.500,00|2.934,25|2.934,25|2.934,25||565,75|
+|||**CTE**<br>**206**<br>**Arrendaments d'equips per a**<br>**processos d'informació**|46.939,05|8.325,55|55.264,60|54.697,85|52.974,70|44.191,90|8.782,80|2.289,90|
+|||**ART.**<br>**20**<br>**Arrendaments i cànons**|93.640,41|8.750,26|102.390,67|101.823,92|95.838,73|79.272,37|16.566,36|6.551,94|
+|920|212<br>21200|Manteniment edificis|20.100,00|260,19|20.360,19|13.108,40|9.812,74|6.788,13|3.024,61|10.547,45|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|20.100,00|260,19|20.360,19|13.108,40|9.812,74|6.788,13|3.024,61|10.547,45|
+|920|216<br>21600|Equips per a processos d'informació|11.200,00||11.200,00|9.676,60|4.766,48|3.611,71|1.154,77|6.433,52|
+|||**CTE**<br>**216**<br>**Equips per a processos**<br>**d'informació**|11.200,00||11.200,00|9.676,60|4.766,48|3.611,71|1.154,77|6.433,52|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|31.300,00|260,19|31.560,19|22.785,00|14.579,22|10.399,84|4.179,38|16.980,97|
+|920|220<br>22000|Ordinari no inventariable|7.600,00||7.600,00|4.100,10|3.603,49|2.959,79|643,70|3.996,51|
+|920|220<br>22001|Premsa, revistes, llibres i altres publicacions|3.566,95|3.601,47|7.168,42|7.168,40|7.139,00|7.139,00||29,42|
+|920|220<br>22002|Material informàtic no inventariable|6.500,00||6.500,00|7.691,35|7.691,35|7.691,35||-1.191,35|
+
+<!-- pàgina 237 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_84_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 920 ADMINISTRACIÓ GENERAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br> <br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**220**<br>**Material d'oficina**|17.666,95|3.601,47|21.268,42|18.959,85|18.433,84|17.790,14|643,70|2.834,58|
+|920|221<br>22100|Energia elèctrica|17.200,00||17.200,00|15.656,52|13.539,93|13.539,93||3.660,07|
+|920|221<br>22101|Aigua|1.250,00||1.250,00|1.192,97|1.192,97|1.192,97||57,03|
+|920|221<br>22102|Gas|9.716,88||9.716,88|6.198,46|3.986,89|3.986,89||5.729,99|
+|920|221<br>22103|Combustibles i carburants|125,00||125,00|38,66|17,34|17,34||107,66|
+|920|221<br>22199|Altres subministraments|1.000,00||1.000,00|742,79|742,79|742,79||257,21|
+|||**CTE**<br>**221**<br>**Subministraments**|29.291,88||29.291,88|23.829,40|19.479,92|19.479,92||9.811,96|
+|920|222<br>22200|Serveis de telecomunicacions|65.812,00||65.812,00|66.935,25|57.685,10|42.807,02|14.878,08|8.126,90|
+|920|222<br>22201|Postals|15.413,30||15.413,30|13.689,12|7.601,76|5.849,63|1.752,13|7.811,54|
+|||**CTE**<br>**222**<br>**Comunicacions**|81.225,30||81.225,30|80.624,37|65.286,86|48.656,65|16.630,21|15.938,44|
+|920|223<br>22300|Missatgeria|13.810,00|-13.250,26|559,74|17,85|17,85|17,85||541,89|
+|||**CTE**<br>**223**<br>**Transports**|13.810,00|-13.250,26|559,74|17,85|17,85|17,85||541,89|
+|920|224<br>22400|Primes assegurances|65.459,99||65.459,99|64.599,49|63.879,81|63.879,81||1.580,18|
+|||**CTE**<br>**224**<br>**Primes d'assegurances**|65.459,99||65.459,99|64.599,49|63.879,81|63.879,81||1.580,18|
+|920|226<br>22603|Publicació en Diaris Oficials|10.000,00||10.000,00|9.080,37|9.080,37|8.853,12|227,25|919,63|
+|920|226<br>22604|Jurídics, contenciosos|1.000,00||1.000,00|1.868,62|1.868,62|1.868,62||-868,62|
+|920|226<br>22690|ALTRES DESPESES DIVERSES|1.500,00|7.500,00|9.000,00|3.037,89|3.037,89|3.037,89||5.962,11|
+|920|226<br>22699|Altres despeses diverses|41.262,42|-7.500,00|33.762,42|8.944,67|7.401,45|5.818,43|1.583,02|26.360,97|
+|||**CTE**<br>**226**<br>**Despeses diverses**|53.762,42||53.762,42|22.931,55|21.388,33|19.578,06|1.810,27|32.374,09|
+|920|227<br>22700|Neteja i lavabo|35.156,08||35.156,08|34.551,95|28.936,90|28.764,55|172,35|6.219,18|
+|920|227<br>22706|Estudis i treballs tècnics|122.662,00|29.134,75|151.796,75|70.148,72|69.813,99|61.012,50|8.801,49|81.982,76|
+|920|227<br>22709|Altres treballs realitzats per altres empreses i<br>professiona|13.310,00||13.310,00|13.310,00|13.310,00||13.310,00||
+|920|227<br>22790|Altres treballs realitzats per altres empreses|11.295,65|2.715,20|14.010,85|15.293,99|10.686,88|8.145,88|2.541,00|3.323,97|
+
+<!-- pàgina 238 -->
+
+_Data obtenció_ 
+
+_17/06/2026 9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_85_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 920 ADMINISTRACIÓ GENERAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|920|227<br>22792|PUBLICITAT MITJANS COMARCALS|16.670,00||16.670,00|16.663,43|4.513,27|4.513,27||12.156,73|
+|920|227<br>22799|Altres treballs realitzats per altres empreses i<br>professiona|137.716,07|79.384,90|217.100,97|119.529,92|57.548,92|46.867,17|10.681,75|159.552,05|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|336.809,80|111.234,85|448.044,65|269.498,01|184.809,96|149.303,37|35.506,59|263.234,69|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|598.026,34|101.586,06|699.612,40|480.460,52|373.296,57|318.705,80|54.590,77|326.315,83|
+|920|230<br>23020|Del personal no directiu|500,00||500,00|586,44|586,44|586,44||-86,44|
+|||**CTE**<br>**230**<br>**Dietes**|500,00||500,00|586,44|586,44|586,44||-86,44|
+|920|231<br>23120|Del personal no directiu|9.000,00||9.000,00|3.150,12|3.150,12|3.150,12||5.849,88|
+|||**CTE**<br>**231**<br>**Locomoció**|9.000,00||9.000,00|3.150,12|3.150,12|3.150,12||5.849,88|
+|920|233<br>23300|Assistències a Tribunals|2.000,00||2.000,00|750,96|750,96|750,96||1.249,04|
+|||**CTE**<br>**233**|2.000,00||2.000,00|750,96|750,96|750,96||1.249,04|
+|||**ART.**<br>**23**<br>**Indemnitzacions per raó del**<br>**servei**|11.500,00||11.500,00|4.487,52|4.487,52|4.487,52||7.012,48|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|734.466,75|110.596,51|845.063,26|609.556,96|488.202,04|412.865,53|75.336,51|356.861,22|
+|920|619<br>61900|Altres inversions de reposició en<br>infraestructures i béns||50.000,00|50.000,00|||||50.000,00|
+|||**CTE**<br>**619**<br>**Altres inversions de reposició**<br>**en infraestructures i béns**||50.000,00|50.000,00|||||50.000,00|
+|||**ART.**<br>**61**<br>**Inversions de reposició en**<br>**infraestructures i béns destinats**||50.000,00|50.000,00|||||50.000,00|
+|920|623<br>62300|INVERSIÓ NOVA MAQUINARIA||2.172,15|2.172,15|2.013,86|1.957,78|1.957,78||214,37|
+|920|623<br>62301|INVERSIÓ NOVA MAQUINARIA I<br>UTILLATGE|10.000,00||10.000,00|9.870,41|9.870,41|9.870,41||129,59|
+|||**CTE**<br>**623**<br>**Maquinària, instal·lacions**<br>**tècniques i utillatge**|10.000,00|2.172,15|12.172,15|11.884,27|11.828,19|11.828,19||343,96|
+|920<br>920|625<br>62500<br>625<br>62501|MOBILIARI<br>MOBILIARI|38.946,73|195.620,60|234.567,33|176.391,95|159.405,36|146.615,66|12.789,70|75.161,97|
+
+<!-- pàgina 239 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_86_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 920 ADMINISTRACIÓ GENERAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|||**CTE**<br>**625**<br>**Mobiliari**|38.946,73|195.620,60|234.567,33|176.391,95|159.405,36|146.615,66|12.789,70|75.161,97|
+|920|626<br>62601|EQUIPS PER A PROCESSOS<br>D'INFORMACIÓ|15.000,00||15.000,00|14.643,06||||15.000,00|
+|||**CTE**<br>**626**<br>**Equips per a processos**<br>**d'informació**|15.000,00||15.000,00|14.643,06||||15.000,00|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>**funcionament operatiu dels**|63.946,73|197.792,75|261.739,48|202.919,28|171.233,55|158.443,85|12.789,70|90.505,93|
+|920|639<br>63900|Altres inversions de reposició associades al<br>funcionament|64.130,00|-39.900,00|24.230,00|6.929,67|2.337,72||2.337,72|21.892,28|
+|||**CTE**<br>**639**<br>**Altres inversions de reposició**<br>**associades al funcionament**|64.130,00|-39.900,00|24.230,00|6.929,67|2.337,72||2.337,72|21.892,28|
+|||**ART.**<br>**63**<br>**Inversió de reposició associada**<br>**al funcionament operatiu**|64.130,00|-39.900,00|24.230,00|6.929,67|2.337,72||2.337,72|21.892,28|
+|||**CAP.**<br>**6**<br>**INVERSIONS REALS**|128.076,73|207.892,75|335.969,48|209.848,95|173.571,27|158.443,85|15.127,42|162.398,21|
+|920|830<br>83000|BESTRETES AL PERSONAL|2,50|5.500,00|5.502,50|5.500,00|5.500,00|5.500,00||2,50|
+|||**CTE**<br>**830**<br>**Préstecs a curt termini**|2,50|5.500,00|5.502,50|5.500,00|5.500,00|5.500,00||2,50|
+|920|831<br>83100|BESTRETES AL PERSONAL A LLARG<br>TERMINI|2,50|12.852,03|12.854,53|12.852,03|12.852,03|12.852,03||2,50|
+|||**CTE**<br>**831**<br>**Préstecs a llarg termini**|2,50|12.852,03|12.854,53|12.852,03|12.852,03|12.852,03||2,50|
+|||**ART.**<br>**83**<br>**Concessió de préstecs fora del**<br>**sector públic**<br>**CAP.**<br>**8**<br>**ACTIUS FINANCERS**|5,00<br>5,00|18.352,03<br>18.352,03|18.357,03<br>18.357,03|18.352,03<br>18.352,03|18.352,03<br>18.352,03|18.352,03<br>18.352,03||5,00<br>5,00|
+|||**TOTAL GR. PROGRA. 920**|1.862.927,17|454.453,06|2.317.380,23|1.900.575,94|1.685.846,26|1.595.382,33|90.463,93|631.533,97|
+
+<!-- pàgina 240 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Pàg._ 
+
+_87_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 921 SERVEIS DE CARÀCTER GENERAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|921|212<br>21200|Manteniment edificis|100,00||100,00|||||100,00|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|100,00||100,00|||||100,00|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|100,00||100,00|||||100,00|
+|921|221<br>22100|Energia elèctrica|800,00||800,00|||||800,00|
+|921|221<br>22101|Aigua|270,00||270,00|66,21|66,21|66,21||203,79|
+|||**CTE**<br>**221**<br>**Subministraments**|1.070,00||1.070,00|66,21|66,21|66,21||1.003,79|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|1.070,00||1.070,00|66,21|66,21|66,21||1.003,79|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS I SERVEIS**|1.170,00||1.170,00|66,21|66,21|66,21||1.103,79|
+|921|610<br>61000|INVERSIO REPOSICIO TERRENYS||70.000,00|70.000,00|||||70.000,00|
+|||**CTE**<br>**610**<br>**Inversions en terrenys**||70.000,00|70.000,00|||||70.000,00|
+|||**ART.**<br>**61**<br>**Inversions de reposició en**<br>**infraestructures i béns destinats**||70.000,00|70.000,00|||||70.000,00|
+|921|622<br>62200|INVERSIO NOVA EDIFCIS I ALTRES<br>CONSTRUCCIONS|10.750,00|210.000,00|220.750,00|210.000,00|210.000,00|210.000,00||10.750,00|
+|||**CTE**<br>**622**<br>**Edificis i altres construccions**|10.750,00|210.000,00|220.750,00|210.000,00|210.000,00|210.000,00||10.750,00|
+|||**ART.**<br>**62**<br>**Inversió nova associada al**<br>|10.750,00|210.000,00|220.750,00|210.000,00|210.000,00|210.000,00||10.750,00|
+|||**funcionament operatiu dels**|||||||||
+|||<br>**CAP.**<br>**6**<br>**INVERSIONS REALS**|10.750,00|280.000,00|290.750,00|210.000,00|210.000,00|210.000,00||80.750,00|
+|||**TOTAL GR. PROGRA. 921**|11.920,00|280.000,00|291.920,00|210.066,21|210.066,21|210.066,21||81.853,79|
+
+<!-- pàgina 241 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+**(2025)** 
+
+_Pàg. 88_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 924 PARTICIPACIÓ CIUTADANA** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|924|226<br>22699|Altres despeses diverses|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|||**CTE**<br>**226**<br>**Despeses diverses**|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|||**TOTAL GR. PROGRA. 924**|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+
+<!-- pàgina 242 -->
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+_89_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 925 ATENCIÓ ALS CIUTADANS** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS|PAGAMENTS|OBLIGACIONS|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|925|120<br>12001|Sous del Grup A2|15.827,80|-15.826,80|1,00|1,01||||1,00|
+|925|120<br>12003|Sous del Grup C1|12.122,31||12.122,31|11.741,26|11.315,70|11.315,70||806,61|
+|925|120<br>12006|Triennis|1.933,10||1.933,10|1.729,33|1.718,06|1.718,06||215,04|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|29.883,21|-15.826,80|14.056,41|13.471,60|13.033,76|13.033,76||1.022,65|
+|925|121<br>12100|Complement de destinació|12.786,71|-7.549,39|5.237,32|5.078,66|4.888,84|4.888,84||348,48|
+|925|121<br>12101|Complement específic|19.035,29|-8.162,90|10.872,39|10.543,15|10.149,09|10.149,09||723,30|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|31.822,00|-15.712,29|16.109,71|15.621,81|15.037,93|15.037,93||1.071,78|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|61.705,21|-31.539,09|30.166,12|29.093,41|28.071,69|28.071,69||2.094,43|
+|925|130<br>13000|Retribucions bàsiques|63.771,01||63.771,01|64.089,87|62.450,47|62.450,47||1.320,54|
+|925|130<br>13002|Altres remuneracions||||1,00|||||
+|||**CTE**<br>**130**<br>**Laboral Fix**|63.771,01||63.771,01|64.090,87|62.450,47|62.450,47||1.320,54|
+|||**ART.**<br>**13**<br>**Personal Laboral**|63.771,01||63.771,01|64.090,87|62.450,47|62.450,47||1.320,54|
+|925|160<br>16000|Seguretat Social|16.660,41|-8.308,12|8.352,29|6.416,94|6.416,94|6.416,94||1.935,35|
+|925|160<br>16001|Seguretat Social|21.044,43||21.044,43|21.572,96|21.572,96|21.572,96||-528,53|
+|||**CTE**<br>**160**<br>**Quotes socials**|37.704,84|-8.308,12|29.396,72|27.989,90|27.989,90|27.989,90||1.406,82|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|37.704,84|-8.308,12|29.396,72|27.989,90|27.989,90|27.989,90||1.406,82|
+|||<br>**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|163.181,06|-39.847,21|123.333,85|121.174,18|118.512,06|118.512,06||4.821,79|
+|||**TOTAL GR. PROGRA. 925**|163.181,06|-39.847,21|123.333,85|121.174,18|118.512,06|118.512,06||4.821,79|
+
+<!-- pàgina 243 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+**(2025)** 
+
+_Data obtenció 17/06/2026 9:37:24AM_ 
+
+_Pàg. 90_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 92 SERVEIS DE CARÀCTER GENERAL.** 
+
+### **Grup Prog. 929 IMPREVISTOS I FUNCIONS NO CLASSIFICADES.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|929|227<br>22700|Neteja i lavabo|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+|||**TOTAL GR. PROGRA. 929**|4.710,57||4.710,57|9.064,67|9.064,47|6.452,01|2.612,46|-4.353,90|
+
+<!-- pàgina 244 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_91_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+**Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL.** 
+
+### **Política 93 ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.** 
+
+### **Grup Prog. 931 POLÍTICA ECONÒMICA I FISCAL.** 
+
+||_APLIC._<br> <br>||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES<br>|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS<br>|
+|---|---|---|---|---|---|---|---|---|---|---|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|931|120<br>12000|Sous del Grup A1|71.997,80|-19.688,18|52.309,62|52.309,62|45.766,44|45.766,44||6.543,18|
+|931|120<br>12001|Sous del Grup A2|15.827,80||15.827,80|14.662,98|14.555,93|14.555,93||1.271,87|
+|931|120<br>12003|Sous del Grup C1|72.733,84||72.733,84|75.068,62|72.997,34|72.997,34||-263,50|
+|931|120<br>12004|Sous del Grup C2|10.275,26||10.275,26|9.724,93|8.455,89|8.455,89||1.819,37|
+|931|120<br>12006|Triennis|22.681,43||22.681,43|22.484,42|21.887,18|21.887,18||794,25|
+|||**CTE**<br>**120**<br>**Retribucions bàsiques**|193.516,13|-19.688,18|173.827,95|174.250,57|163.662,78|163.662,78||10.165,17|
+|931|121<br>12100|Complement de destinació|99.190,36|-8.000,00|91.190,36|88.667,92|80.810,87|80.810,87||10.379,49|
+|931|121<br>12101|Complement específic|187.688,83|-15.000,00|172.688,83|168.551,48|161.614,18|161.614,18||11.074,65|
+|931|121<br>12103|Altres complements|9.565,79||9.565,79|9.666,46|9.653,00|9.653,00||-87,21|
+|||**CTE**<br>**121**<br>**Retribucions complementàries**|296.444,98|-23.000,00|273.444,98|266.885,86|252.078,05|252.078,05||21.366,93|
+|||**ART.**<br>**12**<br>**Personal Funcionari**|489.961,11|-42.688,18|447.272,93|441.136,43|415.740,83|415.740,83||31.532,10|
+|931|151<br>15100|Gratificacions|5.960,00||5.960,00|2.557,45|2.526,65|2.526,65||3.433,35|
+|||**CTE**<br>**151**<br>**Gratificacions**|5.960,00||5.960,00|2.557,45|2.526,65|2.526,65||3.433,35|
+|||**ART.**<br>**15**<br>**Incentius al rendiment**|5.960,00||5.960,00|2.557,45|2.526,65|2.526,65||3.433,35|
+|931|160<br>16000|Seguretat Social|132.354,07||132.354,07|136.770,31|136.770,31|136.770,31||-4.416,24|
+|||**CTE**<br>**160**<br>**Quotes socials**|132.354,07||132.354,07|136.770,31|136.770,31|136.770,31||-4.416,24|
+|||**ART.**<br>**16**<br>**Quotes, prestacions i despeses**<br>**socials a càrrec de l'ocupado**|132.354,07||132.354,07|136.770,31|136.770,31|136.770,31||-4.416,24|
+|||**CAP.**<br>**1**<br>**DESPESES DE PERSONAL**|628.275,18|-42.688,18|585.587,00|580.464,19|555.037,79|555.037,79||30.549,21|
+|931|225<br>22502|Tributs de les entitats locals|250,00||250,00|184,07|184,07|184,07||65,93|
+|||**CTE**<br>**225**<br>**Tributs**|250,00||250,00|184,07|184,07|184,07||65,93|
+|931|227<br>22706|Estudis i treballs tècnics|5.495,00||5.495,00|||||5.495,00|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|5.495,00||5.495,00|||||5.495,00|
+
+<!-- pàgina 245 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 92_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 93 ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.** 
+
+### **Grup Prog. 931 POLÍTICA ECONÒMICA I FISCAL.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||**ART.**|**22**<br>**Material, subministraments i**<br>**altres**|5.745,00||5.745,00|184,07|184,07|184,07||5.560,93|
+||**CAP.**|**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|5.745,00||5.745,00|184,07|184,07|184,07||5.560,93|
+|||**TOTAL GR. PROGRA. 931**|634.020,18|-42.688,18|591.332,00|580.648,26|555.221,86|555.221,86||36.110,14|
+
+<!-- pàgina 246 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:37:24AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg._ 
+
+**(2025)** 
+
+_93_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 93 ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.** 
+
+### **Grup Prog. 932 GESTIÓ DEL SISTEMA TRIBUTARI.** 
+
+||_APLIC._||CRÈD|ITS PRESSUPOSTA|RIS|DESPESES|OBLIGACIONS<br>|PAGAMENTS|OBLIGACIONS<br>|ROMANENTS|
+|---|---|---|---|---|---|---|---|---|---|---|
+||<br>|||||<br>|RECONEGUDES||PENDENTS DE|<br>|
+|Cl. Program<br>G. Prog.|a<br>Cl. Econòmica<br>Ct.<br>Subconc|DENOMINACIÓ DELS CONCEPTES<br>.|INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|NETES||PAGAMENT A 31<br>DE DESEMBRE|DE CRÈDIT|
+|932|212<br>21200|Manteniment edificis|200,00|16,40|216,40|16,40||||216,40|
+|||**CTE**<br>**212**<br>**Edificis i altres construccions**|200,00|16,40|216,40|16,40||||216,40|
+|||**ART.**<br>**21**<br>**Reparacions, manteniment i**<br>**conservació**|200,00|16,40|216,40|16,40||||216,40|
+|932|221<br>22100|Energia elèctrica|2.200,00||2.200,00|5.134,00|4.600,32|4.600,32||-2.400,32|
+|932|221<br>22101|Aigua|150,00||150,00|106,42|106,42|106,42||43,58|
+|||**CTE**<br>**221**<br>**Subministraments**|2.350,00||2.350,00|5.240,42|4.706,74|4.706,74||-2.356,74|
+|932|226<br>22690|ALTRES DESPESES DIVERSES|550,00||550,00|235,25|235,25|235,25||314,75|
+|||**CTE**<br>**226**<br>**Despeses diverses**|550,00||550,00|235,25|235,25|235,25||314,75|
+|932|227<br>22700|Neteja i lavabo|7.630,32||7.630,32|7.630,32|6.358,60|5.722,74|635,86|1.271,72|
+|932|227<br>22708|Serveis de recaptació a favor de l'entitat|160.000,00|47.620,00|207.620,00|180.768,80|180.768,80|180.768,80||26.851,20|
+|||**CTE**<br>**227**<br>**Treballs realitzats per altres**<br>**empreses i professionals**|167.630,32|47.620,00|215.250,32|188.399,12|187.127,40|186.491,54|635,86|28.122,92|
+|||**ART.**<br>**22**<br>**Material, subministraments i**<br>**altres**|170.530,32|47.620,00|218.150,32|193.874,79|192.069,39|191.433,53|635,86|26.080,93|
+|||**CAP.**<br>**2**<br>**DESPESES CORRENTS EN**<br>**BÉNS ISERVEIS**|170.730,32|47.636,40|218.366,72|193.891,19|192.069,39|191.433,53|635,86|26.297,33|
+|||**TOTAL GR. PROGRA. 932**|170.730,32|47.636,40|218.366,72|193.891,19|192.069,39|191.433,53|635,86|26.297,33|
+
+<!-- pàgina 247 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+# **(2025)** 
+
+_Data obtenció 17/06/2026 9:37:24AM_ 
+
+_Pàg. 94_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 93 ADMINISTRACIÓ FINANCERA I TRIBUTÀRIA.** 
+
+### **Grup Prog. 934 GESTIÓ DEL DEUTE I DE LA TRESORERIA.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES<br>|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|934|311<br>31100|DESPESES FORMALITACIO|10,00||10,00|||||10,00|
+|||**CTE**<br>**311**<br>**Despeses de formalització,**<br>**modificació i cancel·lació**|10,00||10,00|||||10,00|
+|||**ART.**<br>**31**<br>**De préstecs i altres operacions**<br>**financeres en euros**|10,00||10,00|||||10,00|
+|||**CAP.**<br>**3**<br>**DESPESES FINANCERES**|10,00||10,00|||||10,00|
+|||**TOTAL GR. PROGRA. 934**|10,00||10,00|||||10,00|
+
+<!-- pàgina 248 -->
+
+_Data obtenció 17/06/2026_ 
+
+_9:37:24AM_ 
+
+**(2025)** 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 95_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 94 TRANSFERÈNCIES A ALTRES ADMINISTRACIONS PÚBLIQUES.** 
+
+### **Grup Prog. 941 TRANSFERÈNCIES A COMUNITATS AUTÒNOMES.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CR|MODIFICACIONS<br>ÈDITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|941|453<br>45391|ALTRES SUBVENCIONS A ORGANISMES<br>PÚBLICS DEPENENTS DE CCAA||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||**CTE**<br>**453**<br>**A societats mercantils, entitats**<br>**públiques empresarials i**||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||**ART.**<br>**45**<br>**A Comunitats Autònomes**||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|||**TOTAL GR. PROGRA. 941**||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+
+<!-- pàgina 249 -->
+
+# **Ajuntament de Sant Sadurní d´Anoia** _Data obtenció 17/06/2026 9:37:24AM_ 
+
+# **(2025)** 
+
+_Pàg. 96_ 
+
+## **ESTAT DE LIQUIDACIÓ DE PRESSUPOST DE DESPESES PER GRUP DE PROGRAMA I CONCEPTE** 
+
+### **Àrea de Despesa : 9 ACTUACIONS DE CARÀCTER GENERAL. Política 94 TRANSFERÈNCIES A ALTRES ADMINISTRACIONS PÚBLIQUES.** 
+
+### **Grup Prog. 943 TRANSFERÈNCIES A ALTRES ENTITATS LOCALS.** 
+
+|Cl. Programa<br>G. Prog.|_APLIC._<br> <br>Cl. Econòmica<br>Ct.<br>Subconc.|DENOMINACIÓ DELS CONCEPTES|INICIALS<br>CRÈD|MODIFICACIONS<br>ITS PRESSUPOSTA|DEFINITIVES<br>RIS|DESPESES<br>COMPROMÈS.|OBLIGACIONS<br>RECONEGUDES<br>NETES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE<br>PAGAMENT A 31<br>DE DESEMBRE|ROMANENTS<br>DE CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+|943|463<br>46300|A Mancomunitat|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|||**CTE**<br>**463**<br>**A Mancomunitats**|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|||**ART.**<br>**46**<br>**A Entitats Locals**|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|||**CAP.**<br>**4**<br>**TRANSFERÈNCIES CORRENTS**|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|||**TOTAL GR. PROGRA. 943**|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+
+<!-- pàgina 250 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_1_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|000|3|1|908.344,78|32.281,04|940.625,82|899.653,41|885.685,70|885.685,70||54.940,12|
+|000|3|20|||||||||
+|000|3200|48900||5.000,00|5.000,00|5.000,00||||5.000,00|
+|000|3200|62300||18.500,00|18.500,00|18.140,97|18.140,97|18.140,97||359,03|
+|000|3200|62301|6.000,00||6.000,00|5.899,19|5.899,19|5.899,19||100,81|
+|000|3200|62500|30.000,00||30.000,00|||||30.000,00|
+|000|3|21|21.403,60|418,96|21.822,56|17.880,12|17.461,16|13.860,42|3.600,74|4.361,40|
+|000|3|22|423.167,79|9.318,28|432.486,07|371.238,70|325.371,16|282.178,66|43.192,50|107.114,91|
+|000|3231|22799|35.000,00||35.000,00|23.365,10|17.203,82|12.005,07|5.198,75|17.796,18|
+|000|3232|22799|35.000,00|1.626,90|36.626,90|29.109,64|25.193,72|19.625,41|5.568,31|11.433,18|
+|000|3233|63200|4.000,00|-4.000,00|||||||
+|000|3234|63200||28.333,34|28.333,34|28.333,34|28.333,34|28.333,34|||
+|000|326|489|7.000,00||7.000,00|7.000,00|7.000,00|7.000,00|||
+|000|3265|48904|500,00||500,00|500,00|500,00|500,00|||
+|000|3265|48905|500,00||500,00|500,00|500,00|500,00|||
+|000|3265|48906|500,00||500,00|500,00|500,00|500,00|||
+|000|3265|48907|1.000,00|1.200,00|2.200,00|2.200,00|2.200,00|2.200,00|||
+|000|3265|48908|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|000|3265|48909|1.000,00||1.000,00|1.000,00|1.000,00||1.000,00||
+|000|3265|48910|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|000|3265|48950|23.430,00|20.539,00|43.969,00|36.010,59|21.038,09|20.077,09|961,00|22.930,91|
+|000|4|22||8.000,00|8.000,00|||||8.000,00|
+|001|3|1|120.037,28|-30.000,00|90.037,28|82.324,96|80.128,31|80.128,31||9.908,97|
+|001|3|2|198.000,00||198.000,00|170.016,00|167.041,48|167.041,48||30.958,52|
+|001|3|21|4.300,00|91,23|4.391,23|3.771,54|3.680,31|2.705,42|974,89|710,92|
+|001|3|22|59.160,48|659,42|59.819,90|53.689,25|49.972,17|49.914,60|57,57|9.847,73|
+|001|3|23|||||||||
+|001|3|46|2.892,00||2.892,00|2.892,00|2.892,00|2.892,00|||
+|002|3|22|1.500,00||1.500,00|916,52|916,52|916,52||583,48|
+|003|4|1|145.524,53|10.629,22|156.153,75|156.102,45|153.803,85|153.803,85||2.349,90|
+|003|4|21|3.000,00||3.000,00|2.999,59|2.999,59|2.999,59||0,41|
+|||**Suma**|2.033.260,46|102.597,39|2.135.857,85|1.921.043,37|1.819.461,38|1.758.907,62|60.553,76|316.396,47|
+
+<!-- pàgina 251 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|003|4|22|62.884,65|4.647,31|67.531,96|63.034,07|47.723,86|47.723,86||19.808,10|
+|003|4|23|1.000,00||1.000,00|||||1.000,00|
+|003|4|47|850,00||850,00|726,00|726,00|726,00||124,00|
+|003|9|22|48.572,42|-20.750,26|27.822,16|1.543,22||||27.822,16|
+|004|4910|46700|1.600,00||1.600,00|1.514,57|1.514,57|1.514,57||85,43|
+|004|9|1|100.270,33|1.549,47|101.819,80|100.155,79|94.446,96|94.446,96||7.372,84|
+|004|9|20|92.987,01|8.325,55|101.312,56|100.745,81|95.185,33|78.727,87|16.457,46|6.127,23|
+|004|9204|62601|15.000,00||15.000,00|14.643,06||||15.000,00|
+|004|9|21|11.200,00||11.200,00|9.676,60|4.766,48|3.611,71|1.154,77|6.433,52|
+|004|9|22|107.812,00|334,75|108.146,75|102.159,07|92.574,19|73.355,55|19.218,64|15.572,56|
+|005|3|1|430.352,70||430.352,70|417.095,38|413.638,96|413.638,96||16.713,74|
+|005|3|21|2.950,00|13,34|2.963,34|1.793,83|1.780,49|1.015,48|765,01|1.182,85|
+|005|3|22|36.523,21|3.570,52|40.093,73|38.152,97|35.439,50|29.625,35|5.814,15|4.654,23|
+|005|3266|48002|455,00||455,00|455,00|455,00|455,00|||
+|005|3266|63200|10.500,00||10.500,00|10.476,07|9.851,63|9.851,63||648,37|
+|008|3|22|2.000,00||2.000,00|||||2.000,00|
+|008|3270|62500|20.000,00||20.000,00|8.655,30||||20.000,00|
+|010|9|1|628.275,18|-42.688,18|585.587,00|580.464,19|555.037,79|555.037,79||30.549,21|
+|010|9|2|160.000,00|47.620,00|207.620,00|180.768,80|180.768,80|180.768,80||26.851,20|
+|010|9|21|200,00|16,40|216,40|16,40||||216,40|
+|010|9|22|16.275,32||16.275,32|13.290,06|11.484,66|10.848,80|635,86|4.790,66|
+|012|2|1|177.424,75|887,12|178.311,87|176.579,11|173.725,71|173.725,71||4.586,16|
+|012|2|22|3.860,00|874,00|4.734,00|2.660,00|2.660,00|2.660,00||2.074,00|
+|012|2410|46300|15.553,95|1.088,43|16.642,38|16.642,38|15.346,19|15.346,19||1.296,19|
+|013|1|22||27.876,03|27.876,03|27.876,03|27.876,03|27.876,03|||
+|013|9|1|559.112,90|-43.757,43|515.355,47|508.666,97|501.047,09|501.047,09||14.308,38|
+|013|9|20|653,40|424,71|1.078,11|1.078,11|653,40|544,50|108,90|424,71|
+|013|9200|62300||2.172,15|2.172,15|2.013,86|1.957,78|1.957,78||214,37|
+|013|9200|62301|10.000,00||10.000,00|9.870,41|9.870,41|9.870,41||129,59|
+|013|9200|62500||127.120,60|127.120,60|89.523,18|84.138,99|84.138,99||42.981,61|
+|013|9200|62501|||||||||
+|||**Suma**|4.549.573,28|221.921,90|4.771.495,18|4.401.319,61|4.182.131,20|4.077.422,65|104.708,55|589.363,98|
+
+<!-- pàgina 252 -->
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|013|9209|62500|38.946,73|20.000,00|58.946,73|38.480,87|26.878,47|14.088,77|12.789,70|32.068,26|
+|013|9|21|20.200,00|260,19|20.460,19|13.108,40|9.812,74|6.788,13|3.024,61|10.647,45|
+|013|9210|61000||70.000,00|70.000,00|||||70.000,00|
+|013|9|22|197.151,09|11.356,37|208.507,46|198.654,96|180.080,42|158.846,81|21.233,61|28.427,04|
+|013|92|62200|10.750,00|210.000,00|220.750,00|210.000,00|210.000,00|210.000,00||10.750,00|
+|013|9430|46300|67.160,42|4.279,31|71.439,73|71.439,73|65.843,01|65.843,01||5.596,72|
+|014|2|20|23.000,00||23.000,00|17.424,00|17.424,00||17.424,00|5.576,00|
+|014|2|21|1.000,00|48,18|1.048,18|48,18||||1.048,18|
+|014|2|22|35.147,76|11.780,58|46.928,34|45.651,30|42.541,08|37.257,63|5.283,45|4.387,26|
+|014|2411|46501|8.248,00||8.248,00|8.056,00|7.220,92|7.220,92||1.027,08|
+|014|2411|63900|1.000,00||1.000,00|||||1.000,00|
+|015|0|31|130.107,74|-5.500,00|124.607,74|82.025,50|82.025,50|82.025,50||42.582,24|
+|015|0|35|20.750,00||20.750,00|4.327,76|4.327,76|4.326,59|1,17|16.422,24|
+|015|0|9|552.789,31|64.547,65|617.336,96|616.593,27|616.593,27|616.593,27||743,69|
+|015|9|31|10,00||10,00|||||10,00|
+|020|1|1|465.066,08||465.066,08|463.956,51|456.010,91|456.010,91||9.055,17|
+|020|1|20|6.276,27||6.276,27|5.977,40|5.977,40|5.977,40||298,87|
+|020|1|21|600,00||600,00|48,74|48,74|48,74||551,26|
+|020|1|22|335.184,00|-8.292,17|326.891,83|305.991,76|236.955,74|211.376,96|25.578,78|89.936,09|
+|020|1532|61900||190.000,00|190.000,00|||||190.000,00|
+|020|1610|63300|92.000,00||92.000,00|||||92.000,00|
+|020|16|62300|15.000,00|9.575,90|24.575,90|24.575,90|5.396,64|5.396,64||19.179,26|
+|020|3374|63200||70.000,00|70.000,00|44.509,71|15.353,40|15.353,40||54.646,60|
+|020|3422|63200|||||||||
+|020|4250|62301|||||||||
+|020|4500|62500|||||||||
+|020|4500|63200|||||||||
+|020|4540|61901|||||||||
+|020|45|60900|178.817,20||178.817,20|162.717,82||||178.817,20|
+|020|9200|61900||50.000,00|50.000,00|||||50.000,00|
+|020|9|22|105.870,00|79.130,00|185.000,00|87.511,78|28.415,40|21.437,37|6.978,03|156.584,60|
+|||**Suma**|6.854.647,88|999.107,91|7.853.755,79|6.802.419,20|6.193.036,60|5.996.014,70|197.021,90|1.660.719,19|
+
+<!-- pàgina 253 -->
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_4_ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|020|92|63900|64.130,00|-39.900,00|24.230,00|6.929,67|2.337,72||2.337,72|21.892,28|
+|025|3|1|138.183,11|2.775,59|140.958,70|140.958,70|138.677,22|138.677,22||2.281,48|
+|025|3|20|27.500,00||27.500,00|||||27.500,00|
+|025|3|21|500,00||500,00|170,61|170,61|170,61||329,39|
+|025|3|22|58.249,21|8.378,05|66.627,26|38.833,92|28.243,87|27.320,27|923,60|38.383,39|
+|025|3322|48900|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|025|4|22|84.397,50|-2.171,95|82.225,55|45.942,19||||82.225,55|
+|025|4910|64100|||||||||
+|030|3|1|47.633,91|238,16|47.872,07|47.506,90|46.796,25|46.796,25||1.075,82|
+|030|3111|48900|300,00||300,00|||||300,00|
+|030|3111|48901|480,00|480,00|960,00|960,00|960,00|960,00|||
+|030|3111|48903|320,00||320,00|||||320,00|
+|030|3111|48904|500,00|125,00|625,00|625,00|625,00|625,00|||
+|030|3111|48905|1.500,00|1.500,00|3.000,00|3.000,00|3.000,00|3.000,00|||
+|030|3111|48906|1.800,00|1.800,00|3.600,00|3.600,00|3.600,00|3.600,00|||
+|030|3111|48907|2.897,06||2.897,06|2.897,06|2.897,06|2.897,06|||
+|030|3|20|14.689,55|-8.135,85|6.553,70|6.553,70|6.553,70|6.553,70|||
+|030|3|21|831,00|10,26|841,26|10,26||||841,26|
+|030|3|22|75.052,60|10.735,85|85.788,45|77.403,71|68.865,80|57.572,41|11.293,39|16.922,65|
+|031|2|1|441.578,96|-4.503,00|437.075,96|415.553,81|383.886,27|383.886,27||53.189,69|
+|031|2|2||100,03|100,03|100,03|100,03|100,03|||
+|031|2|21|800,00|66,55|866,55|728,25|661,70|661,70||204,85|
+|031|2|22|38.204,06||38.204,06|35.541,78|30.981,03|26.725,43|4.255,60|7.223,03|
+|031|2310|46500|133.831,46||133.831,46|131.915,80|131.915,80|131.915,80||1.915,66|
+|031|2310|46501|30.000,00||30.000,00|30.000,00|30.000,00|30.000,00|||
+|031|2310|48902|1.500,00|375,00|1.875,00|1.875,00|1.875,00|1.875,00|||
+|031|2310|48903|25.000,00|-13.250,00|11.750,00|11.750,00|11.750,00|11.750,00|||
+|031|2310|48905|3.200,00|715,00|3.915,00|3.915,00|3.915,00|3.915,00|||
+|031|2310|48950|52.739,24|19.500,00|72.239,24|68.962,85|68.962,85|56.754,11|12.208,74|3.276,39|
+|031|2316|62200|4.500,00|244.305,55|248.805,55|247.483,64|247.483,63|247.483,63||1.321,92|
+|031|3|1|89.745,49|-10.161,30|79.584,19|70.200,18|46.895,36|46.895,36||32.688,83|
+|||**Suma**|8.195.711,03|1.212.090,85|9.407.801,88|8.196.837,26|7.455.190,50|7.227.149,55|228.040,95|1.952.611,38|
+
+<!-- pàgina 254 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|031|3|2|30.000,00|20.000,00|50.000,00|50.000,00|46.976,02|38.351,33|8.624,69|3.023,98|
+|031|3|20|566,28||566,28|566,28|566,28|471,90|94,38||
+|031|3|21|1.000,00|82,68|1.082,68|593,00|510,32||510,32|572,36|
+|031|3|22|35.243,24|5.310,16|40.553,40|37.514,27|31.718,90|27.735,04|3.983,86|8.834,50|
+|031|3|26|88.935,00|-15.435,50|73.499,50|73.499,50|73.499,40|67.374,45|6.124,95|0,10|
+|032|3|20|19.199,54||19.199,54|18.969,90|18.446,90|16.862,47|1.584,43|752,64|
+|032|3|21|1.100,00||1.100,00|47,19|47,19|47,19||1.052,81|
+|032|3|22|30.430,64|5.273,42|35.704,06|26.737,29|23.847,73|23.332,31|515,42|11.856,33|
+|032|3|26|60.844,13|8.000,00|68.844,13|64.767,41|64.488,80|39.893,68|24.595,12|4.355,33|
+|033|2313|49000|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|034|2|2|1.000.000,00|271.918,75|1.271.918,75|1.000.000,00|967.792,68|868.675,82|99.116,86|304.126,07|
+|034|2|22|390.000,00|20.740,21|410.740,21|352.143,54|319.613,30|256.639,32|62.973,98|91.126,91|
+|034|2316|64000|||||||||
+|034|2316|74000|25.000,00|22.096,03|47.096,03|47.090,19|19.294,91|1.180,00|18.114,91|27.801,12|
+|034|2316|85090||7.438,00|7.438,00|7.437,96|7.437,96|7.437,96||0,04|
+|034|2|7||22.808,50|22.808,50|22.808,50|22.808,50|22.808,50|||
+|035|2|22|30.223,04|17.589,78|47.812,82|46.208,03|37.307,03|20.498,31|16.808,72|10.505,79|
+|035|2|26|7.681,12|4.503,00|12.184,12|12.184,12|12.184,12|12.184,12|||
+|041|4|1|84.292,01|731,76|85.023,77|83.970,16|82.356,28|82.356,28||2.667,49|
+|041|4|20|12.100,00||12.100,00|11.918,50|11.918,50||11.918,50|181,50|
+|041|4|22|49.741,44|29.238,45|78.979,89|70.593,84|70.014,98|46.508,07|23.506,91|8.964,91|
+|041|4310|48900|22.000,00||22.000,00|22.000,00|22.000,00|22.000,00|||
+|041|4313|62300||1.000,00|1.000,00|974,96|974,96|974,96||25,04|
+|041|4320|48900||5.500,00|5.500,00|5.500,00|5.500,00|5.500,00|||
+|042|2|16200|12.000,00|-3.985,00|8.015,00|376,40|376,40|256,40|120,00|7.638,60|
+|042|2|16204|20.274,95|3.985,00|24.259,95|24.259,95||||24.259,95|
+|042|9|1|397.855,12|29.862,81|427.717,93|408.006,91|385.007,76|385.007,76||42.710,17|
+|042|9|16|23.419,20|22.848,15|46.267,35|22.848,15||||46.267,35|
+|042|9|16204|1.600,00||1.600,00|1.297,30|1.297,30|1.297,30||302,70|
+|042|9205|15001|68.880,00|67.199,45|136.079,45|136.079,45|136.078,49|136.078,49||0,96|
+|042|9205|16001|12.422,20|62,11|12.484,31|6.937,61|6.355,38|6.355,38||6.128,93|
+|||**Suma**|10.622.518,94|1.758.858,61|12.381.377,55|10.754.167,67|9.825.610,59|9.318.976,59|506.634,00|2.555.766,96|
+
+<!-- pàgina 255 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_6_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|042|9|22|127.731,40|31.515,20|159.246,60|83.058,94|76.843,97|67.071,02|9.772,95|82.402,63|
+|042|9|23|11.500,00||11.500,00|4.487,52|4.487,52|4.487,52||7.012,48|
+|042|9|830|2,50|5.500,00|5.502,50|5.500,00|5.500,00|5.500,00||2,50|
+|042|9|831|2,50|12.852,03|12.854,53|12.852,03|12.852,03|12.852,03||2,50|
+|043|4|1|230.017,21|17.945,05|247.962,26|245.834,15|241.460,15|241.460,15||6.502,11|
+|043|4|20|566,28||566,28|566,28|566,28|471,90|94,38||
+|043|4|21|4.000,00|9.814,14|13.814,14|12.522,30|11.942,62|10.288,49|1.654,13|1.871,52|
+|043|4|22|70.760,26|-13.425,89|57.334,37|52.688,09|42.575,40|38.124,52|4.450,88|14.758,97|
+|043|4320|22002|3.400,00||3.400,00|1.368,90|1.368,90|1.368,90||2.031,10|
+|043|4320|46700|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|043|4320|48901|5.000,00|1.750,00|6.750,00|5.000,00|5.000,00|5.000,00||1.750,00|
+|043|4320|48902|7.000,00|1.875,00|8.875,00|8.875,00|8.875,00|8.875,00|||
+|043|4320|62300|||||||||
+|043|4320|62301|38.500,00|8.700,89|47.200,89|43.812,38|41.125,42|39.959,10|1.166,32|6.075,47|
+|043|4320|62500|5.000,00|-5.000,00|||||||
+|043|4320|62501||225.000,00|225.000,00|172.119,31||||225.000,00|
+|043|4321|22|223.032,69|3.096,45|226.129,14|224.133,22|172.390,56|140.517,26|31.873,30|53.738,58|
+|043|4321|22791|125.000,00|4.202,11|129.202,11|102.070,03|100.475,76|85.965,36|14.510,40|28.726,35|
+|050|1|1|704.738,80|14.694,15|719.432,95|715.910,38|706.825,50|706.825,50||12.607,45|
+|050|1|20|9.500,00||9.500,00|6.463,86|6.463,86|6.463,86||3.036,14|
+|050|1|21|159.400,33|-530,30|158.870,03|135.511,74|111.495,22|102.184,26|9.310,96|47.374,81|
+|050|1|22|126.767,80|5.419,65|132.187,45|99.751,21|87.426,55|87.287,70|138,85|44.760,90|
+|050|1532|61900|||||||||
+|050|1532|61901||250.000,00|250.000,00|249.999,26|240.994,49|145.381,50|95.612,99|9.005,51|
+|050|1532|61905||51.506,48|51.506,48|50.058,79|42.745,00|42.745,00||8.761,48|
+|050|1532|61906|22.440,00||22.440,00|20.198,53||||22.440,00|
+|050|1533|61900|10.000,00||10.000,00|8.052,83|8.052,83|8.052,83||1.947,17|
+|050|1533|62300|22.465,00||22.465,00|5.088,27|5.088,27|5.088,27||17.376,73|
+|050|1533|62402|||||||||
+|050|1533|62500|12.500,00||12.500,00|9.106,46|9.106,46|9.106,46||3.393,54|
+|050|9209|62500||48.500,00|48.500,00|48.387,90|48.387,90|48.387,90||112,10|
+|||**Suma**|12.544.843,71|2.432.273,57|14.977.117,28|13.080.585,05|11.820.660,28|11.145.441,12|675.219,16|3.156.457,00|
+
+<!-- pàgina 256 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|051|1|1|457.911,71|32.143,37|490.055,08|489.252,24|469.247,06|469.247,06||20.808,02|
+|051|1|20|74.359,42|3.000,00|77.359,42|76.953,59|69.663,77|60.055,65|9.608,12|7.695,65|
+|051|1|21|39.500,00||39.500,00|28.771,95|28.771,95|28.576,44|195,51|10.728,05|
+|051|1|22|294.143,01|-3.900,00|290.243,01|261.643,50|241.083,47|222.026,89|19.056,58|49.159,54|
+|060|3|1|872.196,73|30.999,48|903.196,21|897.080,36|879.305,58|879.305,58||23.890,63|
+|060|3|20|7.605,72|1.112,74|8.718,46|8.718,46|7.605,72|6.338,10|1.267,62|1.112,74|
+|060|3|21|69.600,00|11.678,24|81.278,24|73.190,22|66.765,18|62.983,55|3.781,63|14.513,06|
+|060|3|22|394.950,26|54.292,46|449.242,72|436.577,93|366.941,69|323.620,97|43.320,72|82.301,03|
+|060|3410|48900|20.000,00||20.000,00|19.182,21|19.182,21|19.182,21||817,79|
+|060|3410|48901|34.000,00|8.500,00|42.500,00|42.500,00|42.500,00|42.500,00|||
+|060|3410|48902|1.575,00||1.575,00|||||1.575,00|
+|060|3410|48911|10.000,00||10.000,00|10.000,00|10.000,00|10.000,00|||
+|060|3410|48912||8.500,00|8.500,00|8.500,00|8.500,00|8.500,00|||
+|060|3420|61900||55.763,47|55.763,47|55.751,52|53.416,06|53.416,06||2.347,41|
+|060|3420|62300|3.000,00|6.000,00|9.000,00|5.961,84|5.961,84|5.961,84||3.038,16|
+|060|3420|63200||718.000,00|718.000,00|||||718.000,00|
+|060|3420|63201|||||||||
+|060|3421|63200||647.334,09|647.334,09|642.447,05|576.442,22|576.442,22||70.891,87|
+|060|3422|62300|||||||||
+|060|3423|61900||22.914,42|22.914,42|||||22.914,42|
+|060|34|48905|10.000,00|10.000,00|20.000,00|20.000,00|20.000,00|20.000,00|||
+|060|34|63201||35.781,00|35.781,00|||||35.781,00|
+|060|3|48|3.000,00||3.000,00|||||3.000,00|
+|070|1|1|1.276.910,55|81.560,78|1.358.471,33|1.348.712,28|1.336.528,56|1.332.615,66|3.912,90|21.942,77|
+|070|1|2|12.000,00||12.000,00|6.237,55|6.237,55|6.237,55||5.762,45|
+|070|1|20|51.914,24||51.914,24|50.257,18|47.558,29|39.801,40|7.756,89|4.355,95|
+|070|1|21|4.100,00|41,02|4.141,02|2.100,55|2.059,53|1.660,23|399,30|2.081,49|
+|070|1|22|67.580,79|-8.125,69|59.455,10|51.957,08|47.309,57|42.469,20|4.840,37|12.145,53|
+|070|1330|62200|50.000,00|175.000,00|225.000,00|151.001,66||||225.000,00|
+|070|1330|62300|3.000,00|5.100,00|8.100,00|7.737,51|2.655,88|2.655,88||5.444,12|
+|070|1330|62600|6.500,00|3.600,00|10.100,00|7.750,05||||10.100,00|
+|||**Suma**|16.308.691,14|4.331.568,95|20.640.260,09|17.782.869,78|16.128.396,41|15.359.037,61|769.358,80|4.511.863,68|
+
+<!-- pàgina 257 -->
+
+_Data obtenció_ 
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_8_ 
+
+**(2025)** 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|070|9|22|16.670,00||16.670,00|16.663,43|4.513,27|4.513,27||12.156,73|
+|080|3|1|166.242,70|-1.192,42|165.050,28|160.451,24|150.394,37|150.394,37||14.655,91|
+|080|3|20|566,28||566,28|566,28|566,28|471,90|94,38||
+|080|3|21|1.115,80|7,19|1.122,99|617,04|609,85|609,85||513,14|
+|080|3|22|344.212,95|28.668,27|372.881,22|359.534,95|271.437,24|226.789,09|44.648,15|101.443,98|
+|080|3300|41000|500,00||500,00|500,00|500,00|500,00|||
+|080|3340|48900|19.000,00|18.400,00|37.400,00|31.640,01|15.259,01|15.259,01||22.140,99|
+|080|3340|48901|25.000,00|6.250,00|31.250,00|31.250,00|31.250,00|31.250,00|||
+|080|3340|48903|6.400,00|1.600,00|8.000,00|8.000,00|8.000,00|8.000,00|||
+|080|3340|48904|3.000,00||3.000,00|3.000,00|3.000,00|3.000,00|||
+|080|3340|48905|2.000,00|250,00|2.250,00|2.250,00|2.250,00|2.250,00|||
+|080|3340|48906|1.100,00|534,25|1.634,25|1.634,25|1.634,25|1.634,25|||
+|080|3340|48907|1.100,00|475,00|1.575,00|1.575,00|1.575,00|1.575,00|||
+|080|3340|48908|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+|080|3340|48909|1.100,00|275,00|1.375,00|1.375,00|1.375,00|1.375,00|||
+|080|3340|48910|12.000,00|12.000,00|24.000,00|24.000,00|24.000,00|24.000,00|||
+|080|3340|48911|1.000,00||1.000,00|1.000,00|1.000,00|1.000,00|||
+|080|3340|48912|3.000,00|450,00|3.450,00|3.450,00|3.450,00|3.450,00|||
+|080|3340|48913|9.450,00|2.362,50|11.812,50|11.812,50|4.725,00|4.725,00||7.087,50|
+|080|3340|48914|2.800,00|225,00|3.025,00|3.025,00|3.025,00|3.025,00|||
+|080|3340|48915||925,00|925,00|925,00|925,00|925,00|||
+|080|3340|48919|1.100,00|300,00|1.400,00|1.400,00|1.125,00|1.125,00||275,00|
+|080|3340|48920|500,00||500,00|500,00|500,00|500,00|||
+|080|3360|60900|||||||||
+|080|3380|48900||600,00|600,00|600,00|600,00|500,00|100,00||
+|080|3382|22799|13.100,00|-4.400,00|8.700,00|8.651,50|8.651,50|8.651,50||48,50|
+|081|3|1|302.654,59|2.868,00|305.522,59|295.902,83|295.478,08|295.478,08||10.044,51|
+|081|3|21|2.400,00|326,82|2.726,82|1.992,00|1.610,73|1.610,73||1.116,09|
+|081|3|22|122.752,56|5.635,50|128.388,06|127.983,44|106.910,74|94.478,73|12.432,01|21.477,32|
+|082|3|20|19.000,00||19.000,00|18.137,90|18.137,90|18.137,90||862,10|
+|082|3|22|32.000,00|6.497,86|38.497,86|36.658,39|33.718,59|33.447,95|270,64|4.779,27|
+|||**Suma**|17.419.556,02|4.414.626,92|21.834.182,94|18.939.065,54|17.125.718,22|16.298.814,24|826.903,98|4.708.464,72|
+
+<!-- pàgina 258 -->
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BOR|SA DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||<br>PAGAMENT A 31 DE<br>DESEMBRE||
+|090|1|1|71.427,76|176,18|71.603,94|69.044,45|64.603,69|64.603,69||7.000,25|
+|090|1|22|393.768,59|-115.493,32|278.275,27|277.352,81|275.715,51|207.710,79|68.004,72|2.559,76|
+|090|1621|46300|1.623.045,78|145.727,76|1.768.773,54|1.768.773,54|1.631.600,14|1.631.600,14||137.173,40|
+|090|1621|61900||17.888,04|17.888,04|17.888,04|17.888,04|17.888,04|||
+|090|1700|46300|17.000,00|17.000,00|34.000,00|34.000,00|34.000,00|34.000,00|||
+|090|1700|48950|1.400,00||1.400,00|1.330,55|1.330,55|1.330,55||69,45|
+|090|1700|61900|||||||||
+|090|1722|46600|20.520,00||20.520,00|20.520,00|20.520,00|20.520,00|||
+|090|1|86||14.800,00|14.800,00|14.800,00|14.800,00|14.800,00|||
+|091|9|22|8.500,00|-7.500,00|1.000,00|||||1.000,00|
+|092|1|1|158.521,28|792,60|159.313,88|152.184,81|147.303,52|147.303,52||12.010,36|
+|092|1|21|750,00||750,00|||||750,00|
+|092|1|22|36.565,00|-3.965,00|32.600,00|15.968,61|15.568,61|11.103,69|4.464,92|17.031,39|
+|092|1521|48900|2.093,58|176,92|2.270,50|2.270,44|2.135,94|1.605,81|530,13|134,56|
+|092|1521|60900||8.385,40|8.385,40|1.469,43|1.469,43|1.469,43||6.915,97|
+|092|1521|63200||1.423,00|1.423,00|||||1.423,00|
+|093|4|22|192.214,50|15.806,49|208.020,99|208.020,99|208.020,87|159.334,23|48.686,64|0,12|
+|093|4413|48900|2.200,00||2.200,00|2.170,65|2.170,65|2.170,65||29,35|
+|100|9|1|260.318,18|1.301,61|261.619,79|259.892,90|252.897,30|252.897,30||8.722,49|
+|100|9120|48950|74.662,40|-350,31|74.312,09|60.264,00|60.264,00|60.264,00||14.048,09|
+|100|9|16200|1.020,00||1.020,00|||||1.020,00|
+|100|9|23|99.000,00||99.000,00|97.280,00|97.280,00|97.280,00||1.720,00|
+|101|2313|49000||60.000,00|60.000,00|58.300,00|58.300,00||58.300,00|1.700,00|
+|101|4|46||31.000,00|31.000,00|31.000,00|31.000,00|31.000,00|||
+|101|9|1|51.300,60|256,48|51.557,08|51.110,76|49.358,95|49.358,95||2.198,13|
+|101|9124|48903|1.200,00||1.200,00|1.115,50|1.115,50|1.115,50||84,50|
+|101|9124|48950|2.130,00|350,31|2.480,31|2.480,31|2.480,31|2.480,31|||
+|101|9124|48951|2.300,00||2.300,00|2.234,00|2.234,00|2.234,00||66,00|
+|101|9124|48952|1.250,00||1.250,00|1.250,00|1.250,00|1.250,00|||
+|101|9124|48953|500,00||500,00|500,00|500,00|500,00|||
+|101|9124|48954|1.100,00||1.100,00|1.100,00|1.100,00|1.100,00|||
+|||**Suma**|20.442.343,69|4.602.403,08|25.044.746,77|22.091.387,33|20.120.625,23|19.113.734,84|1.006.890,39|4.924.121,54|
+
+<!-- pàgina 259 -->
+
+_17/06/2026_ 
+
+_9:38:27AM_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_10_ 
+
+**(2025)** 
+
+## _Data obtenció_ 
+
+_Pàg._ 
+
+## **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST PER BORSA DE VINCULACIÓ** 
+
+## I.LIQUIDACIÓ DEL PRESSUPOST DE DESPESES PER BORSES DE VINCULACIÓ 
+
+|BORS|A DE VI|NCULACIÓ|CR|ÈDITS PRESSUPOSTARIS||DESPESES|OBLIGACIONS<br>RECONEGUDES|PAGAMENTS|OBLIGACIONS<br>PENDENTS DE|ROMANENTS DE<br>CRÈDIT|
+|---|---|---|---|---|---|---|---|---|---|---|
+||||INICIALS|MODIFICACIONS|DEFINITIVES|COMPROMÈS.|<br>NETES||PAGAMENT A 31 DE<br>DESEMBRE||
+|101|9124|48955|2.000,00||2.000,00|2.000,00|2.000,00|2.000,00|||
+|101|9124|48956|220,00||220,00|217,80|217,80|217,80||2,20|
+|101|9124|48957|650,00||650,00|647,05|647,05|647,05||2,95|
+|101|9|22|25.500,00|22.000,00|47.500,00|35.071,90|35.071,90|33.548,39|1.523,51|12.428,10|
+|101|9410|45391||1.350,00|1.350,00|574,86|574,86||574,86|775,14|
+|101|9|48<br>**Suma**|300,00<br>20.471.013,69|4.625.753,08|300,00<br>25.096.766,77|300,00<br>22.130.198,94|300,00<br>20.159.436,84|300,00<br>19.150.448,08|1.008.988,76|4.937.329,93|
+
+<!-- pàgina 260 -->
+
+_Data obtenció 9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 1_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVISIONS PRESSUPOS|TÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS<br>MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|013<br>11200|IBI DE NATURALESA RUSTEGA|24.187,81|24.187,81|24.711,40|163,30||24.548,10|22.736,76|1.811,34|360,29|
+|013<br>11300|IBI DE NATURALESA URBANA|5.579.884,16|5.579.884,16|5.491.365,22|76.207,80||5.415.157,42|5.173.577,97|241.579,45|-164.726,74|
+|013<br>11500|IMPOST SOBRE VEHILES DE<br>TRACCIO MECANICA|776.500,00|776.500,00|824.774,70|8.715,93|85,84|815.972,93|738.228,13|77.744,80|39.472,93|
+|013<br>11600|IMPOST SOBRE INCREMENT DE<br>VALOR TERRENYS NATURALESA|360.000,00|360.000,00|517.313,44|6.783,05||510.530,39|475.925,33|34.605,06|150.530,39|
+|013<br>13000|IMPOST SOBRE ACTIVITATS<br>ECONOMIQUES|2.307.521,44|2.307.521,44|2.059.182,17|1.231,62||2.057.950,55|2.056.370,68|1.579,87|-249.570,89|
+|020<br>29000|IMPOST SOBRE<br>CONSTRUCCIONS|440.000,00|440.000,00|272.995,52|978,36||272.017,16|246.436,95|25.580,21|-167.982,84|
+|090<br>30200|RECOLLIDA ESCOMBRARIES|2.357.386,30|2.357.386,30|2.331.700,97|2.452,48||2.329.248,49|2.266.705,98|62.542,51|-28.137,81|
+|050<br>30900|CEMENTIRI|70.000,00|70.000,00|77.244,62|281,92||76.962,70|64.130,33|12.832,37|6.962,70|
+|031<br>31100|TELEASSISTENCIA|3.000,00|3.000,00|4.053,48|||4.053,48|3.984,76|68,72|1.053,48|
+|000<br>31200|ESCOLA BRESSOL<br>FIL·LOXERETA|44.338,80|44.338,80|40.281,57|184,00||40.097,57|36.385,23|3.712,34|-4.241,23|
+|005<br>31200|TAXA SERVEIS EDUCATIUS<br>ESCOLA DE MÚSICA|145.392,11|145.392,11|153.744,59|||153.744,59|152.774,51|970,08|8.352,48|
+|000<br>31201|TAXA ESCOLA BRESSOL<br>ESPURNA|50.000,00|50.000,00|59.403,25|40,00||59.363,25|56.937,96|2.425,29|9.363,25|
+|005<br>31201|MUSICOTERÀPIA|3.986,00|3.986,00|2.847,20|||2.847,20|2.847,20||-1.138,80|
+|000<br>31202|MENJADOR ESCOLA BRESSOL<br>FIL·LOXERETA|35.000,00|35.000,00|21.599,86|||21.599,86|20.370,96|1.228,90|-13.400,14|
+|000<br>31203|MENJADOR ESCOLA BRESSOL<br>ESPURNA|35.000,00|35.000,00|35.662,73|||35.662,73|34.708,01|954,72|662,73|
+|031<br>31300|ACTIVITATS CASAL D'AVIS|7.975,00|7.975,00|3.830,00|||3.830,00|3.790,00|40,00|-4.145,00|
+|060<br>31300|ACTIVITATS ESPORTIVES|382.563,21|382.563,21|452.383,59|744,40||451.639,19|450.345,33|1.293,86|69.075,98|
+|001<br>31900|INDEX|200,00|200,00|288,40|||288,40|288,40||88,40|
+|013<br>31900|UTILITZACIO SALA DE PLENS|1.400,00|1.400,00|4.500,00|||4.500,00|4.100,00|400,00|3.100,00|
+|014<br>31900|VIVER D'EMPRESES|13.555,00|13.555,00|7.483,08|||7.483,08|7.483,08||-6.071,92|
+|031<br>31900|CENTRE CIVIC|2.800,00|2.800,00|2.233,00|||2.233,00|933,00|1.300,00|-567,00|
+|080<br>31900|LLOGUER DE SALES|900,00|900,00|877,62|||877,62|762,59|115,03|-22,38|
+|090<br>31900|FACTURACIONS MEDI AMBIENT|5.000,00|5.000,00||94,33||-94,33|-94,33||-5.094,33|
+|001<br>31901|CASAL D'ESTIU|82.000,00|82.000,00|84.987,10|355,50||84.631,60|84.631,60||2.631,60|
+||**Suma**|12.728.589,83|12.728.589,83|12.473.463,51|98.232,69|85,84|12.375.144,98|11.904.360,43|470.784,55|-353.444,85|
+
+<!-- pàgina 261 -->
+
+_Data obtenció_ 
+
+_9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_2_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOS|TÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|080<br>31901|BIBLIOTECA|2.100,00||2.100,00|2.032,00|||2.032,00|2.032,00||-68,00|
+|020<br>32100|TAXA LLICENCIA<br>URBANISTIQUES|201.916,54||201.916,54|175.282,08|||175.282,08|117.901,10|57.380,98|-26.634,46|
+|020<br>32200|TAXA LLICENCIES PRIMERA<br>OCUPACIO|2.500,00||2.500,00|2.259,70|||2.259,70|1.585,29|674,41|-240,30|
+|020<br>32300|TAXA INTERVENCIO MUNICIPAL<br>EN LES ACTIVITATS I|20.000,00||20.000,00|13.826,38|150,00||13.676,38|10.576,38|3.100,00|-6.323,62|
+|013<br>32500|TAXA PER L'EXPEDICIÓ DE<br>DOCUMENTS|7.000,00||7.000,00|5.918,40|||5.918,40|5.218,91|699,49|-1.081,60|
+|070<br>32501|TAXA DOCUMENTS<br>ADMINISTRATIUS|1.500,00||1.500,00|1.900,80|||1.900,80|1.900,80||400,80|
+|070<br>32600|TAXA PER RETIRADA DE<br>VEHICLES, DESBALLASTAMENT I|6.885,14||6.885,14|5.236,36|||5.236,36|5.236,36||-1.648,78|
+|070<br>32601|TAXA PER DESBALLESTAR<br>RESIDUS SOLIDS URBANS|||||||||||
+|013<br>33100|TAXA PER L'ENTRADA DE<br>VEHICLES (GUALS)|125.500,00||125.500,00|124.815,21|248,94||124.566,27|118.999,39|5.566,88|-933,73|
+|020<br>33200|OCUPACIO SUBSOL EMPRESES<br>SUBMINISTRADORES|275.000,00||275.000,00|302.079,97|54,55||302.025,42|268.724,86|33.300,56|27.025,42|
+|070<br>33500|TAXA PER OCUPACIO VIA<br>PUBLICA AMB TERRASSES|25.000,00||25.000,00|65.672,70|||65.672,70|37.624,97|28.047,73|40.672,70|
+|040<br>33900|MERCAT|66.015,22||66.015,22|62.735,17|2.969,64||59.765,53|48.031,38|11.734,15|-6.249,69|
+|070<br>33900|ALTRES TAXES PER LA<br>UTILITZACIO PRIVATIVA DEL||||11.681,38|||11.681,38|6.695,60|4.985,78|11.681,38|
+|080<br>34400|ENTRADES FESTES POPULARS|900,00||900,00|4.370,00|||4.370,00|4.370,00||3.470,00|
+|005<br>34900|ALTRES PREUS PUBLICS|1.250,00||1.250,00|875,00|||875,00|875,00||-375,00|
+|006<br>34900|ATRES PUBLICITAT RADIO<br>MUNICIPAL|250,00||250,00|113,00|19,32||93,68|93,68||-156,32|
+|043<br>34900|FIRA CAVATAST|12.500,00||12.500,00|10.375,62|||10.375,62|9.450,00|925,62|-2.124,38|
+|080<br>34900|PUBLICITAT PROGRAMA DE<br>FIRES|6.300,00||6.300,00|4.275,04|12,00||4.263,04|3.135,76|1.127,28|-2.036,96|
+|006<br>34901|PUBLICITAT XARXA RADIO<br>MUNICIPAL|24.000,00||24.000,00|22.970,00|||22.970,00|19.940,00|3.030,00|-1.030,00|
+|043<br>34901|TIQUETS CAVATAST|230.000,00||230.000,00|196.802,73|||196.802,73|196.802,73||-33.197,27|
+|080<br>34901|PUBLICITAT FIL|1.500,00||1.500,00|1.995,48|||1.995,48|1.995,48||495,48|
+|013<br>36000|VENDA DE PRODUCCIONS<br>PROPIES|2.500,00||2.500,00|2.151,50|||2.151,50|1.763,90|387,60|-348,50|
+||**Suma**|13.741.206,73||13.741.206,73|13.490.832,03|101.687,14|85,84|13.389.059,05|12.767.314,02|621.745,03|-352.147,68|
+
+<!-- pàgina 262 -->
+
+_Data obtenció_ 
+
+_9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_3_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|043<br>36000|VENDA DE PRODUCCIONS<br>PROPIES|12.000,00||12.000,00|18.663,62|||18.663,62|17.255,61|1.408,01|6.663,62|
+|043<br>36001|VENDES ALIENES|1.000,00||1.000,00|1.245,80|||1.245,80|1.245,80||245,80|
+|043<br>36002|VENDES BOTIGA|1.000,00||1.000,00|||||||-1.000,00|
+|013<br>38900|REINTEGRAMENT<br>D'OPERACIONS TANCATS|1.000,00||1.000,00|292.610,44|||292.610,44|292.610,44||291.610,44|
+|031<br>39000|INGRESSOS DINAR GENT GRAN|5.500,00||5.500,00|600,00|||600,00|600,00||-4.900,00|
+|020<br>39100|MULTES PER INFRACCIONS<br>URBANÍSTIQUES|2.500,00||2.500,00|||||||-2.500,00|
+|010<br>39110|MULTES PER INFRACCIONS<br>TRIBUTÀRIES I ANÀLOGUES.|4.000,00||4.000,00|3.737,40|1.274,52||2.462,88|2.462,88||-1.537,12|
+|070<br>39120|MULTES PER INFRACCIONS DE<br>L'ORDENANÇA DE CIRCULACIÓ.|80.000,00|47.620,00|127.620,00|134.650,00|46.990,00||87.660,00|47.946,23|39.713,77|-39.960,00|
+|041<br>39190|Altres multes i sancions||||751,00|||751,00||751,00|751,00|
+|070<br>39190|ALTRES MULTS I SANCIONS.<br>INFRACCIONS INCÍVIQUES|5.000,00||5.000,00|11.033,65|420,00||10.613,65|2.860,60|7.753,05|5.613,65|
+|010<br>39211|RECÀRREC DE<br>CONSTRENYIMENT.|2.000,00||2.000,00|4.780,95|1,63||4.779,32|4.779,31|0,01|2.779,32|
+|010<br>39300|INTERESSOS DE DEMORA|10.000,00||10.000,00|14.670,20|2.219,76||12.450,44|11.751,87|698,57|2.450,44|
+|013<br>39800|INDEMNITZACIONS<br>D'ASSEGURANCES NO VIDA|7.000,00|35.781,00|42.781,00|41.019,75|||41.019,75|41.019,75||-1.761,25|
+|050<br>39800|INDEMNITZACIÓS<br>ASSEGURANÇA NO VIDA VIA|2.500,00||2.500,00|6.277,59|||6.277,59|6.277,59||3.777,59|
+|013<br>39900|ALTRES INGRESSOS DIVERSOS|4.500,00||4.500,00|19.848,55|||19.848,55|19.678,53|170,02|15.348,55|
+|031<br>39900|ALTRES INGRESSOS DIVERSOS|100,00||100,00|404,37|||404,37|367,22|37,15|304,37|
+|090<br>39900|ALTRES INGRESSOS DIVERSOS||15.300,00|15.300,00|15.300,00|||15.300,00|15.300,00|||
+|013<br>42000|PARTICIPACIÓ EN ELS TRIBUTS<br>DE L'ESTAT.|3.615.096,17||3.615.096,17|3.830.532,61|||3.830.532,61|3.830.532,61||215.436,44|
+|013<br>42020|COMPENSACIÓ PER BENEFICIS<br>FISCALS.|185.997,57||185.997,57|217.563,40|||217.563,40|217.563,40||31.565,83|
+|031<br>42090|ALTRES TRANSFERÈNCIES<br>CORRENTS AGE|10.866,80||10.866,80|9.933,70|||9.933,70|9.933,70||-933,10|
+|043<br>42390|CONSELL REGULADOR DEL<br>CAVA|2.650,00||2.650,00|||||||-2.650,00|
+|005<br>45000|APORTACIÓ GENERALITAT ESC.<br>MUSICA|26.765,87||26.765,87|||||||-26.765,87|
+|013<br>45000|PARTICIPACIÓ EN TRIBUTS DE<br>LA COMUNITAT AUTÒNOMA.|182.000,00||182.000,00|182.008,64|||182.008,64|182.008,64||8,64|
+||**Suma**|17.902.683,14|98.701,00|18.001.384,14|18.296.463,70|152.593,05|85,84|18.143.784,81|17.471.508,20|672.276,61|142.400,67|
+
+<!-- pàgina 263 -->
+
+_Data obtenció_ 
+
+_9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_4_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVIS|IONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|041<br>45000|SUBVENCIÓ GENERALITAT<br>MERCAT I COMERÇ|4.000,00||4.000,00|5.850,00|||5.850,00|5.850,00||1.850,00|
+|031<br>45002|Transferències corrents  benestar<br>social|||||||||||
+|000<br>45080|SUBVENCIÓ GENERALITAT<br>EDUCACIÓ: ESCOLA BRESSOL|260.800,00||260.800,00|324.390,46|||324.390,46|324.390,46||63.590,46|
+|001<br>45080|SUBVENCIONS CORRENTS<br>GENERALITAT CATALUNYA|||||||||||
+|025<br>45080|SUBVENCIONS GENERALITAT<br>ARXIU|11.000,00||11.000,00|13.263,00|||13.263,00|13.263,00||2.263,00|
+|034<br>45080|SUB. GENERALITAT CASA DELS<br>AVIS|1.000.000,00||1.000.000,00|912.814,56|||912.814,56|618.634,64|294.179,92|-87.185,44|
+|060<br>45080|SUB. GENERALITAT -  CONSELL<br>CATALÀ ESPORT||||5.952,00|||5.952,00|5.952,00||5.952,00|
+|080<br>45080|SUBVENCIONS GENERALITAT<br>CULTURA|10.000,00||10.000,00|16.580,80|||16.580,80|16.580,80||6.580,80|
+|081<br>45080|SUBVENCIONS GENERALITAT<br>BIBLIOTECA|12.700,00|1.500,00|14.200,00|9.500,00|||9.500,00|9.500,00||-4.700,00|
+|092<br>45080|SUBVENCIO GENERALITAT<br>HABITATGE|50.000,00||50.000,00|39.450,00|||39.450,00|39.450,00||-10.550,00|
+|101<br>45080|Altres subvencions corrents de<br>l'Administració General d'||||5.100,00|||5.100,00|5.100,00||5.100,00|
+|000<br>45082|SUBVENCIÓ GENERALITAT -OME|10.000,00||10.000,00|7.000,00|||7.000,00|7.000,00||-3.000,00|
+|090<br>45100|D'ORGANISMES AUTONOMS I<br>AGÈNCIES DE LA CCAA||||5.038,60|||5.038,60|5.038,60||5.038,60|
+|000<br>46100|DIPUTACIO DE BARCELONA||20.584,38|20.584,38|20.584,38|||20.584,38|20.584,38|||
+|001<br>46100|SUBVENCIONS DIPUTACIÓ DE<br>BARCELONA JOVENTUT|38.100,00||38.100,00|32.000,00|||32.000,00|32.000,00||-6.100,00|
+|004<br>46100|DIPUTACIO DE BARCELONA<br>INFORMÀTICA|12.000,00||12.000,00|12.000,00|||12.000,00|12.000,00|||
+|005<br>46100|DIPUTACIO DE BARCELONA|8.568,03||8.568,03|19.101,10|||19.101,10|19.101,10||10.533,07|
+|010<br>46100|DIPUTACIO DE BARCELONA .<br>SUBVENCIO PRESTEC||34.960,02|34.960,02|||||||-34.960,02|
+|013<br>46100|DIPUTACIO DE BARCELONA<br>ADMINISTRACIO GENERAL||||61.231,29|||61.231,29|61.231,29||61.231,29|
+|014<br>46100|SUBVENCIONS DIPUTACIO DE<br>BARCELONA PROMOCIO|91.789,26||91.789,26|133.220,32|||133.220,32|133.220,32||41.431,06|
+|025<br>46100|SUBVENCIONS DIPUTACIO DE<br>BARCELONA ARXIU|11.000,00||11.000,00|2.250,00|2.799,40||-549,40|-549,40||-11.549,40|
+|030<br>46100|SUBVENCIONS DIPUTACIO DE<br>BARCELONA SALUT|25.291,91||25.291,91|28.319,45|648,00||27.671,45|27.671,45||2.379,54|
+||**Suma**|19.447.932,34|155.745,40|19.603.677,74|19.950.109,66|156.040,45|85,84|19.793.983,37|18.827.526,84|966.456,53|190.305,63|
+
+<!-- pàgina 264 -->
+
+_Data obtenció_ 
+
+_9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_5_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE|PREVISIÓ|
+|041<br>46100|SUB. DIPUTACIO TEIXIT<br>COMERCIAL FIRES I MERCATS|7.474,67|16.733,33|24.208,00|24.208,00|||24.208,00|24.208,00|||
+|060<br>46100|SUBVENCIONS DIPUTACIO DE<br>BARCELONA ESPORTS|7.000,00|20.000,00|27.000,00|7.202,35|||7.202,35|7.202,35||-19.797,65|
+|080<br>46100|DIPUTACIO DE BARCELONA|29.000,00||29.000,00|2.595,00|||2.595,00|2.595,00||-26.405,00|
+|081<br>46100|SUBVENCIONS DIPUTACIO DE<br>BARCELONA CULTURA -|95.000,00||95.000,00|73.642,12|||73.642,12|73.642,12||-21.357,88|
+|090<br>46100|DIPUTACIO DE BARCELONA|||||||||||
+|092<br>46100|DIPUTACIO DE BARCELONA<br>HABITATGE|26.000,00||26.000,00|26.900,00|||26.900,00|26.900,00||900,00|
+|031<br>46101|DIPUTACIO DE BARCELONA<br>BENESTAR SOCIAL|75.821,93|10.721,35|86.543,28|124.705,91|||124.705,91|124.705,91||38.162,63|
+|041<br>46101|DIPUTACIO DE BARCELONA -<br>PROVA PILOT PLA|6.800,00||6.800,00|||||||-6.800,00|
+|043<br>46101|DIPUTACIO DE BARCELONA<br>-TURISME|11.000,00||11.000,00|11.200,00|||11.200,00|11.200,00||200,00|
+|031<br>46103|SUBVENCIÓ DIPUTACIO DE<br>BARELONA. GARANTÍA DE|39.563,00||39.563,00|||||||-39.563,00|
+|031<br>46200|APORTACIONS AJUNTAMENTS|1.492,26||1.492,26|1.243,55|||1.243,55|1.243,55||-248,71|
+|014<br>46500|SUBVENCIÓ CONSELL<br>COMARCAL ALT PENEDES||19.527,04|19.527,04|19.527,05|||19.527,05|19.527,05||0,01|
+|031<br>46500|SUBVENCIONS CONSELL<br>COMARCAL ALT PENEDES|202.125,66||202.125,66|440.765,22|||440.765,22|440.765,22||238.639,56|
+|043<br>46500|CONSELL COMARCAL ALT<br>PENEDES|1.239,67||1.239,67|3.719,01|||3.719,01|3.719,01||2.479,34|
+|093<br>46600|TRANSFERÈNCIES AMTU|19.838,37||19.838,37|26.582,13|||26.582,13|26.582,13||6.743,76|
+|043<br>47001|APORTACIO EMPRESES<br>PRIVADES|826,00||826,00|330,58|||330,58|330,58||-495,42|
+|013<br>52000|INTERESSOS ENTITATS<br>FINANCERES|144.408,00||144.408,00|189.294,86|||189.294,86|189.294,86||44.886,86|
+|013<br>53700|DIVIDENDS DE TITOLS|5.116,61||5.116,61|7.960,99|||7.960,99|7.960,99||2.844,38|
+|010<br>54400|INGRESSOS CESSIÓ TEMPORAL<br>LOCAL MUNICIPAL PER A L'ORGT|12.680,10||12.680,10|19.020,15|||19.020,15|19.020,15||6.340,05|
+|092<br>54900|RENDES DE BÉNS IMMOBLES DE<br>FORA ENTITAT EN CESSIÓ D'ÚS|1.819,68||1.819,68|1.667,94|||1.667,94|1.667,94||-151,74|
+|092<br>54901|RENDES BENS IMMOBLES<br>CONVENI D'USDEFRUIT|15.120,00||15.120,00|9.124,80|||9.124,80|9.124,80||-5.995,20|
+|030<br>55000|DE CONCESSIONS ADMTIVAS<br>SERVEI DE REHABILITACIÓ||||11.906,82|||11.906,82|11.906,82||11.906,82|
+||**Suma**|20.150.258,29|222.727,12|20.372.985,41|20.951.706,14|156.040,45|85,84|20.795.579,85|19.829.123,32|966.456,53|422.594,44|
+
+<!-- pàgina 265 -->
+
+_Data obtenció_ 
+
+_9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_6_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE|<br>PREVISIÓ|
+|031<br>55000|DE CONCESSIONS ADMTIVAS<br>AMB CONTRAPRESTACIÓ|||||8,60||-8,60|-8,60||-8,60|
+|050<br>55000|DE CONCESSIONS ADMTIVAS<br>BAR PARC DE LA BÒBILA|210,00||210,00|173,56|||173,56|173,56||-36,44|
+|060<br>55000|DE CONCESSIONS ADMTIVAS<br>AMB CONTRAPRESTACIÓ|3.100,00||3.100,00|1.760,00|||1.760,00|1.760,00||-1.340,00|
+|013<br>72000|TRANSFERENCIES MINISTERI DE<br>TRASNPORT MOBILITAT Y|||||||||||
+|010<br>76100|DIPUTACIÓ DE BARCELONA||||34.960,02|||34.960,02|34.960,02||34.960,02|
+|013<br>76100|DIPUTACIÓ DE BARCELONA||61.763,47|61.763,47|61.763,47|||61.763,47|61.763,47|||
+|020<br>76100|DIPUTACIÓ DE BARCELONA|114.440,40||114.440,40|92.000,00|||92.000,00|92.000,00||-22.440,40|
+|041<br>76100|DIPUTACIÓ DE BARCELONA||1.000,00|1.000,00|1.000,00|||1.000,00|1.000,00|||
+|050<br>76100|DIPUTACIÓ DE BARCELONA||175.000,00|175.000,00|||||||-175.000,00|
+|060<br>76100|DIPUTACIÓ DE BARCELONA -<br>TRANSFERÈNCIES DE CAPITAL|3.000,00|22.914,42|25.914,42|22.914,42|||22.914,42|22.914,42||-3.000,00|
+|042<br>83000|REINTEGRAMENTS DE<br>PRESTECS CONCEDITS DE|2,50|5.500,00|5.502,50|5.500,00|||5.500,00|5.400,00|100,00|-2,50|
+|042<br>83100|REINTEGRAMENT DE PRESTECS<br>FORA DEL SECTOR PUBLIC A LT|2,50|12.852,03|12.854,53|12.852,03|||12.852,03|4.520,64|8.331,39|-2,50|
+|010<br>87000|PER A DESPESES GENERALS||2.227.713,01|2.227.713,01|||||||-2.227.713,01|
+|010<br>87010|PER A DESPESES AMB<br>FINANÇAMENT AFECTAT||1.066.000,29|1.066.000,29|||||||-1.066.000,29|
+|010<br>91129|AJUT DE CAIXA INVERSIONS<br>2018|||||||||||
+|010<br>91130|AJUT DE CAIXA INVERSIONS<br>2019 - 36/2019|||||||||||
+|010<br>91132|PRÉSTEC CAIXA CRÈDIT ANY<br>2021|||||||||||
+|010<br>91133|PRÉSTEC CAIXA CRÉDIT ANY<br>2023|||||||||||
+|010<br>91134|PRÉSTEC RENOVABLES|||||||||||
+|010<br>91135|PRÈSTEC CAIXA DE CRÈDIT ANY<br>2024  A 10 ANYS  62.321,48||52.581,56|52.581,56|60.873,79|||60.873,79|60.873,79||8.292,23|
+|010<br>91136|<br>PRÉSTEC CAIXA DE CRÈDIT ANY<br>2024 A 5 ANYS  137.678,52||59.701,18|59.701,18|104.171,07|||104.171,07|104.171,07||44.469,89|
+|010<br>91137|<br>PRÉSTEC AJUT DE CAIXA ANY<br>2025 178.817,20 CARRIL  BICI|200.000,00||200.000,00|||||||-200.000,00|
+||**Suma**|20.471.013,69|3.907.753,08|24.378.766,77|21.349.674,50|156.049,05|85,84|21.193.539,61|20.218.651,69|974.887,92|-3.185.227,16|
+
+<!-- pàgina 266 -->
+
+_Data obtenció_ 
+
+_9:32:29AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## II. LIQUIDACIÓ DEL PRESSUPOST D¿INGRESSOS 
+
+|APLICACIÓ<br>|DESCRIPCIÓ|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS /<br>DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|PRESSUP.||INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE|PREVISIÓ|
+|010<br>91138<br>010<br>91300<br>010<br>91341<br>010<br>91342<br>010<br>91343<br>010<br>91345|PRÉSTEC CAIXA CRÈDIT 2025<br>21.182,80 EUROS A 5 ANYS -<br>PRESTECS REBUTS LL / D'ENS<br>DE FORA DEL SECTOR PUBLIC<br>Préstecs rebuts a llarg PCL/2016 .<br>BANC SABADELL 650.000,00<br>Préstecs rebuts a llarg PCL/2018 .<br>B. SABADELL 1.165.000,00<br>Préstecs rebuts a llarg termini d'ens<br>de fora del sect<br>Préstecs rebuts a llarg termini d'ens<br>de fora del sect<br>**Suma**|20.471.013,69|718.000,00<br>4.625.753,08|718.000,00<br>25.096.766,77|34.960,02<br>21.384.634,52|156.049,05|85,84|34.960,02<br>21.228.499,63|34.960,02<br>20.253.611,71|974.887,92|-683.039,98<br>-3.868.267,14|
+
+<!-- pàgina 267 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 1_ 
+
+# **(2025)** 
+
+|**Capítol:**|**1**<br>**IMPOSTOS DIRECTES**<br>CONCEPTE|PREVI|IONS PRESSUPOST|ÀRIES||||DRETS||DRETS|EXCÉS / DEFECTE|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|||||DRETS<br>|DRETS<br>|DRETS<br>|<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|11|Impostos sobre el capital|||||||||||
+||112<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11200 IBI RUSTEGA|24.187,81||24.187,81|24.711,40|163,30||24.548,10|22.736,76|1.811,34|360,29|
+||Total Concepte|24.187,81||24.187,81|24.711,40|163,30||24.548,10|22.736,76|1.811,34|360,29|
+||113<br>Impost sobre Béns Immobles.<br>Béns Immobles de Natural|||||||||||
+||11300 IBI URBANA|5.579.884,16||5.579.884,16|5.491.365,22|76.207,80||5.415.157,42|5.173.577,97|241.579,45|-164.726,74|
+||Total Concepte|5.579.884,16||5.579.884,16|5.491.365,22|76.207,80||5.415.157,42|5.173.577,97|241.579,45|-164.726,74|
+||115<br>Impost sobre Vehicles de<br>Tracció|||||||||||
+||11500 IMPOST SOBRE VEHILES DE<br>TRACCIO MECANICA|776.500,00||776.500,00|824.774,70|8.715,93|85,84|815.972,93|738.228,13|77.744,80|39.472,93|
+||Total Concepte|776.500,00||776.500,00|824.774,70|8.715,93|85,84|815.972,93|738.228,13|77.744,80|39.472,93|
+||116<br>Impost sobre l'Increment del<br>Valor dels Terrenys de Na|||||||||||
+||11600 IMPOST SOBRE INCREMENT<br>DE VALOR TERRENYS<br>NATURALESA URBANA|360.000,00||360.000,00|517.313,44|6.783,05||510.530,39|475.925,33|34.605,06|150.530,39|
+||Total Concepte|360.000,00||360.000,00|517.313,44|6.783,05||510.530,39|475.925,33|34.605,06|150.530,39|
+||Total Article|6.740.571,97||6.740.571,97|6.858.164,76|91.870,08|85,84|6.766.208,84|6.410.468,19|355.740,65|25.636,87|
+|13|Impost sobre les Activitats<br>Econòmiques|||||||||||
+||130<br>Impost sobre Activitats<br>Econòmiques|||||||||||
+||13000 IMPOST SOBRE ACTIVITATS<br>ECONOMIQUES|2.307.521,44||2.307.521,44|2.059.182,17|1.231,62||2.057.950,55|2.056.370,68|1.579,87|-249.570,89|
+||Total Concepte|2.307.521,44||2.307.521,44|2.059.182,17|1.231,62||2.057.950,55|2.056.370,68|1.579,87|-249.570,89|
+||Total Article|2.307.521,44||2.307.521,44|2.059.182,17|1.231,62||2.057.950,55|2.056.370,68|1.579,87|-249.570,89|
+||Total Capítol|9.048.093,41||9.048.093,41|8.917.346,93|93.101,70|85,84|8.824.159,39|8.466.838,87|357.320,52|-223.934,02|
+
+<!-- pàgina 268 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 2_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**2**<br>**IMPOSTOS INDIRECTES**|||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|29|Altres impostos indirectes|||||||||||
+||290<br>Impost sobre construccions,<br>instal·lacions i obres|||||||||||
+||29000 IMPOST SOBRE<br>CONSTRUCCIONS<br>INSTAL·LACIONS I OBRES|440.000,00||440.000,00|272.995,52|978,36||272.017,16|246.436,95|25.580,21|-167.982,84|
+||Total Concepte|440.000,00||440.000,00|272.995,52|978,36||272.017,16|246.436,95|25.580,21|-167.982,84<br>|
+||Total Article|440.000,00||440.000,00|272.995,52|978,36||272.017,16|246.436,95|25.580,21|-167.982,84|
+||Total Capítol|440.000,00||440.000,00|272.995,52|978,36||272.017,16|246.436,95|25.580,21|-167.982,84|
+
+<!-- pàgina 269 -->
+
+_Data obtenció_ 
+
+_9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 3_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|30|Taxes per la prestació de serveis<br>públics bàsics|||||||||||
+||302<br>Servei de recollida<br>d'escombraries|||||||||||
+||30200 RECOLLIDA ESCOMBRARIES|2.357.386,30||2.357.386,30|2.331.700,97|2.452,48||2.329.248,49|2.266.705,98|62.542,51|-28.137,81|
+||Total Concepte|2.357.386,30||2.357.386,30|2.331.700,97|2.452,48||2.329.248,49|2.266.705,98|62.542,51|-28.137,81|
+||309<br>Altres taxes per prestació de<br>serveis bàsics realització|||||||||||
+||30900 ALTRES TAXES PER LA<br>PRESTACIO DE SERVEIS<br>BASICS|70.000,00||70.000,00|77.244,62|281,92||76.962,70|64.130,33|12.832,37|6.962,70|
+||Total Concepte|70.000,00||70.000,00|77.244,62|281,92||76.962,70|64.130,33|12.832,37|6.962,70|
+||Total Article|2.427.386,30||2.427.386,30|2.408.945,59|2.734,40||2.406.211,19|2.330.836,31|75.374,88|-21.175,11|
+|31|Taxes per la prestació de serveis<br>públics de caràcter social|||||||||||
+||311<br>Serveis assistencials|||||||||||
+||31100 SERVEIS ASSISTENCIALS|3.000,00||3.000,00|4.053,48|||4.053,48|3.984,76|68,72|1.053,48|
+||Total Concepte|3.000,00||3.000,00|4.053,48|||4.053,48|3.984,76|68,72|1.053,48|
+||312<br>Serveis educatius|||||||||||
+||31200 TAXA SERVEIS EDUCATIUS|189.730,91||189.730,91|194.026,16|184,00||193.842,16|189.159,74|4.682,42|4.111,25|
+||31201 SERVEIS EDUCATIUS|53.986,00||53.986,00|62.250,45|40,00||62.210,45|59.785,16|2.425,29|8.224,45|
+||31202 SERVEIS EDUCATIUS|35.000,00||35.000,00|21.599,86|||21.599,86|20.370,96|1.228,90|-13.400,14|
+||31203 SERVEIS EDUCATIUS.|35.000,00||35.000,00|35.662,73|||35.662,73|34.708,01|954,72|662,73|
+||Total Concepte|313.716,91||313.716,91|313.539,20|224,00||313.315,20|304.023,87|9.291,33|-401,71|
+||313<br>Serveis esportius|||||||||||
+||31300 ACTIVITATS ESPORTIVES|390.538,21||390.538,21|456.213,59|744,40||455.469,19|454.135,33|1.333,86|64.930,98|
+||Total Concepte|390.538,21||390.538,21|456.213,59|744,40||455.469,19|454.135,33|1.333,86|64.930,98|
+
+<!-- pàgina 270 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 4_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||319<br>Altres taxes per prestació de<br>serveis de caràcterpreferent|||||||||||
+||31900 ALTRES TAXES PER<br>PRESTACIO DE SERVEIS DE<br>CARACTER PREFERENT|23.855,00||23.855,00|15.382,10|94,33||15.287,77|13.472,74|1.815,03|-8.567,23|
+||31901 ALTRES TAXES PER LA<br>PRESTACIO DE SERVEIS DE<br>CARACTER PREFERE|84.100,00||84.100,00|87.019,10|355,50||86.663,60|86.663,60||2.563,60|
+||Total Concepte|107.955,00||107.955,00|102.401,20|449,83||101.951,37|100.136,34|1.815,03|-6.003,63|
+||Total Article|815.210,12||815.210,12|876.207,47|1.418,23||874.789,24|862.280,30|12.508,94|59.579,12|
+|32|Taxes per la realització d'activitats de<br>competència local|||||||||||
+||321<br>Llicències urbanístiques|||||||||||
+||32100 TAXA LLICENCIA OBRES|201.916,54||201.916,54|175.282,08|||175.282,08|117.901,10|57.380,98|-26.634,46|
+||Total Concepte|201.916,54||201.916,54|175.282,08|||175.282,08|117.901,10|57.380,98|-26.634,46|
+||322<br>Cèdules d'habitabilitat i<br>llicències deprimera ocupació|||||||||||
+||32200 TAXA LLICENCIES PRIMERA<br>OCUPACIO|2.500,00||2.500,00|2.259,70|||2.259,70|1.585,29|674,41|-240,30|
+||Total Concepte|2.500,00||2.500,00|2.259,70|||2.259,70|1.585,29|674,41|-240,30|
+||323<br>Taxes per altres serveis<br>urbanístics|||||||||||
+||32300 TAXA INTERVENCIO<br>MUNICIPAL EN LES<br>ACTIVITATS I INSTAL·LACION|20.000,00||20.000,00|13.826,38|150,00||13.676,38|10.576,38|3.100,00|-6.323,62|
+||Total Concepte|20.000,00||20.000,00|13.826,38|150,00||13.676,38|10.576,38|3.100,00|-6.323,62|
+||325<br>Taxa per expedició de<br>documents|||||||||||
+||32500 SEGELL MUNICIPAL|7.000,00||7.000,00|5.918,40|||5.918,40|5.218,91|699,49|-1.081,60|
+||32501 PRETACIONS GUARDIA<br>URBANA|1.500,00||1.500,00|1.900,80|||1.900,80|1.900,80||400,80|
+||Total Concepte|8.500,00||8.500,00|7.819,20|||7.819,20|7.119,71|699,49|-680,80|
+
+<!-- pàgina 271 -->
+
+_Data obtenció_ 
+
+_9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 5_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||326<br>Taxa per retirada de vehicles|||||||||||
+||32600 SERVEI DE GRUA<br>32601 Taxa per retirada de vehicles|6.885,14||6.885,14|5.236,36|||5.236,36|5.236,36||-1.648,78|
+||Total Concepte|6.885,14||6.885,14|5.236,36|||5.236,36|5.236,36||-1.648,78|
+||Total Article|239.801,68||239.801,68|204.423,72|150,00||204.273,72|142.418,84|61.854,88|-35.527,96|
+|33|Taxes per la utilització privativa o<br>l'aprofitament especial|||||||||||
+||331<br>Taxa per entrada de vehicles|||||||||||
+||33100 GUALS|125.500,00||125.500,00|124.815,21|248,94||124.566,27|118.999,39|5.566,88|-933,73|
+||Total Concepte|125.500,00||125.500,00|124.815,21|248,94||124.566,27|118.999,39|5.566,88|-933,73|
+||332<br>Taxa per utilització privativa o<br>aprofitament especialpo|||||||||||
+||33200 OCUPACIO SUBSOL<br>EMPRESES<br>SUBMINISTRADORES|275.000,00||275.000,00|302.079,97|54,55||302.025,42|268.724,86|33.300,56|27.025,42|
+||Total Concepte|275.000,00||275.000,00|302.079,97|54,55||302.025,42|268.724,86|33.300,56|27.025,42|
+||335<br>Taxa per ocupació de la via<br>pública amb terrasses|||||||||||
+||33500 TAXA PER OCUPACIO VIA<br>PUBLICA AMB TERRASSES|25.000,00||25.000,00|65.672,70|||65.672,70|37.624,97|28.047,73|40.672,70|
+||Total Concepte|25.000,00||25.000,00|65.672,70|||65.672,70|37.624,97|28.047,73|40.672,70|
+||339<br>Altres taxes per utilització<br>privativa del dominipúblic|||||||||||
+||33900 ALTRES TAXES PER LA<br>UTILITZACIO PRIVATIVA DEL<br>DOMINI PUBLIC|66.015,22||66.015,22|74.416,55|2.969,64||71.446,91|54.726,98|16.719,93|5.431,69|
+||Total Concepte|66.015,22||66.015,22|74.416,55|2.969,64||71.446,91|54.726,98|16.719,93|5.431,69|
+|34|Total Article<br>Preus públics|491.515,22||491.515,22|566.984,43|3.273,13||563.711,30|480.076,20|83.635,10|72.196,08|
+
+<!-- pàgina 272 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 6_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|NETS|NETA|COBRAMENT A<br>31 DE||
+||344<br>Entrades a museus,<br>exposicions,espectacles|||||||||||
+||34400 ENTRADES FESTES<br>POPULARS I PROGRAMA DE<br>FIRES|900,00||900,00|4.370,00|||4.370,00|4.370,00||3.470,00|
+||Total Concepte|900,00||900,00|4.370,00|||4.370,00|4.370,00||3.470,00|
+||349<br>Altres preus públics|||||||||||
+||34900 ALTRES PREUS PUBLICS|20.300,00||20.300,00|15.638,66|31,32||15.607,34|13.554,44|2.052,90|-4.692,66|
+||34901 ALTRES PREUS PUBLICS|255.500,00||255.500,00|221.768,21|||221.768,21|218.738,21|3.030,00|-33.731,79|
+||Total Concepte|275.800,00||275.800,00|237.406,87|31,32||237.375,55|232.292,65|5.082,90|-38.424,45|
+||Total Article|276.700,00||276.700,00|241.776,87|31,32||241.745,55|236.662,65|5.082,90|-34.954,45|
+|36|Vendes|||||||||||
+||360<br>Vendes|||||||||||
+||36000 VENDA DE PRODUCCIONS<br>PROPIES|14.500,00||14.500,00|20.815,12|||20.815,12|19.019,51|1.795,61|6.315,12|
+||36001 VENDES ALIENES|1.000,00||1.000,00|1.245,80|||1.245,80|1.245,80||245,80|
+||36002 VENDES BOTIGA|1.000,00||1.000,00|||||||-1.000,00|
+||Total Concepte|16.500,00||16.500,00|22.060,92|||22.060,92|20.265,31|1.795,61|5.560,92|
+||Total Article|16.500,00||16.500,00|22.060,92|||22.060,92|20.265,31|1.795,61|5.560,92|
+|38|Reintegraments d'operacions corrents|||||||||||
+||389<br>Altres reintegraments<br>d'operacions corrents|||||||||||
+||38900 REINTEGRAMENT<br>D'OPERACIONS CORRENTS|1.000,00||1.000,00|292.610,44|||292.610,44|292.610,44||291.610,44|
+||Total Concepte|1.000,00||1.000,00|292.610,44|||292.610,44|292.610,44||291.610,44|
+|39|Total Article<br>Altres ingressos|1.000,00||1.000,00|292.610,44|||292.610,44|292.610,44||291.610,44|
+
+<!-- pàgina 273 -->
+
+_Data obtenció_ 
+
+_9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_7_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+## **Capítol: 3 TAXES, PREUS PÚBLICS I ALTRES INGRESSOS** 
+
+|CONCEPTE<br>ARTICLE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|
+|SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|390<br>Altres ingressos|||||||||||
+|39000 Altres ingressos|5.500,00||5.500,00|600,00|||600,00|600,00||-4.900,00|
+|Total Concepte|5.500,00||5.500,00|600,00|||600,00|600,00||-4.900,00|
+|391<br>Multes|||||||||||
+|39100 Multes per infraccions<br>urbanístiques|2.500,00||2.500,00|||||||-2.500,00|
+|39110 Multes per infraccions tributàries<br>i anàlogues|4.000,00||4.000,00|3.737,40|1.274,52||2.462,88|2.462,88||-1.537,12|
+|39120 Multes per infraccions de<br>l'Ordenança de circulació|80.000,00|47.620,00|127.620,00|134.650,00|46.990,00||87.660,00|47.946,23|39.713,77|-39.960,00|
+|39190 Altres multes i sancions|5.000,00||5.000,00|11.784,65|420,00||11.364,65|2.860,60|8.504,05|6.364,65|
+|Total Concepte|91.500,00|47.620,00|139.120,00|150.172,05|48.684,52||101.487,53|53.269,71|48.217,82|-37.632,47|
+|392<br>Recàrrecs del període executiu i<br>per declaració extemporàne|||||||||||
+|39211 Recàrrec de constrenyiment|2.000,00||2.000,00|4.780,95|1,63||4.779,32|4.779,31|0,01|2.779,32|
+|Total Concepte|2.000,00||2.000,00|4.780,95|1,63||4.779,32|4.779,31|0,01|2.779,32|
+|393<br>Interessos de demora|||||||||||
+|39300 INTERESSOS DE DEMORA|10.000,00||10.000,00|14.670,20|2.219,76||12.450,44|11.751,87|698,57|2.450,44|
+|Total Concepte|10.000,00||10.000,00|14.670,20|2.219,76||12.450,44|11.751,87|698,57|2.450,44|
+|398<br>Indemnitzacions d'assegurances<br>de no vida|||||||||||
+|39800 Indemnitzacions d'assegurances<br>de no vida|9.500,00|35.781,00|45.281,00|47.297,34|||47.297,34|47.297,34||2.016,34|
+|Total Concepte|9.500,00|35.781,00|45.281,00|47.297,34|||47.297,34|47.297,34||2.016,34|
+|399<br>Altres ingressos diversos|||||||||||
+|39900 ALTRES INGRESSOS<br>DIVERSOS|4.600,00|15.300,00|19.900,00|35.552,92|||35.552,92|35.345,75|207,17|15.652,92|
+|Total Concepte|4.600,00|15.300,00|19.900,00|35.552,92|||35.552,92|35.345,75|207,17|15.652,92|
+
+<!-- pàgina 274 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+# **Ajuntament de Sant Sadurní d´Anoia** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 8_ 
+
+# **(2025)** 
+
+|**Capítol:**|**3**<br>**TAXES, PREUS PÚBLICS**|**I ALTRES ING**|**RESSOS**|||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS|DRETS|DRETS|DRETS<br>RECONEGUTS|RECAPTACIÓ|DRETS<br>PENDENTS DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||Total Article|123.100,00|98.701,00|221.801,00|253.073,46|50.905,91||202.167,55|153.043,98|49.123,57|-19.633,45|
+||Total Capítol|4.391.213,32|98.701,00|4.489.914,32|4.866.082,90|58.512,99||4.807.569,91|4.518.194,03|289.375,88|317.655,59|
+
+<!-- pàgina 275 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_9_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**<br>|**RENTS**<br>||||||||DRETS||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|42|De l'Administració de l'Estat|||||||||||
+||420<br>De l'Administració Gral de<br>l'Estat|||||||||||
+||42000 Participació en Tributs de l'Estat|3.615.096,17||3.615.096,17|3.830.532,61|||3.830.532,61|3.830.532,61||215.436,44|
+||42020 Compensació per beneficis<br>fiscals|185.997,57||185.997,57|217.563,40|||217.563,40|217.563,40||31.565,83|
+||42090 Altres transferències corrents de<br>l'Administració General|10.866,80||10.866,80|9.933,70|||9.933,70|9.933,70||-933,10|
+||Total Concepte|3.811.960,54||3.811.960,54|4.058.029,71|||4.058.029,71|4.058.029,71||246.069,17|
+||423<br>De societats mercantils estatals,<br>entitatspúbliques empr|||||||||||
+||42390 D'altres societats mercantils<br>estatals,entitatspúbliques|2.650,00||2.650,00|||||||-2.650,00|
+||Total Concepte|2.650,00||2.650,00|||||||-2.650,00|
+||Total Article|3.814.610,54||3.814.610,54|4.058.029,71|||4.058.029,71|4.058.029,71||243.419,17|
+|45|De Comunitats Autònomes|||||||||||
+||450<br>De l'administració general de les<br>comunitats autònomes|||||||||||
+||45000 Participació en els tributs de la<br>Comunitat Autònoma<br>45002 Transferències corrents en<br>compliment dels convenis s<br>45080 Altres subvencions corrents de<br>l'Administració General d'<br>45082 SUBVENCIÓ GENERALITAT<br>-OME|212.765,87<br>1.344.500,00<br>10.000,00|1.500,00|212.765,87<br>1.346.000,00<br>10.000,00|187.858,64<br>1.327.050,82<br>7.000,00|||187.858,64<br>1.327.050,82<br>7.000,00|187.858,64<br>1.032.870,90<br>7.000,00|294.179,92|-24.907,23<br>-18.949,18<br>-3.000,00|
+||Total Concepte|1.567.265,87|1.500,00|1.568.765,87|1.521.909,46|||1.521.909,46|1.227.729,54|294.179,92|-46.856,41|
+||451<br>D'organismes autònoms i<br>agències de les comunitats<br>autònomes|||||||||||
+||45100 D'ORGANISMES AUTONOMS I<br>AGÈNCIES DE LA CCAA||||5.038,60|||5.038,60|5.038,60||5.038,60|
+
+<!-- pàgina 276 -->
+
+_Data obtenció_ 
+
+_9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 10_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**<br>|**RENTS**<br>|À|||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|IONS PRESSUPOST|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|PENDENTS DE<br>|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||Total Concepte||||5.038,60|||5.038,60|5.038,60||5.038,60|
+||Total Article|1.567.265,87|1.500,00|1.568.765,87|1.526.948,06|||1.526.948,06|1.232.768,14|294.179,92|-41.817,81|
+|46|D'entitats locals|||||||||||
+||461<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||46100 DIPUTACIO DE BARCELONA|351.223,87|92.277,73|443.501,60|443.254,01|3.447,40||439.806,61|439.806,61||-3.694,99|
+||46101 DIPUTACIO DE BARCELONA|93.621,93|10.721,35|104.343,28|135.905,91|||135.905,91|135.905,91||31.562,63|
+||46103 SUBVENCIÓ DIPUTACIO DE<br>BARELONA. GARANTÍA DE<br>BESNETAR SOCIAL|39.563,00||39.563,00|||||||-39.563,00|
+||Total Concepte|484.408,80|102.999,08|587.407,88|579.159,92|3.447,40||575.712,52|575.712,52||-11.695,36|
+||462<br>D'Ajuntaments|||||||||||
+||46200 D'AJUNTAMENTS.|1.492,26||1.492,26|1.243,55|||1.243,55|1.243,55||-248,71|
+||Total Concepte|1.492,26||1.492,26|1.243,55|||1.243,55|1.243,55||-248,71|
+||465<br>De Comarques|||||||||||
+||46500 CONSELL COMARCAL ALT<br>PENEDES|203.365,33|19.527,04|222.892,37|464.011,28|||464.011,28|464.011,28||241.118,91|
+||Total Concepte|203.365,33|19.527,04|222.892,37|464.011,28|||464.011,28|464.011,28||241.118,91|
+||466<br>D'altres entitats que agrupin<br>municipis|||||||||||
+||46600 D'ALTRES ENTITATS QUE<br>AGRUPEN MUNICIPIS|19.838,37||19.838,37|26.582,13|||26.582,13|26.582,13||6.743,76|
+||Total Concepte|19.838,37||19.838,37|26.582,13|||26.582,13|26.582,13||6.743,76|
+||Total Article|709.104,76|122.526,12|831.630,88|1.070.996,88|3.447,40||1.067.549,48|1.067.549,48||235.918,60|
+|47|D'empreses privades|||||||||||
+||470<br>D'empreses privades|||||||||||
+||47001 APORTACIO EMPRESES<br>PRIVADES|826,00||826,00|330,58|||330,58|330,58||-495,42|
+
+<!-- pàgina 277 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg. 11_ 
+
+# **(2025)** 
+
+|**Capítol:**|**4**<br>**TRANSFERÈNCIES COR**|**RENTS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOST|ÀRIES|DRETS|DRETS|DRETS|DRETS<br>RECONEGUTS|RECAPTACIÓ|DRETS<br>PENDENTS DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||Total Concepte|826,00||826,00|330,58|||330,58|330,58||-495,42|
+||Total Article|826,00||826,00|330,58|||330,58|330,58||-495,42|
+||Total Capítol|6.091.807,17|124.026,12|6.215.833,29|6.656.305,23|3.447,40||6.652.857,83|6.358.677,91|294.179,92|437.024,54|
+
+<!-- pàgina 278 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_12_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**<br>|**ALS**<br>||À||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE|PREVI|IONS PRESSUPOST|RIES|DRETS|DRETS|DRETS|DRETS<br>RECONEGUTS|RECAPTACIÓ|PENDENTS DE|EXCS / DEFECTE<br>PREVISIÓ|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+|52|Interessos de dipòsits|||||||||||
+||520<br>Interessos de dipòsits|||||||||||
+||52000 INTERESSOS ENTITATS<br>FINANCERES|144.408,00||144.408,00|189.294,86|||189.294,86|189.294,86||44.886,86|
+||Total Concepte|144.408,00||144.408,00|189.294,86|||189.294,86|189.294,86||44.886,86|
+||Total Article|144.408,00||144.408,00|189.294,86|||189.294,86|189.294,86||44.886,86|
+|53|Dividends i participació beneficis|||||||||||
+||537<br>D'empreses privades|||||||||||
+||53700 DIVIDENDS DE TITOLS|5.116,61||5.116,61|7.960,99|||7.960,99|7.960,99||2.844,38|
+||Total Concepte|5.116,61||5.116,61|7.960,99|||7.960,99|7.960,99||2.844,38|
+||Total Article|5.116,61||5.116,61|7.960,99|||7.960,99|7.960,99||2.844,38|
+|54|Rendes de béns immobles|||||||||||
+||544<br>Censos|||||||||||
+||54400 ingressos cessió temporal local<br>municipalper a l'ORGT|12.680,10||12.680,10|19.020,15|||19.020,15|19.020,15||6.340,05|
+||Total Concepte|12.680,10||12.680,10|19.020,15|||19.020,15|19.020,15||6.340,05|
+||549<br>Altres rendes de béns immobles|||||||||||
+||54900 Altres rendes de béns immobles|1.819,68||1.819,68|1.667,94|||1.667,94|1.667,94||-151,74|
+||54901 Altres rendes de béns immobles|15.120,00||15.120,00|9.124,80|||9.124,80|9.124,80||-5.995,20|
+||Total Concepte|16.939,68||16.939,68|10.792,74|||10.792,74|10.792,74||-6.146,94|
+||Total Article|29.619,78||29.619,78|29.812,89|||29.812,89|29.812,89||193,11|
+|55|Productes d'explotacions forestals|||||||||||
+||550<br>Productes de concessions i<br>aprofitaments especials|||||||||||
+
+<!-- pàgina 279 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 13_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**5**<br>**INGRESSOS PATRIMONI**|**ALS**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOST<br>MODIFICACIONS|ÀRIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+||55000 DE CONCESSIONS ADMTIVAS<br>AMB CONTRAPRESTACIÓ<br>PERIÒDICA|3.310,00||3.310,00|13.840,38|8,60||13.831,78|13.831,78||10.521,78|
+||Total Concepte|3.310,00||3.310,00|13.840,38|8,60||13.831,78|13.831,78||10.521,78|
+||Total Article|3.310,00||3.310,00|13.840,38|8,60||13.831,78|13.831,78||10.521,78|
+||Total Capítol|182.454,39||182.454,39|240.909,12|8,60||240.900,52|240.900,52||58.446,13|
+
+<!-- pàgina 280 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 14_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**7**<br>**TRANSFERÈNCIES DE C**|**APITAL**||||||||||
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|SIONS PRESSUPOSTÀ<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|DRETS<br>PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCÉS / DEFECTE<br>PREVISIÓ|
+|72|De l'Administració de l'Estat|||||||||||
+||720<br>De l'Administració General de<br>l'Estat|||||||||||
+||72000 TRANSFERENCIES MINISTERI<br>DE CULTURA.|||||||||||
+||Total Concepte|||||||||||
+||Total Article|||||||||||
+|76|D'entitats locals|||||||||||
+||761<br>De Diputacions, Consells o<br>Cabildos|||||||||||
+||76100 DIPUTACIÓ DE BARCELONA|117.440,40|260.677,89|378.118,29|212.637,91|||212.637,91|212.637,91||-165.480,38|
+||Total Concepte|117.440,40|260.677,89|378.118,29|212.637,91|||212.637,91|212.637,91||-165.480,38|
+||Total Article|117.440,40|260.677,89|378.118,29|212.637,91|||212.637,91|212.637,91||-165.480,38|
+||Total Capítol|117.440,40|260.677,89|378.118,29|212.637,91|||212.637,91|212.637,91||-165.480,38|
+
+<!-- pàgina 281 -->
+
+_Data obtenció_ 
+
+_9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 15_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+|**Capítol:**|**8**<br>**ACTIUS FINANCERS**<br>||À|||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|IONS PRESSUPOST<br>MODIFICACIONS|IES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCS / DEFECTE<br>PREVISIÓ|
+|83|Reintegrament de préstecs de fora del<br>sectorpúblic|||||||||||
+||830<br>Reintegrament de préstecs de<br>fora del sectorpúblic a curt t|||||||||||
+||83000 REINTEGRAMENTS DE<br>PRESTECS CONCEDITS DE<br>FORA DEL SECTOR PUBL|2,50|5.500,00|5.502,50|5.500,00|||5.500,00|5.400,00|100,00|-2,50|
+||Total Concepte|2,50|5.500,00|5.502,50|5.500,00|||5.500,00|5.400,00|100,00|-2,50|
+||831<br>Reintegrament de préstecs de<br>fora del sectorpúblic a llarg|||||||||||
+||83100 REINTEGRAMENT DE<br>PRESTECS FORA DEL<br>SECTOR PUBLIC A LT|2,50|12.852,03|12.854,53|12.852,03|||12.852,03|4.520,64|8.331,39|-2,50|
+||Total Concepte|2,50|12.852,03|12.854,53|12.852,03|||12.852,03|4.520,64|8.331,39|-2,50|
+||Total Article|5,00|18.352,03|18.357,03|18.352,03|||18.352,03|9.920,64|8.431,39|-5,00|
+|87|Romanent de tresoreria|||||||||||
+||870<br>Romanent de tresoreria|||||||||||
+||87000 Per a despeses generals<br>87010 Per a despeses amb<br>finançament afectat||2.227.713,01<br>1.066.000,29|2.227.713,01<br>1.066.000,29|||||||-2.227.713,01<br>-1.066.000,29|
+||Total Concepte||3.293.713,30|3.293.713,30|||||||-3.293.713,30|
+||Total Article||3.293.713,30|3.293.713,30|||||||-3.293.713,30|
+||Total Capítol|5,00|3.312.065,33|3.312.070,33|18.352,03|||18.352,03|9.920,64|8.431,39|-3.293.718,30|
+
+<!-- pàgina 282 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_16_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+_Pàg._ 
+
+# **(2025)** 
+
+|**Capítol:**|**9**<br>**PASSIUS FINANCERS**<br>||À|||||||DRETS|É|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|ARTICLE|CONCEPTE<br>SUBCONCEPTE|PREVI<br>INICIALS|IONS PRESSUPOST<br>MODIFICACIONS|RIES<br>DEFINITIVES|DRETS<br>RECONEGUTS|DRETS<br>ANUL·LATS|DRETS<br>CANCEL·LATS|DRETS<br>RECONEGUTS<br>NETS|RECAPTACIÓ<br>NETA|PENDENTS DE<br>COBRAMENT A<br>31 DE|EXCS / DEFECTE<br>PREVISIÓ|
+|91|Préstecs rebuts en euros|||||||||||
+||911<br>Préstecs rebuts a llarg termini<br>d'ens del sectorpúblic|||||||||||
+||91129 AJUT DE CAIXA INVERSIONS<br>2018<br>91130 AJUT DE CAIXA INVERSIONS<br>2019 - 36/2019<br>91132 PRÉSTEC CAIXA CRÈDIT ANY<br>2021<br>91133 PRÉSTEC CAIXA CRÉDIT ANY<br>2023<br>91134 PRÉSTEC RENOVABLES|||||||||||
+||91135 PRÈSTEC CAIXA DE CRÈDIT<br>ANY 2024||52.581,56|52.581,56|60.873,79|||60.873,79|60.873,79||8.292,23|
+||91136 PRÈSTEC CAIXA DE CRÈDIT<br>ANY 2024<br>91137 PRÉSYEC AJUT DE CAIXA<br>ANY 2025 DE 178.817,20<br>EUROS A 10 ANY<br>91138 PRÉSTEC CAIXA CRÈDIT 2025<br>21.182,80 EUROS A 5 ANYS|200.000,00|59.701,18|59.701,18<br>200.000,00|104.171,07|||104.171,07|104.171,07||44.469,89<br>-200.000,00|
+||Total Concepte|200.000,00|112.282,74|312.282,74|165.044,86|||165.044,86|165.044,86||-147.237,88|
+||913<br>Préstecs rebuts a llarg termini<br>d'ens de fora del sect|||||||||||
+||91300 PRESTECS REBUTS LL /<br>D'ENS DE FORA DEL SECTOR<br>PUBLIC<br>91341 Préstecs rebuts a llarg<br>PCL/2016 . BANC SABADELL<br>650.000,00<br>91342 Préstecs rebuts a llarg<br>PCL/2018 . B. SABADELL<br>1.165.000,00<br>91343 Préstecs rebuts a llarg termini<br>d'ens de fora del sect|||||||||||
+
+<!-- pàgina 283 -->
+
+_Data obtenció 9:34:59AM 17/06/2026_ 
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+_Pàg. 17_ 
+
+# **ESTAT DE LIQUIDACIÓ DEL PRESSUPOST D´INGRESSOS: RESUM PER CLASSIFICACIÓ ECONÒMICA** 
+
+# **(2025)** 
+
+## **Capítol: 9 PASSIUS FINANCERS** 
+
+|ARTICLE|CONCEPTE|PREVI|SIONS PRESSUPOSTÀ|RIES|DRETS<br>|DRETS<br>|DRETS<br>|DRETS<br>RECONEGUTS|RECAPTACIÓ<br>|DRETS<br>PENDENTS DE<br>|EXCÉS / DEFECTE<br>PREVISIÓ|
+|---|---|---|---|---|---|---|---|---|---|---|---|
+||SUBCONCEPTE|INICIALS|MODIFICACIONS|DEFINITIVES|RECONEGUTS|ANUL·LATS|CANCEL·LATS|<br>NETS|NETA|COBRAMENT A<br>31 DE||
+||91345 Préstecs rebuts a llarg termini<br>d'ens de fora del sect||718.000,00|718.000,00|34.960,02|||34.960,02|34.960,02||-683.039,98|
+||Total Concepte||718.000,00|718.000,00|34.960,02|||34.960,02|34.960,02||-683.039,98|
+||Total Article|200.000,00|830.282,74|1.030.282,74|200.004,88|||200.004,88|200.004,88||-830.277,86|
+||Total Capítol|200.000,00|830.282,74|1.030.282,74|200.004,88|||200.004,88|200.004,88||-830.277,86|
+||Total|20.471.013,69|4.625.753,08|25.096.766,77|21.384.634,52|156.049,05|85,84|21.228.499,63|20.253.611,71|974.887,92|-3.868.267,14|
+
+<!-- pàgina 284 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**Data obtenció 17/06/2026 Pàg. 1 Estat de Canvis en el Patrimoni Net** 
+
+# **Operacions Patrimonials amb l´Entitat o Entitats Propietàries** 
+
+||**NOTES EN**<br>**MEMÒRIA**|**2025**|**2024**|
+|---|---|---|---|
+|**1. Aportació patrimonial dinerària**||||
+|**2. Aportació de béns i drets**||||
+|**3. Assumpció i condonació de l´entitat o entitats propietàries**||||
+|**4. Altres aportacions de l´entitat o entitats propietàries**||||
+|**5. (-) Devolució de béns i drets**||||
+|**6. (-) Altres devolucions a l´entitat o entitats propietàries**||||
+|**TOTAL**||||
+
+
+### **EXERCICI 2025**
+
+<!-- pàgina 285 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**Data obtenció 17/06/2026 Pàg. 1** 
+
+# **Estat de Canvis en el Patrimoni Net** 
+
+# **Altres Operacions amb l´Entitat o Entitats Propietàries** 
+
+**EXERCICI 2025** 
+
+||**NOTES EN**<br>**MEMÒRIA**|**2025**|**2024**|
+|---|---|---|---|
+|**I. Ingressos i despeses reconeguts directament en el compte del**<br>**resultat econòmic patrimonial ( 1 + 2 + 3)**||**-108.171,31**|**-39.745,03**|
+|**1. Transferències i subvencions**||**-108.171,31**|**-39.745,03**|
+|1.1 Ingressos||||
+|1.2 Despeses||-108.171,31|-39.745,03|
+|**2. Prestación de servicio y venta de bienes**||||
+|2.1 Ingressos||||
+|2.2 Despeses||||
+|**3. Altres**||||
+|3.1 Ingressos||||
+|3.2 Despeses||||
+|**II. Ingressos i despeses reconeguts directament en el patrimoni**<br>**net ( 1 + 2 )**||||
+|1. Subvencions rebudes||||
+|2. Altres||||
+|**TOTAL (I+II)**||**-108.171,31**|**-39.745,03**|
+
+<!-- pàgina 286 -->
+
+**Ajuntament de Sant Sadurní d´Anoia** 
+
+**Data obtenció 17/06/2026 Pàg. 2 Estat de Canvis en el Patrimoni Net** 
+
+**Altres Operacions amb l´Entitat o Entitats Propietàries EXERCICI 2025** 
+
+
+<!-- Start of picture text -->
+NOTES EN   2025  2024<br>MEMÒRIA<br><!-- End of picture text -->
+
