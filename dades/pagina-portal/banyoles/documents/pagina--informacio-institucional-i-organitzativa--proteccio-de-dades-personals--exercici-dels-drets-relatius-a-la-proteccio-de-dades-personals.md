@@ -19,7 +19,7 @@ Aquesta és la política de protecció de dades de l’Ajuntament de Banyoles. F
 
 Qui és el responsable del tractament de les dades personals?
 
-El responsable del tractament de les dades personals és l’Ajuntament de Banyoles (d'ara endavant, l’Ajuntament), amb CIF P1701600G i domicili al Passeig de la Indústria, 25, Banyoles (CP 17820), [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#81eee0e2c1e0ebe3e0eff8eeede4f2afeef3e6), [www.banyoles.cat](https://banyoles.cat/)
+El responsable del tractament de les dades personals és l’Ajuntament de Banyoles (d'ara endavant, l’Ajuntament), amb CIF P1701600G i domicili al Passeig de la Indústria, 25, Banyoles (CP 17820), [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#452a242605242f27242b3c2a2920366b2a3722), [www.banyoles.cat](https://banyoles.cat/)
 
 Amb quins criteris tractem les dades personals.
 
@@ -147,4 +147,4 @@ Els drets que acabem d’enumerar es poden exercir adreçant una sol·licitud a 
 
 Si no s’ha obtingut resposta satisfactòria en l’exercici dels drets és possible presentar una reclamació davant l’Autoritat Catalana de Protecció de Dades, per mitjà dels formularis o altres canals accessibles des de la seva web ([www.apd.cat](http://www.apd.cat/)).
 
-En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#caaebaae8aaba0a8aba4b3a5a6afb9e4a5b8ad).
+En tots els casos, ja sigui per presentar reclamacions, demanar aclariments o fer arribar suggeriments, és possible adreçar-se al Delegat de Protecció de Dades mitjançant missatge de correu electrònic a l’adreça [[email protected]](https://seu-e.cat/cdn-cgi/l/email-protection#2f4b5f4b6f4e454d4e415640434a5c01405d48).

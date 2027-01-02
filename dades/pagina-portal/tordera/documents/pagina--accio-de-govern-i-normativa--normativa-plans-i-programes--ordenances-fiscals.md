@@ -129,6 +129,6 @@ En el Ple municipal del dia 30 d'octubre de 2025,es van aprovar inicialment la m
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
-| Ordenances fiscals per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22428384) | True |
+| Ordenances fiscals per a l'any 2027 | 2026-12-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22428384) | True |
 | Ordenances fiscals per a l'any 2026 | 2025-12-22T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20559216) | True |
 | Ordenances fiscals per a l'any 2025 | 2025-05-26T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18320552) | True |

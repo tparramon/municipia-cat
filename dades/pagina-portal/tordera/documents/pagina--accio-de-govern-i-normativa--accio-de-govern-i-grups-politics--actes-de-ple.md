@@ -6,7 +6,7 @@ seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-p
 municipi: "08284"
 titol: "Actes de Ple"
 url: "https://seu-e.cat/ca/web/tordera/govern-obert-i-transparencia/accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
-data: "2026-12-31"
+data: "2027-01-01"
 font_ens: "https://presidencia.gencat.cat"
 pagines: 1
 paraules: 3285
@@ -262,8 +262,8 @@ motor: "6"
 | 2023-09-28T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/9db3d42c-f0d8-4e50-8dad-5ed0a391fef3/acces%20acta.docx) | 9db3d42c-f0d8-4e50-8dad-5ed0a391fef3 |
 | 2023-07-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/f5dee217-cfd2-47f9-a6ab-1f410ae9d8eb/11.%20Acta%20del%20Ple%20ordinari%20de%2027%20de%20juliol%20de%202023.pdf) | f5dee217-cfd2-47f9-a6ab-1f410ae9d8eb |
 | 2023-06-29T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/ba46e3d5-15c4-4f4f-ab0b-9729d4110a3b/10.%20Acta%20Ple%20extraordinari%2029%20juny%202023.%20Organitzaci%f3%20cartip%e0s%20municipal.zip) | ba46e3d5-15c4-4f4f-ab0b-9729d4110a3b |
-| 2023-06-26T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/b11adbbe-b81c-4c2a-ba26-2ba20c40e813/9.%20ANNEX%20a%20l%27Acta%20Ple%20extraordinari%2026%20juny%202023-sorteig%20membres%20meses%20Eleccions%20Generals.pdf) | b11adbbe-b81c-4c2a-ba26-2ba20c40e813 |
 | 2023-06-26T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/b0c4cef1-202d-48cd-933c-389e1e378bd8/9.%20Acta%20Ple%20extraordinari%2026%20juny%202023-sorteig%20membres%20meses%20Eleccions%20Generals.pdf) | b0c4cef1-202d-48cd-933c-389e1e378bd8 |
+| 2023-06-26T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/b11adbbe-b81c-4c2a-ba26-2ba20c40e813/9.%20ANNEX%20a%20l%27Acta%20Ple%20extraordinari%2026%20juny%202023-sorteig%20membres%20meses%20Eleccions%20Generals.pdf) | b11adbbe-b81c-4c2a-ba26-2ba20c40e813 |
 | 2023-06-17T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/1385fa50-90d1-4b43-aae5-9dd5baff62b8/8.%20Acta%20Ple%20extraordinari%2017%20juny%202023.%20Sessi%f3%20constitutiva%20Mandat%202023-2027.pdf) | 1385fa50-90d1-4b43-aae5-9dd5baff62b8 |
 | 2023-06-14T00:00:00 | Extraordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/09b2a5aa-78c8-4c5a-a884-8ca3b4fe5f99/7.%20Acta%20del%20Ple%20extraordinari%20de%2014%20de%20juny%20de%202023.pdf) | 09b2a5aa-78c8-4c5a-a884-8ca3b4fe5f99 |
 | 2023-05-18T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/828450006/2023/8ea749fc-12b4-42c3-bf00-28116bca941a/6.-%20Acta%20Ple%20ordinari%20de%2018%20maig%202023.pdf) | 8ea749fc-12b4-42c3-bf00-28116bca941a |

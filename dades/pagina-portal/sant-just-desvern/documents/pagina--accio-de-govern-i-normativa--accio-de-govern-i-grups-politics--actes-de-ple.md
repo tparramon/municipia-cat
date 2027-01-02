@@ -140,8 +140,8 @@ Els documents han estat anonimitzats i preparats per a publicar, tenint en compt
 | 2017-07-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/6d58cbbf-c789-4d55-8518-30cb1256249f/20170727%20ACTA.pdf) | 6d58cbbf-c789-4d55-8518-30cb1256249f |
 | 2017-06-29T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/1390db05-e1c7-4bd6-bc70-c4ae0e059d4b/20170629%20ACTA.pdf) | 1390db05-e1c7-4bd6-bc70-c4ae0e059d4b |
 | 2017-06-14T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/155e53db-b3e4-4514-8b47-3d5dcaed4f53/20170614%20ACTA.pdf) | 155e53db-b3e4-4514-8b47-3d5dcaed4f53 |
-| 2017-05-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/8ebb34af-028e-4f6e-ba59-0d035ed029e8/20170525%20ACTA.pdf) | 8ebb34af-028e-4f6e-ba59-0d035ed029e8 |
 | 2017-05-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/89dc8104-1f3e-4634-8062-9882f33f38a7/20170525%20ACTA.pdf) | 89dc8104-1f3e-4634-8062-9882f33f38a7 |
+| 2017-05-25T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/8ebb34af-028e-4f6e-ba59-0d035ed029e8/20170525%20ACTA.pdf) | 8ebb34af-028e-4f6e-ba59-0d035ed029e8 |
 | 2017-04-27T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/248c4490-e171-4f13-9659-7d9dd5a5db7f/20170427%20ACTA.pdf) | 248c4490-e171-4f13-9659-7d9dd5a5db7f |
 | 2017-03-30T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/ffce0ef8-2125-4fbc-9bbc-eeb21d634e96/20170330%20ACTA.pdf) | ffce0ef8-2125-4fbc-9bbc-eeb21d634e96 |
 | 2017-02-23T00:00:00 | Ordinària | [enllaç](https://media.seu-e.cat/acteca/822120002/2017/5a3c20fb-b028-454e-b4cf-5e5ba938af9d/20170223%20ACTA.pdf) | 5a3c20fb-b028-454e-b4cf-5e5ba938af9d |

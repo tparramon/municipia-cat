@@ -6,7 +6,7 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "17015"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/banyoles/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-31"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 1879
@@ -23,9 +23,9 @@ Enllaç a la [Base de Datos Nacional de Subvenciones](http://www.pap.minhafp.gob
 
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
-| Ajuts per al foment del transport públic per a joves estudiants | 2026-11-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22504722) | Ajut | Pendent de convocatòria |
+| Ajuts per al foment del transport públic per a joves estudiants | 2026-12-31T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22504722) | Ajut | Pendent de convocatòria |
 | Ajuts a les famílies per a la realització d'activitats de lleure dins del programa Lleure per a Tothom, 2026 | 2026-04-14T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21403312) | Ajut | Termini tancat |
-| Subvencions per a la restauració i rehabilitació de façanes dels immobles del municipi, any 2026 | 2026-04-01T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21360262) | Subvenció | Termini obert |
+| Subvencions per a la restauració i rehabilitació de façanes dels immobles del municipi, any 2026 | 2026-04-01T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21360262) | Subvenció | Termini tancat |
 | Ajuts a les famílies per a la realització d'activitats de lleure dins del programa Lleure per a Tothom, 2025 | 2026-02-12T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/18953184) | Ajut | Termini tancat |
 | Ajuts per al foment del transport públic per a joves estudiants, exercici 2026 | 2026-01-30T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21005297) | Ajut | Termini tancat |
 | Subvencions per a la restauració i rehabilitació de façanes dels immobles del municipi, any 2025 | 2025-12-17T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/19256526) | Subvenció | Termini tancat |
