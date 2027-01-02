@@ -14,27 +14,27 @@
   "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
   "portal": "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
  },
- "revisat": "2026-12-27",
+ "revisat": "2027-01-02",
  "resum": {
-  "total": 637,
-  "amb_text": 581,
-  "sense_document": 39,
+  "total": 641,
+  "amb_text": 628,
+  "sense_document": 1,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 17,
-  "pagines": 3694,
-  "ocr": 18,
-  "pendents": 0
+  "errors": 12,
+  "pagines": 4123,
+  "ocr": 20,
+  "pendents": 300
  },
- "pendents": 0,
+ "pendents": 300,
  "documents": [
   {
-   "id": "CS-2026-2215a9",
-   "titol": "Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027 — Concessió (TA 0)",
+   "id": "CS-2026-8f604f",
+   "titol": "Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027",
    "data": "2026-12-22",
    "url": "https://tauler.seu-e.cat/detall?idEns=809610007&idEdicte=3223613838957414705306",
    "pdf": "https://tauler.seu-e.cat/api/documents/e9a03610-6d52-4eac-b4ff-d7fd176b1f89/info?ens=809610007",
-   "fitxer": "documents/CS-2026-2215a9.md",
+   "fitxer": "documents/CS-2026-8f604f.md",
    "pagines": 4,
    "paraules": 794,
    "sha256": "7383a10c37ab4903",
@@ -49,12 +49,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2026-d9ee4a",
-   "titol": "Subvencions per a l'escolarització d'infants a les escoles bressol municipals, curs 2026-2027 — Concessió (TA 0)",
+   "id": "CS-2026-ac641f",
+   "titol": "Subvencions per a l'escolarització d'infants a les escoles bressol municipals, curs 2026-2027",
    "data": "2026-12-18",
    "url": "https://tauler.seu-e.cat/detall?idEns=809610007&idEdicte=3223613838826446105306",
    "pdf": "https://tauler.seu-e.cat/api/documents/7736b975-dfe7-4e3c-a5f0-84471a7fb4d0/info?ens=809610007",
-   "fitxer": "documents/CS-2026-d9ee4a.md",
+   "fitxer": "documents/CS-2026-ac641f.md",
    "pagines": 11,
    "paraules": 1624,
    "sha256": "01c788807cc7af3c",
@@ -126,6 +126,27 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21145084",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-680b6f",
+   "titol": "Subvencions a la creació d'empreses, any 2026",
+   "data": "2026-12-17",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809610007&idEdicte=3223613838805219105306",
+   "pdf": "https://tauler.seu-e.cat/api/documents/234ae231-e852-4519-b81f-e807b18484c7/info?ens=809610007",
+   "fitxer": "documents/CS-2026-680b6f.md",
+   "pagines": 10,
+   "paraules": 5353,
+   "sha256": "3cad8b8f6378447a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21145084",
    "revisat_obsolet": null
   },
   {
@@ -149,6 +170,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-ff8fa8",
+   "titol": "Subvencions a la creació d'empreses, any 2026 — Modificació — Dotació pressupostària / BDNS: 907452 (BOPB)",
+   "data": "2026-12-09",
+   "url": "http://bop.diba.cat/anunci/4025611",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/4025611",
+   "fitxer": "documents/CS-2026-ff8fa8.md",
+   "pagines": 3,
+   "paraules": 828,
+   "sha256": "722fffadbfe04e08",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21145084",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-48e44c",
    "titol": "Subvencions a la creació d'empreses, any 2026",
    "data": "2026-12-09",
@@ -166,7 +207,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21145084",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-785170",
@@ -249,6 +291,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-9bdaa2",
+   "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2025, amb càrrec al pressupost 2027 — Aprovació inicial (BOPB)",
+   "data": "2026-10-09",
+   "url": "http://bop.diba.cat/anunci/3999413",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3999413",
+   "fitxer": "documents/CS-2026-9bdaa2.md",
+   "pagines": 9,
+   "paraules": 3486,
+   "sha256": "7a8aade42dc1ad7c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/22304177",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-068940",
    "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2025, amb càrrec al pressupost 2027 — Aprovació inicial (BOPB 0)",
    "data": "2026-10-09",
@@ -266,6 +328,27 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/22304177",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-cf5bbe",
+   "titol": "Subvencions al pagament del lloguer, any 2025, amb càrrec al pressupost 2027 — Aprovació inicial (BOPB)",
+   "data": "2026-10-09",
+   "url": "http://bop.diba.cat/anunci/3998314",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3998314",
+   "fitxer": "documents/CS-2026-cf5bbe.md",
+   "pagines": 13,
+   "paraules": 5007,
+   "sha256": "dfdc55868d70f65a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/22304095",
    "revisat_obsolet": null
   },
   {
@@ -286,7 +369,8 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/22304095",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-4a02b0",
@@ -329,6 +413,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-7e80c6",
+   "titol": "Accés al Programa d'arranjament d'habitatges promogut per la Diputació de Barcelona, any 2026 — Convocatòria (TA)",
+   "data": "2026-10-02",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809610007&idEdicte=650335",
+   "pdf": "https://tauler.seu-e.cat/api/documents/d0b0c070-2aad-4ec8-9f61-db02c3daf3a8/info?ens=809610007",
+   "fitxer": "documents/CS-2026-7e80c6.md",
+   "pagines": 9,
+   "paraules": 3272,
+   "sha256": "45089ff256234e56",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/22276455",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-c0d2f8",
    "titol": "Accés al Programa d'arranjament d'habitatges promogut per la Diputació de Barcelona, any 2026 — Convocatòria (TA 0)",
    "data": "2026-10-02",
@@ -346,7 +450,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/22276455",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-96aefd",
@@ -409,6 +514,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-ebeb44",
+   "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2026 — Convocatòria — BDNS: 929312 (BOPB)",
+   "data": "2026-09-18",
+   "url": "http://bop.diba.cat/anunci/3990768",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3990768",
+   "fitxer": "documents/CS-2026-ebeb44.md",
+   "pagines": 5,
+   "paraules": 1856,
+   "sha256": "47cbde1be1216de8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21666140",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-5e3dcd",
    "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2026 — Convocatòria — BDNS: 929312 (BOPB 0)",
    "data": "2026-09-18",
@@ -426,15 +551,16 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21666140",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "CS-2026-bb7e01",
-   "titol": "Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027",
+   "id": "CS-2026-2870d7",
+   "titol": "Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027 — Convocatòria — BDNS: 929249 (BOPB)",
    "data": "2026-09-18",
    "url": "http://bop.diba.cat/anunci/3990652",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3990652",
-   "fitxer": "documents/CS-2026-bb7e01.md",
+   "fitxer": "documents/CS-2026-2870d7.md",
    "pagines": 4,
    "paraules": 1487,
    "sha256": "cd210527fb1ff78c",
@@ -469,12 +595,12 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2026-c2d5af",
-   "titol": "Subvencions per a l'escolarització d'infants a les escoles bressol municipals, curs 2026-2027",
+   "id": "CS-2026-e2b3b3",
+   "titol": "Subvencions per a l'escolarització d'infants a les escoles bressol municipals, curs 2026-2027 — Convocatòria — BDNS: 928341 (BOPB)",
    "data": "2026-09-15",
    "url": "http://bop.diba.cat/anunci/3989416",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3989416",
-   "fitxer": "documents/CS-2026-c2d5af.md",
+   "fitxer": "documents/CS-2026-e2b3b3.md",
    "pagines": 3,
    "paraules": 1157,
    "sha256": "d44ad964e9ea3116",
@@ -509,6 +635,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-619d60",
+   "titol": "Subvencions per donar suport a activitats culturals impulsades per entitats sense ànim de lucre o persones físiques, any 2026 — Correcció d'errades — Anunci 06/08/2026 (BOPB)",
+   "data": "2026-09-07",
+   "url": "http://bop.diba.cat/anunci/3986946",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3986946",
+   "fitxer": "documents/CS-2026-619d60.md",
+   "pagines": 2,
+   "paraules": 759,
+   "sha256": "a951c0abcddc858a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/22048240",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-2a2954",
    "titol": "Subvencions per donar suport a activitats culturals impulsades per entitats sense ànim de lucre o persones físiques, any 2026 — Correcció d'errades — Anunci 06/08/2026 (BOPB 0)",
    "data": "2026-09-07",
@@ -524,6 +670,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/22048240",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-f8f247",
+   "titol": "Subvencions per donar suport a activitats culturals impulsades per entitats sense ànim de lucre o persones físiques, any 2026 — Aprovació inicial (BOPB)",
+   "data": "2026-08-06",
+   "url": "http://bop.diba.cat/anunci/3979695",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3979695",
+   "fitxer": "documents/CS-2026-f8f247.md",
+   "pagines": 18,
+   "paraules": 7464,
+   "sha256": "70bde0cab9cccb1d",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/22048240",
    "revisat_obsolet": null
@@ -546,15 +713,16 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/22048240",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "CS-2026-2c2f7e",
-   "titol": "Subvencions per a l'escolarització d'infants a les escoles bressol privades del municipi, curs 2026-2027, any 2026 — Aprovació inicial (BOPB 0)",
+   "id": "CS-2026-c488ec",
+   "titol": "Subvencions per a l'escolarització dels alumnes de l'Escola Municipal de Música Josep M. Ruera i del Conservatori de Granollers, curs 2026-2027 — Aprovació inicial (BOPB)",
    "data": "2026-07-17",
    "url": "http://bop.diba.cat/anunci/3971528",
    "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3971528",
-   "fitxer": "documents/CS-2026-2c2f7e.md",
+   "fitxer": "documents/CS-2026-c488ec.md",
    "pagines": 19,
    "paraules": 9787,
    "sha256": "06f55e3ef4320125",
@@ -565,7 +733,27 @@
    "finestra": null,
    "pagines_text": 19,
    "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/22329671",
+   "fitxa": "https://cido.diba.cat/subvencions/22200217",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "CS-2026-13e227",
+   "titol": "Subvencions per a la igualtat d'oportunitats educatives adreçades als centres docents sostinguts amb fons públics d'educació primària, curs 2026-2027, any 2026 — Aprovació inicial (BOPB)",
+   "data": "2026-07-02",
+   "url": "http://bop.diba.cat/anunci/3964690",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3964690",
+   "fitxer": "documents/CS-2026-13e227.md",
+   "pagines": 10,
+   "paraules": 3818,
+   "sha256": "2f6d968f147e646f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21855370",
    "revisat_obsolet": null
   },
   {
@@ -586,7 +774,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21855370",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-0fe62c",
@@ -649,6 +838,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-af3d1f",
+   "titol": "Subvencions per a finançar projectes i activitats que fomentin la visibilització del col·lectiu LGBTI+, any 2026 — Aprovació inicial (BOPB)",
+   "data": "2026-06-11",
+   "url": "http://bop.diba.cat/anunci/3954725",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3954725",
+   "fitxer": "documents/CS-2026-af3d1f.md",
+   "pagines": 9,
+   "paraules": 3593,
+   "sha256": "efc1062167487951",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21741559",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-7a2a7d",
    "titol": "Subvencions per a finançar projectes i activitats que fomentin la visibilització del col·lectiu LGBTI+, any 2026 — Aprovació inicial (BOPB 0)",
    "data": "2026-06-11",
@@ -666,6 +875,27 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21741559",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-a29bcc",
+   "titol": "Subvencions per a projectes de sensibilització, any 2026 — Bases (BOPB)",
+   "data": "2026-06-05",
+   "url": "http://bop.diba.cat/anunci/3951534",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3951534",
+   "fitxer": "documents/CS-2026-a29bcc.md",
+   "pagines": 18,
+   "paraules": 8356,
+   "sha256": "fcfad797b9482f4a",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21707903",
    "revisat_obsolet": null
   },
   {
@@ -686,7 +916,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21707903",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-1d3a8e",
@@ -709,6 +940,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-3abd64",
+   "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2026 — Aprovació inicial (BOPB)",
+   "data": "2026-05-29",
+   "url": "http://bop.diba.cat/anunci/3947506",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3947506",
+   "fitxer": "documents/CS-2026-3abd64.md",
+   "pagines": 11,
+   "paraules": 4795,
+   "sha256": "63ce4b829e834571",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21666140",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-0428a1",
    "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2026 — Aprovació inicial (BOPB 0)",
    "data": "2026-05-29",
@@ -726,6 +977,27 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21666140",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-cb8170",
+   "titol": "Subvencions a la creació d'empreses, any 2026 — Convocatòria — BDNS: 907452 (BOPB)",
+   "data": "2026-05-28",
+   "url": "http://bop.diba.cat/anunci/3948389",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3948389",
+   "fitxer": "documents/CS-2026-cb8170.md",
+   "pagines": 5,
+   "paraules": 2935,
+   "sha256": "3d73ab0e859a7cf0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21145084",
    "revisat_obsolet": null
   },
   {
@@ -746,6 +1018,27 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21145084",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-9ec7d6",
+   "titol": "Subvencions destinades a l'escolarització de l'Escola de Música i Conservatori, curs 2025-2026 — Concessió (TA)",
+   "data": "2026-05-07",
+   "url": "https://tauler.seu-e.cat/detall?idEns=809610007&idEdicte=3223613817120891805306",
+   "pdf": "https://tauler.seu-e.cat/api/documents/3a33743f-b6eb-490a-a68d-fc4d3634c561/info?ens=809610007",
+   "fitxer": "documents/CS-2026-9ec7d6.md",
+   "pagines": 3,
+   "paraules": 591,
+   "sha256": "6eca41fe2f4e3dd9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17400134",
    "revisat_obsolet": null
   },
   {
@@ -766,6 +1059,27 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17400134",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-e3fa8c",
+   "titol": "Beques Memorial Josep Homs, curs 2025-2026 — Aprovació inicial (BOPB)",
+   "data": "2026-05-04",
+   "url": "http://bop.diba.cat/anunci/3935282",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3935282",
+   "fitxer": "documents/CS-2026-e3fa8c.md",
+   "pagines": 4,
+   "paraules": 1905,
+   "sha256": "7bdfb2686afaf918",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 4 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21513833",
    "revisat_obsolet": null
   },
   {
@@ -786,7 +1100,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21513833",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-f0ee68",
@@ -829,6 +1144,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2026-6eebdb",
+   "titol": "Concurs Musik N Viu (OFF), any 2026 — Convocatòria (TA)",
+   "data": "2026-04-09",
+   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_9148_1.pdf",
+   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_9148_1.pdf",
+   "fitxer": "documents/CS-2026-6eebdb.md",
+   "pagines": 6,
+   "paraules": 2495,
+   "sha256": "7d72f011e31e7538",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21136442",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2026-b53089",
    "titol": "Concurs Musik N Viu (OFF), any 2026 — Convocatòria (TA 0)",
    "data": "2026-04-09",
@@ -846,6 +1181,27 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21136442",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-37e115",
+   "titol": "Subvencions a les entitats veïnals per a les activitats de barris — Aprovació inicial (BOPB)",
+   "data": "2026-03-16",
+   "url": "http://bop.diba.cat/anunci/3909649",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3909649",
+   "fitxer": "documents/CS-2026-37e115.md",
+   "pagines": 12,
+   "paraules": 5003,
+   "sha256": "6826a82f873eb99c",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21232112",
    "revisat_obsolet": null
   },
   {
@@ -866,6 +1222,27 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21232112",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-d29cd2",
+   "titol": "Beques per al foment de la mobilitat per als alumnes de cicles formatius de grau superior en centres de Granollers, beneficiaris de la beca Erasmus + per a la realització de pràctiques professionals a l'estranger, curs 2025-2026 — Aprovació inicial (BOPB)",
+   "data": "2026-03-13",
+   "url": "http://bop.diba.cat/anunci/3910233",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3910233",
+   "fitxer": "documents/CS-2026-d29cd2.md",
+   "pagines": 5,
+   "paraules": 2818,
+   "sha256": "a160def3a2001ad8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21246855",
    "revisat_obsolet": null
   },
   {
@@ -886,6 +1263,27 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21246855",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-6c209a",
+   "titol": "Subvencions a la creació d'empreses, any 2026 — Aprovació inicial (BOPB)",
+   "data": "2026-02-25",
+   "url": "http://bop.diba.cat/anunci/3901697",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3901697",
+   "fitxer": "documents/CS-2026-6c209a.md",
+   "pagines": 17,
+   "paraules": 7700,
+   "sha256": "6ed29e149a4ec696",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21145084",
    "revisat_obsolet": null
   },
   {
@@ -906,6 +1304,27 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21145084",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-102796",
+   "titol": "Concurs Musik N Viu (OFF), any 2026 — Bases — Text en castellà (TA)",
+   "data": "2026-02-24",
+   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_9147_1.pdf",
+   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_9147_1.pdf",
+   "fitxer": "documents/CS-2026-102796.md",
+   "pagines": 4,
+   "paraules": 1439,
+   "sha256": "7d54a5553fdfa300",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21136442",
    "revisat_obsolet": null
   },
   {
@@ -924,6 +1343,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21136442",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2026-19fa31",
+   "titol": "Concurs Musik N Viu (OFF), any 2026 — Aprovació inicial — Text en català (BOPB)",
+   "data": "2026-02-24",
+   "url": "http://bop.diba.cat/anunci/3902050",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3902050",
+   "fitxer": "documents/CS-2026-19fa31.md",
+   "pagines": 7,
+   "paraules": 2827,
+   "sha256": "e7053cd16b77ca5f",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21136442",
    "revisat_obsolet": null
@@ -946,7 +1386,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21136442",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2026-cfe148",
@@ -1029,6 +1470,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-95ef53",
+   "titol": "Subvencions de cooperació internacional, any 2025 — Convocatòria — Dotació pressupostària / BDNS: 851052 (BOPB)",
+   "data": "2025-11-18",
+   "url": "http://bop.diba.cat/anunci/3859527",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3859527",
+   "fitxer": "documents/CS-2025-95ef53.md",
+   "pagines": 3,
+   "paraules": 1424,
+   "sha256": "0834c932085f81ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 3,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957884",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-2dbeb1",
    "titol": "Subvencions de cooperació internacional, any 2025 — Convocatòria — Dotació pressupostària / BDNS: 851052 (BOPB 0)",
    "data": "2025-11-18",
@@ -1046,7 +1507,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957884",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-50755f",
@@ -1089,6 +1551,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-20f638",
+   "titol": "Subvencions per a la igualtat d'oportunitats educatives per als centres docents sostinguts amb fons públics d'educació primària, curs 2025-2026 — Convocatòria — BDNS: 857154 (BOPB)",
+   "data": "2025-09-23",
+   "url": "http://bop.diba.cat/anunci/3817003",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3817003",
+   "fitxer": "documents/CS-2025-20f638.md",
+   "pagines": 5,
+   "paraules": 2355,
+   "sha256": "2177b58b7f38dbc7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/20107125",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-60df4f",
    "titol": "Subvencions per a la igualtat d'oportunitats educatives per als centres docents sostinguts amb fons públics d'educació primària, curs 2025-2026 — Convocatòria — BDNS: 857154 (BOPB 0)",
    "data": "2025-09-23",
@@ -1106,7 +1588,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/20107125",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-ba9276",
@@ -1189,6 +1672,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-b7c107",
+   "titol": "Subvencions de cooperació internacional, any 2025 — Convocatòria — BDNS: 851052 (BOPB)",
+   "data": "2025-08-13",
+   "url": "http://bop.diba.cat/anunci/3807407",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3807407",
+   "fitxer": "documents/CS-2025-b7c107.md",
+   "pagines": 4,
+   "paraules": 1839,
+   "sha256": "cb6729674ce82bbe",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957884",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-e7cba8",
    "titol": "Subvencions de cooperació internacional, any 2025 — Convocatòria — BDNS: 851052 (BOPB 0)",
    "data": "2025-08-13",
@@ -1206,7 +1709,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957884",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-934a39",
@@ -1269,6 +1773,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-1a8805",
+   "titol": "Subvencions per a la creació d'empreses de l'any 2025 — Convocatòria — BDNS: 846429 (BOPB)",
+   "data": "2025-07-21",
+   "url": "http://bop.diba.cat/anunci/3796906",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3796906",
+   "fitxer": "documents/CS-2025-1a8805.md",
+   "pagines": 5,
+   "paraules": 2452,
+   "sha256": "9ae4de45a3aebdff",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19466280",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-d8e09b",
    "titol": "Subvencions per a la creació d'empreses de l'any 2025 — Convocatòria — BDNS: 846429 (BOPB 0)",
    "data": "2025-07-21",
@@ -1286,7 +1810,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19466280",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-6d8079",
@@ -1309,6 +1834,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-596f94",
+   "titol": "Subvencions per a projectes i activitats educatives de les associacions de famílies dels centres concertats — Aprovació definitiva (BOPB)",
+   "data": "2025-07-04",
+   "url": "http://bop.diba.cat/anunci/3790293",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3790293",
+   "fitxer": "documents/CS-2025-596f94.md",
+   "pagines": 11,
+   "paraules": 4607,
+   "sha256": "05a391f8eeed4a36",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19747702",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-f600a5",
    "titol": "Subvencions per a projectes i activitats educatives de les associacions de famílies dels centres concertats — Aprovació definitiva (BOPB 0)",
    "data": "2025-07-04",
@@ -1326,7 +1871,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19747702",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-b4e6e6",
@@ -1369,6 +1915,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-9b87ac",
+   "titol": "Subvencions destinades a l'escolarització de l'Escola de Música i Conservatori, curs 2025-2026 — Convocatòria — BDNS: 842337 (BOPB)",
+   "data": "2025-06-30",
+   "url": "http://bop.diba.cat/anunci/3788252",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3788252",
+   "fitxer": "documents/CS-2025-9b87ac.md",
+   "pagines": 4,
+   "paraules": 1911,
+   "sha256": "f0abfc5b61b5e28b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17400134",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-53d9f8",
    "titol": "Subvencions destinades a l'escolarització de l'Escola de Música i Conservatori, curs 2025-2026 — Convocatòria — BDNS: 842337 (BOPB 0)",
    "data": "2025-06-30",
@@ -1386,6 +1952,27 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17400134",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2025-321fe7",
+   "titol": "Subvencions per a l'escolarització d'infants de 0 a 2 anys en escoles bressol, curs 2025-2026 — Convocatòria — BDNS: 841869 (BOPB)",
+   "data": "2025-06-27",
+   "url": "http://bop.diba.cat/anunci/3787766",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3787766",
+   "fitxer": "documents/CS-2025-321fe7.md",
+   "pagines": 4,
+   "paraules": 2408,
+   "sha256": "a4b1e6df261c20dc",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19701719",
    "revisat_obsolet": null
   },
   {
@@ -1406,7 +1993,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19701719",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-282353",
@@ -1429,6 +2017,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-7f8656",
+   "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2025 — Convocatòria — BDNS: 833268 (BOPB)",
+   "data": "2025-05-22",
+   "url": "http://bop.diba.cat/anunci/3771976",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3771976",
+   "fitxer": "documents/CS-2025-7f8656.md",
+   "pagines": 4,
+   "paraules": 1897,
+   "sha256": "bafa46ca53e08d7b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/18969465",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-9013dd",
    "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2025 — Convocatòria — BDNS: 833268 (BOPB 0)",
    "data": "2025-05-22",
@@ -1446,7 +2054,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/18969465",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-2f36ac",
@@ -1469,6 +2078,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-ea31c4",
+   "titol": "Subvencions per a la creació d'empreses de l'any 2025 — Aprovació inicial (BOPB)",
+   "data": "2025-05-19",
+   "url": "http://bop.diba.cat/anunci/3770227",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3770227",
+   "fitxer": "documents/CS-2025-ea31c4.md",
+   "pagines": 17,
+   "paraules": 7514,
+   "sha256": "84b73cb99c7c10d1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19466280",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-077c08",
    "titol": "Subvencions per a la creació d'empreses de l'any 2025 — Aprovació inicial (BOPB 0)",
    "data": "2025-05-19",
@@ -1486,7 +2115,8 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19466280",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-3f5402",
@@ -1549,6 +2179,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-5a5a07",
+   "titol": "Subvencions per donar suport a activitats culturals impulsades per entitats sense ànim de lucre o persones físiques, any 2025 — Aprovació inicial (BOPB)",
+   "data": "2025-03-27",
+   "url": "http://bop.diba.cat/anunci/3746696",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3746696",
+   "fitxer": "documents/CS-2025-5a5a07.md",
+   "pagines": 20,
+   "paraules": 7899,
+   "sha256": "96718365b8237fa2",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 20,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19172539",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-80d4b3",
    "titol": "Subvencions per donar suport a activitats culturals impulsades per entitats sense ànim de lucre o persones físiques, any 2025 — Aprovació inicial (BOPB 0)",
    "data": "2025-03-27",
@@ -1566,6 +2216,27 @@
    "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19172539",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2025-2f5d19",
+   "titol": "Concurs Musik N Viu (OFF), any 2025 — Aprovació inicial (BOPB)",
+   "data": "2025-03-24",
+   "url": "http://bop.diba.cat/anunci/3744808",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3744808",
+   "fitxer": "documents/CS-2025-2f5d19.md",
+   "pagines": 6,
+   "paraules": 2326,
+   "sha256": "d805d0fc6ea5601e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 6,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19147572",
    "revisat_obsolet": null
   },
   {
@@ -1586,7 +2257,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19147572",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-c604ab",
@@ -1609,6 +2281,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2025-1155dd",
+   "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2025 — Aprovació inicial (BOPB)",
+   "data": "2025-02-21",
+   "url": "http://bop.diba.cat/anunci/3733529",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3733529",
+   "fitxer": "documents/CS-2025-1155dd.md",
+   "pagines": 13,
+   "paraules": 4820,
+   "sha256": "a4ba83845c9a84c7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/18969465",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2025-78625f",
    "titol": "Subvencions per fer front a despeses de l'habitatge habitual, per a persones propietàries en situació d'escassa capacitat econòmica i vulnerabilitat, any 2025 — Aprovació inicial (BOPB 0)",
    "data": "2025-02-21",
@@ -1626,7 +2318,8 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/18969465",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2025-208157",
@@ -1689,6 +2382,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2024-cd8fe5",
+   "titol": "Subvencions per al pagament del lloguer per a l'any 2023 (pressupost 2024) — Concessió — Desfavorables (TA)",
+   "data": "2024-11-27",
+   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=535139&idens=809610007",
+   "pdf": "https://tauler.seu-e.cat/api/documents/b749294c-f908-478e-aede-740f75d25ead/info?ens=809610007",
+   "fitxer": "documents/CS-2024-cd8fe5.md",
+   "pagines": 5,
+   "paraules": 1298,
+   "sha256": "0b1e26c290aca982",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17050920",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2024-c2c346",
    "titol": "Subvencions per al pagament del lloguer per a l'any 2023 (pressupost 2024) — Concessió — Desfavorables (TA 0)",
    "data": "2024-11-27",
@@ -1706,7 +2419,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17050920",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-e56a18",
@@ -1789,6 +2503,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2024-78ef1c",
+   "titol": "Subvencions al pagament del lloguer, any 2024, amb càrrec al pressupost 2025 — Aprovació inicial (BOPB)",
+   "data": "2024-11-12",
+   "url": "http://bop.diba.cat/anunci/3695121",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3695121",
+   "fitxer": "documents/CS-2024-78ef1c.md",
+   "pagines": 14,
+   "paraules": 5204,
+   "sha256": "20f18c1069683b27",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 14 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/18392331",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2024-01190f",
    "titol": "Subvencions al pagament del lloguer, any 2024, amb càrrec al pressupost 2025 — Aprovació inicial (BOPB 0)",
    "data": "2024-11-12",
@@ -1806,7 +2540,8 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/18392331",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-2a1391",
@@ -1889,6 +2624,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2024-708674",
+   "titol": "Subvencions de cooperació internacional, any 2025 — Aprovació inicial (BOPB)",
+   "data": "2024-10-09",
+   "url": "http://bop.diba.cat/anunci/3681997",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3681997",
+   "fitxer": "documents/CS-2024-708674.md",
+   "pagines": 18,
+   "paraules": 7832,
+   "sha256": "abe14680ad713599",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 18,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957884",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2024-3ef360",
    "titol": "Subvencions de cooperació internacional, any 2025 — Aprovació inicial (BOPB 0)",
    "data": "2024-10-09",
@@ -1906,7 +2661,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957884",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-b8b1c3",
@@ -1929,6 +2685,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2024-8d7bbc",
+   "titol": "Subvencions per a la Igualtat d'Oportunitats Educatives per als centres docents sostinguts amb fons públics d'Educació Infantil, de Segon Cicle i Primària i Educació Secundària Obligatòria, curs 2024-2025 — Convocatòria (BOPB)",
+   "data": "2024-09-20",
+   "url": "http://bop.diba.cat/anunci/3674802",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3674802",
+   "fitxer": "documents/CS-2024-8d7bbc.md",
+   "pagines": 5,
+   "paraules": 2340,
+   "sha256": "5d1717d80b9018bf",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17672189",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2024-290354",
    "titol": "Subvencions per a la Igualtat d'Oportunitats Educatives per als centres docents sostinguts amb fons públics d'Educació Infantil, de Segon Cicle i Primària i Educació Secundària Obligatòria, curs 2024-2025 — Convocatòria (BOPB 0)",
    "data": "2024-09-20",
@@ -1946,7 +2722,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17672189",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-1f89b4",
@@ -1969,6 +2746,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2024-7cee6f",
+   "titol": "Subvencions destinades a la millora de l'accessibilitat i per rehabilitar patologies greus en els elements comuns dels edificis d'habitatges plurifamiliars — Convocatòria — BDNS: 777844 (BOPB)",
+   "data": "2024-08-02",
+   "url": "http://bop.diba.cat/anunci/3662117",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3662117",
+   "fitxer": "documents/CS-2024-7cee6f.md",
+   "pagines": 4,
+   "paraules": 1900,
+   "sha256": "649bfd515edd1460",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17430072",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2024-e312d6",
    "titol": "Subvencions destinades a la millora de l'accessibilitat i per rehabilitar patologies greus en els elements comuns dels edificis d'habitatges plurifamiliars — Convocatòria — BDNS: 777844 (BOPB 0)",
    "data": "2024-08-02",
@@ -1986,6 +2783,27 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17430072",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2024-af6dc6",
+   "titol": "Subvencions per a la igualtat d'oportunitats educatives per als centres docents sostinguts amb fons públics d'educació primària, curs 2025-2026 — Aprovació inicial (BOPB)",
+   "data": "2024-06-27",
+   "url": "http://bop.diba.cat/anunci/3644202",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3644202",
+   "fitxer": "documents/CS-2024-af6dc6.md",
+   "pagines": 10,
+   "paraules": 3809,
+   "sha256": "dc3a61af4d6adf27",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 10,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/20107125",
    "revisat_obsolet": null
   },
   {
@@ -2006,7 +2824,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/20107125",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-5282b5",
@@ -2046,7 +2865,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17358361",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-fdc587",
@@ -2066,7 +2886,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17281525",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-31a4e7",
@@ -2126,7 +2947,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17543111",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-08a673",
@@ -2146,7 +2968,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17535533",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-adc4a1",
@@ -2186,6 +3009,27 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17215234",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2024-8b8b9d",
+   "titol": "Subvencions destinades a la millora de l'accessibilitat i per rehabilitar patologies greus en els elements comuns dels edificis d'habitatges plurifamiliars, pressupost 2025 — Aprovació inicial (BOPB)",
+   "data": "2024-05-15",
+   "url": "http://bop.diba.cat/anunci/3625135",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3625135",
+   "fitxer": "documents/CS-2024-8b8b9d.md",
+   "pagines": 9,
+   "paraules": 3428,
+   "sha256": "16d3b72accdf85ec",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957903",
    "revisat_obsolet": null
   },
   {
@@ -2206,6 +3050,27 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957903",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2024-0b7797",
+   "titol": "Subvencions destinades a l'escolarització de l'Escola de Música i Conservatori, curs 2025-2026 — Aprovació inicial (BOPB)",
+   "data": "2024-05-10",
+   "url": "http://bop.diba.cat/anunci/3624031",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3624031",
+   "fitxer": "documents/CS-2024-0b7797.md",
+   "pagines": 21,
+   "paraules": 9790,
+   "sha256": "5667881a0caeeed9",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 21,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17400134",
    "revisat_obsolet": null
   },
   {
@@ -2226,7 +3091,8 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17400134",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-d24104",
@@ -2246,6 +3112,27 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17358361",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2024-bb0976",
+   "titol": "Subvencions per a la creació d'empreses de l'any 2024 — Aprovació inicial (BOPB)",
+   "data": "2024-04-23",
+   "url": "http://bop.diba.cat/anunci/3615524",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3615524",
+   "fitxer": "documents/CS-2024-bb0976.md",
+   "pagines": 17,
+   "paraules": 7342,
+   "sha256": "df747364f8c33029",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 17,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17281525",
    "revisat_obsolet": null
   },
   {
@@ -2266,7 +3153,8 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17281525",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-9614a1",
@@ -2286,7 +3174,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17215234",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-94a87d",
@@ -2306,7 +3195,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17206787",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-cc0e69",
@@ -2329,6 +3219,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2024-4fe7e4",
+   "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal 2023 (pressupost 2024) — Convocatòria — BDNS: 747890 (BOPB)",
+   "data": "2024-03-13",
+   "url": "http://bop.diba.cat/anunci/3599202",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599202",
+   "fitxer": "documents/CS-2024-4fe7e4.md",
+   "pagines": 4,
+   "paraules": 2294,
+   "sha256": "b04e411b3244e6f0",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17050809",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2024-8b97bf",
    "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal 2023 (pressupost 2024) — Convocatòria — BDNS: 747890 (BOPB 0)",
    "data": "2024-03-13",
@@ -2346,6 +3256,27 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17050809",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2024-2015f1",
+   "titol": "Subvencions per al pagament del lloguer per a l'any 2023 (pressupost 2024) — Convocatòria — BDNS: 747889 (BOPB)",
+   "data": "2024-03-13",
+   "url": "http://bop.diba.cat/anunci/3599319",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3599319",
+   "fitxer": "documents/CS-2024-2015f1.md",
+   "pagines": 7,
+   "paraules": 3388,
+   "sha256": "8f60e5b4f933bdeb",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17050920",
    "revisat_obsolet": null
   },
   {
@@ -2366,7 +3297,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17050920",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-1d0a62",
@@ -2466,7 +3398,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15358663",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-933421",
@@ -2486,7 +3419,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/16738491",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2024-e2bc93",
@@ -2549,26 +3483,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2023-006763",
-   "titol": "Subvencions per al pagament del lloguer per a l'any 2022 (pressupost 2023)",
-   "data": "2023-11-09",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=462131&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2023-6db515",
    "titol": "Ajuts a l'escolarització d'alumnes de l'Escola Municipal de Música Josep M Ruera i del Conservatori de Granollers, curs 2023-2024 (2a convocatòria) — Convocatòria (BOPB 0)",
    "data": "2023-11-08",
@@ -2586,7 +3500,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/16332645",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-144425",
@@ -2686,6 +3601,27 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17135309",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2023-f00e5d",
+   "titol": "Ajuts a la mobilitat per a l'alumnat dels ensenyaments postobligatoris de grau mitjà i superior de l'Escola Municipal del Treball, dins dels programes Erasmus per al curs 2024-2025 — Aprovació definitiva (BOPB)",
+   "data": "2023-08-03",
+   "url": "http://bop.diba.cat/anunci/3502269",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3502269",
+   "fitxer": "documents/CS-2023-f00e5d.md",
+   "pagines": 5,
+   "paraules": 1831,
+   "sha256": "79003ba53b81a0b8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 5,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19783208",
    "revisat_obsolet": null
   },
   {
@@ -2706,27 +3642,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19783208",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2023-3e1272",
-   "titol": "Ajuts per a l'escolarització d'infants a les escoles bressol municipals, curs 2023-2024",
-   "data": "2023-07-20",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=443445&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-2bef77",
@@ -2766,7 +3683,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14860737",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-81b27f",
@@ -2786,7 +3704,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15478815",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-a40085",
@@ -2886,7 +3805,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15478815",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-ae290a",
@@ -2926,7 +3846,8 @@
    "pagines_text": 27,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15358663",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-a1f71c",
@@ -2946,7 +3867,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14274775",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-4545cf",
@@ -2966,7 +3888,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15427421",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-d10194",
@@ -2986,7 +3909,8 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15434785",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-cee7bb",
@@ -3046,27 +3970,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15383593",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2023-09fa6a",
-   "titol": "Beques per al foment de la mobilitat per als alumnes de cicles formatius de grau superior en centres de Granollers, beneficiaris de la beca Erasmus + per a la realització de pràctiques professionals a l'estranger, curs 2022-2023",
-   "data": "2023-05-09",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/682566/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-64ac11",
@@ -3086,7 +3991,8 @@
    "pagines_text": 19,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15358663",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-9bb356",
@@ -3189,6 +4095,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2023-f7c8bb",
+   "titol": "4 Beques Memorial Josep Homs, curs 2024-2025 — Aprovació definitiva — Text íntegre (BOPB)",
+   "data": "2023-04-13",
+   "url": "http://bop.diba.cat/anunci/3418575",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3418575",
+   "fitxer": "documents/CS-2023-f7c8bb.md",
+   "pagines": 4,
+   "paraules": 1671,
+   "sha256": "fd1eab24692bb713",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 4,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19608942",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2023-948a26",
    "titol": "4 Beques Memorial Josep Homs, curs 2024-2025 — Aprovació definitiva — Text íntegre (BOPB 0)",
    "data": "2023-04-13",
@@ -3206,27 +4132,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19608942",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2023-7cc833",
-   "titol": "Subvencions de barris per a l'any 2023",
-   "data": "2023-04-04",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/680306/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-516117",
@@ -3246,7 +4153,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15126808",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-bc8233",
@@ -3266,7 +4174,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14860769",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-045165",
@@ -3286,7 +4195,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14860763",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-ed7afb",
@@ -3306,7 +4216,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15062679",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-71e7dd",
@@ -3346,7 +4257,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15062679",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-6f07c8",
@@ -3366,7 +4278,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15062679",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-29f2a0",
@@ -3386,7 +4299,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15062679",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-96684f",
@@ -3426,7 +4340,8 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14860737",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-053441",
@@ -3466,7 +4381,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14486653",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2023-507195",
@@ -3486,7 +4402,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15389353",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-51350e",
@@ -3506,7 +4423,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13721979",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-bbc718",
@@ -3526,47 +4444,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14486653",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-447460",
-   "titol": "Subvencions de cooperació internacional 2022",
-   "data": "2022-12-13",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/641329/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-61b42d",
-   "titol": "16a Beca Maria Gaja a projectes didàctics en valors cívics",
-   "data": "2022-12-05",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/641978/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-9888c5",
@@ -3609,26 +4488,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2022-fdcd89",
-   "titol": "Subvencions de cooperació i drets humans per a les actuacions de sensibilització, any 2022",
-   "data": "2022-11-29",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/641347/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2022-bfd6a6",
    "titol": "Subvencions per a la contractació durant 12 mesos de persones desocupades, any 2022",
    "data": "2022-11-21",
@@ -3666,7 +4525,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14274733",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-e4ee0c",
@@ -3686,7 +4546,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/14274775",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-475fc2",
@@ -3709,6 +4570,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2022-63b157",
+   "titol": "Subvencions en matèria de rehabilitació residencial com a complement del Pla de Recuperació, Transformació i Resiliència, any 2026 — Aprovació inicial (BOPB)",
+   "data": "2022-11-04",
+   "url": "http://bop.diba.cat/anunci/3329819",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3329819",
+   "fitxer": "documents/CS-2022-63b157.md",
+   "pagines": 11,
+   "paraules": 4518,
+   "sha256": "ba3c25227dde2c40",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 11,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21758990",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2022-35724b",
    "titol": "Subvencions en matèria de rehabilitació residencial com a complement del Pla de Recuperació, Transformació i Resiliència, any 2026 — Aprovació inicial (BOPB 0)",
    "data": "2022-11-04",
@@ -3726,7 +4607,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21758990",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-5c8e94",
@@ -3766,7 +4648,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13721979",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-57ddc8",
@@ -3786,6 +4669,27 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13721979",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2022-65ef0b",
+   "titol": "Subvencions en matèria de rehabilitació residencial com a complement del Pla de Recuperació, Transformació i Resiliència, any 2026 — Bases. Convocatòria (TA)",
+   "data": "2022-10-26",
+   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_6991_1.pdf",
+   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_6991_1.pdf",
+   "fitxer": "documents/CS-2022-65ef0b.md",
+   "pagines": 13,
+   "paraules": 4652,
+   "sha256": "fa57b881ee49d995",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 13,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/21758990",
    "revisat_obsolet": null
   },
   {
@@ -3806,7 +4710,8 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/21758990",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-0d0f8b",
@@ -3846,26 +4751,27 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428825",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "CS-2022-795559",
-   "titol": "Ajuts al transport urbà a acompanyants d'alumnes escolaritzats en centres educatius de Granollers allunyats del domicili habitual, curs 2022-2023",
-   "data": "2022-09-30",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/630453/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "id": "CS-2022-5e209a",
+   "titol": "Accés al Programa d'arranjament d'habitatges promogut per la Diputació de Barcelona, any 2026 — Aprovació definitiva (BOPB)",
+   "data": "2022-09-19",
+   "url": "http://bop.diba.cat/anunci/3304639",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3304639",
+   "fitxer": "documents/CS-2022-5e209a.md",
+   "pagines": 8,
+   "paraules": 3122,
+   "sha256": "c6ed6274d40421c5",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 8,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/subvencions/22276455",
    "revisat_obsolet": null
   },
   {
@@ -3886,7 +4792,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/22276455",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-6bfca4",
@@ -3906,7 +4813,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428825",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-6e5ffe",
@@ -3926,7 +4834,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428825",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-f35ca5",
@@ -3966,67 +4875,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13643085",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-4b0e21",
-   "titol": "Subvencions de cooperació internacional 2022 — Convocatòria — BDNS: 641329 (BOPB 0)",
-   "data": "2022-08-01",
-   "url": "https://bop.diba.cat/anunci/3281500/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-32d617",
-   "titol": "Subvencions de cooperació i drets humans per a les actuacions de sensibilització, any 2022 — Convocatòria — BDNS: 641347 (BOPB 0)",
-   "data": "2022-08-01",
-   "url": "https://bop.diba.cat/anunci/3282339/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-2ef41e",
-   "titol": "Subvencions pel manteniment de llocs de treball, any 2022 — Convocatòria — BDNS: 641142 (BOPB 0)",
-   "data": "2022-07-29",
-   "url": "https://bop.diba.cat/anunci/3281185/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-4b0a14",
@@ -4046,7 +4896,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13721979",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-b0bf1c",
@@ -4086,7 +4937,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13721979",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-2545a9",
@@ -4106,27 +4958,8 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13721979",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-7bee81",
-   "titol": "Beques per al foment de la mobilitat per als alumnes de cicles formatius de grau superior en centres de Granollers, beneficiaris de la beca Erasmus + per a la realització de pràctiques professionals a l'estranger, curs 2021-2022",
-   "data": "2022-07-21",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/625456/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-0ff89f",
@@ -4146,7 +4979,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428833",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-b9d941",
@@ -4186,7 +5020,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13643085",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-bae0f2",
@@ -4206,7 +5041,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13643085",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-0248c6",
@@ -4246,7 +5082,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13482317",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-50044f",
@@ -4266,7 +5103,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13105186",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-0c370c",
@@ -4286,7 +5124,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13533684",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-2635cd",
@@ -4306,7 +5145,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13149426",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-d318b9",
@@ -4326,7 +5166,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13354792",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-cb965d",
@@ -4346,7 +5187,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428833",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-810b0e",
@@ -4366,7 +5208,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13482317",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-4b62ac",
@@ -4386,27 +5229,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428825",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-7a6a87",
-   "titol": "Subvencions per a la contractació durant 12 mesos de persones desocupades, any 2022 — Bases. Convocatòria (TA 0)",
-   "data": "2022-06-01",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4431&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5921_1.pdf",
-   "fitxer": "documents/CS-2022-7a6a87.md",
-   "pagines": 16,
-   "paraules": 6658,
-   "sha256": "40b7d2df8aba6eff",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 16,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13149426",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-9012b4",
@@ -4426,27 +5250,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13398486",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-ae139d",
-   "titol": "Subvencions pel manteniment de llocs de treball, any 2022 — Modificació (TA 0)",
-   "data": "2022-05-30",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=363147&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "HTTP Error 404: Not Found",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-b92252",
@@ -4466,7 +5271,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428833",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-0564d9",
@@ -4486,7 +5292,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13428825",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-b73e68",
@@ -4506,7 +5313,8 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13398486",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-8261c7",
@@ -4526,7 +5334,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13354792",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-964268",
@@ -4546,27 +5355,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15064682",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-9fc9ee",
-   "titol": "Beques per al foment de la mobilitat per als alumnes de cicles formatius de grau superior en centres de Granollers, beneficiaris de la beca Erasmus + per a la realització de pràctiques professionals a l'estranger, curs 2021-2022 — Convocatòria (TA 0)",
-   "data": "2022-05-03",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4405&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/1_3210_1.pdf",
-   "fitxer": "documents/CS-2022-9fc9ee.md",
-   "pagines": 1,
-   "paraules": 278,
-   "sha256": "f39a8f9cd28910e0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/15064682",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-4f0be1",
@@ -4586,27 +5376,8 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13482317",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-52f4a2",
-   "titol": "Subvencions de barris per a l'any 2022",
-   "data": "2022-04-12",
-   "url": "https://www.pap.hacienda.gob.es/bdnstrans/GE/ca/convocatorias/618368/concesiones",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-76ddd8",
@@ -4626,7 +5397,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12944124",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-34dbbf",
@@ -4646,47 +5418,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/13105186",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-2d1e84",
-   "titol": "Subvencions de barris per a l'any 2022 — Bases — Text en català (TA 0)",
-   "data": "2022-03-01",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5783_1.pdf",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5783_1.pdf",
-   "fitxer": "documents/CS-2022-2d1e84.md",
-   "pagines": 10,
-   "paraules": 4327,
-   "sha256": "b7a686b8fdf374cd",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 10,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12944124",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2022-33b628",
-   "titol": "Subvencions de barris per a l'any 2022 — Bases — Text en castellà (TA 0)",
-   "data": "2022-03-01",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5784_1.pdf",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5784_1.pdf",
-   "fitxer": "documents/CS-2022-33b628.md",
-   "pagines": 12,
-   "paraules": 4543,
-   "sha256": "63a931b34e814fe7",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 12,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/12944124",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-ef6e70",
@@ -4706,7 +5439,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12782809",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-0319ee",
@@ -4726,7 +5460,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12960100",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-443c31",
@@ -4746,7 +5481,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12960225",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-8744a1",
@@ -4766,6 +5502,27 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12960159",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2022-9cebd4",
+   "titol": "Subvencions de barris per a l'any 2025 — Aprovació definitiva (BOPB)",
+   "data": "2022-02-24",
+   "url": "http://bop.diba.cat/anunci/3193480",
+   "pdf": "https://bop.diba.cat/anunci/descarrega-pdf/3193480",
+   "fitxer": "documents/CS-2022-9cebd4.md",
+   "pagines": 12,
+   "paraules": 4711,
+   "sha256": "5d52f305b8f871b7",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 12,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/18917029",
    "revisat_obsolet": null
   },
   {
@@ -4786,7 +5543,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/18917029",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-2f675a",
@@ -4826,7 +5584,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12782809",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2022-3e301d",
@@ -4986,7 +5745,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12547610",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-141c29",
@@ -5086,7 +5846,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12222193",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-8d5ecf",
@@ -5166,27 +5927,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12226174",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-d6a7d4",
-   "titol": "Subvencions de cooperació internacional 2021 — Bases. Convocatòria (TA 0)",
-   "data": "2021-09-14",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4149&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/1_3210_1.pdf",
-   "fitxer": "documents/CS-2021-d6a7d4.md",
-   "pagines": 1,
-   "paraules": 278,
-   "sha256": "f39a8f9cd28910e0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11945607",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-c897a4",
@@ -5206,7 +5948,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12226174",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-deeba0",
@@ -5226,7 +5969,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12222193",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-c9e090",
@@ -5246,7 +5990,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12198189",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-398f58",
@@ -5266,7 +6011,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/12198189",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-9a66ac",
@@ -5326,7 +6072,8 @@
    "pagines_text": 19,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15336678",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-886a50",
@@ -5346,7 +6093,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11980872",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-668850",
@@ -5406,7 +6154,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11950103",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-a1010d",
@@ -5426,7 +6175,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11950103",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-db80dd",
@@ -5446,7 +6196,8 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15336678",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-fa8efd",
@@ -5466,7 +6217,8 @@
    "pagines_text": 23,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15336678",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-523456",
@@ -5486,7 +6238,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11945630",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-4b8c7f",
@@ -5504,26 +6257,6 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 2,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11847302",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-56412b",
-   "titol": "Beques Memorial Josep Homs 2020-2021 — Convocatòria (TA 0)",
-   "data": "2021-06-07",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4123&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5332_1.pdf",
-   "fitxer": "documents/CS-2021-56412b.md",
-   "pagines": 3,
-   "paraules": 1005,
-   "sha256": "8c53243fd7fa554c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11847302",
    "revisat_obsolet": null
@@ -5566,7 +6299,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577402",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-191eb9",
@@ -5586,7 +6320,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11700182",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-12ac4b",
@@ -5606,7 +6341,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11700239",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-feb40a",
@@ -5626,7 +6362,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577538",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-39747b",
@@ -5666,7 +6403,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577430",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-352980",
@@ -5686,7 +6424,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11752868",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-2d9cbb",
@@ -5726,7 +6465,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11675836",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-f0e390",
@@ -5746,7 +6486,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11752868",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-eb80f7",
@@ -5766,7 +6507,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11752876",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-69926f",
@@ -5786,67 +6528,8 @@
    "pagines_text": 23,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11700182",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-b575db",
-   "titol": "Subvencions pel manteniment de llocs de treball, any 2021 — Bases. Convocatòria (TA 0)",
-   "data": "2021-05-10",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4063&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5245_1.pdf",
-   "fitxer": "documents/CS-2021-b575db.md",
-   "pagines": 23,
-   "paraules": 10787,
-   "sha256": "81ce6de9ca16ef51",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 23,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11700239",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-0fc76b",
-   "titol": "Subvencions pel foment de l'emprenedoria i la creació d'activitat empresarial, any 2021 — Bases. Convocatòria (TA 0)",
-   "data": "2021-05-10",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4061&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5243_1.pdf",
-   "fitxer": "documents/CS-2021-0fc76b.md",
-   "pagines": 23,
-   "paraules": 10787,
-   "sha256": "81ce6de9ca16ef51",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 23,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11577538",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-7c6a49",
-   "titol": "Subvencions per al pagament del lloguer per a l'any 2021 — Convocatòria (TA 0)",
-   "data": "2021-05-05",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=4055&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=63&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_5247_1.pdf",
-   "fitxer": "documents/CS-2021-7c6a49.md",
-   "pagines": 14,
-   "paraules": 5419,
-   "sha256": "a8a4d72ed6d72e1d",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 14,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/11675836",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-237f51",
@@ -5886,7 +6569,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577402",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-955536",
@@ -5906,7 +6590,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577402",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-91173e",
@@ -5926,7 +6611,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11613808",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-07b889",
@@ -5946,7 +6632,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577402",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-809b27",
@@ -5966,7 +6653,8 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11700182",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-1037ba",
@@ -5986,7 +6674,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577430",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-ae1ad0",
@@ -6006,7 +6695,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577402",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-8136b4",
@@ -6026,7 +6716,8 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11700182",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-edebb3",
@@ -6046,7 +6737,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11577430",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-a63378",
@@ -6129,106 +6821,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2021-383bfc",
-   "titol": "Ajuts per al menjador de les escoles bressol, curs 2021-2022 — Convocatòria — BDNS: 548511 (BOPB 0)",
-   "data": "2021-02-16",
-   "url": "https://bop.diba.cat/anunci/3001086/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-4afb52",
-   "titol": "Ajuts per a l'escolarització d'alumnes de l'Escola Municipal de Música Josep M Ruera i del Conservatori de Granollers, curs 2021-2022 — Convocatòria — BDNS: 548520 (BOPB 0)",
-   "data": "2021-02-16",
-   "url": "https://bop.diba.cat/anunci/3001053/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-21894b",
-   "titol": "Ajuts individuals de material i llibres per a educació secundària, curs 2021-2022",
-   "data": "2021-02-16",
-   "url": "https://bop.diba.cat/anunci/3001020/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-9b1472",
-   "titol": "Ajuts individuals de material i llibres per a educació infantil i primària, curs 2021-2022",
-   "data": "2021-02-16",
-   "url": "https://bop.diba.cat/anunci/3001016/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2021-49876f",
-   "titol": "Ajuts econòmics per facultar l'accés de la pràctica esportiva, curs 2021-2022 — Convocatòria — BDNS: 548484 (BOPB 0)",
-   "data": "2021-02-16",
-   "url": "https://bop.diba.cat/anunci/3001023/",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2021-26db00",
    "titol": "Ajuts econòmics per facultar l'accés de la pràctica esportiva, curs 2021-2022 — Bases. Convocatòria (TA 0)",
    "data": "2021-02-04",
@@ -6246,7 +6838,8 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11236609",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-82d719",
@@ -6266,7 +6859,8 @@
    "pagines_text": 26,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11236609",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-e93f65",
@@ -6286,7 +6880,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11155408",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-9280e0",
@@ -6306,7 +6901,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/11155408",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-f59c0b",
@@ -6326,7 +6922,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10679018",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-5d80ab",
@@ -6366,7 +6963,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512158",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2021-2ef611",
@@ -6466,7 +7064,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512195",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-f4c477",
@@ -6486,7 +7085,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10934397",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-7fc431",
@@ -6506,7 +7106,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10934397",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-250834",
@@ -6646,7 +7247,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10818075",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-11dfe2",
@@ -6666,7 +7268,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10818075",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-856ed2",
@@ -6686,7 +7289,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10691066",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-194cc6",
@@ -6706,7 +7310,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10691066",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-398b59",
@@ -6726,7 +7331,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10679018",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-98c537",
@@ -6746,7 +7352,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512158",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-82eb0a",
@@ -6766,7 +7373,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512158",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-1099f2",
@@ -6826,7 +7434,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512195",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-b07bed",
@@ -6846,7 +7455,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10614871",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-fbf821",
@@ -6866,7 +7476,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10600874",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-b61803",
@@ -6946,7 +7557,8 @@
    "pagines_text": 19,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10533277",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-4b6d4b",
@@ -6966,7 +7578,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512158",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-d827d9",
@@ -6986,7 +7599,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10512195",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-27ae48",
@@ -7026,7 +7640,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10413323",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-96bb5d",
@@ -7046,7 +7661,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10412664",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-ff12b9",
@@ -7066,7 +7682,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10412681",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-396352",
@@ -7086,7 +7703,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10412702",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-5bef14",
@@ -7126,7 +7744,8 @@
    "pagines_text": 16,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10412664",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-eba60c",
@@ -7146,27 +7765,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10413323",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2020-01a1a1",
-   "titol": "Subvencions a l'autoocupació de persones desocupades per la creació d'activitat empresarial, any 2020 — Aprovació definitiva. Convocatòria (BOPB 0)",
-   "data": "2020-07-14",
-   "url": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020010024.pdf&1",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.aspx?fnew?bop2020&07/022020010024.pdf&1",
-   "fitxer": "documents/CS-2020-01a1a1.md",
-   "pagines": 16,
-   "paraules": 7449,
-   "sha256": "7c00ec5cd52b2684",
-   "extraccio": "ocr",
-   "estat": "extret",
-   "error": "16 de 16 pagines sense capa de text, llegides amb OCR.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 16,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/10412702",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-12cb9a",
@@ -7186,7 +7786,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10316755",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-810da0",
@@ -7246,7 +7847,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10316755",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-c7bb80",
@@ -7266,7 +7868,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10300093",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-8131eb",
@@ -7286,6 +7889,27 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10188672",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2020-312478",
+   "titol": "Ajuts al transport urbà a acompanyants d'alumnes escolaritzats en centres educatius de Granollers allunyats del domicili habitual, curs 2025-2026 — Aprovació inicial (BOPB)",
+   "data": "2020-05-27",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020006267.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&05/022020006267.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CS-2020-312478.md",
+   "pagines": 7,
+   "paraules": 3170,
+   "sha256": "63d9c6269ca894a1",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 7,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19280803",
    "revisat_obsolet": null
   },
   {
@@ -7306,7 +7930,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19280803",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-ff7fd9",
@@ -7326,7 +7951,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10098966",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-e26391",
@@ -7406,46 +8032,27 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/10894232",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
-   "id": "CS-2020-ba6922",
-   "titol": "Ajuts econòmics per a material i llibres. Alumnes d'educació infantil i primària per a l'any 2020",
-   "data": "2020-03-18",
-   "url": "https://www.granollers.cat/benestar-social/ajuts-de-menjador-escolar-material-i-llibres-curs",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "id": "CS-2020-662f76",
+   "titol": "Beques per al foment de la mobilitat per als alumnes de cicles formatius de grau superior en centres de Granollers, beneficiaris de la beca Erasmus + per a la realització de pràctiques professionals a l'estranger, curs 2024-2025 — Aprovació definitiva de modificació — Text íntegre (BOPB)",
+   "data": "2020-03-11",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020003606.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2020&03/022020003606.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CS-2020-662f76.md",
+   "pagines": 6,
+   "paraules": 2788,
+   "sha256": "ab331a5d33e66167",
+   "extraccio": "ocr",
+   "estat": "extret",
+   "error": "6 de 6 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 6,
    "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2020-ac927c",
-   "titol": "Beques per al foment de la mobilitat per als alumnes de cicles formatius de grau superior en centres de Granollers, beneficiaris de la beca Erasmus + per a la realització de pràctiques professionals a l'estranger, curs 2019-2020 — Convocatòria (TA 0)",
-   "data": "2020-03-16",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4468_1.pdf",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "No s'ha pogut llegir https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4468_1.pdf (https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4468_1.pdf: HTTP Error 404: 404)",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/subvencions/19428288",
    "revisat_obsolet": null
   },
   {
@@ -7466,7 +8073,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19428288",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-2a0d1f",
@@ -7526,7 +8134,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9802915",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-2324f7",
@@ -7566,7 +8175,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9725411",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-924523",
@@ -7626,7 +8236,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9725405",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-ddab4d",
@@ -7646,7 +8257,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9759431",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-2d40cd",
@@ -7666,7 +8278,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9693398",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-d6203e",
@@ -7706,7 +8319,8 @@
    "pagines_text": 21,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9725405",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-7d17f7",
@@ -7746,7 +8360,8 @@
    "pagines_text": 20,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9725405",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-b79252",
@@ -7786,7 +8401,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9117041",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-ad0971",
@@ -7826,27 +8442,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9671452",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2020-f59da3",
-   "titol": "Concurs de comparses del Carnaval 2020 — Bases. Convocatòria (TA 0)",
-   "data": "2020-01-21",
-   "url": "https://seuelectronica.granollers.cat/portal/sede/se_contenedor1.jsp?seccion=s_fdoc_d4_v1.jsp&contenido=3583&tipo=5&nivel=1400&layout=se_contenedor1.jsp&codResi=1&language=ca&codMenu=178&codMenuPN=21",
-   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/1_3210_1.pdf",
-   "fitxer": "documents/CS-2020-f59da3.md",
-   "pagines": 1,
-   "paraules": 278,
-   "sha256": "f39a8f9cd28910e0",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 1,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/9671452",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-5fc9d6",
@@ -7866,7 +8463,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9671452",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-8fd152",
@@ -7886,7 +8484,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9665653",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2020-8aa60c",
@@ -7926,7 +8525,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9498936",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-cc8a2a",
@@ -7946,7 +8546,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9498936",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-6878af",
@@ -7966,7 +8567,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9498936",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-f3e39e",
@@ -7989,6 +8591,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2019-24815a",
+   "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2024, amb càrrec al pressupost 2025 — Bases — Text en català (TA)",
+   "data": "2019-10-14",
+   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4225_1.pdf",
+   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4225_1.pdf",
+   "fitxer": "documents/CS-2019-24815a.md",
+   "pagines": 8,
+   "paraules": 3030,
+   "sha256": "60deac6559740938",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957917",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2019-38a4b9",
    "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2024, amb càrrec al pressupost 2025 — Bases — Text en català (TA 0)",
    "data": "2019-10-14",
@@ -8004,6 +8626,27 @@
    "format": "pdf",
    "finestra": null,
    "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957917",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2019-4481a9",
+   "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2024, amb càrrec al pressupost 2025 — Bases — Text en castellà (TA)",
+   "data": "2019-10-14",
+   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4226_1.pdf",
+   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4226_1.pdf",
+   "fitxer": "documents/CS-2019-4481a9.md",
+   "pagines": 9,
+   "paraules": 2985,
+   "sha256": "5fd9265cd427abd3",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957917",
    "revisat_obsolet": null
@@ -8026,6 +8669,27 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957917",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2019-ffe4d5",
+   "titol": "Subvencions per al pagament del lloguer per a l'any 2023 (pressupost 2024) — Bases — Text en castellà (TA)",
+   "data": "2019-10-14",
+   "url": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4223_1.pdf",
+   "pdf": "https://seuelectronica.granollers.cat/portal/sede/RecursosWeb/DOCUMENTOS/1/0_4223_1.pdf",
+   "fitxer": "documents/CS-2019-ffe4d5.md",
+   "pagines": 14,
+   "paraules": 5317,
+   "sha256": "ccc76f4ed1a46569",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17050920",
    "revisat_obsolet": null
   },
   {
@@ -8046,7 +8710,8 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17050920",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-77e5b6",
@@ -8086,7 +8751,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9117047",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-54501e",
@@ -8106,7 +8772,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9117041",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-710df2",
@@ -8166,7 +8833,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9236542",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-b61d34",
@@ -8189,6 +8857,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2019-de5495",
+   "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2024, amb càrrec al pressupost 2025 — Aprovació inicial (BOPB)",
+   "data": "2019-08-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014678.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014678.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CS-2019-de5495.md",
+   "pagines": 8,
+   "paraules": 3166,
+   "sha256": "9f5d61391fcc423b",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 8,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/19957917",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2019-600756",
    "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, any 2024, amb càrrec al pressupost 2025 — Aprovació inicial (BOPB 0)",
    "data": "2019-08-07",
@@ -8206,6 +8894,27 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/19957917",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2019-2eafea",
+   "titol": "Subvencions per al pagament del lloguer per a l'any 2023 (pressupost 2024) — Aprovació inicial (BOPB)",
+   "data": "2019-08-07",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014679.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&08/022019014679.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CS-2019-2eafea.md",
+   "pagines": 14,
+   "paraules": 5546,
+   "sha256": "1cc686cb28d2eaa8",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 14,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/17050920",
    "revisat_obsolet": null
   },
   {
@@ -8226,7 +8935,8 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/17050920",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-cd9272",
@@ -8266,7 +8976,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9094618",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-d5edfa",
@@ -8326,7 +9037,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/9010524",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-2dc74a",
@@ -8366,7 +9078,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8906748",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-5e5544",
@@ -8446,7 +9159,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6703610",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-fddb0e",
@@ -8466,7 +9180,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8770644",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-d93bdf",
@@ -8486,7 +9201,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8770644",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-bf3643",
@@ -8506,7 +9222,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8770644",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-4d8c8e",
@@ -8526,7 +9243,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8770644",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-a92c59",
@@ -8546,27 +9264,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8795687",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2019-ec7fd9",
-   "titol": "Beques Memorial Josep Homs 2021-2022 — Aprovació definitiva de modificació — Text íntegre (BOPB 0)",
-   "data": "2019-05-02",
-   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019007531.pdf&1",
-   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2019&05/022019007531.pdf&1",
-   "fitxer": "documents/CS-2019-ec7fd9.md",
-   "pagines": 3,
-   "paraules": 1005,
-   "sha256": "8c53243fd7fa554c",
-   "extraccio": "text-natiu",
-   "estat": "extret",
-   "error": null,
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": 3,
-   "motor": "3",
-   "fitxa": "https://cido.diba.cat/subvencions/13533684",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-6ddae7",
@@ -8606,7 +9305,8 @@
    "pagines_text": 18,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8770644",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-a3f6e2",
@@ -8626,7 +9326,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8761355",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-7f2061",
@@ -8706,7 +9407,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8634861",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-6e99e8",
@@ -8866,7 +9568,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519533",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-2caee3",
@@ -8886,7 +9589,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519533",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-60157f",
@@ -8906,7 +9610,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519525",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-d4591c",
@@ -8926,7 +9631,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519712",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-378c0b",
@@ -8946,7 +9652,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8473765",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-24af0d",
@@ -8966,7 +9673,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8473765",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-142c4a",
@@ -8986,7 +9694,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519541",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-e15816",
@@ -9046,7 +9755,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8484083",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-15e346",
@@ -9066,7 +9776,8 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519541",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-227f10",
@@ -9086,7 +9797,8 @@
    "pagines_text": 24,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8519541",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2019-e9dfae",
@@ -9106,7 +9818,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8374757",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-b0de8a",
@@ -9126,7 +9839,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8374757",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-357197",
@@ -9146,7 +9860,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8374757",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-787ce5",
@@ -9206,7 +9921,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8156766",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-707f89",
@@ -9226,27 +9942,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8145693",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-1eec5a",
-   "titol": "Ajuts econòmics per a la pràctica esportiva, temporada 2018-2019 — Bases. Convocatòria (TA 0)",
-   "data": "2018-10-10",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=175033&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-bbd324",
@@ -9309,26 +10006,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-3765df",
-   "titol": "Concurs per a seleccionar el disseny gràfic de la imatge representativa de la campanya del Nadal 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "data": "2018-10-05",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=174373&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2018-47fc51",
    "titol": "Ajuts al transport urbà a acompanyants d'alumnes escolaritzats en centres educatius de Granollers allunyats del domicili habitual per al curs escolar 2018-2019",
    "data": "2018-09-10",
@@ -9349,26 +10026,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-2e1111",
-   "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, 2018 — Aprovació inicial (TA 0)",
-   "data": "2018-08-08",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=167950&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2018-958357",
    "titol": "Subvencions per incentivar l'aportació d'habitatges a la Borsa de Lloguer Municipal, 2018 — Aprovació inicial (BOPB 0)",
    "data": "2018-08-08",
@@ -9386,27 +10043,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8028276",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-d8dedf",
-   "titol": "Subvencions per al pagament del lloguer, 2018 — Aprovació inicial (TA 0)",
-   "data": "2018-08-08",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=167954&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-544ebf",
@@ -9426,27 +10064,8 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8028270",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-65f118",
-   "titol": "Subvencions per a la millora de l'accessibilitat i per a la rehabilitació de façanes i mitgeres en edificis de tipologia residencial, any 2018 — Aprovació inicial (TA 0)",
-   "data": "2018-08-08",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=167934&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-dcc90c",
@@ -9466,7 +10085,8 @@
    "pagines_text": 12,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/8028256",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-73d8ba",
@@ -9486,7 +10106,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7997417",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-b01136",
@@ -9566,7 +10187,8 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7849041",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-dc88c3",
@@ -9626,7 +10248,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7824518",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-52bc46",
@@ -9646,7 +10269,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7824518",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-92bd70",
@@ -9666,6 +10290,27 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7788571",
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
+  },
+  {
+   "id": "CS-2018-a9e153",
+   "titol": "Prestacions econòmiques d'urgència social — Aprovació definitiva (BOPB)",
+   "data": "2018-05-02",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018008893.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2018&05/022018008893.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CS-2018-a9e153.md",
+   "pagines": 42,
+   "paraules": 18806,
+   "sha256": "a6bcc112b227d0c6",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": "El PDF enllaçat és el butlletí sencer del BOP (42 pàgines). S'ha transcrit el que fa referència a Granollers (pàg. 1–42); la resta del número són altres anuncis.",
+   "format": "pdf",
+   "finestra": "1–42",
+   "pagines_text": 42,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/7231919",
    "revisat_obsolet": null
   },
   {
@@ -9686,7 +10331,8 @@
    "pagines_text": 42,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7231919",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-16a55c",
@@ -9746,7 +10392,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7086478",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-6c7ed3",
@@ -9766,7 +10413,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7086465",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-c9dddc",
@@ -9866,7 +10514,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7701048",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-358bea",
@@ -9886,7 +10535,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7732068",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-48e11a",
@@ -9906,27 +10556,8 @@
    "pagines_text": 17,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7763566",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-2432ac",
-   "titol": "Concurs de música jove [És] Música 2018",
-   "data": "2018-04-10",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=150030&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-6e393e",
@@ -9946,7 +10577,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7701051",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-d24b76",
@@ -9966,7 +10598,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7701051",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-3c9c80",
@@ -9986,7 +10619,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7701048",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-fe2e30",
@@ -10029,26 +10663,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-a96818",
-   "titol": "Concurs d'Instagram de Sant Jordi 2018",
-   "data": "2018-03-22",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=147813&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2018-0ccb81",
    "titol": "Subvencions destinades a projectes de sensibilització vinculats a la commemoració dels 80 anys del bombardeig de Granollers — Aprovació definitiva. Convocatòria (BOPB 0)",
    "data": "2018-03-19",
@@ -10066,7 +10680,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7655091",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-1aeb5d",
@@ -10086,27 +10701,8 @@
    "pagines_text": 10,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7678038",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-4153fe",
-   "titol": "Subvencions destinades a projectes de sensibilització vinculats a la commemoració dels 80 anys del bombardeig de Granollers — Aprovació definitiva (TA 0)",
-   "data": "2018-03-08",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=145763&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-e36230",
@@ -10166,7 +10762,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7602798",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-89445e",
@@ -10306,7 +10903,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7595537",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-554c6c",
@@ -10366,7 +10964,8 @@
    "pagines_text": 22,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7556111",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2018-d70e90",
@@ -10389,26 +10988,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2018-e3728a",
-   "titol": "Ajuts individuals de material i llibres per a estudiants d'educació infantil i primària per al 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "data": "2018-02-01",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=140850&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2018-a831c5",
    "titol": "Concurs de comparses del Carnaval de l'any 2018 — Aprovació definitiva. Convocatòria (BOPB 0)",
    "data": "2018-01-24",
@@ -10426,47 +11005,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7491891",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-4f2ed8",
-   "titol": "Concurs Escenari obert: Mostra el teu talent 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "data": "2018-01-17",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=138782&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2018-22e722",
-   "titol": "Concurs de comparses del Carnaval de l'any 2018 — Aprovació definitiva. Convocatòria (TA 0)",
-   "data": "2018-01-09",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=137652&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-947752",
@@ -10486,7 +11026,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7447743",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-785a3d",
@@ -10546,26 +11087,6 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7167563",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2017-6759bf",
-   "titol": "Concurs de vídeo SobrePantalles corresponent a l'any 2017",
-   "data": "2017-09-29",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=125569&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
    "revisat_obsolet": null
   },
   {
@@ -10629,6 +11150,26 @@
    "revisat_obsolet": null
   },
   {
+   "id": "CS-2017-bc6faa",
+   "titol": "Prestacions econòmiques d'urgència social — Aprovació inicial (BOPB)",
+   "data": "2017-08-17",
+   "url": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017016495.pdf&1",
+   "pdf": "https://bop.diba.cat/scripts/ftpisa.asp?fnew?bop2017&08/022017016495.pdf&1&eaf06d194071ce68fd48677afa313d6b0ffe97b4318293dcbfb416103ab1db19",
+   "fitxer": "documents/CS-2017-bc6faa.md",
+   "pagines": 1,
+   "paraules": 225,
+   "sha256": "1a8068d4e424a7c4",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 1,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/subvencions/7231919",
+   "revisat_obsolet": null
+  },
+  {
    "id": "CS-2017-3fa795",
    "titol": "Prestacions econòmiques d'urgència social — Aprovació inicial (BOPB 0)",
    "data": "2017-08-17",
@@ -10646,7 +11187,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7231919",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-b153f4",
@@ -10666,7 +11208,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7179129",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-278954",
@@ -10686,7 +11229,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7167629",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-00d330",
@@ -10706,7 +11250,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7167563",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-dbd8ba",
@@ -10726,7 +11271,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7203325",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-7698ba",
@@ -10746,7 +11292,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7203320",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-205230",
@@ -10766,7 +11313,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7203309",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-04f895",
@@ -10786,7 +11334,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7179129",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-b764c5",
@@ -10806,7 +11355,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7167629",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-2249ae",
@@ -10826,7 +11376,8 @@
    "pagines_text": 9,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7167563",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-c37dfa",
@@ -10946,7 +11497,8 @@
    "pagines_text": 15,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7124459",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-8c6bb5",
@@ -11046,7 +11598,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7086478",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-c8c911",
@@ -11086,7 +11639,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7086465",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-638069",
@@ -11106,7 +11660,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6427339",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-fe062c",
@@ -11126,7 +11681,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7075663",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-25838e",
@@ -11146,7 +11702,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7054044",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-a492c7",
@@ -11166,27 +11723,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7040848",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2017-d0d72a",
-   "titol": "Concurs d'Instagram de Sant Jordi 2017",
-   "data": "2017-04-07",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=104677&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-adf223",
@@ -11246,7 +11784,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6912881",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-45afe4",
@@ -11266,7 +11805,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6703610",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-19cadf",
@@ -11286,47 +11826,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6870583",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2017-9b98eb",
-   "titol": "Concurs de música jove [És] Música -  Granollers 2017",
-   "data": "2017-02-16",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=98075&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2017-1f476c",
-   "titol": "Concurs de curtmetratges i projectes audiovisuals GRA d'OR 2017",
-   "data": "2017-01-30",
-   "url": "https://tauler.seu.cat/descarrega?idEdicte=95834&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-2be948",
@@ -11366,47 +11867,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/16511976",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2017-9f305a",
-   "titol": "Concurs Mostra el teu talent, de l'any 2017",
-   "data": "2017-01-17",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=94353&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2017-9f7141",
-   "titol": "Concurs de comparses del Carnaval de l'any 2017",
-   "data": "2017-01-15",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=94169&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2017-1a68a4",
@@ -11426,47 +11888,8 @@
    "pagines_text": 14,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/15358663",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2016-0b9851",
-   "titol": "XII edició del Concurs de cartells amb motiu de la commemoració del 8 de març, Dia Internacional de les Dones, any 2017",
-   "data": "2016-12-21",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=91880&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2016-2e6f58",
-   "titol": "XII edició del Certamen literari De Dona a Dona amb motiu de la commemoració del 8 de març, Dia Internacional de les Dones, any 2017",
-   "data": "2016-12-21",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=91878&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "L'edicte s'ha retirat del tauler electrònic: ja no és visible i no en queda cap document.",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-6fd7ae",
@@ -11486,7 +11909,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/16511976",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-82b4bb",
@@ -11586,7 +12010,8 @@
    "pagines_text": 5,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6585903",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-58a066",
@@ -11606,7 +12031,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6586074",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-d54cba",
@@ -11626,7 +12052,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6585905",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-2d4b16",
@@ -11646,7 +12073,8 @@
    "pagines_text": 8,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6585910",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-46e75c",
@@ -11706,7 +12134,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6489548",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-dd5eeb",
@@ -11726,7 +12155,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6387695",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-56abe7",
@@ -11746,7 +12176,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6387695",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-890846",
@@ -11786,7 +12217,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6489548",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-86a773",
@@ -11806,7 +12238,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6427339",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-12fefa",
@@ -11866,7 +12299,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6427339",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-50e4f3",
@@ -11906,7 +12340,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6398961",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-8419bc",
@@ -12006,7 +12441,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/7086465",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-137306",
@@ -12026,7 +12462,8 @@
    "pagines_text": 11,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6381868",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-c6cd96",
@@ -12149,26 +12586,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2016-ae6ea6",
-   "titol": "Ajuts econòmics adreçats a persones amb escassa capacitat econòmica que restin gravades per l'impost de béns immobles del període impositiu 2016 — Aprovació definitiva. Convocatòria (TA 0)",
-   "data": "2016-04-13",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=66364&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "HTTP Error 404: Not Found",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2016-741176",
    "titol": "Ajuts de material i llibres per al curs 2016-2017",
    "data": "2016-04-13",
@@ -12206,7 +12623,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6340337",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-8e85d1",
@@ -12226,7 +12644,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6340355",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-272eee",
@@ -12246,7 +12665,8 @@
    "pagines_text": 7,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6340346",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2016-145204",
@@ -12409,26 +12829,6 @@
    "revisat_obsolet": null
   },
   {
-   "id": "CS-2015-50f93c",
-   "titol": "Ajuts econòmics adreçats a persones amb escassa capacitat econòmica que restin gravades per l'impost de béns immobles del període impositiu 2015 — Modificació — Bases, punt 2d i 9 (TA 0)",
-   "data": "2015-11-13",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=54908&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "HTTP Error 404: Not Found",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
-  },
-  {
    "id": "CS-2015-6c463c",
    "titol": "Ajuts econòmics adreçats a persones amb escassa capacitat econòmica que restin gravades per l'impost de béns immobles del període impositiu 2015 — Aprovació definitiva. Convocatòria (BOPB 0)",
    "data": "2015-10-20",
@@ -12446,27 +12846,8 @@
    "pagines_text": 3,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6191343",
-   "revisat_obsolet": null
-  },
-  {
-   "id": "CS-2015-6a99c2",
-   "titol": "Ajuts econòmics adreçats a persones amb escassa capacitat econòmica que restin gravades per l'impost de béns immobles del període impositiu 2015 — Aprovació definitiva. Convocatòria (TA 0)",
-   "data": "2015-10-14",
-   "url": "https://tauler.seu.cat/pagDetall.do?idEdicte=52203&idens=809610007",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "error",
-   "error": "HTTP Error 404: Not Found",
-   "format": "pdf",
-   "finestra": null,
-   "pagines_text": null,
-   "motor": "3",
-   "fitxa": null,
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2015-9486f1",
@@ -12586,7 +12967,8 @@
    "pagines_text": 13,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/6032452",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2015-0082c2",
@@ -12726,7 +13108,8 @@
    "pagines_text": 4,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/1692544",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2014-12c4ba",
@@ -12746,7 +13129,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/56471",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "CS-2014-1e67b9",
@@ -12766,7 +13150,8 @@
    "pagines_text": 6,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/subvencions/56471",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   }
  ]
 }
