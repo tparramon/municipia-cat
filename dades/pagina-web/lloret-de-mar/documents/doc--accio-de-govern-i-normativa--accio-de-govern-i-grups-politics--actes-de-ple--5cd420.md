@@ -1,0 +1,87 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--5cd420"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "01. Ple Ordinari 26-01-2026 · Ordre del Dia"
+url: "https://seu.lloret.cat/documentPublic/download/6841"
+data: "2026-01-26"
+pdf: "https://seu.lloret.cat/documentPublic/download/6841"
+pagines: 2
+paraules: 521
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ÒRGAN EXPEDIENT SERVEIS CENTRALS 10322026000001 SIGNATURES 1.- CARLOS COSTA FUSTÉ (TCAT) (Alcalde accidental), 21/01/2026 18:39 
+
+DOCUMENT Informe 
+
+EXPEDIENT 10322026000001 
+
+Codi Segur de Verificació: b7ba0960-df64-4fc7-8d93-bae7921c0c7c Origen: Administració Identificador document original: ES_L01170950_2026_14863386 Data d'impressió: 21/01/2026 18:39:55 Pàgina 1 de 2 
+
+
+1/2026 - EXP. 10322026000001 
+
+CONVOCATÒRIA DEL PLE DE LA CORPORACIÓ 
+
+Per la present us convoco a  la  sessió  del Ple de l’Ajuntament que es celebrarà el proper **26 de gener de 2026** , **a les 18:00 hores** de forma **presencial** . En cas que no poguéssiu assistir cal que, per escrit, manifesteu els motius que us ho impedeixin. 
+
+En compliment dels preceptes legals vigents, us informo que els assumptes a tractar a la sessió abans indicada, són els que figuren al següent: 
+
+# ORDRE DEL DIA 
+
+## **PART RESOLUTIVA** 
+
+**1.APROVACIÓ ACTES SESSIONS ANTERIORS (18/12/2025 extraordinària-municipi i ordinària).-** 
+
+**2.- DESPATX ALCALDIA.-** 
+
+**3.- DONAR COMPTE DE DIVERSOS DECRETS D'ALCALDIA (exp. 30952026000001).-** 
+
+**4.- DONAR COMPTE DEL PLA ANUAL DE CONTROL FINANCER 2026 (exp. 17512025000018).-** 
+
+- **5.- DONAR COMPTE DELS EXPEDIENTS DE MODIFICACIÓ DE CRÈDIT 20, 21 I 22  DE 2025 (exp. 16272025000001).-** 
+
+**6.- DONAR COMPTE DELS EXPEDIENTS DE RECONEIXEMENT EXTRAJUDICIAL DE CREDIT (exp. 16292025000005).-** 
+
+**7.- DONAR COMPTE AL PLE DE L'INFORME DE LA INTERVENCIO SOBRE LA FISCALITZACIO PLENA POSTERIOR I DE CONTROL FINANCER DE L'AJUNTAMENT DE LLORET DE MAR CORRESPONENT AL PLA ANUAL DE CONTROL FINANCER 2025 (exp. 17512024000013).-**
+
+<!-- pàgina 2 -->
+
+DOCUMENT Informe Codi Segur de Verificació: b7ba0960-df64-4fc7-8d93-bae7921c0c7c Origen: Administració Identificador document original: ES_L01170950_2026_14863386 Data d'impressió: 21/01/2026 18:39:55 Pàgina 2 de 2 
+
+EXPEDIENT 10322026000001 
+
+ÒRGAN EXPEDIENT SERVEIS CENTRALS 10322026000001 SIGNATURES 1.- CARLOS COSTA FUSTÉ (TCAT) (Alcalde accidental), 21/01/2026 18:39 
+
+
+**8.- DONAR COMPTE DE L’INFORME 9/2025 DE LA SINDICATURA DE COMPTES DE CATALUNYA, RELATIU AL COMPTE GENERAL DE LES CORPORACIONS LOCALS, EXERCICI 2023 (exp. 17542025000014).-** 
+
+**9.DONAR COMPTE DE L'APROVACIO CALENDARI DEL CONTRIBUENT 2026 (exp. 30562025000001).-** 
+
+**10.- APROVACIÓ DE LA RECTIFICACIÓ DE L’INVENTARI GENERAL DE BÉNS I DRETS A 31/12/2025 (exp. 15662025000005).-** 
+
+**11.- APROVACIÓ INICIAL DEL NOU REGLAMENT PER A LA GESTIÓ DELS SERVEIS i ACTIVITATS A LES PLATGES DE LLORET DE MAR (exp. 12182025000004).-** 
+
+**12.- PROPOSTES D'URGÈNCIA.-** 
+
+## **PART DE CONTROL** 
+
+**13.- MOCIÓ PRESENTADA PER JUNTS LLORET, PER AMPLIAR I FLEXIBILITZAR L'ORDENANÇA MUNICIPAL DE SUBVENCIONS PER AL TRACTAMENT DE FAÇANES A LLORET DE MAR (exp. 10292026000003).-** 
+
+**14.- MOCIÓ PRESENTADA PER TOTS PER LLORET, PER GARANTIR L'ÚS EQUITATIU, PLURAL I NEUTRAL DELS PERFILS INSTITUCIONALS DE L'AJUNTAMENT PER PART DE TOTS ELS GRUPS MUNICIPALS (exp. 10292026000002).-** 
+
+**15.- MOCIÓ PRESENTADA PEL GRUP MUNICIPAL ERC, PER A LA CREACIÓ D'UN GRUP DE TREBALL MUNICIPAL PER A LA DEFINICIÓ DEL FUTUR DEL PASSEIG JACINT VERDAGUER DE LLORET DE MAR (exp. 10292026000004).-** 
+
+**16.- PRESA DE CONEIXEMENT DE LA RENÚNCIA DEL Sr. MARCEL.LI GÓMEZ PÉREZ AL SEU CÀRREC DE REGIDOR (exp. 10152026000001).-** 
+
+**17.- DONAR COMPTE DE LES RESOLUCIONS DE L’ALCALDIA, RESOLUCIONS DE LES REGIDORIES DELEGADES, i DELS ACORDS DE LA JUNTA DE GOVERN LOCAL.-** 
+
+**18.- PRECS i PREGUNTES.-** 
+
+Document signat electrònicament.
+

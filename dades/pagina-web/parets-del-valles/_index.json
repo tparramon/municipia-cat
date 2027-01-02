@@ -165,21 +165,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 561,
+  "total": 563,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 561,
-  "documents_text": 441,
+  "documents": 563,
+  "documents_text": 443,
   "sense_text": 109,
   "errors": 9,
-  "paraules": 9929812,
+  "paraules": 10119362,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 24117
+  "pagines_pdf": 24710
  },
  "documents": [
   {
@@ -12161,8 +12161,50 @@
    "avisos": "13 de 39 pagines sense capa de text, llegides amb OCR.",
    "estat": "extret",
    "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--449faf.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--43d63e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Annex al projecte executiu",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20200813_ESCALA.pdf",
+   "data": "2020-08-13",
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20200813_ESCALA.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 40472,
+   "pagines": 120,
+   "extraccio": "mixt",
+   "sha256": "d57740db9b6180ab1bb07183fa6dc22a49b4293c50ee522d544d0e81ab1fb70a",
+   "format": "pdf",
+   "avisos": "27 de 120 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--43d63e.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0282d5",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "08159",
+   "titol": "Projecte",
+   "url": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20190215_PROJECTE_DOCUMENTACIo.pdf",
+   "data": "2019-02-15",
+   "pdf": "https://www.parets.cat/media/repository/ajuntament/Informacio_oficial/Normativa_urbanistica/Projectes_Municipals_II/20190215_PROJECTE_DOCUMENTACIo.pdf",
+   "dins_de": "https://www.parets.cat/ajuntament/informacio-oficial/urbanisme/projectes-municipals.html",
+   "tipus": "pagina-web",
+   "node": "web",
+   "paraules": 149078,
+   "pagines": 473,
+   "extraccio": "mixt",
+   "sha256": "869001957b0d7b702af1ed61d87feead397428722d5222709ffbf37a489bfbda",
+   "format": "pdf",
+   "avisos": "S'ha fet OCR de 42 pagines i 277 mes queden fora (topall de 150 pagines i de 15 minuts amb OCR per document).",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--0282d5.md"
   }
  ],
- "pendents": 220,
+ "pendents": 218,
  "en_curs": true
 }
