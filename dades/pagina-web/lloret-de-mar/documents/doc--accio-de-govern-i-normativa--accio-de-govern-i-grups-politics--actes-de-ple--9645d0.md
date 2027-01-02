@@ -1,0 +1,575 @@
+---
+id: "doc--accio-de-govern-i-normativa--accio-de-govern-i-grups-politics--actes-de-ple--9645d0"
+tipus: "pagina-web"
+classe: "document"
+seccio: "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/actes-de-ple"
+municipi: "17095"
+titol: "03. Ple extraordinari 01/04/2019 · Acta"
+url: "https://seu.lloret.cat/documentPublic/download/2216"
+data: "2019-04-01"
+pdf: "https://seu.lloret.cat/documentPublic/download/2216"
+pagines: 11
+paraules: 2844
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+ACTA DEL PLE DE LA CORPORACIÓ 
+
+Núm.: 03/2019 Dia: 1 d’abril de 2019 Sessió: extraordinària Horari: de 12:00 a 12:08 hores Lloc: Sala d’Actes de la Casa de la Vila 
+
+Presideix: Jaume Dulsat i Rodríguez, Alcalde-President Assisteixen els regidors: 
+
+Albert Robert i Ribot Josep Lluis Llirinós i Moreno Jordi Sais i Giralt Richard Gerald Bentham Carolina Ruiz i Carelli Carme Pascual i Escot Antonio J. Lorente i Estepa Eduard Lopez i Àlvarez Cristian Fernandez i Madueño Jordi Orobitg i Solé Xavier Rodriguez i Pacios Miguel Gracia i Moreno Jaime Muzas i Marcos Paulino Gracia i Montañez Enric Martinez i Maiz 
+
+David Reixach i Saura, secretari accidental 
+
+Excusen la seva inassistència, per causa justificada, les regidores Sres. Lluïsa Baltrons Molina i Mònica Cunill Olivas, i els regidors Srs. Marc Fuertes Garcia, Joan Bernat Pané i Jordi Hernandez Garcia. 
+
+# **1.- SORTEIG PER DESIGNAR ELS MEMBRES QUE COMPOSARAN LES MESES ELECTORALS per a les properes ELECCIONS GENERALS del dia 28 d’abril de 2019.** 
+
+Convocades les Eleccions a les Corts Generals, es procedeix a donar compliment al previst a l’article 26 de la Llei orgànica de Règim Electoral i fer proposta a la Junta Electoral de Zona de les persones que han de formar les Meses Electorals el proper dia 28 d’abril de 2019. 
+
+L'article 25 de la Llei Orgànica del Règim Electoral General, assenyala: 
+
+1
+
+<!-- pàgina 2 -->
+
+1. La Mesa Electoral està formada per  un President  i dos Vocals. 
+
+2. En el supòsit de concurrència d'eleccions, la Mesa Electoral és comú per a totes elles. 
+
+L'article 26, assenyala: 
+
+1. La formació de les Meses és competència dels Ajuntaments sota la supervisió de les Juntes Electorals de Zona. 
+
+2. El President i els Vocals de cada Mesa són designats per sorteig  públic  entre  la  totalitat  de  les  persones incloses a la llista d’electors de la Mesa corresponent, que sàpiguen llegir i escriure i siguin menors de setanta anys, si bé a partir dels seixanta-cinc podran manifestar la seva renuncia en el termini de set dies. El President haurà de tenir el títol de Batxillerat o el de Formació Professional de segon grau o,  subsidiàriament, el de Graduat Escolar o equivalent. 
+
+3. Es procedirà de la mateixa forma per al nomenament de 2 suplents per cadascun dels membres de la Mesa. 
+
+4. Els sorteigs esmentats més amunt es realitzaran entre els dies vint-i-cinquè i vint-i-novè posteriors a la convocatòria. 
+
+Per  a  la propera consulta electoral s'ha  previst  un total de <u>trenta (30) Meses Electorals i amb la finalitat d'alleugerir el sorteig es proposa</u> el següent: 
+
+La designació es farà mitjançant un procés informàtic en la forma següent: 
+
+Prèviament al començament del Ple, s’ha introduït al programa el Cens Electoral, establint criteris per tal que només figurin com a candidats a membres de les Meses Electorals aquelles persones que compleixin les condicions de titulació i edat que fixa la Llei per a poder ser President o Vocal. 
+
+La previsió és extreure un número –de forma automàtica- per a President i dos altres pels dos vocals i utilitzar el mateix per a cada Mesa Electoral. A partir d’aquest número, el programa informàtic ens assenyalarà cada **<u>68</u>** <u>, el President i els seus suplents i de la mateixa</u> manera s’actuarà en el cas dels vocals. 
+
+Les baixes entre els primerament elegits (sigui quin sigui el motiu), seran cobertes per les persones següents del cens (que compleixin els requisits abans esmentats), per cada persona que causi baixa. 
+
+Segons preveu l’article 27 de la Llei Electoral no poden desenvolupar 
+
+2
+
+<!-- pàgina 3 -->
+
+el càrrecs de President i Vocal de les Meses Electorals els que es presentin com a candidats. 
+
+Per això, seguint el criteri de les anteriors convocatòries, en el supòsit de sortir elegit per algun dels càrrecs indicats, una persona que figuri en una candidatura o algun dels funcionaris compromesos en funcions electorals, serà substituït pel que segueixi a la llista. 
+
+Un cop realitzat el sorteig, dóna el següent resultat: 
+
+# **DISTRICTE 1 / SECCIO 1 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|LAIA|BARBERA|HOE|
+|_SUPL. 1 PRES._|CRISTINA|CUSELL|BANCELLS|
+|_SUPL. 2 PRES._|BERTA|GARCIA|VIDAL|
+|**_VOCAL 1_**|CRISTINA|BARROSOS|MOROÑO|
+|_SUPL.1 VOC.1_|JAIME|CANUDAS|CADEFAU|
+|_SUPL.2 VOC.1_|MARIA ISABEL|CURZ|DE LAOVIEDO|
+|**_VOCAL 2_**|ANTONIO|CABELLO|CANO|
+|_SUPL.1 VOC.2_|MERCE|COLL|BOSCH|
+|_SUPL.2 VOC.2_|CARMEN|ESPAÑA|REDONDO|
+
+
+# **DISTRICTE 1 / SECCIO 1 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|ANA MAITE|MACHIN|MONTERO|
+|_SUPL. 1 PRES._|CRUZ|NAVARRO|CORTES|
+|_SUPL. 2 PRES._|RAMESH|RAJ|RANI|
+|**_VOCAL 1_**|DENISE|MARTINEZ|SANTIAGO|
+|_SUPL.1 VOC.1_|EDUARDOLUIS|MULASANO|MEINERI|
+|_SUPL.2 VOC.1_|JAVIER|PARIENTE|SOLANO|
+|**_VOCAL 2_**|ALEJANDRO|MORALES|WEAVER|
+|_SUPL.1 VOC.2_|MORA|OUARID|AGUERGOUR|
+|_SUPL.2 VOC.2_|STEPHANIE|PLANELLAS|OATES|
+
+
+# **DISTRICTE 1 / SECCIO 2 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|JAIME|GRAU|MAJO|
+|_SUPL. 1 PRES._|DARIOESTEBAN|BROZZI|LORENZO|
+|_SUPL. 2 PRES._|JOSECARLOS|GALLEGO|AUGUSTO|
+|**_VOCAL 1_**|LUISAUGUSTO|CABRERA|GUZMAN|
+|_SUPL.1 VOC.1_|ABDESLAM|DAIDASS|EL AZIFI|
+|_SUPL.2 VOC.1_|SALVADOR|FERRER|PUJOL|
+|**_VOCAL 2_**|CESAROMAR|CIAN|BLANCO|
+|_SUPL.1 VOC.2_|VICTOR ANTONIO|ESTRADA|QUINTERO|
+
+
+3
+
+<!-- pàgina 4 -->
+
+_<u>SUPL.2 VOC.2</u>_ FEDERICO ANIMAL <u>GIRAL</u> BONCINI 
+
+
+# **DISTRICTE 1 / SECCIO 2 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|ANNA|PUIGVERT|BALTRONS|
+|_SUPL. 1 PRES._|JOSEP|VALLS|MENDEZ|
+|_SUPL. 2 PRES._|ANTONIO JUAN|MORENO|DURAN|
+|**_VOCAL 1_**|IGNACIO|MORALES|GUTIERREZ|
+|_SUPL.1 VOC.1_|CRISTINA|PIÑEIRO|GARCIA|
+|_SUPL.2 VOC.1_|DOLORES|RODRIGUEZ|ROMERO|
+|**_VOCAL 2_**|CARLOS|PALOMINO|FORADADA|
+|_SUPL.1 VOC.2_|MARIA TERESA|RASCLOSA|MONJO|
+|_SUPL.2 VOC.2_|MARIACARMEN|SERRANO|RODRIGUEZ|
+
+
+# **DISTRICTE 1 / SECCIO 3 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|AGATHA|ALIER|GOMEZ|
+|_SUPL. 1 PRES._|ANTONIO|BARRULL|GARCIA|
+|_SUPL. 2 PRES._|MARCOS SEBASTIAN|CASSANO|DARRIBA|
+|**_VOCAL 1_**|KHACHATUR|ARSHAKYAN|TADEVOSYAN|
+|_SUPL.1 VOC.1_|RICARDO|BERLANGA|DEL PINO|
+|_SUPL.2 VOC.1_|JOAN|CANALETA|TALLADA|
+|**_VOCAL 2_**|ROSA ANYOLINA|BATISTA|BATISTA|
+|_SUPL.1 VOC.2_|JOSE LUIS|CABALLERO|IGLESIAS|
+|_SUPL.2 VOC.2_|DAVID|CASTILLO|DEL FAJARDO|
+
+
+# **DISTRICTE 1 / SECCIO 3 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|SUSANA|NOLLA|ALBEROLA|
+|_SUPL. 1 PRES._|PERE|GARRGA|PALAUDEL MAS|
+|_SUPL. 2 PRES._|MARIAJOSE|HERNANDO|MALDONADO|
+|**_VOCAL 1_**|CELESTINA ELISABETH|GIRALDO|PEREZ|
+|_SUPL.1 VOC.1_|MARIAJOSE|GUIMERA|FRIGOLA|
+|_SUPL.2 VOC.1_|ANTONIA|JIMENEZ|POTRERO|
+|**_VOCAL 2_**|PRIMITIVO|GONZALEZ|OCAÑA|
+|_SUPL.1 VOC.2_|MARIBEL|IBAÑEZ|ARTIGAS|
+|_SUPL.2 VOC.2_|RUBEN|LITRAN|ESTEVE|
+
+
+# **DISTRICTE 1 / SECCIO 3 / MESA C** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|PEDRORAUL|PEREZ|PLEGUEZUELO|
+|_SUPL. 1 PRES._|MARIACRISTINA|RODRIGUEZ|BARREDO|
+
+
+4
+
+<!-- pàgina 5 -->
+
+|_SUPL. 2 PRES._|MARCELOFELIPE|SERRANO|BARRIA|
+|---|---|---|---|
+|**_VOCAL 1_**|MARTA|POZO|DELGARRIDO|
+|_SUPL.1 VOC.1_|XAVIER|ROBLEDILLO|NUÑEZ|
+|_SUPL.2 VOC.1_|ERNESTOPABLO|RUIZ|VICARIO|
+|**_VOCAL 2_**|JAVIER|RETIRO|DELGUILLEN|
+|_SUPL.1 VOC.2_|JORDI|ROSAL|DEL ALVAREZ|
+|_SUPL.2 VOC.2_|PEDRO|SANCHEZ|MARTINEZ|
+
+
+# **DISTRICTE 2 / SECCIO 1 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|PAULA|CASANOVAS|BAUSILI|
+|_SUPL. 1 PRES._|DANIEL BENITO|FERNANDEZ|CASTELLVI|
+|_SUPL. 2 PRES._|LLUIS|GRAU|TALLADA|
+|**_VOCAL 1_**|ARNAU|BREIX|PUIG|
+|_SUPL.1 VOC.1_|FRANCESCA|COMAS|COLL|
+|_SUPL.2 VOC.1_|OSCAR RAUL|ESCUDERO|ESCOBAR|
+|**_VOCAL 2_**|MARIA TERESA|CASTELLS|LLIRINOS|
+|_SUPL.1 VOC.2_|MARTA|DORCA|ESPARZA|
+|_SUPL.2 VOC.2_|NAJAT|FHAFAH|GHOMARI|
+
+
+# **DISTRICTE 2 / SECCIO 1 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|JOAN PAU|ROMANI|DRAPER|
+|_SUPL. 1 PRES._|SALVADOR|TRULL|NAVAL|
+|_SUPL. 2 PRES._|MARIA ANGELS|PASTOR|PENTTONEN|
+|**_VOCAL 1_**|RAMON MARIA|PANES|VERGES|
+|_SUPL.1 VOC.1_|RAFAEL|RAMOS|POLO|
+|_SUPL.2 VOC.1_|KAVI|SAGGU|BANGERA|
+|**_VOCAL 2_**|CARLOS|POCH|GRIMAL|
+|_SUPL.1 VOC.2_|DAVID|ROMERO|GARCIA|
+|_SUPL.2 VOC.2_|MARIA DOLORES|SERRANO|RABASSA|
+
+
+# **DISTRICTE 2 / SECCIO 2 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|MARISA|ABELLAS|GILART|
+|_SUPL. 1 PRES._|JOAN|COSTA|DOMENECH|
+|_SUPL. 2 PRES._|IVAN|HERNANDEZ|MARTIN|
+|**_VOCAL 1_**|ISIDRO|CARDONA|MANENT|
+|_SUPL.1 VOC.1_|JOSE|DOMENECH|EMBID|
+|_SUPL.2 VOC.1_|CARLOS|GARCIA|GARCIA|
+|**_VOCAL 2_**|ALEXIA|COMA|GIRAUT|
+|_SUPL.1 VOC.2_|CONCEPCION|FERRANDEZ|SABATER|
+|_SUPL.2 VOC.2_|SONIA|GOMEZ|SANCHEZ|
+
+
+5
+
+<!-- pàgina 6 -->
+
+# **DISTRICTE 2 / SECCIO 2 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|ANA MARIA|VALLE|MARTIN|
+|_SUPL. 1 PRES._|FRANCISCO|MORENO|MENOR|
+|_SUPL. 2 PRES._|MARIA VICTORIA|SANCHEZ|MORO|
+|**_VOCAL 1_**|ENCARNACION|MOLINA|DIAZ|
+|_SUPL.1 VOC.1_|ROBERTO|PARRADO|GARCIA|
+|_SUPL.2 VOC.1_|ROMAN|RIBAS|REIXACH|
+|**_VOCAL 2_**|TANIA|OLIVAS|NAVARRO|
+|_SUPL.1 VOC.2_|NURIA ISABEL|PUIG|GABIN|
+|_SUPL.2 VOC.2_|FATUMATA|SAHO|SAHO|
+
+
+# **DISTRICTE 2 / SECCIO 3 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|RUZANNA|CHOPIKYAN|MKRTCHYAN|
+|_SUPL. 1 PRES._|FEDERICO|FUENTES|BRAVO|
+|_SUPL. 2 PRES._|RYANGUILLERMO|ALGAR|GREER|
+|**_VOCAL 1_**|ROSA|BOIX|LLEBOT|
+|_SUPL.1 VOC.1_|AMPARO|CATEURA|ALCAIDE|
+|_SUPL.2 VOC.1_|SOFIA|DOMINGUEZ|ALVA|
+|**_VOCAL 2_**|MARIA DELCARMEN|CANO|ABIA|
+|_SUPL.1 VOC.2_|JOSE RAMON|COZAR|ANDREU|
+|_SUPL.2 VOC.2_|MARINA|FERNANDEZ|RIBAS|
+
+
+# **DISTRICTE 2 / SECCIO 3 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|MARIANO|LOPEZ|AMADOR|
+|_SUPL. 1 PRES._|RUBEN DARIO|MUÑOZ|BERNAL|
+|_SUPL. 2 PRES._|ADRIANA|PUIG|MUÑOZ|
+|**_VOCAL 1_**|MELANIE ADRIANA|MAUREY|SERRA|
+|_SUPL.1 VOC.1_|JOSE ANTONIO|MURILLO|LASTRA|
+|_SUPL.2 VOC.1_|JORDI|PEREZ|RUBIO|
+|**_VOCAL 2_**|MANUEL|MORCILLO|SAMBLAS|
+|_SUPL.1 VOC.2_|ALEJANDRO|PARRA|SANZ|
+|_SUPL.2 VOC.2_|JOSE ANDRES|PULIDO|GOMEZ|
+
+
+# **DISTRICTE 3 / SECCIO 1 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|DOLORES|CHINCHILLA|VIZCAINO|
+|_SUPL. 1 PRES._|LUIS|FUERTES|RIVERO|
+|_SUPL. 2 PRES._|ALEJANDROFABIAN|LEMOS|CASADEI|
+|**_VOCAL 1_**|LUIS|BLANCO|GARCIA|
+
+
+6
+
+<!-- pàgina 7 -->
+
+|_SUPL.1 VOC.1_|PILAR|CASTELLTORT|NADAL|
+|---|---|---|---|
+|_SUPL.2 VOC.1_|JUAN ANTONIO|DELGADO|ESCALONA|
+|**_VOCAL 2_**|PILAR|CANO|ZORRILLA|
+|_SUPL.1 VOC.2_|ANA ELISABET|COS|MATEO|
+|_SUPL.2 VOC.2_|LUIS|FALLA|PEREZ|
+
+
+# **DISTRICTE 3 / SECCIO 1 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|ESTHER|MONTOYA|CARRASCO|
+|_SUPL. 1 PRES._|LAIA|PRADAS|AGUSTI|
+|_SUPL. 2 PRES._|FRANCISCO|SORIANO|MONTALVO|
+|**_VOCAL 1_**|MARIA DEL MAR|MOLINA|LEBRON|
+|_SUPL.1 VOC.1_|ANDRES|NIETO|LEAL|
+|_SUPL.2 VOC.1_|RAUL|PERALTA|SUAREZ|
+|**_VOCAL 2_**|PEDROVENTURA|MUÑOZ|FLORES|
+|_SUPL.1 VOC.2_|ELISENDA|PARES|PONT|
+|_SUPL.2 VOC.2_|JORDI|PUIG|BUADES|
+
+
+# **DISTRICTE 3 / SECCIO 2 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|DAVID|COCA|GARRIGA|
+|_SUPL. 1 PRES._|JAIME AVELINO|FUENTES|GUTIERREZ|
+|_SUPL. 2 PRES._|POL|BONET|VAQUER|
+|**_VOCAL 1_**|SANDRASILVIA|BATET|CAMPOS|
+|_SUPL.1 VOC.1_|JOSE LUIS|CARBALLEDO|ALVAREZ|
+|_SUPL.2 VOC.1_|ANTONI|COLET|FIGA|
+|**_VOCAL 2_**|GREGORIO|BURGUILLOS|CORTES|
+|_SUPL.1 VOC.2_|NURIA|CERVANTES|BOLDU|
+|_SUPL.2 VOC.2_|ANA MARIA|DOMINGUEZ|ANTON|
+
+
+# **DISTRICTE 3 / SECCIO 2 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|FRANCISCO|HIDALGO|BERMUDEZ|
+|_SUPL. 1 PRES._|JORDI|MARTI|UTSET|
+|_SUPL. 2 PRES._|JOSE|NUÑEZ|ORTIZ|
+|**_VOCAL 1_**|JUAN MIGUEL|GONZALEZ|FUENTES|
+|_SUPL.1 VOC.1_|FRANCISCO|ISLA|ALVAREZ|
+|_SUPL.2 VOC.1_|XAVIER|LLOVERAS|MESEGUE|
+|**_VOCAL 2_**|CRISTINA|HERNANDEZ|DE TENA|
+|_SUPL.1 VOC.2_|MIRIAM|LAZARO|RUSCALLEDA|
+|_SUPL.2 VOC.2_|ESTHER|MARESMA|COMAS|
+
+
+7
+
+<!-- pàgina 8 -->
+
+# **DISTRICTE 3 / SECCIO 2 / MESA C** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|MARIA ISABEL|ROJO|RODRIGO|
+|_SUPL. 1 PRES._|ALBERT|TORRAS|SANCHEZ|
+|_SUPL. 2 PRES._|FRANCISCO JAVIER|PEREZ|MAÑAS|
+|**_VOCAL 1_**|MARIACECILIA|PRIETO|VELASCO|
+|_SUPL.1 VOC.1_|ALBERT|RODRIGUEZ|MOLINA|
+|_SUPL.2 VOC.1_|CHRISTIAN|SANCHEZ|DORADO|
+|**_VOCAL 2_**|MARIA TERESA|RIBERA|FONT|
+|_SUPL.1 VOC.2_|BEATRIZ|SAAVEDRA|MARTINEZ|
+|_SUPL.2 VOC.2_|PABLO|SILVA|ALMARAZ|
+
+
+# **DISTRICTE 3 / SECCIO 3 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|FELIX|CUELLAR|PEREZ|
+|_SUPL. 1 PRES._|LAURA|AZNAR|MARTOS|
+|_SUPL. 2 PRES._|ELIAS|ELJAIEDI|ACHARKI|
+|**_VOCAL 1_**|VERONICA|BARCOS|CAMPAÑA|
+|_SUPL.1 VOC.1_|MARIA AZUCENA|CALDERA|RODRIGUEZ|
+|_SUPL.2 VOC.1_|LUIS|CHICANO|CANALDA|
+|**_VOCAL 2_**|ALEX|BRASERO|HIERRO|
+|_SUPL.1 VOC.2_|ELIZABET|CASTILLO|BLANCO|
+|_SUPL.2 VOC.2_|JOAQUIN|CUNILL|VILLANUEVA|
+
+
+# **DISTRICTE 3 / SECCIO 3 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|SUNIL<br>SURESCHCHANDR|MAVLANKAR|MAVLANKAR|
+|_SUPL. 1 PRES._|MARIACARMEN|JIMENEZ|CAMACHO|
+|_SUPL. 2 PRES._|LUISALBERTO|GARCIA|BERNAL|
+|**_VOCAL 1_**|RAIMUNDO|GOMEZ RICO|RODRIGUEZ<br>BARBERO|
+|_SUPL.1 VOC.1_|ISABEL|HIDALGO|HIDALGO|
+|_SUPL.2 VOC.1_|MANUEL|LOBO|JIMENEZ|
+|**_VOCAL 2_**|TEODORA|GUIJARRO|PARRA|
+|_SUPL.1 VOC.2_|MOHICINE|LAKHLIFI|LAKHLIFI|
+|_SUPL.2 VOC.2_|JORGINA|MARCOCCI|CANO|
+
+
+# **DISTRICTE 3 / SECCIO 3 / MESA C** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|YOLANDA MARIA|SANTIAGO|CAÑADAS|
+|_SUPL. 1 PRES._|MARTA|ROBLES|FERNANDEZ|
+|_SUPL. 2 PRES._|NOWEL|ZAOUI|GONZALEZ|
+
+
+8
+
+<!-- pàgina 9 -->
+
+|**_VOCAL 1_**|JOSE|QUEVEDO|BECERRA|
+|---|---|---|---|
+|_SUPL.1 VOC.1_|ISABEL|ROJAS|LUQUE|
+|_SUPL.2 VOC.1_|ANA BELEN|SANCHEZ|GARCIA|
+|**_VOCAL 2_**|JONATHAN|RODRIGUEZ|CASTILLO|
+|_SUPL.1 VOC.2_|ROSA MARIA|SALA|RAMIREZ|
+|_SUPL.2 VOC.2_|ANTONIA|SILVA|SILVA|
+
+
+# **DISTRICTE 3 / SECCIO 4 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|CARLOS|CUENCA|IRANZO|
+|_SUPL. 1 PRES._|EVA MARIA|GONZALEZ|MUÑOZ|
+|_SUPL. 2 PRES._|ISNARD|ALVES|FALCAO|
+|**_VOCAL 1_**|FERRAN|BERTRAN|ORDUÑA|
+|_SUPL.1 VOC.1_|MELANIA|CASANOVA|LOPEZ|
+|_SUPL.2 VOC.1_|JUAN|DELGADO|MARTI|
+|**_VOCAL 2_**|ANA ROSA|CANTERO|GRACIA|
+|_SUPL.1 VOC.2_|DAVID|CORTES|MORALES|
+|_SUPL.2 VOC.2_|PEDRO|EXPOSITO|GARRO|
+
+
+# **DISTRICTE 3 / SECCIO 4 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|JOSEP|ROCA|QUER|
+|_SUPL. 1 PRES._|FRANCISCO AGUSTIN|UREÑA|REMUJO|
+|_SUPL. 2 PRES._|RAMON|OLIVAS|VIADER|
+|**_VOCAL 1_**|MARIA ESPERANZA|MORENO|RUIZ|
+|_SUPL.1 VOC.1_|ANA MARIA|PAREDES|PEREIRA|
+|_SUPL.2 VOC.1_|MARIA ISABEL|QUESADA|ROMERO|
+|**_VOCAL 2_**|RAMON|OLIVAS|ZORRILLA|
+|_SUPL.1 VOC.2_|ENZOERIC|POBLETE|PERALTA|
+|_SUPL.2 VOC.2_|ANTONIO|RODRIGUEZ|MARQUEZ|
+
+
+# **DISTRICTE 4 / SECCIO 1 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|ARNAU|CANELLES|GARCIA|
+|_SUPL. 1 PRES._|IGNASI|ESCOLA|BRIAS|
+|_SUPL. 2 PRES._|ANNA|HANSEN|OVEJERO|
+|**_VOCAL 1_**|SEGUNDOARTURO|BURBANO|ERAZO|
+|_SUPL.1 VOC.1_|ENCARNACION|CERVERA|AGUILERA|
+|_SUPL.2 VOC.1_|ROSANA|DESERTI|BARRO|
+|**_VOCAL 2_**|ENRIQUE|CARRERAS|WEBER|
+|_SUPL.1 VOC.2_|YOLANDA|CRESPO|ESCOLAR|
+|_SUPL.2 VOC.2_|GUIDOERNESTO|ESTRADA|RUANO|
+
+
+9
+
+<!-- pàgina 10 -->
+
+# **DISTRICTE 4 / SECCIO 1 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|LUIS JUAN|MOLL|BALCELLS|
+|_SUPL. 1 PRES._|MARIONA|PLANESAS|GALLART|
+|_SUPL. 2 PRES._|FRANCISCO JOSE|SANCHEZ|BAREA|
+|**_VOCAL 1_**|MIGUEL|MORENO|MARTINEZ|
+|_SUPL.1 VOC.1_|CRISTINA|OVEJERO|MIRETE|
+|_SUPL.2 VOC.1_|ALEXANDER|PIZARRO|ROMERO|
+|**_VOCAL 2_**|BEGOÑA|NIETO|PALLARES|
+|_SUPL.1 VOC.2_|JESUSMARIA|PEREZ|CEJUDO|
+|_SUPL.2 VOC.2_|DANIEL|RAMON|PORTES|
+
+
+# **DISTRICTE 4 / SECCIO 2 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|MARIA ISABEL|BUSTAMANTE|RABAZO|
+|_SUPL. 1 PRES._|MARC|GASCONS|GELMA|
+|_SUPL. 2 PRES._|ADRIANASOLANGE|CANE|GONZALEZ|
+|**_VOCAL 1_**|MOHAMMED|BOUGHAZI|BOUHSSINI|
+|_SUPL.1 VOC.1_|MARIA ISABEL|CASTRO|LLOPIS|
+|_SUPL.2 VOC.1_|CLAUDIA|ECHEGOYEN|MONEO|
+|**_VOCAL 2_**|INMACULADA|CARRASCO|OJEDA|
+|_SUPL.1 VOC.2_|JOSE ANTONIO|DANTE|BARRAGAN|
+|_SUPL.2 VOC.2_|CARLOSMANUEL|FERREIRA|MARTINEZ|
+
+
+# **DISTRICTE 4 / SECCIO 2 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|SARA|VISELLACH|RUANO|
+|_SUPL. 1 PRES._|JUANOMAR|NIEVAS|CAPDEVILA|
+|_SUPL. 2 PRES._|MARIACECILIA|SOSA|LEMOS|
+|**_VOCAL 1_**|LAURA|MONTIEL|SANCHEZ|
+|_SUPL.1 VOC.1_|MARIACARMEN|ORTIZ|CHACON|
+|_SUPL.2 VOC.1_|JESUS|PLASENCIA|LOPEZ|
+|**_VOCAL 2_**|ENCARNACION|NAVARRO|GARCIA|
+|_SUPL.1 VOC.2_|PEDRO JAVIER|PEREZ|BERMUDEZ|
+|_SUPL.2 VOC.2_|MERCEDES|RODRIGUEZ|BARO|
+
+
+# **DISTRICTE 4 / SECCIO 3 / MESA A** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|FRANCISCO|GONZALEZ|CORDERO|
+|_SUPL. 1 PRES._|CRISTIAN|ARAGON|SAURA|
+|_SUPL. 2 PRES._|SALMA|EL KHALIFI|EL KHALIFI|
+|**_VOCAL 1_**|MERCEDES|BONET|MARTINEZ|
+
+
+10
+
+<!-- pàgina 11 -->
+
+|_SUPL.1 VOC.1_|NIEVES|CEBALLOS|GONZALEZ|
+|---|---|---|---|
+|_SUPL.2 VOC.1_|JOSE|ESCOT|MARTIN|
+|**_VOCAL 2_**|JOSE|CARREÑO|GARCIA|
+|_SUPL.1 VOC.2_|PAULINO|DELGADO|MERIDA|
+|_SUPL.2 VOC.2_|ELVIRA|FRIGOLA|JUANOLA|
+
+
+# **DISTRICTE 4 / SECCIO 3 / MESA B** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|FRANCISCO JOSE|RIVES|GONZALEZ|
+|_SUPL. 1 PRES._|JOSE|TRIADO|TAULE|
+|_SUPL. 2 PRES._|MAGDALENA|NAVARRO|MUÑOZ|
+|**_VOCAL 1_**|ALBERTO|NAVARRO|PERONA|
+|_SUPL.1 VOC.1_|ANNA|PERIANES|RODRIGUEZ|
+|_SUPL.2 VOC.1_|NATALIA|ROCA|RAMIREZ|
+|**_VOCAL 2_**|JOSE MARIA|PEÑALVER|PEÑALVER|
+|_SUPL.1 VOC.2_|SEBASTIAN|RAMOS|CANO|
+|_SUPL.2 VOC.2_|LUIS|RUIZ|DOMENECH|
+
+
+# **DISTRICTE 4 / SECCIO 4 / MESA U** 
+
+|CÀRREC|NOM|1r.COGNOM|2n.COGNOM|
+|---|---|---|---|
+|**_PRESIDENT_**|ESTEFANIA|BERLANGA|PARRAGA|
+|_SUPL. 1 PRES._|CELIA|FERRO|SANJAUME|
+|_SUPL. 2 PRES._|JOSE LUIS|MANZANO|BAENA|
+|**_VOCAL 1_**|GEMMA|CARRILLO|MARTORELL|
+|_SUPL.1 VOC.1_|KHADIJA|ELOUAKILI|ELOUAKILI|
+|_SUPL.2 VOC.1_|LAIA|GILIBETS|PASTOR|
+|**_VOCAL 2_**|ESTHER|CUARTERO|CASCALES|
+|_SUPL.1 VOC.2_|MATILDE|GARCIA|LOPEZ|
+|_SUPL.2 VOC.2_|DOLORES|JIMENEZ|BELTRAN|
+
+
+I sense més assumptes per tractar, el Sr. President aixeca la sessió, de la qual, com a Secretari, estenc aquesta acta. 
+
+11
+

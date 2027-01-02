@@ -1,0 +1,133 @@
+---
+id: "doc--gestio-economica--pressupost--pressupost--3c68a1"
+tipus: "pagina-sede"
+classe: "document"
+seccio: "gestio-economica/pressupost/pressupost"
+municipi: "43013"
+titol: "15.Informe de control permanent previ de l&#039;aprovació del Pressupost General"
+url: "https://ametllamar.eadministracio.cat/preview-document/9b16a442-e470-4e75-92a6-4883edd3d088"
+pdf: "https://ametllamar.eadministracio.cat/preview/pdf/SwMxWWwkKzvjlkYGh4paJqu8gGdaXxjPuyuATWWfPVbhh3Yu64RP8DwNGzL5aIJnhh5Me1jYbsYXMec22qtBAmxBcahb6P1Bdm4H3A-xDMzFnAYoyCZ2u5dEW-vvfw0VlZ-xd-RO4E4V6a7lFIWurYLYmu4YggO-ZW7JZ4D-eN4.pdf"
+pagines: 4
+paraules: 1610
+extraccio: "text-natiu"
+motor: "6"
+---
+<!-- pàgina 1 -->
+
+# **INFORME DE CONTROL PERMANENT PREVI A L’APROVACIÓ DEL PRESSUPOST GENERAL** 
+
+
+Aquesta Intervenció, en virtut de les atribucions de control citades i establertes en l'article 213 del Text Refós de la Llei Reguladora de les Hisendes Locals, aprovat per Reial decret Legislatiu 2/2004, de 5 de març, i desenvolupades en el Reial decret 424/2017, de 28 d'abril, pel qual es regula el règim jurídic del control intern en les entitats del Sector Públic Local; en atenció a les facultats recollides en l'article 4.1.b).2n. del Reial decret 128/2018, de 16 de març, pel qual es regula el règim jurídic dels funcionaris d'Administració Local amb habilitació de caràcter nacional, emeto el següent 
+
+## **<mark>INFORME</mark>** 
+
+
+**PRIMER** . L'article 162 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març defineix als Pressupostos Generals de les Entitats locals, establint que constitueixen l'expressió xifrada, conjunta i sistemàtica de les obligacions que, com a màxim, poden reconèixer l'Entitat i els seus Organismes Autònoms, i dels drets que prevegin liquidar durant el corresponent exercici, així com de les previsions d'ingressos i despeses de les Societats Mercantils la capital social de les quals pertanyi íntegrament a l'Entitat local corresponent. 
+
+Per la seva banda, l'article 112 de la Llei 7/1985, de Bases de Règim Local recull que les entitats locals aproven anualment aquest pressupost únic. 
+
+Així les coses, el Pressupost General d'una Entitat local coincidirà amb l'any natural i estarà integrat pel de la pròpia entitat i els de tots els organismes i empreses locals amb personalitat jurídica pròpia dependents d'aquella. 
+
+**<mark>SEGON</mark>** <mark>. La Legislació aplicable és la següent:</mark> 
+
+— Article 168.4 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març. 
+
+— Article 18.4 del Reial decret 500/1990, de 20 d'abril, pel qual es desenvolupa el Capitulo primer del Títol sisè de la Llei 39/1988, de 28 de desembre, reguladora de les Hisendes Locals, en matèria de pressupost. 
+
+**TERCER.** El Projecte del Pressupost General de Ajuntament de l'Ametlla de Mar  per a l'exercici econòmic de 2025, format pel President de l'entitat, ascendeix a la quantitat de 16.339.087,56 euros en l'Estat de Despeses i de 16.339.087,56 euros en l'Estat d'Ingressos, no presentant en conseqüència dèficit inicial complint el previst en l'article 165.4 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març.
+
+<!-- pàgina 2 -->
+
+El Projecte del Pressupost General de Ajuntament de l'Ametlla de Mar per a l'exercici econòmic de 2025, format pel President de l'entitat, queda integrat per: 
+
+- <mark>El Pressupost de la pròpia ent</mark> i <mark>tat, el qual ascendeix a les següents quant</mark> i <mark>tats: o Estat de despeses: 16.339.087,56€ o Estat d'ingressos:   16.339.087,56€</mark> 
+
+- El dels Organismes Autònoms dependents d'aquest o entitats públiques empresarials, sent els seus respectius imports els que a continuació es detallen: <mark>o La Cala Gest</mark> i <mark>ó, EPE</mark> 
+
+   - <mark>§ Estat de despeses: 1.585.611,09€</mark> 
+
+   - <mark>§ Estat d'ingressos:   1.585.611,09€</mark> 
+
+- Els estats de previsió de despeses i ingressos de les societats mercantils que es relacionen: 
+
+   - <mark>La Cala Serveis, SL § Estat de despeses:1.569.979,89€</mark> 
+
+<mark>§ Estat d'ingressos:  1.538.102,15€</mark> 
+
+**QUART** . Les entitats adherides al Fons d’ordenació/ o algunes mesures extraordinàries de liquiditat hauran de remetre els pressupostos al Ministeri abans de la seva aprovació plenària. El projecte de pressupost ha estat enviat al Ministeri i s’ha informat favorablement amb algunes consideracions al  seu contingut. 
+
+El projecte de Pressupost General per a l'exercici 2025 que s'haurà de sotmetre a la consideració del Ple de la Corporació, està estructurat i adaptat al previst en l'Ordre EHA/3565/2008, de 3 de desembre de 2008, per la qual s'aprova l'estructura dels Pressupostos de les Entitats Locals. 
+
+Així, els estats d'ingressos del Pressupost s'han confeccionat conforme al regulat als apartats 1 i 2 de l'article 167 del Reial decret Legislatiu 2/2004, de 5 de març, pel qual s'aprova el text refós de la Llei Reguladora de les Hisendes Locals i en l'Ordre EHA/3565/2008, de 3 de desembre, per la qual s'aprova l'Estructura dels Pressupostos de les Entitats Locals, modificada per l'Ordre HAP/419/2014, de 14 de març. 
+
+De la mateixa manera, els estats de despeses  atenen al que es disposa en l'article 167 TRLRHL i en l'Ordre EHA/3565/2008, de 3 de desembre, per la qual s'aprova l'Estructura dels Pressupostos de les Entitats Locals, modificada per l'Ordre HAP/419/2014, de 14 de març. 
+
+L'aplicació pressupostària s'ha definit, almenys, per la conjunció de les classificacions per programes i econòmica, en l'àmbit de grups de programes i concepte, respectivament.
+
+<!-- pàgina 3 -->
+
+**CINQUÈ** . Així mateix i de conformitat amb el que es disposa a les bases d'execució del Pressupost, en els crèdits de l'estat de despeses i respecte a la Classificació per Programes, el nivell de vinculació jurídica és, com a mínim, en l'àmbit d'Àrea de Despesa, i respecte a la Classificació econòmica és, com a mínim, el del Capítol, complint el previst en l'article l' article 29 del Reial decret 500/1990 per als nivells de vinculació. 
+
+La vinculació jurídica expressa a quin nivell actua el principi d'especialitat qualitativa. A fi de facilitar la gestió del pressupost i evitar la necessitat de realitzar continues modificacions d'aquest, amb el tràmit que això comporta, és possible establir nivells més amplis que l'aplicació pressupostària. Si bé, el control comptable dels crèdits, tal com s'ha explicat anteriorment, sempre s'haurà de realitzar en relació a l'aplicació pressupostària, el control fiscal es realitzarà sobre el nivell que s'estipuli en la vinculació jurídica. 
+
+És a dir, el «nivell de vinculació jurídica» fa referència al nivell (entre els diferents que s'estableixen als pressupostos, segons la classificació o ordenació de la despesa) a partir del qual, els crèdits agrupats en els nivells inferiors podran veure alterat la seva destinació inicial, sempre que aquests crèdits es destinin a altres objectius inclosos dins del nivell de vinculació jurídica establert. 
+
+**SISÈ.** Conforme al que es disposa en els articles 164 a 166 del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, al pressupost deurà unir-se la següent documentació: 
+
+- <mark>Memòria explicat</mark> i <mark>va del Pressupost.</mark> 
+
+- Liquidació del pressupost de l'exercici anterior i avanç de la del corrent, referida, almenys, a sis mesos de l'exercici corrent. 
+
+- Estat de despeses i estat d'ingressos per a cadascun dels pressupostos que en ell s'integren. 
+
+- <mark>Bases d'execució del pressupost.</mark> 
+
+- <mark>Annex de personal de l'Ent</mark> i <mark>tat Local.</mark> 
+
+- <mark>Annex d'inversions.</mark> 
+
+- <mark>Annex de benef</mark> i <mark>cis f</mark> i <mark>scals en tributs locals.</mark> 
+
+- Annex de convenis subscrits amb les Comunitats Autònomes en matèria de despesa social. 
+
+- <mark>Annex de l'Estat del Deute.</mark> 
+
+- <mark>Informe economicof</mark> i <mark>nancer.</mark> 
+
+- <mark>Informe del càlcul de l'Estabilitat Pressupostària i la Sostenibilitat Financera.</mark> 
+
+- <mark>Així com, en el seu cas:</mark> 
+
+- <mark>Documentació dels Organismes Autònoms o ent</mark> i <mark>tats públiques empresarials.</mark> 
+
+- <mark>Documentació de les Societats Mercant</mark> i <mark>ls Municipals.</mark> 
+
+De conformitat amb el que es disposa en els articles esmentats del Text Refós de la Llei Reguladora de les Hisendes Locals aprovat pel Reial decret Legislatiu 2/2004, de 5 de març, l'expedient conté tota la documentació exigida, conté totes les previsions que la normativa estableix, així com compleix tots els tràmits exigits.
+
+<!-- pàgina 4 -->
+
+**SETÈ.** Així mateix i, de conformitat amb la normativa vigent en matèria pressupostària, el pressupost està sotmès a unes regles bàsiques que determinen el seu contingut, àmbit temporal així com determinats aspectes d'aquest, els anomenats principis pressupostaris. 
+
+Tal com es desprèn d'aquest informe així com de la documentació que obra en expedient, entre els citats principis, que es compleixen íntegrament, caldria destacar els següents: 
+
+El principi d'universalitat, doncs el pressupost ha de recollir la totalitat dels ingressos i de les despeses de l'entitat. 
+
+El principi de pressupost brut en el seu vessant comptable del principi d'universalitat, doncs les aplicacions pressupostàries apareixen pel seu valor brut, sense minoracions. 
+
+El principi d'unitat pressupostària doncs tota l'activitat de l'entitat queda recollida en un únic estat d'ingressos i despeses. 
+
+<mark>El principi d'anualitat, doncs el pressupost es refereix a l'any natural.</mark> 
+
+El principi d'equilibri pressupostari, doncs les despeses pressupostàries financen als ingressos públics, sense existir dèficit inicial. 
+
+El principi de Desafectació, doncs els ingressos es destinen a finançar la totalitat de les despeses, sense que, en general, es vinculin determinats despeses a determinats ingressos, excepte en el cas d'ingressos específics afectats finalitats determinades. 
+
+<mark>Sent el resultat del control permanent previ de l'expedient:</mark> 
+
+## <mark>□ Favorable</mark> 
+
+Observacions: Les informades a l’informe econòmic financer per a l’exercici 2025 emès per la intervenció municipal. 
+
+
+## <mark>DOCUMENT SIGNAT ELECTRÒNICAMENT</mark>
+
