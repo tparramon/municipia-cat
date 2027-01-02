@@ -1,0 +1,105 @@
+{
+ "municipi": {
+  "ine": "08156",
+  "nom": "Palau-solità i Plegamans",
+  "comarca": "Vallès Occidental",
+  "provincia": "Barcelona",
+  "web": "http://www.palauplegamans.cat",
+  "slug_portal": "palau-solitaiplegamans"
+ },
+ "font": {
+  "plataforma": "web-municipal",
+  "tipus": "pagina-web",
+  "origen": "graf",
+  "arengades": [
+   {
+    "seccio": "contractes-convenis-i-subvencions/relacio-de-contractes/relacio-de-contractes-menors-historic",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln541/presentacio-ofertes-contractres-menors-2"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis/pln12/aprovacio-de-l-establiment-de-zona-unica-de-preinscripcio-a-les-escoles-bressol-municipals-de-palau-solita-i-plegamans"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis/pln12/convocatoria-del-ple-extraordinari-de-29-de-desembre-de-2026"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/accio-de-govern-i-grups-politics/tauler-d-edictes-i-anuncis",
+    "url": "https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-2"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-20"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-5"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/ajuts-pla-corresponsables"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-23"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-24"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-9"
+   },
+   {
+    "seccio": "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts",
+    "url": "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-6"
+   },
+   {
+    "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+    "url": "https://www.palauplegamans.cat/banner_stats?id_ba=200"
+   }
+  ]
+ },
+ "revisat": "2027-01-02",
+ "motor": "6",
+ "resum": {
+  "total": 0,
+  "pagines": 0,
+  "pagines_text": 0,
+  "documents": 0,
+  "documents_text": 0,
+  "sense_text": 0,
+  "errors": 0,
+  "paraules": 0,
+  "actualitzat": null,
+  "seccions_amb_data": 0,
+  "seccions_antigues": 0,
+  "actualitzat_propi": null,
+  "seccions_propies_amb_data": 0,
+  "actualitzat_extern": null,
+  "pagines_pdf": 0
+ },
+ "documents": [],
+ "pendents": 0,
+ "avisos": [
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln541/presentacio-ofertes-contractres-menors-2: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln541/presentacio-ofertes-contractres-menors-2: <urlopen error timed out>",
+  "https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis/pln12/aprovacio-de-l-establiment-de-zona-unica-de-preinscripcio-a-les-escoles-bressol-municipals-de-palau-solita-i-plegamans: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis/pln12/aprovacio-de-l-establiment-de-zona-unica-de-preinscripcio-a-les-escoles-bressol-municipals-de-palau-solita-i-plegamans: <urlopen error timed out>",
+  "https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis/pln12/convocatoria-del-ple-extraordinari-de-29-de-desembre-de-2026: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis/pln12/convocatoria-del-ple-extraordinari-de-29-de-desembre-de-2026: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tauler-d-anuncis: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-2: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-2: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-20: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-20: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-5: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-5: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/ajuts-pla-corresponsables: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/ajuts-pla-corresponsables: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-23: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-23: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-24: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-24: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-9: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-9: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-6: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/ajuntament/tramits-i-gestions/pln81/sollicitud-d-ajuts-puntuals-6: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca",
+  "https://www.palauplegamans.cat/banner_stats?id_ba=200: RuntimeError: No s'ha pogut llegir https://www.palauplegamans.cat/banner_stats?id_ba=200: palauplegamans.cat: 10 fallades seguides; no es torna a provar en aquesta tasca"
+ ]
+}
