@@ -6,7 +6,7 @@ esquema: 1
 ine: "17216"
 nom: "Viladasens"
 comarca: "Gironès"
-revisat: "2026-12-25"
+revisat: "2027-01-02"
 
 base: "cataleg"
 
@@ -19,12 +19,32 @@ nodes:
     tipus: "web-municipal"
     url: "https://viladasens.org"
     nota: "Web municipal verificada amb HTTP 200 el 2026-12-25."
+  - id: "sede"
+    tipus: "sede"
+    url: "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia.aspx"
+    nota: "Seu electrònica pròpia (ASP.NET SeuElectronica). El municipi no té portal de transparència de l'AOC (404 el 2027-01-02)."
   - id: "aoc-dades"
     tipus: "dataset-aoc"
     url: "https://dadesobertes.seu-e.cat"
     nota: "Catàleg CKAN de l'AOC."
 
-arengades: []
+arengades:
+  - seccio: "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=294"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "13 documents, gairebé tots ordenances fiscals."
+  - seccio: "informacio-institucional-i-organitzativa/proteccio-de-dades-personals/registre-de-les-activitats-de-tractament-de-dades-personals"
+    node: "sede"
+    metode: "crawl-web"
+    profunditat: 0
+    url: "https://seu.viladasens.org/SeuElectronica/ZonaPublica/Transparencia/Transparencia.aspx?idAccio=1&idMenu=1123"
+    confianca: "verificat"
+    comprovat: "2027-01-02"
+    nota: "2 documents."
 
 notes: >
   Generat automàticament simulant el rastreig del web municipal amb el crawler de

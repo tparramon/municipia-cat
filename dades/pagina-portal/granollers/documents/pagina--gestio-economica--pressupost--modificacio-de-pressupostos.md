@@ -6,7 +6,7 @@ seccio: "gestio-economica/pressupost/modificacio-de-pressupostos"
 municipi: "08096"
 titol: "Modificació de pressupostos"
 url: "https://seu-e.cat/ca/web/granollers/govern-obert-i-transparencia/gestio-economica/pressupost/modificacio-de-pressupostos"
-data: "2026-12-18"
+data: "2026-12-31"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
 paraules: 438
@@ -17,8 +17,8 @@ motor: "6"
 
 | RESUM | DATA_PUB | ENLLAÇ | VIGENT |
 | --- | --- | --- | --- |
+| Pressupost i plantilla per a l'any 2027 | 2026-12-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22563997) | True |
 | Pressupost i plantilla per a l'any 2026 | 2026-12-03T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/20639822) | True |
-| Pressupost i plantilla per a l'any 2027 | 2026-12-01T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/22563997) | True |
 | Pressupost i plantilla per a l'any 2025 | 2026-07-29T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/18439794) | True |
 | Pressupost i plantilla per a l'any 2024 | 2025-07-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/16374928) | False |
 | Pressupost i plantilla per a l'any 2023 | 2024-07-24T00:00:00 | [enllaç](https://cido.diba.cat/normativa_local/14274814) | False |

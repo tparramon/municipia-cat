@@ -248,21 +248,21 @@
  "revisat": "2027-01-02",
  "motor": "6",
  "resum": {
-  "total": 23,
+  "total": 60,
   "pagines": 0,
   "pagines_text": 0,
-  "documents": 23,
-  "documents_text": 3,
+  "documents": 60,
+  "documents_text": 40,
   "sense_text": 20,
   "errors": 0,
-  "paraules": 103150,
+  "paraules": 303749,
   "actualitzat": null,
   "seccions_amb_data": 0,
   "seccions_antigues": 0,
   "actualitzat_propi": null,
   "seccions_propies_amb_data": 0,
   "actualitzat_extern": null,
-  "pagines_pdf": 244
+  "pagines_pdf": 1098
  },
  "documents": [
   {
@@ -721,9 +721,1017 @@
    "avisos": "Document gran (1 pàgines, plànols o imatges): 1 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
    "estat": "sense-text",
    "motiu": "El document no te text llegible ni per OCR."
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--57eeab",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25115",
+   "titol": "PLA COMARCAL DE POLÍTIQUES DE GÈNERE I LGBTI",
+   "url": "https://isona.eadministracio.cat/preview-document/27c6eb79-69b5-4eee-87ac-5122e53209dd",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/09e57f59-e02b-4594-9e5d-656fcdcb7e1b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 18170,
+   "pagines": 95,
+   "extraccio": "text-natiu",
+   "sha256": "1593c7eebf7707abe63fbdf8a2aae5fe7bc8254fb4d19877c568c785461e8c13",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--57eeab.md"
+  },
+  {
+   "id": "doc--serveis-i-tramits--serveis--atencio-ciutadana--c8758a",
+   "classe": "document",
+   "seccio": "serveis-i-tramits/serveis/atencio-ciutadana",
+   "ine": "25115",
+   "titol": "PLA LOCAL DE JOVENTUT D&#039;ISONA I CONCA DELLÀ 2022-25",
+   "url": "https://isona.eadministracio.cat/preview-document/67ea8f46-05bd-42d8-8c7d-4d0ea6f85e35",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/09e57f59-e02b-4594-9e5d-656fcdcb7e1b/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 10381,
+   "pagines": 42,
+   "extraccio": "mixt",
+   "sha256": "9c99628e1061ade463a5bb2a38e6e481fe7d8a4900db1b949a323380e3936665",
+   "format": "pdf",
+   "avisos": "1 de 42 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--serveis-i-tramits--serveis--atencio-ciutadana--c8758a.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a59f34",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25115",
+   "titol": "Acord del Ple",
+   "url": "https://isona.eadministracio.cat/preview-document/4caa1992-9408-441a-a263-e4d0e142fab2",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/dc62cf78-f2e6-4a17-bef7-c4cd06627a5f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 650,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "1773846fa84cba13c558ad8670dec15ed7f3b2fa53c1b9f57a0f6da41241a7f6",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--a59f34.md"
+  },
+  {
+   "id": "doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4f8094",
+   "classe": "document",
+   "seccio": "informacio-institucional-i-organitzativa/informacio-institucional/competencies-i-funcions",
+   "ine": "25115",
+   "titol": "Pla de Mesures Antifrau Ajuntament d&#039;Isona i Conca Dellà",
+   "url": "https://isona.eadministracio.cat/preview-document/51804de7-16f0-4c2f-80f9-8bd8271542cf",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/dc62cf78-f2e6-4a17-bef7-c4cd06627a5f/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 35377,
+   "pagines": 125,
+   "extraccio": "mixt",
+   "sha256": "f700f4981325dc5f19f9d186871dfbdf3676fbbdc6663e1dea42bd8e3d17a05a",
+   "format": "pdf",
+   "avisos": "1 de 125 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--informacio-institucional-i-organitzativa--informacio-institucional--competencies-i-funcions--4f8094.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5a027",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº1. Impost sobre béns immobles",
+   "url": "https://isona.eadministracio.cat/preview-document/7b6b9d7f-7660-412d-840b-ea3cf33f5919",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3577,
+   "pagines": 9,
+   "extraccio": "text-natiu",
+   "sha256": "cf5c52360a524e061c89b4428b358f69d6333e6510fed55e0c4d4496fd088109",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f5a027.md",
+   "classificacio": {
+    "codis": [
+     "IBI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IBI": [
+      "1"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº1. Impost sobre béns immobles"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4f830",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº2. Reguladora del coeficient únic de l&#039;impost sobre activitats econòmiques i l&#039;índex de situació fisica del local on es realitzen aquestes activitats",
+   "url": "https://isona.eadministracio.cat/preview-document/fdd3a62c-a646-4092-838b-fbd6dd285ab2",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 373,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "7b10a09c433d40931f4d603d7ed9f2c73e7dcc90356d1616b3c7cf7c74a9708d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f4f830.md",
+   "classificacio": {
+    "codis": [
+     "IAE"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IAE": [
+      "2"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº2. Reguladora del coeficient únic de l'impost sobre activitats econòmiques i l'índex de situació fisica del local on es realitzen aquestes activitats"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03d5ed",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº3. Impost sobre vehicles de tracció mecànica",
+   "url": "https://isona.eadministracio.cat/preview-document/3be96cda-80c3-47df-8658-18f5da401b63",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3221,
+   "pagines": 7,
+   "extraccio": "text-natiu",
+   "sha256": "ce64cd9963ade40e0ea45235fcefd3681fe2da421e13197074bc23a063f79cc7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--03d5ed.md",
+   "classificacio": {
+    "codis": [
+     "IVTM"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IVTM": [
+      "3"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº3. Impost sobre vehicles de tracció mecànica"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05afcc",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº4. Impost sobre construccions, instal·lacions i obres",
+   "url": "https://isona.eadministracio.cat/preview-document/708fefe7-de8d-4389-8f04-d59b5b47bd97",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 561,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "f22b2e54807ada7d3338add52e2587f773c9bf199529c73c381ec636077fb3da",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--05afcc.md",
+   "classificacio": {
+    "codis": [
+     "ICIO"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "ICIO": [
+      "4"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº4. Impost sobre construccions, instal·lacions i obres"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049893",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº5. Taxa reguladora de contribucions especials",
+   "url": "https://isona.eadministracio.cat/preview-document/0045b2ed-f033-4099-8387-4219c92e8f91",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1903,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "0968f386ae66acd2297dc0d5ee43ff7288c775a4a155f5909cfb28e267fbc9f3",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--049893.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "5"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº5. Taxa reguladora de contribucions especials"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e6344",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº6. Taxa per llicència d&#039;obertura d&#039;establiments",
+   "url": "https://isona.eadministracio.cat/preview-document/059e5c0d-8e7a-4467-af8b-b92ef558d217",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 455,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "097cde2206b28f1936516611872e07ef7bcddc730e3026d04c2c1fe706c89761",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--7e6344.md",
+   "classificacio": {
+    "codis": [
+     "TX-ACTIVITATS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ACTIVITATS": [
+      "6"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº6. Taxa per llicència d'obertura d'establiments"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0a1e3",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº7. Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local",
+   "url": "https://isona.eadministracio.cat/preview-document/fc6eed77-6fee-4594-9bd3-448a86dcc84b",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 849,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "b3bae57e4c3104249d373dc3ff873c33319f89577ce52a86489d654a82ae5e67",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f0a1e3.md",
+   "classificacio": {
+    "codis": [
+     "TX-CEMENTIRI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-CEMENTIRI": [
+      "7"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº7. Taxa per prestació de serveis en cementiris locals, conducció de cadàvers i altres serveis fúnebres de caràcter local"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3ec1ca",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/urbanisme/planejament-urbanistic",
+   "ine": "25115",
+   "titol": "Pla director aigua 2019",
+   "url": "https://isona.eadministracio.cat/preview-document/d8d842f7-9ae9-4abf-8ae3-3a6490dd1d9b",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/184f2f3c-c467-40b1-8b8f-e8097d24a009/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 48886,
+   "pagines": 270,
+   "extraccio": "text-natiu",
+   "sha256": "3d357318f75df59ca31dfd1841e59a8ad3f661e0fa81c40c968ebaa0208b5191",
+   "format": "pdf",
+   "avisos": "Document gran (270 pàgines, plànols o imatges): 17 pàgines sense capa de text; no s'hi ha fet OCR perquè trigaria hores.",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--urbanisme--planejament-urbanistic--3ec1ca.md"
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f1a60c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº8. Taxa de servei d&#039;escorxador",
+   "url": "https://isona.eadministracio.cat/preview-document/a491a700-2be7-4841-a441-ea73f7127e80",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 371,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "3ef20bfdf401191af8bdf6e0119f74af7b58805995210933141e91a933ccd233",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f1a60c.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "8"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº8. Taxa de servei d'escorxador"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f19a92",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº11. Taxa per la llicència d&#039;autotaxis i altres vehicles de lloguer",
+   "url": "https://isona.eadministracio.cat/preview-document/c315126e-38ef-47ac-b462-61120ed2bd14",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 468,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "6df71e6d0bcccd371b73ad5322dc479b6d3b080658aa40a0fa9ab73a773d1faa",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--f19a92.md",
+   "classificacio": {
+    "codis": [
+     "TX-AUTOTAXI"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AUTOTAXI": [
+      "11"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº11. Taxa per la llicència d'autotaxis i altres vehicles de lloguer"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ab155",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº13. Taxa de prestació del servei de veu pública",
+   "url": "https://isona.eadministracio.cat/preview-document/918e0f7e-3594-4b79-b5ad-b1f8b347d3e1",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 438,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "8d02577c34c1ae8fa17589f75d8e8d534ef1ec85feee92a09640d344ec683f00",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--9ab155.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "13"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº13. Taxa de prestació del servei de veu pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fefbe",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº12. Taxa per la llicències urbanístiques",
+   "url": "https://isona.eadministracio.cat/preview-document/dfbd562e-1ca2-49fd-bcdb-34e52546d49e",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1327,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "c3c22bd3187d4cd12b6a2a2e9f5dc53ff528057e0eb7c1fa18e8c650ec5718fd",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--4fefbe.md",
+   "classificacio": {
+    "codis": [
+     "TX-URBANISME"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-URBANISME": [
+      "12"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº12. Taxa per la llicències urbanístiques"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--886688",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº14. Taxa per piscines i anàlegs",
+   "url": "https://isona.eadministracio.cat/preview-document/cb5d050e-122d-4f36-8c62-58dc0d735af6",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 394,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "45b982925e7401117e2e8b2f18f9b7ac9af55a29fe5a400db5cd3539bd4909cb",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--886688.md",
+   "classificacio": {
+    "codis": [
+     "TX-ESPORTS"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-ESPORTS": [
+      "14"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº14. Taxa per piscines i anàlegs"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aee23f",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº16. Taxa per subministrament d&#039;aigua",
+   "url": "https://isona.eadministracio.cat/preview-document/828d1411-2fee-45b9-b7a2-b4a8be04c8a6",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1393,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "daacdd5c91cff0456bd9f76ee387ffdfbec4470c33d442b526f80703d1abe2b7",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--aee23f.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "16"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº16. Taxa per subministrament d'aigua"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95035c",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº18. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d&#039;ús públic i indústries del carrer i ambulants i rodatges cinematogràfics",
+   "url": "https://isona.eadministracio.cat/preview-document/1524dece-5de9-4ee5-a5cb-70f69da9f0ae",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1756,
+   "pagines": 5,
+   "extraccio": "text-natiu",
+   "sha256": "7e1e1fd649360d23a20aeae1d311b2ce98fa60cea962379bc660d43f99cfecd5",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--95035c.md",
+   "classificacio": {
+    "codis": [
+     "TX-PARADES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-PARADES": [
+      "18"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº18. Taxa per parades, barraques, casetes de venda, espectacles o atraccions situats en terrenys d'ús públic i indústries del carrer i ambulants i rodatges cinematogràfics"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abf31e",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº19. Taxa per desaiguament d&#039;encanalades",
+   "url": "https://isona.eadministracio.cat/preview-document/9c68f3e5-80ef-4d94-8aec-3ba8ef154c12",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 875,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "d56ef1b542e603186fa44c097f1dd7b8ef7ed0872f456052086b58618a49495c",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--abf31e.md",
+   "classificacio": {
+    "codis": [
+     "TX-AIGUA"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-AIGUA": [
+      "19"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº19. Taxa per desaiguament d'encanalades"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76bafa",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº20. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública",
+   "url": "https://isona.eadministracio.cat/preview-document/1b64f563-976d-4d09-a54b-3cb976c8d690",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1584,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "dc0021d943457a599ce067bbc279d156ddf3c0d0e8969ec6476a6077358f2f0b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--76bafa.md",
+   "classificacio": {
+    "codis": [
+     "TX-OVP-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-OVP-GENERAL": [
+      "20"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº20. Taxa per ocupacions del subsòl, el sòl i la volada de la via pública"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b64755",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº21. Taxa per rodatge",
+   "url": "https://isona.eadministracio.cat/preview-document/34d34e1c-43b0-4ec0-80be-3adc1c54330b",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 937,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "bdf193d7c7c595b267e165f7d863a324714c5d98a81dedf2673eadf813bfc45b",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--b64755.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "21"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº21. Taxa per rodatge"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--063af9",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº24. Taxa per l&#039;ocupació de terrenys d&#039;ús públic, amb taules i cadires amb finalitat lucrativa",
+   "url": "https://isona.eadministracio.cat/preview-document/7056020c-598a-4cb4-b084-1ab2deb7a78c",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1106,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "279959ebc4fff513b8d4d53caa3fc664ac9a51922e44882115ecf222bd26a7a4",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--063af9.md",
+   "classificacio": {
+    "codis": [
+     "TX-TAULES"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "TX-TAULES": [
+      "24"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº24. Taxa per l'ocupació de terrenys d'ús públic, amb taules i cadires amb finalitat lucrativa"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8c3adb",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº26. Reguladora de l’impost sobre l’increment del valor dels terrenys de naturalesa urbana",
+   "url": "https://isona.eadministracio.cat/preview-document/0eb24a0b-f103-4d52-ba79-2b3e06a73e90",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3676,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "4c1852f1b364af1bc0ec39d2422b56792045bdc4eae40f0f7a57fe5c6eaa9c2d",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--8c3adb.md",
+   "classificacio": {
+    "codis": [
+     "IIVTNU"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 1.0,
+    "contingut": "base",
+    "numeros": {
+     "IIVTNU": [
+      "26"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº26. Reguladora de l’impost sobre l’increment del valor dels terrenys de naturalesa urbana"
+   }
+  },
+  {
+   "id": "doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08e2ce",
+   "classe": "document",
+   "seccio": "accio-de-govern-i-normativa/normativa-plans-i-programes/ordenances-fiscals",
+   "ine": "25115",
+   "titol": "Ordenança Fiscal nº27. Reguladora de la taxa per visites a museus i visites guiades a llocs d’interès patrimonial",
+   "url": "https://isona.eadministracio.cat/preview-document/98b0591d-ad19-4c17-bbc2-4b73daede213",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/7ada0c56-b655-41f8-880b-6584ddc379ea/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 741,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "e262ccaaa04035581ed3cb3979673f7c162909690e2698d19de74540d5104e22",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--accio-de-govern-i-normativa--normativa-plans-i-programes--ordenances-fiscals--08e2ce.md",
+   "classificacio": {
+    "codis": [
+     "TX-GENERAL"
+    ],
+    "metode": "regla-titol",
+    "versio_cataleg": 2,
+    "confianca": 0.8,
+    "contingut": "base",
+    "numeros": {
+     "TX-GENERAL": [
+      "27"
+     ]
+    },
+    "detall": "Ordenança Fiscal nº27. Reguladora de la taxa per visites a museus i visites guiades a llocs d’interès patrimonial"
+   }
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--fad7b5",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "Annex a l&#039;Informe de la Intervenció Municipal: comprovacions previstes abans del Tancament",
+   "url": "https://isona.eadministracio.cat/preview-document/e1c69ad2-b6f2-4f03-871e-c8188c29fe19",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/495cfd1d-13ba-4eca-aaee-67c7615b7086/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2225,
+   "pagines": 8,
+   "extraccio": "text-natiu",
+   "sha256": "b822bc1913bd105860e2bd926b725e7d9f2f7bacc54e76a7d59fcb0cb3d93e85",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--fad7b5.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--50d098",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "ACTA ARQUEIG DESEMBRE 2020",
+   "url": "https://isona.eadministracio.cat/preview-document/dda38c51-24de-4834-a605-1c8a4a280123",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 2277,
+   "pagines": 9,
+   "extraccio": "mixt",
+   "sha256": "4c2a8688834377832adc822bd032076a3af6f8c00442da166ed813cee6c04b89",
+   "format": "pdf",
+   "avisos": "7 de 9 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--50d098.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--925b57",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "BALANÇ",
+   "url": "https://isona.eadministracio.cat/preview-document/745af4a9-2acd-4a6c-a5f6-e11671e313ab",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1524,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "086cfaa44f0ffc5c0fdd6d39f04427e6b173f973f7916685ae961f17a241eb5e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--925b57.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--6b6c04",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "ESTAT DE FLUXOS EFECTIU",
+   "url": "https://isona.eadministracio.cat/preview-document/8efa831c-3193-491b-abf9-d5930563fccb",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 658,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "581524e21568c721712243a75835d46a849fe541c46fe90835eeacec7bf736ba",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--6b6c04.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--894bdf",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "Annex II: Compte General",
+   "url": "https://isona.eadministracio.cat/preview-document/2b34348e-10a2-45ea-9725-6000f273fadd",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 4072,
+   "pagines": 14,
+   "extraccio": "text-natiu",
+   "sha256": "97cd4d60961ca12c995f83a7c28b57f5ded84e7cfc2d345cf4dc303a0b47cf35",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--894bdf.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d27ec8",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "ESTAT TOTAL DE CANVIS EN EL PATRIMONI NET",
+   "url": "https://isona.eadministracio.cat/preview-document/fd3b5780-ea37-47fd-97a6-9ea03275d19d",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 227,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "931e718873b1cee9c8d2deca50e24c230848ec29682b8b911ec1340e235acf27",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d27ec8.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--455384",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "RESULTAT PRESSUPOSTARI",
+   "url": "https://isona.eadministracio.cat/preview-document/b84005b7-0c8c-4186-bec2-9fa9fac02734",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 203,
+   "pagines": 1,
+   "extraccio": "text-natiu",
+   "sha256": "668e51a77df796dede91fe6a519639b51dbf77abf5c8a731afefccc94f98f12a",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--455384.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--d76022",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "MEMORIA COMPTE GENERAL",
+   "url": "https://isona.eadministracio.cat/preview-document/129b401c-4595-4f8f-8163-ed7674799279",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 3322,
+   "pagines": 10,
+   "extraccio": "text-natiu",
+   "sha256": "1262328a89316fcc22570a5d280d6986ff9deb767cd581c8dcdc71834b9b9165",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--d76022.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--a9d48d",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "COMPTE DEL RESULTAT ECONOMIC PATRIMONIAL",
+   "url": "https://isona.eadministracio.cat/preview-document/c05afa11-8310-4aec-be4e-71e31ac759e8",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1145,
+   "pagines": 3,
+   "extraccio": "text-natiu",
+   "sha256": "a5739047c63151bf009b0948a3b525c80870a347cc70c587572abcc9ac187eff",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--a9d48d.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--51df56",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "Dictamen de la Comissió Especial de Comptes sobre el Compte General",
+   "url": "https://isona.eadministracio.cat/preview-document/0eeb5f88-cf3c-466b-903f-db01bd268860",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/15f20ac9-96d7-4276-925b-3f29f8dc2a1e/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 485,
+   "pagines": 2,
+   "extraccio": "text-natiu",
+   "sha256": "c6914f7930d5c58d1769af2c373715c86d78c35d674ff290c3c7cc3753ac76b0",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--51df56.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--c6b053",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "B_Balanç de situacio",
+   "url": "https://isona.eadministracio.cat/preview-document/1a1d039e-aab9-437f-a31e-66aaaa280115",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/1d4f7216-0a6d-4f3a-be90-c72bc295fe2c/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 1523,
+   "pagines": 4,
+   "extraccio": "text-natiu",
+   "sha256": "64faae5c411bee1fe43430a96fa09536f3411b4d3a13302013734f3ba22bb29e",
+   "format": "pdf",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--c6b053.md"
+  },
+  {
+   "id": "doc--gestio-economica--pressupost--pressupost--7d7f02",
+   "classe": "document",
+   "seccio": "gestio-economica/pressupost/pressupost",
+   "ine": "25115",
+   "titol": "compte General 2019",
+   "url": "https://isona.eadministracio.cat/preview-document/b0617237-9727-43b7-b9d0-b9561d444b45",
+   "data": null,
+   "dins_de": "https://isona.eadministracio.cat/transparency/2b6b06d5-6919-4d36-aa49-aa64f77538fb/",
+   "tipus": "pagina-sede",
+   "node": "sede",
+   "paraules": 43469,
+   "pagines": 187,
+   "extraccio": "mixt",
+   "sha256": "53d0d0733a5ca5e132a4a5504c7ccebdfc50a46d0e71dc610b22b3a3c2d11487",
+   "format": "pdf",
+   "avisos": "10 de 187 pagines sense capa de text, llegides amb OCR.",
+   "estat": "extret",
+   "fitxer": "documents/doc--gestio-economica--pressupost--pressupost--7d7f02.md"
   }
  ],
- "pendents": 379,
+ "pendents": 342,
  "avisos": [
   "isona-i-conca-della: 342 dels 402 documents pendents queden per a la propera passada (topall MAX_DOCUMENTS_SEDE=60)."
  ]

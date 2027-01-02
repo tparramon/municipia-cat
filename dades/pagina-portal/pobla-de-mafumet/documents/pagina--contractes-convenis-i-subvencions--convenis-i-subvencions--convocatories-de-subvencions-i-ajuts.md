@@ -6,16 +6,16 @@ seccio: "contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-
 municipi: "43109"
 titol: "Convocatòries de subvencions i ajuts"
 url: "https://seu-e.cat/ca/web/lapoblademafumet/govern-obert-i-transparencia/contractes-convenis-i-subvencions/convenis-i-subvencions/convocatories-de-subvencions-i-ajuts"
-data: "2026-12-19"
+data: "2027-01-02"
 font_ens: "https://cido.diba.cat/"
 pagines: 1
-paraules: 3849
+paraules: 3848
 extraccio: "html"
 motor: "6"
 ---
 | RESUM | DATA_PUB | ENLLAÇ | TIPUS_SUBVENCIO | ESTAT |
 | --- | --- | --- | --- | --- |
-| Ajuts individuals per als estudiants del municipi, any 2026 | 2026-09-01T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22126138) | Ajut | Termini tancat |
+| Ajuts individuals per als estudiants del municipi, any 2026 | 2026-12-22T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/22126138) | Ajut | Resolt |
 | Subvencions a les famílies del municipi per naixement o adopció de fills, conegudes com a Xec nadó, any 2026 | 2026-06-30T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21485718) | Subvenció | Termini tancat |
 | Subvencions per a la instal·lació de plaques fotovoltaiques als habitatges del municipi, 2026 | 2026-05-13T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21573875) | Subvenció | Termini tancat |
 | Incentius a empreses i emprenedors per a la promoció de l'ocupació, 2026 | 2026-05-11T00:00:00 | [enllaç](https://cido.diba.cat/subvencions/21558062) | Ajut | Termini tancat |

@@ -14,38 +14,98 @@
   "seccio": "informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal",
   "portal": "https://seu-e.cat/ca/web/torres-de-segre/govern-obert-i-transparencia/informacio-institucional-i-organitzativa/empleats-publics/resultats-de-les-convocatories-de-personal"
  },
- "revisat": "2026-12-31",
+ "revisat": "2027-01-02",
  "resum": {
-  "total": 18,
-  "amb_text": 14,
-  "sense_document": 4,
+  "total": 21,
+  "amb_text": 17,
+  "sense_document": 2,
   "sense_text": 0,
   "pendent_ocr": 0,
-  "errors": 0,
-  "pagines": 87,
-  "ocr": 0,
+  "errors": 2,
+  "pagines": 192,
+  "ocr": 2,
   "pendents": 0
  },
  "pendents": 0,
  "documents": [
   {
-   "id": "RP-2026-c6df68",
-   "titol": "1 plaça de Vigilant",
-   "data": "2026-07-10",
-   "url": "https://torressegre.eadministracio.cat/board/",
+   "id": "RP-2026-41d2e4",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (Intermunicipal)",
+   "data": "2026-12-23",
+   "url": "https://torressegre.eadministracio.cat/preview-document/7c28ed37-21be-4bc0-9c7c-c993c7c8e8a0",
    "pdf": null,
    "fitxer": null,
    "pagines": null,
    "paraules": 0,
    "sha256": null,
    "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://torressegre.eadministracio.cat/preview-document/7c28ed37-21be-4bc0-9c7c-c993c7c8e8a0 (https://torressegre.eadministracio.cat/preview-document/7c28ed37-21be-4bc0-9c7c-c993c7c8e8a0: Format desconegut (és una pàgina web) a https://torressegre.eadministracio.cat/preview-docu",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
    "motor": "3",
    "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-2317e1",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (Intermunicipal) — Llista d'admesos i exclosos. Tribunal. Data de la prova — Definitiva (TA)",
+   "data": "2026-11-26",
+   "url": "https://torressegre.eadministracio.cat/preview-document/ae31cc4f-c867-4ade-ace9-ad1aabe181d4/",
+   "pdf": null,
+   "fitxer": null,
+   "pagines": null,
+   "paraules": 0,
+   "sha256": null,
+   "extraccio": null,
+   "estat": "error",
+   "error": "No s'ha pogut llegir https://torressegre.eadministracio.cat/preview-document/ae31cc4f-c867-4ade-ace9-ad1aabe181d4/ (https://torressegre.eadministracio.cat/preview-document/ae31cc4f-c867-4ade-ace9-ad1aabe181d4/: Format desconegut (és una pàgina web) a https://torressegre.eadministracio.cat/preview-do",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": null,
+   "motor": "3",
+   "fitxa": null,
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-717ad6",
+   "titol": "1 plaça de Guarda municipal",
+   "data": "2026-11-09",
+   "url": "https://torressegre.eadministracio.cat/board/",
+   "pdf": "https://torressegre.eadministracio.cat/preview-document/f3c28fbd-91d2-41fc-b6bc-6d902773b2a7",
+   "fitxer": "documents/RP-2026-717ad6.md",
+   "pagines": 50,
+   "paraules": 11584,
+   "sha256": "e4531c7218d5294a",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 50 pagines sense capa de text, llegides amb OCR.",
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 48,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22315295",
+   "revisat_obsolet": null
+  },
+  {
+   "id": "RP-2026-0dc47d",
+   "titol": "Borsa de treball de places d'Auxiliar administratiu (Intermunicipal) — Bases específiques. Convocatòria (BOPL 195)",
+   "data": "2026-10-13",
+   "url": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/195/202619508459.pdf",
+   "pdf": "https://ebop.diputaciolleida.cat/aplicacions/bop/bopV1/fitxers/pdf/2026/195/202619508459.pdf",
+   "fitxer": "documents/RP-2026-0dc47d.md",
+   "pagines": 9,
+   "paraules": 3176,
+   "sha256": "5d63c889712d5f8e",
+   "extraccio": "text-natiu",
+   "estat": "extret",
+   "error": null,
+   "format": "pdf",
+   "finestra": null,
+   "pagines_text": 9,
+   "motor": "3",
+   "fitxa": "https://cido.diba.cat/oposicions/22315295",
    "revisat_obsolet": null
   },
   {
@@ -66,7 +126,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2026-68dac2",
@@ -86,7 +147,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2026-82d7de",
@@ -106,7 +168,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2026-55d222",
@@ -126,7 +189,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2026-f6075d",
@@ -206,7 +270,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2025-3b4810",
@@ -226,7 +291,8 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2025-ac33c1",
@@ -246,7 +312,8 @@
    "pagines_text": 31,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2024-067cf6",
@@ -266,7 +333,8 @@
    "pagines_text": 2,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2024-1ce00b",
@@ -286,26 +354,27 @@
    "pagines_text": 1,
    "motor": "3",
    "fitxa": "https://cido.diba.cat/oposicions/17483121",
-   "revisat_obsolet": null
+   "revisat_obsolet": null,
+   "no_llistat": "2027-01-02"
   },
   {
    "id": "RP-2019-610775",
    "titol": "1 plaça de Vigilant municipal",
    "data": "2019-06-04",
    "url": "https://torressegre.eadministracio.cat/board",
-   "pdf": null,
-   "fitxer": null,
-   "pagines": null,
-   "paraules": 0,
-   "sha256": null,
-   "extraccio": null,
-   "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "pdf": "https://torressegre.eadministracio.cat/preview-document/f3c28fbd-91d2-41fc-b6bc-6d902773b2a7",
+   "fitxer": "documents/RP-2019-610775.md",
+   "pagines": 50,
+   "paraules": 11584,
+   "sha256": "e4531c7218d5294a",
+   "extraccio": "mixt",
+   "estat": "extret",
+   "error": "1 de 50 pagines sense capa de text, llegides amb OCR.",
    "format": "pdf",
    "finestra": null,
-   "pagines_text": null,
+   "pagines_text": 48,
    "motor": "3",
-   "fitxa": null,
+   "fitxa": "https://cido.diba.cat/oposicions/8733176",
    "revisat_obsolet": null
   },
   {
@@ -360,7 +429,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "La font no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
@@ -380,7 +449,7 @@
    "sha256": null,
    "extraccio": null,
    "estat": "sense-document",
-   "error": "El portal no enllaça cap document; la fitxa és en text al CIDO.",
+   "error": "La font no enllaça cap document; la fitxa és en text al CIDO.",
    "format": "pdf",
    "finestra": null,
    "pagines_text": null,
